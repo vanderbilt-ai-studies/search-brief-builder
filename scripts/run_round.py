@@ -6,7 +6,10 @@ Plan:
     python scripts/run_round.py --round 0 --no-skill
     python scripts/run_round.py --round 1
 
-- Runs screen.py then grade.py on the dev set.
+- Runs screen.py then grade.py on the dev set. Both call `claude -p` with
+  Jordyn's existing Claude Code sign-in (no API key). Before starting, check
+  that `claude` is on the PATH and signed in, and stop with a clear message
+  if not.
 - Appends the round's numbers to results/improvement_log.csv.
 - --final runs the no-Skill baseline and the final Skill on the held-out set.
 """

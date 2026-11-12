@@ -9,7 +9,12 @@ Plan:
   pairs rated the same, red-line terms absent, no pay figures, client not named
   in candidate-facing questions).
 - LLM grader (GRADER_MODEL) scores the six rubric items 0 to 2 from
-  stage2_screening/rubric.md against the truth sheet.
+  stage2_screening/rubric.md against the truth sheet. It calls Claude Code
+  in non-interactive mode (`claude -p`, --model "$GRADER_MODEL") with
+  Jordyn's existing sign-in, no API key, run the same isolated way as
+  screen.py (new empty temp folder outside the repo, --safe-mode,
+  --tools ""). The rubric, truth sheet, transcript, and screener output
+  are passed in the prompt.
 - Any red-line failure sets that transcript's score to 0.
 - Writes <transcript>.grade.json next to each screen file, and prints a round
   summary: average score, red-line fails, no-skill candidates caught (out of 2).

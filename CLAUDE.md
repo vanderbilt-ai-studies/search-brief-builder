@@ -5,7 +5,8 @@ This is Jordyn's AI 1010 final project. Read `docs/proposal.md` first: it is the
 ## Rules for this repo
 
 - **Synthetic data only.** Every client, candidate, and transcript is fictional. Never add real people's names, real candidate data, or real client data.
-- **Never commit `.env` or print the API key.** Read keys from `.env` with python-dotenv.
+- **No API key.** Scripts call Claude Code in non-interactive mode (`claude -p`) with Jordyn's existing sign-in. Never commit `.env`.
+- **The screener runs isolated.** Every screener call runs from a new, empty temporary folder outside the repo, with `--safe-mode --tools "" --strict-mcp-config --disable-slash-commands --no-session-persistence` and a fixed `--system-prompt`. It must never pick up `CLAUDE.md`, `skill/`, or any project file. Round 0 gets no Skill text at all; Rounds 1 to 3 get only the Skill text the script passes in. The generator and grader run the same isolated way.
 - **Frozen means frozen.** After step 3, do not edit anything in `stage2_screening/transcripts/`. Every round must run on the same transcripts so score changes come from the Skill.
 - **Never use held-out transcripts to make Skill changes.** They are only run in step 7.
 - **One Skill change per failure type per round.** Log it in `results/improvement_log.csv`, commit `skill/SKILL.md`, and tag it (`v1`, `v2`, `v3`).
@@ -24,8 +25,8 @@ Issue #1 is the epic for the automated synthetic interview loop, the professor's
 
 ## Conventions
 
-- Python 3. Scripts take paths as command-line arguments and never hard-code API keys.
-- Model names come from `.env` (`GENERATOR_MODEL`, `SCREENER_MODEL`, `GRADER_MODEL`). The generator should be a separate prompt from the screener, and a different model if possible.
+- Python 3. Scripts take paths as command-line arguments.
+- Model names come from `.env` (`GENERATOR_MODEL`, `SCREENER_MODEL`, `GRADER_MODEL`), read with python-dotenv and passed to `claude -p --model`. The generator should be a separate prompt from the screener, and a different model if possible.
 - Transcript files: `C01_dev.md`, `C01_heldout.md`, `C07a_dev.md`, and so on.
 - Screener and grader output: JSON, one file per transcript, in `stage2_screening/runs/roundN/`.
 - The fixed scorecard and rating labels are in `stage2_screening/scorecard.md`. Use those exact keys and labels in all JSON.

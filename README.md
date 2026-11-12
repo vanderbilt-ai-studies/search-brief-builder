@@ -46,10 +46,12 @@ The full plan is in [`docs/proposal.md`](docs/proposal.md). Attachments C and D 
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
-cp .env.example .env    # then open .env and add your API key
+cp .env.example .env    # then open .env and set the three model names
 ```
 
-`.env` is in `.gitignore`, so your key never gets committed.
+There is no API key. The scripts call Claude Code in non-interactive mode (`claude -p`) using your existing Claude Code sign-in, so `claude` must be installed and signed in. `.env` holds only the model name for each role (`GENERATOR_MODEL`, `SCREENER_MODEL`, `GRADER_MODEL`) and is in `.gitignore`.
+
+Every call runs from a new, empty temporary folder outside the repo, with Claude Code's customizations and tools turned off (`--safe-mode --tools ""`). This means the screener never sees `CLAUDE.md`, `skill/`, or any project file, so Round 0 is a true no-Skill baseline and later rounds see only the Skill text the script passes in.
 
 ## Status
 
