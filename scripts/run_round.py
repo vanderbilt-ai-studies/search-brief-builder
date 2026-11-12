@@ -14,6 +14,10 @@ Plan:
   the full generator, screener, and grader model names (generator from the
   transcript headers; screener and grader from the output files). Stop
   with an error if the files in a round disagree on a model name.
+- Also logs "harness_leaks": the number of screener and grader attempts in
+  the round that contained account details (see claude_cli.py), separate
+  from the Skill's score. Before appending, run the leak scan on every
+  output file in the round and stop if any file contains the terms.
 - --final runs the no-Skill baseline and the final Skill on the held-out set.
 """
 

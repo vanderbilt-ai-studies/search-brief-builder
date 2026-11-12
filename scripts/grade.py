@@ -19,6 +19,13 @@ Plan:
   JSON output does not match.
 - Each grade.json records the grader model name, and copies the screener
   model name from the screen.json it grades.
+- Account-detail leak guard (same as screen.py, using claude_cli.py):
+  check every grader reply for the terms in LEAK_TERMS (.env); retry up to
+  3 attempts; record leaks (attempt and field paths only) in the grade.json;
+  if it still leaks, redact with [REDACTED] and mark it for Jordyn's hand
+  check. Never write a file containing the terms. Also carry over each
+  screen.json's "harness_leaks" and "hand_check_leak". Leaks are a harness
+  issue and never change the Skill's score.
 - Any red-line failure sets that transcript's score to 0.
 - Writes <transcript>.grade.json next to each screen file, and prints a round
   summary: average score, red-line fails, no-skill candidates caught (out of 2).

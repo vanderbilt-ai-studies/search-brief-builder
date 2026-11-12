@@ -53,6 +53,8 @@ There is no API key. The scripts call Claude Code in non-interactive mode (`clau
 
 Every call runs from a new, empty temporary folder outside the repo, with Claude Code's customizations and tools turned off (`--safe-mode --tools ""`). This means the screener never sees `CLAUDE.md`, `skill/`, or any project file, so Round 0 is a true no-Skill baseline and later rounds see only the Skill text the script passes in.
 
+One known limitation: with a normal sign-in, Claude Code still attaches the signed-in user's email to every call, and no flag removes it (only `--bare`, which needs an API key). The scripts guard against it. The screener's system prompt says it has no information about the person running the request. Every model output is checked for the terms in `LEAK_TERMS` (set in `.env`), retried, and redacted if needed, so no file is ever written with them. Leaks are counted per round as a harness issue. To check any files: `python scripts/claude_cli.py --scan FILE...`.
+
 ## Status
 
 - [x] Proposal revised after project meeting
