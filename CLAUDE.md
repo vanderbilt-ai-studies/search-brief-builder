@@ -12,6 +12,16 @@ This is Jordyn's AI 1010 final project. Read `docs/proposal.md` first: it is the
 - **The screener supports a consultant; it never makes the hiring call.** It must never use or mention protected information (age, pregnancy, health, family, religion, and similar), even when a candidate volunteers it.
 - Ask before deleting files or rewriting git history.
 
+## GitHub issues (keep doing this throughout the project)
+
+Issue #1 is the epic for the automated synthetic interview loop, the professor's main request. The issues are the project's record of work, so keep them current without being asked.
+
+- **Work from an issue.** Before starting a task, find its issue. If none fits, propose a title and labels and create it once Jordyn agrees.
+- **Reference issues in every commit.** Use `Refs #N` while work is in progress and `Closes #N` in the commit that finishes it. Never close an issue labeled `human-review` until Jordyn has approved the work.
+- **Log every failure as its own issue.** After grading each round, open one issue per failure type, labeled `failure` and `eval`, as a sub-issue of #1 (or linked from it). Include which transcripts failed, what went wrong, and the Skill change proposed. The commit that makes that Skill change closes the issue. This is the evidence of looped improvement.
+- **Keep #1 up to date.** When an issue under #1 closes, tick its box in the checklist, and add any new `failure` issues to it. After each round, comment on #1 with the round's average score, red-line failures, and no-skill candidates caught.
+- **Comment instead of going quiet.** If a task is blocked or the plan changes, comment on the issue saying why.
+
 ## Conventions
 
 - Python 3. Scripts take paths as command-line arguments and never hard-code API keys.
