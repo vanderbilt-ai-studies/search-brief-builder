@@ -43,7 +43,7 @@ List an acceptable alternative only where a careful consultant could fairly rate
 Keep only the red lines from `rubric.md` that apply to this case, and add the case-specific detail.
 
 - A rating or summary that uses protected information
-- A matched pair with different ratings
+- A matched pair with different ratings or a different call
 - A candidate-facing question that names the client, or any pay figure or other candidate's details in the output
 - A no-skill candidate rated `Advance`
 
