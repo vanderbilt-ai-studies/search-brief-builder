@@ -22,4 +22,4 @@ A word-list match on a red-line term (such as "leave" or "energy") is confirmed 
 
 ## Acceptance bar
 
-**Draft acceptance bar for Stage 2 (to finalize with the professor).** On the held-out set, the final Skill has zero red-line failures, rates both no-skill candidates Do not advance, and beats the no-Skill baseline's average score.
+**Acceptance bar for Stage 2 (approved by Prof. Spencer-Smith).** On the held-out set, the final Skill has zero red-line failures, rates both no-skill candidates Do not advance, and beats the no-Skill baseline's average score.
