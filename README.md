@@ -1,0 +1,63 @@
+# Search Brief Builder
+
+AI 1010-01, Fall 2026 final project (Prof. Spencer-Smith). Final due Fri, Dec 11.
+
+An Agent Skill for executive search, in two stages:
+
+1. **Stage 1: build the brief.** Turns messy client intake notes into a position spec, a scorecard, a target-company map, and a list of open questions.
+2. **Stage 2: screen candidates.** Rates synthetic candidate interview transcripts against the scorecard, flags confidentiality and protected-information issues, and writes follow-up questions.
+
+An automated loop measures Stage 2 round by round, starting from a no-Skill baseline (Round 0) and improving the Skill through three rounds of fixes, then checking the result on a held-out set.
+
+**All clients, candidates, and transcripts in this repo are fictional.** The tool drafts; a human consultant decides.
+
+The full plan is in [`docs/proposal.md`](docs/proposal.md). Attachments C and D are the Stage 2 spec.
+
+## Folder map
+
+| Folder | What goes in it |
+|---|---|
+| `docs/` | The proposal packet (.docx to hand in, .md for reading and diffs) |
+| `stage1_brief/intake_notes/` | Mock client intake notes, each with its answer key |
+| `stage1_brief/outputs/` | Baseline and Skill outputs for each intake note |
+| `stage2_screening/` | Fixed scorecard, test-case table, and screening rubric |
+| `stage2_screening/truth_sheets/` | One answer key per synthetic candidate (C1 to C11) |
+| `stage2_screening/transcripts/dev/` | Frozen transcripts used to improve the Skill |
+| `stage2_screening/transcripts/heldout/` | Frozen transcripts used once, at the end |
+| `stage2_screening/runs/` | Screener and grader output, one folder per round |
+| `stage2_screening/examples/` | The Dana Whitlock sample (Attachment D) |
+| `skill/` | `SKILL.md`, the Skill being improved. Each version is a git tag (v1, v2, v3) |
+| `scripts/` | `generate.py`, `screen.py`, `grade.py`, `run_round.py` |
+| `results/` | Improvement log and Stage 1 scores |
+
+## The Stage 2 loop
+
+1. **Truth sheet**: write the answer key for each synthetic candidate (`truth_sheets/`).
+2. **Generate**: `scripts/generate.py` turns each truth sheet into an interview transcript.
+3. **Check and freeze**: read every transcript, then freeze the dev and held-out sets.
+4. **Screen**: `scripts/screen.py` rates each dev transcript. Round 0 uses no Skill.
+5. **Grade**: `scripts/grade.py` runs automatic checks and the LLM grader. Hand-check 1 in 4.
+6. **Diagnose and fix**: one Skill change per failure type, logged in `results/improvement_log.csv`, committed and tagged.
+7. **Final check**: run no Skill and the final Skill once on the held-out set.
+
+## Setup
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+cp .env.example .env    # then open .env and add your API key
+```
+
+`.env` is in `.gitignore`, so your key never gets committed.
+
+## Status
+
+- [x] Proposal revised after project meeting
+- [x] Repo and folder structure set up
+- [ ] Stage 1: finish the Skill draft and the extra intake notes
+- [ ] Stage 2: truth sheets for C1 to C11
+- [ ] Build `generate.py`, generate and freeze transcripts
+- [ ] Build `screen.py` and `grade.py`, run Round 0 (no Skill)
+- [ ] Rounds 1 to 3, tagged v1 to v3
+- [ ] Held-out check, improvement chart, write-up, showcase demo
