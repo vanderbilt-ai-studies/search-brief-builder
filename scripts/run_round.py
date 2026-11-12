@@ -10,7 +10,10 @@ Plan:
   Jordyn's existing Claude Code sign-in (no API key). Before starting, check
   that `claude` is on the PATH and signed in, and stop with a clear message
   if not.
-- Appends the round's numbers to results/improvement_log.csv.
+- Appends the round's numbers to results/improvement_log.csv, including
+  the full generator, screener, and grader model names (generator from the
+  transcript headers; screener and grader from the output files). Stop
+  with an error if the files in a round disagree on a model name.
 - --final runs the no-Skill baseline and the final Skill on the held-out set.
 """
 

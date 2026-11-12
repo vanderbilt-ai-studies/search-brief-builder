@@ -12,7 +12,12 @@ Plan:
 - Numbers every line (L1, L2, ...) so the screener can cite evidence.
 - Calls Claude Code in non-interactive mode (`claude -p`) with Jordyn's
   existing sign-in; no API key. Uses GENERATOR_MODEL from .env (--model),
-  with its own prompt, separate from the screener.
+  with its own prompt, separate from the screener. GENERATOR_MODEL must be
+  a full model name, never an alias; stop with an error otherwise, or if
+  the model reported in the JSON output does not match.
+- Records the generator model name in a header comment at the top of each
+  transcript (and in a generation log), so the frozen set shows which model
+  wrote it.
 - Runs each call the same isolated way as screen.py (new empty temp folder
   outside the repo, --safe-mode, --tools ""), and passes the truth sheet
   text in the prompt, so the generator sees only that truth sheet.

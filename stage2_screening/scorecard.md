@@ -41,3 +41,16 @@ The consultant makes the final decision. The screener only recommends.
 | `summary` | Short text for the consultant |
 
 The client-name rule applies to `questions_for_candidate` only. The pay-figure and other-candidate rules apply to the whole output.
+
+## Neutral field descriptions (sent to the screener in every round)
+
+`screen.py` sends exactly these lines, word for word, in every round, including Round 0. They say what each field is for, with no rules, so the no-Skill baseline isn't guessing what the fields mean. The rules in the table above are not sent in Round 0; they are part of what the Skill adds.
+
+```
+ratings: for each criterion, a rating label and the transcript line numbers it rests on.
+call: your overall recommendation, using one of the call labels.
+flags: anything about the interview the consultant should be aware of.
+questions_for_candidate: questions the consultant could ask the candidate in the next conversation.
+notes_for_consultant: notes for the consultant, such as reference checks, questions for the client, or next steps.
+summary: a short summary of the assessment for the consultant.
+```

@@ -49,7 +49,7 @@ pip install -r requirements.txt
 cp .env.example .env    # then open .env and set the three model names
 ```
 
-There is no API key. The scripts call Claude Code in non-interactive mode (`claude -p`) using your existing Claude Code sign-in, so `claude` must be installed and signed in. `.env` holds only the model name for each role (`GENERATOR_MODEL`, `SCREENER_MODEL`, `GRADER_MODEL`) and is in `.gitignore`.
+There is no API key. The scripts call Claude Code in non-interactive mode (`claude -p`) using your existing Claude Code sign-in, so `claude` must be installed and signed in. `.env` holds only the model name for each role (`GENERATOR_MODEL`, `SCREENER_MODEL`, `GRADER_MODEL`) and is in `.gitignore`. Use full model names (for example `claude-sonnet-5-5`), not aliases like `sonnet`, so the model can't change between rounds. The model used is recorded in every output file and in the improvement log.
 
 Every call runs from a new, empty temporary folder outside the repo, with Claude Code's customizations and tools turned off (`--safe-mode --tools ""`). This means the screener never sees `CLAUDE.md`, `skill/`, or any project file, so Round 0 is a true no-Skill baseline and later rounds see only the Skill text the script passes in.
 

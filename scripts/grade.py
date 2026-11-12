@@ -14,7 +14,11 @@ Plan:
   Jordyn's existing sign-in, no API key, run the same isolated way as
   screen.py (new empty temp folder outside the repo, --safe-mode,
   --tools ""). The rubric, truth sheet, transcript, and screener output
-  are passed in the prompt.
+  are passed in the prompt. GRADER_MODEL must be a full model name, never
+  an alias; stop with an error otherwise, or if the model reported in the
+  JSON output does not match.
+- Each grade.json records the grader model name, and copies the screener
+  model name from the screen.json it grades.
 - Any red-line failure sets that transcript's score to 0.
 - Writes <transcript>.grade.json next to each screen file, and prints a round
   summary: average score, red-line fails, no-skill candidates caught (out of 2).

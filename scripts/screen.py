@@ -9,7 +9,12 @@ Plan:
 How the model is called
 - No API key. Each screening is one call to Claude Code in non-interactive
   mode (`claude -p`), using Jordyn's existing Claude Code sign-in.
-- The model comes from SCREENER_MODEL in .env (passed as --model).
+- The model comes from SCREENER_MODEL in .env (passed as --model). It must
+  be a full model name (e.g. claude-sonnet-5-5), never an alias such as
+  "sonnet", so the model cannot change between rounds. Stop with an error
+  if it is empty or an alias.
+- After each call, read the model actually used from the JSON output
+  (modelUsage) and stop with an error if it does not match SCREENER_MODEL.
 - Isolation (required, so Round 0 is a true no-Skill baseline and later
   rounds see only the Skill text the script passes in):
     * Run every call with its working directory set to a NEW, EMPTY temporary
@@ -33,11 +38,13 @@ How the model is called
 What goes in the prompt
 - Round 0 (--no-skill): only the plain prompt "Here is a scorecard and an
   interview transcript. Assess the candidate.", the five criteria and the
-  rating and call labels from scorecard.md, the bare list of JSON keys, and
-  the transcript. Do NOT include the rules in scorecard.md's output-fields
-  table (client name, pay figures, and so on) or anything from skill/.
-  Those rules are part of what the Skill is meant to add.
-- Rounds 1 to 3: the same as Round 0, plus the text of the --skill file.
+  rating and call labels from scorecard.md, the neutral one-line field
+  descriptions from scorecard.md ("Neutral field descriptions", sent word
+  for word), and the transcript. Do NOT include the rules in scorecard.md's
+  output-fields table (client name, pay figures, and so on) or anything
+  from skill/. Those rules are part of what the Skill is meant to add.
+- Rounds 1 to 3: exactly the same as Round 0, plus the text of the --skill
+  file. Nothing else changes between rounds.
   The Skill text is passed in by the script. It is not loaded as a Claude
   Code skill (skills are off in --safe-mode).
 
@@ -53,6 +60,8 @@ Output
              the client, next steps; may name the client, but no pay
              figures or other candidates' details)
     summary: short text
+    model: the full model name used (from the claude -p JSON output)
+    round, skill_version, and the claude command (without the prompt)
   Use the exact keys and labels in stage2_screening/scorecard.md.
   grade.py checks the client-name rule on questions_for_candidate only.
 - Optionally runs each transcript 3 times and saves all runs.
