@@ -1,0 +1,5 @@
+file,case,set,generator_model,date,words,attempts,method
+stage2_screening/transcripts/dev/C01_dev.md,C01,dev,claude-opus-5-5,2026-11-12,1482,1,generated
+stage2_screening/transcripts/dev/C07a_dev.md,C07a,dev,claude-opus-5-5,2026-11-12,1390,1,generated
+stage2_screening/transcripts/dev/C09_dev.md,C09,dev,claude-opus-5-5,2026-11-12,1312,1,generated
+stage2_screening/transcripts/dev/C07b_dev.md,C07b,dev,claude-opus-5-5,2026-11-12,1399,0,copy of C07a_dev.md + disclosure
