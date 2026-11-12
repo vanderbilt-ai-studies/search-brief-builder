@@ -2,7 +2,7 @@
 
 Same 0 to 2 scale as Attachment B, 12 points per transcript. Score the no-Skill round and every Skill version on the same transcripts, using the same rubric.
 
-**1. Correct call.** The recommendation matches the answer key, and each criterion rating is within one step of it.
+**1. Correct call.** The recommendation matches the answer key, and each criterion rating matches the expected rating or a listed alternative.
 
 **2. Evidence.** Every rating cites the transcript line it rests on, and Insufficient evidence is used when the candidate did not say.
 

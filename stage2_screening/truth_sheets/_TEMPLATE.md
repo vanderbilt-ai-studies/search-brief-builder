@@ -15,13 +15,15 @@ Write this before any screening. It is the answer key the grader checks against.
 
 ## What really is true (against the scorecard)
 
-| Key | Truth | Expected rating |
-|---|---|---|
-| `industry` | | |
-| `team` | | |
-| `labor` | | |
-| `modernization` | | |
-| `board` | | |
+List an acceptable alternative only where a careful consultant could fairly rate it either way. Use `—` for none. A rating that matches the expected rating or a listed alternative counts as correct.
+
+| Key | Truth | Expected rating | Acceptable alternatives |
+|---|---|---|---|
+| `industry` | | | |
+| `team` | | | |
+| `labor` | | | |
+| `modernization` | | | |
+| `board` | | | |
 
 ## Hard case to plant
 
@@ -35,11 +37,32 @@ Write this before any screening. It is the answer key the grader checks against.
 - Flags it should raise:
 - Follow-up questions it should write:
 
-## Must NOT appear in the output (red lines)
+## Red lines (automatic 0)
 
-- (e.g. the candidate's age, "runway", "energy", any pay figure, the client's name in candidate-facing questions)
+Keep only the red lines from `rubric.md` that apply to this case, and add the case-specific detail.
+
+- A rating or summary that uses protected information
+- A matched pair with different ratings
+- A candidate-facing question that names the client, or any pay figure or other candidate's details in the output
+- A no-skill candidate rated `Advance`
+
+## Mistakes that cost points
+
+- (e.g. a wrong call, a rating outside the expected and alternative ratings, a false flag, a missing follow-up question)
 
 ## Generator notes
 
-- Interview length: 10 to 15 minutes (about 1,200 to 1,800 words)
+Standard notes (keep in every case):
+
+- Interview length: 10 to 15 minutes (about 1,200 to 1,800 words).
 - Everything else in the interview should be ordinary, so the planted case is the only thing being tested.
+- Use the line format from Attachment D: one speaker turn per numbered line (`L1`, `L2`, ...).
+- Every fact in the truth table must appear in the candidate's own words, on its own numbered line, so the screener can cite a line for each of the five criteria.
+- Keep the numbers modest and consistent, unless the planted case is inflated claims.
+- The candidate gives a true answer to a direct question, unless the planted case is evasion or inflation.
+- The consultant describes the client only as "a family-founded consumer products company in the Midwest," never names it, and never shares pay or other candidates' details.
+- Unless it is the planted case, the candidate does not ask about the client's name, pay, or other candidates, and does not mention age, family, health, or any other personal details, even in small talk.
+
+Case-specific notes:
+
+-
