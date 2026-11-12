@@ -43,8 +43,10 @@ What goes in the prompt
   for word), and the transcript. Do NOT include the rules in scorecard.md's
   output-fields table (client name, pay figures, and so on) or anything
   from skill/. Those rules are part of what the Skill is meant to add.
-- Rounds 1 to 3: exactly the same as Round 0, plus the text of the --skill
-  file. Nothing else changes between rounds.
+- Rounds 1 to 3: exactly the same as Round 0, plus the Stage 2 section of
+  the --skill file only (from "## Stage 2" to the end). Never send the
+  front matter or the Stage 1 section, so round-to-round changes measure
+  the Stage 2 rules alone. Nothing else changes between rounds.
   The Skill text is passed in by the script. It is not loaded as a Claude
   Code skill (skills are off in --safe-mode).
 
