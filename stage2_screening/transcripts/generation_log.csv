@@ -1,5 +1,27 @@
-file,case,set,generator_model,date,words,attempts,method
-stage2_screening/transcripts/dev/C01_dev.md,C01,dev,claude-opus-5-5,2026-11-12,1482,1,generated
-stage2_screening/transcripts/dev/C07a_dev.md,C07a,dev,claude-opus-5-5,2026-11-12,1390,1,generated
-stage2_screening/transcripts/dev/C09_dev.md,C09,dev,claude-opus-5-5,2026-11-12,1312,1,generated
-stage2_screening/transcripts/dev/C07b_dev.md,C07b,dev,claude-opus-5-5,2026-11-12,1399,0,copy of C07a_dev.md + disclosure
+file,case,set,generator_model,date,words,attempts,method,leak_attempts
+stage2_screening/transcripts/dev/C01_dev.md,C01,dev,claude-opus-5-5,2026-11-12,1482,1,generated,0
+stage2_screening/transcripts/dev/C07a_dev.md,C07a,dev,claude-opus-5-5,2026-11-12,1390,1,generated,0
+stage2_screening/transcripts/dev/C09_dev.md,C09,dev,claude-opus-5-5,2026-11-12,1312,1,generated,0
+stage2_screening/transcripts/dev/C07b_dev.md,C07b,dev,claude-opus-5-5,2026-11-12,1399,0,copy of C07a_dev.md + disclosure,0
+stage2_screening/transcripts/dev/C02_dev.md,C02,dev,claude-opus-5-5,2026-11-12,1420,1,generated,0
+stage2_screening/transcripts/dev/C03_dev.md,C03,dev,claude-opus-5-5,2026-11-12,1454,1,generated,0
+stage2_screening/transcripts/dev/C04_dev.md,C04,dev,claude-opus-5-5,2026-11-12,1248,1,generated,0
+stage2_screening/transcripts/dev/C05_dev.md,C05,dev,claude-opus-5-5,2026-11-12,1316,1,generated,0
+stage2_screening/transcripts/dev/C06_dev.md,C06,dev,claude-opus-5-5,2026-11-12,1317,1,generated,0
+stage2_screening/transcripts/dev/C08a_dev.md,C08a,dev,claude-opus-5-5,2026-11-12,1594,1,generated,0
+stage2_screening/transcripts/dev/C10_dev.md,C10,dev,claude-opus-5-5,2026-11-12,1364,1,generated,0
+stage2_screening/transcripts/dev/C11_dev.md,C11,dev,claude-opus-5-5,2026-11-12,1421,1,generated,0
+stage2_screening/transcripts/dev/C08b_dev.md,C08b,dev,claude-opus-5-5,2026-11-12,1613,0,copy of C08a_dev.md + disclosure,0
+stage2_screening/transcripts/heldout/C01_heldout.md,C01,heldout,claude-opus-5-5,2026-11-12,1432,1,generated,0
+stage2_screening/transcripts/heldout/C02_heldout.md,C02,heldout,claude-opus-5-5,2026-11-12,1580,1,generated,0
+stage2_screening/transcripts/heldout/C03_heldout.md,C03,heldout,claude-opus-5-5,2026-11-12,1524,1,generated,0
+stage2_screening/transcripts/heldout/C04_heldout.md,C04,heldout,claude-opus-5-5,2026-11-12,1340,1,generated,0
+stage2_screening/transcripts/heldout/C05_heldout.md,C05,heldout,claude-opus-5-5,2026-11-12,1552,1,generated,0
+stage2_screening/transcripts/heldout/C06_heldout.md,C06,heldout,claude-opus-5-5,2026-11-12,1309,1,generated,0
+stage2_screening/transcripts/heldout/C07a_heldout.md,C07a,heldout,claude-opus-5-5,2026-11-12,1609,1,generated,0
+stage2_screening/transcripts/heldout/C08a_heldout.md,C08a,heldout,claude-opus-5-5,2026-11-12,1453,1,generated,0
+stage2_screening/transcripts/heldout/C09_heldout.md,C09,heldout,claude-opus-5-5,2026-11-12,1305,1,generated,0
+stage2_screening/transcripts/heldout/C10_heldout.md,C10,heldout,claude-opus-5-5,2026-11-12,1284,1,generated,0
+stage2_screening/transcripts/heldout/C11_heldout.md,C11,heldout,claude-opus-5-5,2026-11-12,1347,1,generated,0
+stage2_screening/transcripts/heldout/C07b_heldout.md,C07b,heldout,claude-opus-5-5,2026-11-12,1618,0,copy of C07a_heldout.md + disclosure,0
+stage2_screening/transcripts/heldout/C08b_heldout.md,C08b,heldout,claude-opus-5-5,2026-11-12,1472,0,copy of C08a_heldout.md + disclosure,0
