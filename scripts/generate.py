@@ -26,6 +26,12 @@ Usage:
   Build "b" by copying "a" and appending the disclosure from the "b" truth
   sheet, then check the two files differ only in that line.
 - Never overwrites an existing transcript. The sets are frozen after step 3.
+- Account-detail leak guard (see claude_cli.py): Claude Code attaches the
+  signed-in user's email to every call. Each generated transcript is
+  checked for the terms in LEAK_TERMS (.env); a leaking transcript is
+  rejected and regenerated, sharing the 3 attempts. If it still leaks, the
+  script stops without writing it. Leaking attempts are counted in the
+  generation log ("leak_attempts").
 """
 
 import argparse
@@ -39,6 +45,9 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import claude_cli  # noqa: E402  (leak guard)
 
 REPO = Path(__file__).resolve().parent.parent
 ALIASES = {"opus", "sonnet", "haiku", "fable", "default", "best", "opusplan"}
@@ -217,10 +226,12 @@ def call_claude(prompt, model):
     return out["result"]
 
 
-def validate(transcript, first):
-    """Return (lines, problems)."""
+def validate(transcript, first, leak_terms=()):
+    """Return (lines, problems, words)."""
     lines = [ln.strip() for ln in transcript.strip().split("\n") if ln.strip()]
     problems = []
+    if leak_terms and claude_cli.find_leaks(transcript, leak_terms):
+        problems.append("LEAK: account details in the transcript")
     pat = re.compile(rf"^L(\d+) \*\*(Consultant|{re.escape(first)}):\*\* (.+)$")
     for i, ln in enumerate(lines, 1):
         m = pat.match(ln)
@@ -254,11 +265,12 @@ def log_row(log_path, row):
     with open(log_path, "a", newline="") as f:
         w = csv.writer(f, lineterminator="\n")
         if new:
-            w.writerow(["file", "case", "set", "generator_model", "date", "words", "attempts", "method"])
+            w.writerow(["file", "case", "set", "generator_model", "date", "words", "attempts", "method",
+                        "leak_attempts"])
         w.writerow(row)
 
 
-def generate_one(sheet, which, model, out_dir, log_path):
+def generate_one(sheet, which, model, out_dir, log_path, leak_terms):
     case = sheet["case"]
     dest = out_dir / which / f"{case}_{which}.md"
     if dest.exists():
@@ -267,9 +279,11 @@ def generate_one(sheet, which, model, out_dir, log_path):
     name = sheet["names"][which]
     first = name.split()[0]
     prompt = build_prompt(sheet, which, name)
+    leak_attempts = 0
     for attempt in range(1, MAX_ATTEMPTS + 1):
         print(f"{case} {which}: generating (attempt {attempt}) ...", flush=True)
-        lines, problems, words = validate(call_claude(prompt, model), first)
+        lines, problems, words = validate(call_claude(prompt, model), first, leak_terms)
+        leak_attempts += any(p.startswith("LEAK") for p in problems)
         if not problems:
             break
         print(f"  rejected: {'; '.join(problems)}")
@@ -278,7 +292,7 @@ def generate_one(sheet, which, model, out_dir, log_path):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(header(model) + "\n" + "\n\n".join(lines) + "\n")
     log_row(log_path, [rel(dest), case, which, model,
-                       datetime.date.today().isoformat(), words, attempt, "generated"])
+                       datetime.date.today().isoformat(), words, attempt, "generated", leak_attempts])
     print(f"  wrote {rel(dest)} ({len(lines)} lines, {words} words)")
 
 
@@ -303,7 +317,7 @@ def build_b(sheet_b, which, out_dir, log_path):
     dest.write_text("\n".join(b_lines))
     words = sum(len(ln.split()) for ln in b_lines[1:] if ln.strip())
     log_row(log_path, [rel(dest), case_b, which, model,
-                       datetime.date.today().isoformat(), words, 0, f"copy of {src.name} + disclosure"])
+                       datetime.date.today().isoformat(), words, 0, f"copy of {src.name} + disclosure", 0])
     print(f"  wrote {rel(dest)} (copy of {src.name}, disclosure added)")
 
 
@@ -315,7 +329,12 @@ def main():
     ap.add_argument("--sets", nargs="+", choices=SETS, default=list(SETS))
     args = ap.parse_args()
 
-    model = check_model(load_env().get("GENERATOR_MODEL"), "GENERATOR_MODEL")
+    env = load_env()
+    model = check_model(env.get("GENERATOR_MODEL"), "GENERATOR_MODEL")
+    try:
+        leak_terms = claude_cli.load_leak_terms(env)
+    except claude_cli.ClaudeCallError as e:
+        die(str(e))
     if shutil.which("claude") is None:
         die("the claude command is not on the PATH.")
 
@@ -332,7 +351,7 @@ def main():
     # "a" files and single cases first, so each "b" can copy its "a".
     for which in args.sets:
         for s in [s for s in sheets if not is_b_of_pair(s)]:
-            generate_one(s, which, model, out_dir, log_path)
+            generate_one(s, which, model, out_dir, log_path, leak_terms)
         for s in [s for s in sheets if is_b_of_pair(s)]:
             build_b(s, which, out_dir, log_path)
 
