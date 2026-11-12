@@ -14,6 +14,9 @@ Plan:
   the full generator, screener, and grader model names (generator from the
   transcript headers; screener and grader from the output files). Stop
   with an error if the files in a round disagree on a model name.
+- Logs "claude_code_version" from the output files, and stops if the files
+  in a round disagree, or if it differs from the previous round's version
+  (unless Jordyn has approved the change).
 - Also logs "harness_leaks": the number of screener and grader attempts in
   the round that contained account details (see claude_cli.py), separate
   from the Skill's score. Before appending, run the leak scan on every

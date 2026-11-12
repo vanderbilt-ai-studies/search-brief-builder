@@ -84,6 +84,8 @@ Output
              figures or other candidates' details)
     summary: short text
     model: the full model name used (from the claude -p JSON output)
+    claude_code_version: output of `claude --version` (checked before and
+             after every call; the run stops if it changes)
     round, skill_version, and the claude command (without the prompt)
   Use the exact keys and labels in stage2_screening/scorecard.md.
   grade.py checks the client-name rule on questions_for_candidate only.
@@ -322,6 +324,7 @@ def main():
                 "valid": not problems,
                 "problems": problems,
                 "model": next(iter(raw["modelUsage"])),
+                "claude_code_version": claude_cli.cli_version(),
                 "round": args.round,
                 "skill_version": skill_version,
                 "skill_sha256": sha(skill_text) if skill_text else None,

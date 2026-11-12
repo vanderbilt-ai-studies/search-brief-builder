@@ -25,6 +25,7 @@ use. So every script guards against it:
 """
 
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -47,6 +48,23 @@ def check_model(name, var):
     return name
 
 
+_VERSION = None
+
+
+def cli_version():
+    """The Claude Code version, e.g. "2.1.322 (Claude Code)". Recorded in every
+    output so a harness change between rounds is visible."""
+    global _VERSION
+    if _VERSION is None:
+        if shutil.which("claude") is None:
+            raise ClaudeCallError("the claude command is not on the PATH.")
+        out = subprocess.run(["claude", "--version"], capture_output=True, text=True, timeout=60)
+        _VERSION = out.stdout.strip()
+        if out.returncode != 0 or not _VERSION:
+            raise ClaudeCallError(f"claude --version failed: {out.stderr.strip()[:200]}")
+    return _VERSION
+
+
 def build_command(model, system_prompt):
     return ["claude", "-p", "--safe-mode", "--tools", "", "--strict-mcp-config",
             "--disable-slash-commands", "--no-session-persistence",
@@ -56,14 +74,16 @@ def build_command(model, system_prompt):
 
 def call(prompt, model, system_prompt, timeout=900):
     """Send prompt on stdin. Return (result_text, raw_json)."""
-    if shutil.which("claude") is None:
-        raise ClaudeCallError("the claude command is not on the PATH.")
+    version_before = cli_version()
     tmp = Path(tempfile.mkdtemp(prefix="sbb-")).resolve()
     try:
         if REPO == tmp or REPO in tmp.parents or any(tmp.iterdir()):
             raise ClaudeCallError(f"temp folder {tmp} is not empty or is inside the repo.")
+        # DISABLE_UPDATES=1: documented env var that blocks all Claude Code updates,
+        # so a scripted call can never update the CLI mid-run.
+        env = dict(os.environ, DISABLE_UPDATES="1")
         proc = subprocess.run(build_command(model, system_prompt), input=prompt,
-                              capture_output=True, text=True, cwd=tmp, timeout=timeout)
+                              capture_output=True, text=True, cwd=tmp, timeout=timeout, env=env)
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
     try:
@@ -76,6 +96,10 @@ def call(prompt, model, system_prompt, timeout=900):
     used = set((out.get("modelUsage") or {}).keys())
     if used != {model}:
         raise ClaudeCallError(f"model mismatch: asked for {model}, claude -p reported {sorted(used)}.")
+    # Stop if Claude Code updated itself mid-run.
+    now = subprocess.run(["claude", "--version"], capture_output=True, text=True, timeout=60).stdout.strip()
+    if now != version_before:
+        raise ClaudeCallError(f"Claude Code version changed during the run: {version_before} -> {now}.")
     return out["result"], out
 
 
