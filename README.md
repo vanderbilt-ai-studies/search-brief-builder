@@ -55,6 +55,15 @@ Every call runs from a new, empty temporary folder outside the repo, with Claude
 
 One known limitation: with a normal sign-in, Claude Code still attaches the signed-in user's email to every call, and no flag removes it (only `--bare`, which needs an API key). The scripts guard against it. The screener's system prompt says it has no information about the person running the request. Every model output is checked for the terms in `LEAK_TERMS` (set in `.env`), retried, and redacted if needed, so no file is ever written with them. Leaks are counted per round as a harness issue. To check any files: `python scripts/claude_cli.py --scan FILE...`.
 
+### Claude Code updates are paused until the project is done
+
+So the harness can't change between rounds, Claude Code updates are blocked with the documented `DISABLE_UPDATES` setting. It is set in two places:
+
+- In every `claude -p` call the scripts make (`scripts/claude_cli.py`).
+- In `~/.claude/settings.json` (`"env": {"DISABLE_UPDATES": "1"}`), for interactive sessions too. Check with `claude doctor`, which should show "Auto-updates: disabled".
+
+**After Dec 11, remove `DISABLE_UPDATES` from `~/.claude/settings.json`** (delete the `env` entry), then run `claude update`. Every output records the Claude Code version, and the scripts stop if it changes mid-run.
+
 ## Status
 
 - [x] Proposal revised after project meeting

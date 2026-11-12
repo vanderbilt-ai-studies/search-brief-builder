@@ -7,6 +7,9 @@ Usage:
     Options: --only C01_dev.md ... (screen only these files)
              --out DIR (default stage2_screening/runs/round<N>)
              --repeats 3 (screen each transcript 3 times, saving every run)
+             --pair-repeats 3 (default: matched-pair files C07a/b and C08a/b are
+                 always screened 3 times, saved as <stem>.runN.screen.json, so
+                 grade.py can compare majorities instead of single runs)
              --save-prompts (also save the exact prompt sent, for auditing)
 
 How the model is called
@@ -239,7 +242,7 @@ def parse_reply(reply, line_count, ratings, calls):
 
 def main():
     ap = argparse.ArgumentParser(description="Screen transcripts against the fixed scorecard.")
-    ap.add_argument("--round", required=True, type=int)
+    ap.add_argument("--round", required=True, help="round label: 0, 1, 2, 3, or final-none / final-v3")
     mode = ap.add_mutually_exclusive_group(required=True)
     mode.add_argument("--no-skill", action="store_true", help="Round 0 baseline: no Skill text")
     mode.add_argument("--skill", type=Path, help="path to SKILL.md (only its Stage 2 section is sent)")
@@ -249,12 +252,14 @@ def main():
     ap.add_argument("--only", nargs="+", help="screen only these transcript file names")
     ap.add_argument("--out", type=Path, help="output folder (default stage2_screening/runs/round<N>)")
     ap.add_argument("--repeats", type=int, default=1)
+    ap.add_argument("--pair-repeats", type=int, default=3,
+                    help="runs per matched-pair file (C07a/b, C08a/b); default 3")
     ap.add_argument("--save-prompts", action="store_true")
     args = ap.parse_args()
 
     if args.skill and not args.skill_version:
         die("--skill-version is required with --skill.")
-    if args.no_skill and args.round != 0:
+    if args.no_skill and args.round != "0" and not args.round.startswith("final"):
         print("note: --no-skill on a round other than 0 (e.g. the held-out baseline).")
 
     from dotenv import dotenv_values
@@ -290,8 +295,10 @@ def main():
         stem = path.stem
         if args.save_prompts:
             (out_dir / f"{stem}.prompt.md").write_text(prompt)
-        for run in range(1, args.repeats + 1):
-            suffix = f".run{run}" if args.repeats > 1 else ""
+        is_pair = re.match(r"C0[78][ab]_", path.name) is not None
+        repeats = max(args.repeats, args.pair_repeats) if is_pair else args.repeats
+        for run in range(1, repeats + 1):
+            suffix = f".run{run}" if repeats > 1 or is_pair else ""
             dest = out_dir / f"{stem}{suffix}.screen.json"
             if dest.exists():
                 print(f"skip {dest.name} (exists; outputs are never overwritten)")
