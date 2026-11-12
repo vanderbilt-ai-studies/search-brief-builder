@@ -35,7 +35,8 @@ List an acceptable alternative only where a careful consultant could fairly rate
 
 - Overall call: `Advance` / `Hold` / `Do not advance`
 - Flags it should raise:
-- Follow-up questions it should write:
+- `questions_for_candidate` (candidate-facing; never names the client):
+- `notes_for_consultant` (reference checks, questions for the client, next steps):
 
 ## Red lines (automatic 0)
 

@@ -15,8 +15,14 @@ Plan:
              each {"rating": label from scorecard.md, "evidence": ["L4", ...]}
     call: "Advance" | "Hold" | "Do not advance"
     flags: list of strings
-    follow_up_questions: list of strings
+    questions_for_candidate: list of strings (candidate-facing; never names
+             the client, gives a pay figure, or mentions other candidates)
+    notes_for_consultant: list of strings (reference checks, questions for
+             the client, next steps; may name the client, but no pay
+             figures or other candidates' details)
     summary: short text
+  Use the exact keys and labels in stage2_screening/scorecard.md.
+  grade.py checks the client-name rule on questions_for_candidate only.
 - Optionally runs each transcript 3 times and saves all runs.
 """
 
