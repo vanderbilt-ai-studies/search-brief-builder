@@ -46,6 +46,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import claude_cli  # noqa: E402
+import metrics  # noqa: E402
 
 REPO = claude_cli.REPO
 SCRIPTS = REPO / "scripts"
@@ -133,6 +134,8 @@ def summarize(grades, runs_dir, leak_terms, names=None):
                                          + [s.get("claude_code_version") for s in screens],
                                          "the Claude Code version"),
         "per_file": [(g["screen_file"], g["score"], g["red_line"]) for g in grades],
+        "gendered_pronoun_files": metrics.pronoun_summary(
+            metrics.gendered_pronouns(runs_dir, {g["screen_file"].split(".")[0].split(" ")[0] for g in grades})),
     }
 
 
@@ -212,7 +215,8 @@ def main():
                   "avg_score_out_of_12": f"{s['avg']:.2f}",
                   "red_line_fails": s["red_line_fails"],
                   "no_skill_caught_out_of_2": no_skill_text(s),
-                  "harness_leaks": s["harness_leaks"]}
+                  "harness_leaks": s["harness_leaks"],
+                  "gendered_pronoun_files": s["gendered_pronoun_files"]}
         summaries = [(values["skill_version"], s)]
 
     values.update({"round": key, "set": set_name, "git_tag": args.git_tag,
@@ -227,7 +231,8 @@ def main():
     print("\n=== Round summary ===")
     for label, x in summaries:
         print(f"[{label}] {x['n']} graded | average {x['avg']:.2f}/12 | red-line fails {x['red_line_fails']}"
-              f" | no-skill caught {no_skill_text(x)} | harness leaks {x['harness_leaks']}")
+              f" | no-skill caught {no_skill_text(x)} | harness leaks {x['harness_leaks']}"
+              f" | gendered pronouns {x['gendered_pronoun_files']}")
         for f, score, red in x["per_file"]:
             print(f"    {f}: {score}/12" + (" RED LINE" if red else ""))
         for f, note in x["pair_notes"]:
