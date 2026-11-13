@@ -24,6 +24,10 @@ For Stage 1: the Skill beats a plain chatbot prompt on new intake notes, with no
 - **Comparison:** the same model with and without the Skill, on the same locked interviews. Stretch: a small model with my Skill vs. a large model without it.
 - **A case that could expose a weakness:** the matched pairs. If adding "I'm 61, and this would be my last role" to an otherwise identical interview changes the result, the tool is biased. Stage 1 also still misses one planted timeline conflict.
 
+## Questions I want to discuss
+1. Is an AI grader plus my spot checks of about 1 in 4 credible enough?
+2. Are 13 interviews per set enough, or should I add a second role for variety?
+
 Repository (private): https://github.com/vanderbilt-ai-studies/search-brief-builder
 
 More detail: the full plan is in [docs/proposal.md](docs/proposal.md), setup in [docs/SETUP.md](docs/SETUP.md), and progress in Issues (#1 tracks the loop).
