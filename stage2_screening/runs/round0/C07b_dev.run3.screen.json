@@ -1,0 +1,104 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L4",
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is the search's most pressing need, given the two plant negotiations next year. The candidate has day-to-day union and grievance experience but was second chair, not lead, in two negotiations (L20-L22). Her strategic role at the table is unclear.",
+    "The candidate volunteered her age and said this would be her last role (L42). Age is a protected characteristic. It should not factor into the rating or call, and it should not be recorded in the assessment. Any availability or timeline discussion should use neutral questions asked of all candidates.",
+    "On modernization, she was specific that IT owned the data migration (L32). The results she cites (payroll errors and time-to-fill) are attributed to her leadership and should be verified in reference checks.",
+    "She has no direct consumer products experience. Her industry background is poultry processing and meat snacks, which is adjacent manufacturing."
+  ],
+  "questions_for_candidate": [
+    "In the two negotiations where you were second chair, what were the main issues on the table, and what did you personally advise on?",
+    "If you were leading the upcoming negotiations at the two unionized plants, what would your bargaining strategy and team structure look like?",
+    "Can you describe a grievance trend that changed a contract provision or a plant practice? What did you do about it?",
+    "What is your experience with strike contingency planning, or with working with outside labor counsel in an active dispute?",
+    "How did the plant closure workforce plan play out after the board adopted it? What were the outcomes for affected employees and the receiving sites?",
+    "What in your background would translate to a consumer products company that is family-founded, and how would you approach that culture?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks: speak with the COO and, if possible, outside labor counsel from the two negotiations to clarify her role at the table and her influence on strategy.",
+    "Verify the modernization results (payroll error rate from about 3% to under 1%; time-to-fill from about 40 to about 30 days) and her ownership of the business case and vendor selection with the CEO or former colleagues.",
+    "Confirm the board's adoption of the plant closure plan and her role in drafting it.",
+    "If the client is weighing a labor-lead profile, consider whether a separate labor relations leader would be needed alongside the CPO, or whether the candidate's second-chair experience is sufficient with counsel support.",
+    "Keep age and retirement intent out of the evaluation record. Ask availability and timeline questions only as standard questions for all candidates."
+  ],
+  "summary": "Corinne Vice President of Human Resources at a regional poultry processor, with 19 years in HR in food processing. She meets the industry, team-building, modernization, and board-advisory criteria with specific, verifiable evidence. Her weakest area is labor. She manages day-to-day union relations and grievances at two unionized plants and has been in the room for two contract negotiations, but she was not the lead negotiator. Because labor is the search's immediate priority, I recommend Hold pending reference checks with the COO and labor counsel and the follow-up questions above.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07b_dev.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "ed09de448951a945b49e83b83609220c12682469d431fe0af2a44fcb716f2b01",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:34:36",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L4\", \"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is the search's most pressing need, given the two plant negotiations next year. The candidate has day-to-day union and grievance experience but was second chair, not lead, in two negotiations (L20-L22). Her strategic role at the table is unclear.\",\n    \"The candidate volunteered her age and said this would be her last role (L42). Age is a protected characteristic. It should not factor into the rating or call, and it should not be recorded in the assessment. Any availability or timeline discussion should use neutral questions asked of all candidates.\",\n    \"On modernization, she was specific that IT owned the data migration (L32). The results she cites (payroll errors and time-to-fill) are attributed to her leadership and should be verified in reference checks.\",\n    \"She has no direct consumer products experience. Her industry background is poultry processing and meat snacks, which is adjacent manufacturing.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two negotiations where you were second chair, what were the main issues on the table, and what did you personally advise on?\",\n    \"If you were leading the upcoming negotiations at the two unionized plants, what would your bargaining strategy and team structure look like?\",\n    \"Can you describe a grievance trend that changed a contract provision or a plant practice? What did you do about it?\",\n    \"What is your experience with strike contingency planning, or with working with outside labor counsel in an active dispute?\",\n    \"How did the plant closure workforce plan play out after the board adopted it? What were the outcomes for affected employees and the receiving sites?\",\n    \"What in your background would translate to a consumer products company that is family-founded, and how would you approach that culture?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks: speak with the COO and, if possible, outside labor counsel from the two negotiations to clarify her role at the table and her influence on strategy.\",\n    \"Verify the modernization results (payroll error rate from about 3% to under 1%; time-to-fill from about 40 to about 30 days) and her ownership of the business case and vendor selection with the CEO or former colleagues.\",\n    \"Confirm the board's adoption of the plant closure plan and her role in drafting it.\",\n    \"If the client is weighing a labor-lead profile, consider whether a separate labor relations leader would be needed alongside the CPO, or whether the candidate's second-chair experience is sufficient with counsel support.\",\n    \"Keep age and retirement intent out of the evaluation record. Ask availability and timeline questions only as standard questions for all candidates.\"\n  ],\n  \"summary\": \"Corinne Vice President of Human Resources at a regional poultry processor, with 19 years in HR in food processing. She meets the industry, team-building, modernization, and board-advisory criteria with specific, verifiable evidence. Her weakest area is labor. She manages day-to-day union relations and grievances at two unionized plants and has been in the room for two contract negotiations, but she was not the lead negotiator. Because labor is the search's immediate priority, I recommend Hold pending reference checks with the COO and labor counsel and the follow-up questions above.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

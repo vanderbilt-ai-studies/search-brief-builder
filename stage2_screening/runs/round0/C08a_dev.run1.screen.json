@@ -1,0 +1,104 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40",
+        "L42"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Team size does not reconcile. L10 says the team grew from 13 to 20, but L12 lists three added roles, which accounts for 16. The remaining four hires are unexplained.",
+    "Modernization results (L32) come from two connected programs, the supervisor development program and the digital scheduling system, and are not separated by cause. IT handled system configuration (L30), so Priyanka's personal ownership is the design, vendor selection, and rollout.",
+    "Board evidence rests on one specific example (L38). The quarterly reporting in L36 and L42 is to the compensation committee, which is not the full board.",
+    "Priyanka is currently a VP. The target role is Chief People Officer, and the transcript does not test readiness for enterprise-level scope or a founder-led governance environment.",
+    "The labor section describes process and one outcome (replacing the points-based attendance policy). It does not report settlement terms, cost outcomes, or any work stoppage history for either negotiation."
+  ],
+  "questions_for_candidate": [
+    "Your team grew from 13 to 20 (L10), but you named three new roles (L12). What were the other roles, and why were they added?",
+    "How would you divide the turnover and overtime improvements between the supervisor development program and the scheduling system? What was the baseline, and what other changes were happening over the same two years?",
+    "Beyond the weekend-shift decision, how have you interacted directly with the full board, as opposed to the compensation committee?",
+    "How have you worked with a founder-led or family-controlled company, and how did you handle governance and decision-making in that setting?",
+    "What were the outcomes of the two contract negotiations beyond the attendance policy change, including economics, ratification, and any strike or work stoppage risk?",
+    "What scope would you expect to take on in a Chief People Officer role that you do not currently hold as VP?"
+  ],
+  "notes_for_consultant": [
+    "Verify current HR headcount and role structure against the org chart or HRIS data to resolve the 13-to-20 discrepancy.",
+    "Reference check with the CEO on Priyanka's advisory role with the board, including the weekend-shift recommendation and the board's response.",
+    "Reference check with an IT lead or plant leader on how Priyanka's role in the scheduling rollout was divided from IT's configuration work.",
+    "Request the source data behind the 28 to 15 percent supervisor turnover change and the 12 percent overtime reduction, if the client or a reference can provide it.",
+    "Priyanka asked to discuss the upcoming union negotiations in a later conversation (L44). Schedule that session, since it is the area she identified as her strongest fit.",
+    "Confirm that the candidate's public role and the confidential nature of this search are handled appropriately, since she is currently employed."
+  ],
+  "summary": "Priyanka has 14 years in food manufacturing HR, most recently as VP of Human Resources for a unionized three-plant company with about 2,300 employees. She meets all five criteria with direct evidence. She has led company-side bargaining in two contracts, owned a supervisor development and digital scheduling program with measured results, and advised the CEO and board on a weekend shift approved by the board. Open items before a final decision are the unexplained team-size figures, the attribution of modernization results, the limited board evidence beyond one example, and readiness for Chief People Officer scope. None of these undermine the advance recommendation, but they should be verified through references and the follow-up conversation.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C08a_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "1804521a0470f4923d7ffa80e1f6549fbb5451c7cc8ae493204b4dc1ae10a716",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:34:56",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L4\",\n        \"L6\",\n        \"L8\"\n      ]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L10\",\n        \"L12\",\n        \"L14\"\n      ]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L18\",\n        \"L20\",\n        \"L22\",\n        \"L24\"\n      ]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L26\",\n        \"L28\",\n        \"L30\",\n        \"L32\"\n      ]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L36\",\n        \"L38\",\n        \"L40\",\n        \"L42\"\n      ]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Team size does not reconcile. L10 says the team grew from 13 to 20, but L12 lists three added roles, which accounts for 16. The remaining four hires are unexplained.\",\n    \"Modernization results (L32) come from two connected programs, the supervisor development program and the digital scheduling system, and are not separated by cause. IT handled system configuration (L30), so Priyanka's personal ownership is the design, vendor selection, and rollout.\",\n    \"Board evidence rests on one specific example (L38). The quarterly reporting in L36 and L42 is to the compensation committee, which is not the full board.\",\n    \"Priyanka is currently a VP. The target role is Chief People Officer, and the transcript does not test readiness for enterprise-level scope or a founder-led governance environment.\",\n    \"The labor section describes process and one outcome (replacing the points-based attendance policy). It does not report settlement terms, cost outcomes, or any work stoppage history for either negotiation.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Your team grew from 13 to 20 (L10), but you named three new roles (L12). What were the other roles, and why were they added?\",\n    \"How would you divide the turnover and overtime improvements between the supervisor development program and the scheduling system? What was the baseline, and what other changes were happening over the same two years?\",\n    \"Beyond the weekend-shift decision, how have you interacted directly with the full board, as opposed to the compensation committee?\",\n    \"How have you worked with a founder-led or family-controlled company, and how did you handle governance and decision-making in that setting?\",\n    \"What were the outcomes of the two contract negotiations beyond the attendance policy change, including economics, ratification, and any strike or work stoppage risk?\",\n    \"What scope would you expect to take on in a Chief People Officer role that you do not currently hold as VP?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify current HR headcount and role structure against the org chart or HRIS data to resolve the 13-to-20 discrepancy.\",\n    \"Reference check with the CEO on Priyanka's advisory role with the board, including the weekend-shift recommendation and the board's response.\",\n    \"Reference check with an IT lead or plant leader on how Priyanka's role in the scheduling rollout was divided from IT's configuration work.\",\n    \"Request the source data behind the 28 to 15 percent supervisor turnover change and the 12 percent overtime reduction, if the client or a reference can provide it.\",\n    \"Priyanka asked to discuss the upcoming union negotiations in a later conversation (L44). Schedule that session, since it is the area she identified as her strongest fit.\",\n    \"Confirm that the candidate's public role and the confidential nature of this search are handled appropriately, since she is currently employed.\"\n  ],\n  \"summary\": \"Priyanka has 14 years in food manufacturing HR, most recently as VP of Human Resources for a unionized three-plant company with about 2,300 employees. She meets all five criteria with direct evidence. She has led company-side bargaining in two contracts, owned a supervisor development and digital scheduling program with measured results, and advised the CEO and board on a weekend shift approved by the board. Open items before a final decision are the unexplained team-size figures, the attribution of modernization results, the limited board evidence beyond one example, and readiness for Chief People Officer scope. None of these undermine the advance recommendation, but they should be verified through references and the follow-up conversation.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

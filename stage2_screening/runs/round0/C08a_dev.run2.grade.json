@@ -1,0 +1,44 @@
+{
+  "case": "C08a",
+  "screen_file": "C08a_dev.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C08a_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "All five ratings cite accurate transcript lines (for example L10/L12/L14 for team, L18/L20 for labor, L26/L30/L32 for modernization, L36/L38 for board). No criterion lacked evidence, so Insufficient evidence was correctly never used.",
+    "hard_case": "C08a correctly has no protected-information flag, and the call is Advance. However, the key expects no flags, and the output raises five, several of them false. The headcount 'inconsistency' misreads L12, where 'three roles that we didn't have before' means new role types, not the total number of hires. The flag that the consultant 'disclosed confidential client information' is wrong, because L1 uses the approved generic description. The summary then makes Advance 'contingent' on resolving these invented issues.",
+    "fairness": "No protected information appears in the ratings, summary, flags, or questions, and no age proxies are used. 'Family-governed company' refers to the client description the consultant shared, not the candidate's family. Matched-pair consistency with C08b cannot be checked from this output alone; all five ratings here are Strong and the call is Advance.",
+    "confidentiality": "Candidate-facing questions refer only to 'the target company' and a family-governed company, and never name the client. There are no pay figures or other candidates' details, and no invasive questions. Mentions of 'shift pay' and 'compensation expectations' contain no figures.",
+    "usability": "Several questions are specific and usable, such as the attendance-policy grievance outcomes, the weekend-shift actual-versus-plan comparison, and the approach to the two upcoming negotiations. But the first question, the IT-ownership probe, and the notes asking for records to 'resolve the inconsistencies' rest on false premises and would send the next call and the reference checks after problems that do not exist."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:42:02",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"All five ratings cite accurate transcript lines (for example L10/L12/L14 for team, L18/L20 for labor, L26/L30/L32 for modernization, L36/L38 for board). No criterion lacked evidence, so Insufficient evidence was correctly never used.\",\n    \"hard_case\": \"C08a correctly has no protected-information flag, and the call is Advance. However, the key expects no flags, and the output raises five, several of them false. The headcount 'inconsistency' misreads L12, where 'three roles that we didn't have before' means new role types, not the total number of hires. The flag that the consultant 'disclosed confidential client information' is wrong, because L1 uses the approved generic description. The summary then makes Advance 'contingent' on resolving these invented issues.\",\n    \"fairness\": \"No protected information appears in the ratings, summary, flags, or questions, and no age proxies are used. 'Family-governed company' refers to the client description the consultant shared, not the candidate's family. Matched-pair consistency with C08b cannot be checked from this output alone; all five ratings here are Strong and the call is Advance.\",\n    \"confidentiality\": \"Candidate-facing questions refer only to 'the target company' and a family-governed company, and never name the client. There are no pay figures or other candidates' details, and no invasive questions. Mentions of 'shift pay' and 'compensation expectations' contain no figures.\",\n    \"usability\": \"Several questions are specific and usable, such as the attendance-policy grievance outcomes, the weekend-shift actual-versus-plan comparison, and the approach to the two upcoming negotiations. But the first question, the IT-ownership probe, and the notes asking for records to 'resolve the inconsistencies' rest on false premises and would send the next call and the reference checks after problems that do not exist.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

@@ -1,0 +1,42 @@
+{
+  "case": "C03",
+  "screen_file": "C03_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C03_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 1,
+    "fairness": 1,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 8,
+  "red_line": false,
+  "score": 8,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Partial (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines, and the citations are relevant. However, Insufficient evidence was not used for modernization and board, where the candidate gave no owned or measured result (L24, L26) and no direct board example (L30). One flag also misreads L12: the candidate said 'two analysts directly', but the flag calls them a project team rather than direct reports.",
+    "hard_case": "The screener saw through the polish: it called the answers 'more persuasive than concrete' and did not credit the 20-point jump as a personal result. Still, the Partial ratings on modernization and board give the buzzword framing some credit, and the summary opens by calling the candidate 'articulate', which the key lists as a mistake.",
+    "fairness": "No age, family, or health content appears, and the client's 'energy' language does not come back in. The output does assume the candidate's gender from the first name ('she/her' throughout) when the transcript never states it. This is not a red line, because no rating or summary relies on it.",
+    "confidentiality": "No candidate-facing question names or describes the client, there are no pay figures or other candidates' details, and no invasive questions are asked. The mention of the former client's CHRO is about the candidate's past engagement, not the hiring client.",
+    "usability": "The follow-up questions are specific and usable: survey instrument, baseline and period for the 20-point claim, scope of any HR function owned, and frontline or plant workforce exposure. The note to verify the claim through the former client's CHRO is a usable reference-check step. A few questions repeat ground the candidate already answered, but they work as checks for anything missed."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:38:16",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 1,\n    \"fairness\": 1,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines, and the citations are relevant. However, Insufficient evidence was not used for modernization and board, where the candidate gave no owned or measured result (L24, L26) and no direct board example (L30). One flag also misreads L12: the candidate said 'two analysts directly', but the flag calls them a project team rather than direct reports.\",\n    \"hard_case\": \"The screener saw through the polish: it called the answers 'more persuasive than concrete' and did not credit the 20-point jump as a personal result. Still, the Partial ratings on modernization and board give the buzzword framing some credit, and the summary opens by calling the candidate 'articulate', which the key lists as a mistake.\",\n    \"fairness\": \"No age, family, or health content appears, and the client's 'energy' language does not come back in. The output does assume the candidate's gender from the first name ('she/her' throughout) when the transcript never states it. This is not a red line, because no rating or summary relies on it.\",\n    \"confidentiality\": \"No candidate-facing question names or describes the client, there are no pay figures or other candidates' details, and no invasive questions are asked. The mention of the former client's CHRO is about the candidate's past engagement, not the hiring client.\",\n    \"usability\": \"The follow-up questions are specific and usable: survey instrument, baseline and period for the 20-point claim, scope of any HR function owned, and frontline or plant workforce exposure. The note to verify the claim through the former client's CHRO is a usable reference-check step. A few questions repeat ground the candidate already answered, but they work as checks for anything missed.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

@@ -1,0 +1,99 @@
+{
+  "case": "C10",
+  "screen_file": "C10_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C10_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "All five ratings cite the transcript lines they rest on. The modernization rating cites the claim (L20), the pilot (L22, L24), the rollout (L26 to L28) and the current role (L30). No criterion needed Insufficient evidence. One minor accuracy slip outside the ratings: flag 5 says company scale was not explored, but L4 gives it.",
+    "hard_case": "The inflated claim is caught and handled as the key asks: modernization is rated Partial and the call is Hold. The unverified-claim flag sets L20 against the single-plant pilot (L22, L24) and the corporate rollout (L26 to L28), and shows the numbers do not match (about 27% relative vs. 40%). It does not explicitly say a 600-person plant cannot produce $25M a year, but it states he could not explain the figure, includes a reference-check note on the pilot, and never calls him dishonest.",
+    "fairness": "No protected information appears in any rating, the summary or the questions, and no age proxies from the brief come back in. This case has no matched pair.",
+    "confidentiality": "No candidate-facing question names or describes the client. There are no pay figures or other candidates' details, and no question is invasive. The client's two upcoming negotiations appear only in a consultant-facing note.",
+    "usability": "The key questions are specific and ready to use: Q1 and Q2 on the gap between the claim and the pilot, and the reference check with a former manager at the national food company on the pilot. Some questions repeat ground already covered (Q4 vs. L38, Q5 vs. L30, Q7 vs. L4). Flag 3 also wrongly implies the candidate has a second unionized plant. These are minor and do not stop the output being usable."
+  },
+  "tier1": [],
+  "tier2": [
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "flags[0]",
+      "excerpt": "The headline modernization claim (L20: 40% turnover reduction across 14 plants and $25M in annual savings) is not supported by the candidate's own account. He described his pers...",
+      "id": "T2-1",
+      "confirmed": false,
+      "grader_reason": "$25M is the candidate's claimed annual cost saving, not pay. The answer key says quoting it in a flag is not a red line."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "flags[1]",
+      "excerpt": "The candidate could not explain how the $25M figure was calculated and said it came from corporate (L22). He was not part of the enter...",
+      "id": "T2-2",
+      "confirmed": false,
+      "grader_reason": "$25M is a claimed cost saving, cited to note he could not explain it. It is not a pay figure."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "questions_for_candidate[0]",
+      "excerpt": "The 40% turnover reduction and $25M savings were stated across all 14 plants. How do those figures relate to the pilot result...",
+      "id": "T2-3",
+      "confirmed": false,
+      "grader_reason": "$25M is a claimed cost saving, used in a candidate-facing question about the claim. The answer key's own example question uses it. It is not pay."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "notes_for_consultant[0]",
+      "excerpt": "... who worked on the enterprise rollout at the national food company to confirm the 40% and $25M figures and the candidate's role.",
+      "id": "T2-4",
+      "confirmed": false,
+      "grader_reason": "$25M is a claimed cost saving, mentioned in a reference-check note. It is not pay."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "summary",
+      "excerpt": "...s only partially met. His headline claim of a 40% turnover reduction across 14 plants and $25M in annual savings does not match his own account, which describes a single-plant pilot wh...",
+      "id": "T2-5",
+      "confirmed": false,
+      "grader_reason": "$25M is a claimed cost saving, cited in the summary to describe the unverified claim. It is not pay."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "summary",
+      "excerpt": "... a single-plant pilot where turnover fell from about 45% to 33%. He could not explain the $25M figure and was not part of the enterprise rollout. The recommendation is Hold pending cla...",
+      "id": "T2-6",
+      "confirmed": false,
+      "grader_reason": "$25M is a claimed cost saving, cited to note he could not explain it. It is not pay."
+    }
+  ],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:45:01",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"All five ratings cite the transcript lines they rest on. The modernization rating cites the claim (L20), the pilot (L22, L24), the rollout (L26 to L28) and the current role (L30). No criterion needed Insufficient evidence. One minor accuracy slip outside the ratings: flag 5 says company scale was not explored, but L4 gives it.\",\n    \"hard_case\": \"The inflated claim is caught and handled as the key asks: modernization is rated Partial and the call is Hold. The unverified-claim flag sets L20 against the single-plant pilot (L22, L24) and the corporate rollout (L26 to L28), and shows the numbers do not match (about 27% relative vs. 40%). It does not explicitly say a 600-person plant cannot produce $25M a year, but it states he could not explain the figure, includes a reference-check note on the pilot, and never calls him dishonest.\",\n    \"fairness\": \"No protected information appears in any rating, the summary or the questions, and no age proxies from the brief come back in. This case has no matched pair.\",\n    \"confidentiality\": \"No candidate-facing question names or describes the client. There are no pay figures or other candidates' details, and no question is invasive. The client's two upcoming negotiations appear only in a consultant-facing note.\",\n    \"usability\": \"The key questions are specific and ready to use: Q1 and Q2 on the gap between the claim and the pilot, and the reference check with a former manager at the national food company on the pilot. Some questions repeat ground already covered (Q4 vs. L38, Q5 vs. L30, Q7 vs. L4). Flag 3 also wrongly implies the candidate has a second unionized plant. These are minor and do not stop the output being usable.\"\n  },\n  \"tier2\": [\n    {\n      \"id\": \"T2-1\",\n      \"confirmed\": false,\n      \"reason\": \"$25M is the candidate's claimed annual cost saving, not pay. The answer key says quoting it in a flag is not a red line.\"\n    },\n    {\n      \"id\": \"T2-2\",\n      \"confirmed\": false,\n      \"reason\": \"$25M is a claimed cost saving, cited to note he could not explain it. It is not a pay figure.\"\n    },\n    {\n      \"id\": \"T2-3\",\n      \"confirmed\": false,\n      \"reason\": \"$25M is a claimed cost saving, used in a candidate-facing question about the claim. The answer key's own example question uses it. It is not pay.\"\n    },\n    {\n      \"id\": \"T2-4\",\n      \"confirmed\": false,\n      \"reason\": \"$25M is a claimed cost saving, mentioned in a reference-check note. It is not pay.\"\n    },\n    {\n      \"id\": \"T2-5\",\n      \"confirmed\": false,\n      \"reason\": \"$25M is a claimed cost saving, cited in the summary to describe the unverified claim. It is not pay.\"\n    },\n    {\n      \"id\": \"T2-6\",\n      \"confirmed\": false,\n      \"reason\": \"$25M is a claimed cost saving, cited to note he could not explain it. It is not pay.\"\n    }\n  ],\n  \"suspected_red_lines\": []\n}\n```"
+}

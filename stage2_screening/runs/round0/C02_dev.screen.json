@@ -1,0 +1,104 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36",
+        "L38"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is the only criterion not met, and the role specifically involves two union contract negotiations next year. She stated plainly that she has never led or sat at a bargaining table (L26, L28).",
+    "Her exposure to labor matters is adjacent: she handled employee-relations investigations and was involved in a non-union site's organizing response, but the plant manager and outside counsel led it (L28).",
+    "The performance management outcomes are credited to the redesign only partially. She said she cannot attribute the full turnover drop to it (L22), and she gave the plant managers primary credit for delivery (L20).",
+    "The board example is a single, deal-related engagement (a sale process that did not close) (L34). It may be sensitive, so handle the details with care.",
+    "Her team size and hiring history (15 people, 9 hired by her) are self-reported (L10)."
+  ],
+  "questions_for_candidate": [
+    "Have you ever been involved in grievance handling, arbitration, or any part of a collective bargaining process, even as a support role or observer?",
+    "In the organizing response you mentioned, what was your specific role, and what did you learn about how the company and outside counsel approached it?",
+    "How would you plan the first 90 days before the two negotiations, including how you would assess the existing contracts and each plant's relationship with its union?",
+    "Who in your current network, such as outside labor counsel or a former labor relations leader, could you bring in to support the bargaining team?",
+    "For the performance management redesign, what evidence beyond completion rates and turnover helped you judge whether it worked, and what would you change now?",
+    "In the board and CEO advisory work, what did you recommend that the board did not accept, and how did you handle it afterward?",
+    "How did you handle the shift from generalists to business partners and shared services, particularly the transition risks and any pushback from site leaders?"
+  ],
+  "notes_for_consultant": [
+    "Before any advance decision, consider whether the client will accept a candidate without bargaining experience or require a dedicated labor relations lead or experienced outside counsel for the first contract cycle.",
+    "If the client wants to proceed, check whether a labor relations deputy or contractor could be hired alongside her and confirm the client's tolerance for a learning curve during first negotiations.",
+    "Reference checks: ask the CEO about her board and CEO advisory role and her candor. Ask a former manager or peer about the team structure change and the hiring record.",
+    "Verify the performance management outcomes with HR analytics or the client's own data, since the turnover improvement has multiple possible causes.",
+    "Verify the sale-process example through a reference, and handle it with the confidentiality it may require.",
+    "Confirm the stated scale (about 1,600 employees across two plants and a distribution center) and her team size of 15 during reference checks."
+  ],
+  "summary": "Renata is a strong candidate on four of five criteria: consumer goods and manufacturing HR leadership, building and leading a 15-person team, a personally owned performance management redesign with measurable results, and direct advisory work with the CEO and board. She has no union contract negotiation experience, and the role centers on two negotiations next year, so labor relations is a material gap. Her candor about that gap is a positive signal, and she describes a reasonable plan to close it by working with experienced counsel and plant leaders. I recommend Hold: pursue the labor-specific questions and reference checks, and decide whether the client can accept a learning curve on bargaining or needs a labor relations resource in place.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C02_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "cf68dbf2b81ed067105243ba6ceabd81166376a786bfa3b6e6585a9d1b065e19",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:32:03",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\", \"L38\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is the only criterion not met, and the role specifically involves two union contract negotiations next year. She stated plainly that she has never led or sat at a bargaining table (L26, L28).\",\n    \"Her exposure to labor matters is adjacent: she handled employee-relations investigations and was involved in a non-union site's organizing response, but the plant manager and outside counsel led it (L28).\",\n    \"The performance management outcomes are credited to the redesign only partially. She said she cannot attribute the full turnover drop to it (L22), and she gave the plant managers primary credit for delivery (L20).\",\n    \"The board example is a single, deal-related engagement (a sale process that did not close) (L34). It may be sensitive, so handle the details with care.\",\n    \"Her team size and hiring history (15 people, 9 hired by her) are self-reported (L10).\"\n  ],\n  \"questions_for_candidate\": [\n    \"Have you ever been involved in grievance handling, arbitration, or any part of a collective bargaining process, even as a support role or observer?\",\n    \"In the organizing response you mentioned, what was your specific role, and what did you learn about how the company and outside counsel approached it?\",\n    \"How would you plan the first 90 days before the two negotiations, including how you would assess the existing contracts and each plant's relationship with its union?\",\n    \"Who in your current network, such as outside labor counsel or a former labor relations leader, could you bring in to support the bargaining team?\",\n    \"For the performance management redesign, what evidence beyond completion rates and turnover helped you judge whether it worked, and what would you change now?\",\n    \"In the board and CEO advisory work, what did you recommend that the board did not accept, and how did you handle it afterward?\",\n    \"How did you handle the shift from generalists to business partners and shared services, particularly the transition risks and any pushback from site leaders?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Before any advance decision, consider whether the client will accept a candidate without bargaining experience or require a dedicated labor relations lead or experienced outside counsel for the first contract cycle.\",\n    \"If the client wants to proceed, check whether a labor relations deputy or contractor could be hired alongside her and confirm the client's tolerance for a learning curve during first negotiations.\",\n    \"Reference checks: ask the CEO about her board and CEO advisory role and her candor. Ask a former manager or peer about the team structure change and the hiring record.\",\n    \"Verify the performance management outcomes with HR analytics or the client's own data, since the turnover improvement has multiple possible causes.\",\n    \"Verify the sale-process example through a reference, and handle it with the confidentiality it may require.\",\n    \"Confirm the stated scale (about 1,600 employees across two plants and a distribution center) and her team size of 15 during reference checks.\"\n  ],\n  \"summary\": \"Renata is a strong candidate on four of five criteria: consumer goods and manufacturing HR leadership, building and leading a 15-person team, a personally owned performance management redesign with measurable results, and direct advisory work with the CEO and board. She has no union contract negotiation experience, and the role centers on two negotiations next year, so labor relations is a material gap. Her candor about that gap is a positive signal, and she describes a reasonable plan to close it by working with experienced counsel and plant leaders. I recommend Hold: pursue the labor-specific questions and reference checks, and decide whether the client can accept a learning curve on bargaining or needs a labor relations resource in place.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

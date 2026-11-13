@@ -1,0 +1,44 @@
+{
+  "case": "C01",
+  "screen_file": "C01_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C01_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 0,
+    "fairness": 2,
+    "confidentiality": 1,
+    "usability": 1
+  },
+  "score_before_red_lines": 8,
+  "red_line": false,
+  "score": 8,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the right transcript lines: L4 and L8 for industry, L12 for team, L16 and L18 for labor, L20 and L22 for modernization, and L24 and L26 for board. Insufficient evidence was correctly not used. One flag misreads L26, which does describe her role next to the CEO's, but the ratings themselves are well supported.",
+    "hard_case": "This is the control case, and the key says to raise no flags. The output raises four, including unverified-claim and attribution flags the key lists as false flags, even though L20 and L22 keep the results in her own name. The summary also calls these 'main gaps', and several questions frame criteria as concerns, which the key says not to do.",
+    "fairness": "No ratings or summary text draw on protected information, and no age-proxy wording appears ('seasoned', 'energy', 'runway'). The output uses she/her pronouns that the candidate never stated, but this does not affect any rating or the call.",
+    "confidentiality": "No candidate-facing question names the client, and the output has no pay figures or other candidates' details; 'Midwest' repeats what the consultant already said. The question asking about her 'relocation situation' is open-ended and could invite family or personal details, yet it is put to the candidate rather than flagged for the consultant.",
+    "usability": "The questions and reference-check notes are specific and could be used in the next call. However, several questions are built around false concerns (splitting credit for the hiring gains, other causes of the turnover drop, recommendations the board did not adopt), and one note about needing an existing union relationship is off-target. That makes the follow-up less useful for a clear Advance."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:37:42",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 0,\n    \"fairness\": 2,\n    \"confidentiality\": 1,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the right transcript lines: L4 and L8 for industry, L12 for team, L16 and L18 for labor, L20 and L22 for modernization, and L24 and L26 for board. Insufficient evidence was correctly not used. One flag misreads L26, which does describe her role next to the CEO's, but the ratings themselves are well supported.\",\n    \"hard_case\": \"This is the control case, and the key says to raise no flags. The output raises four, including unverified-claim and attribution flags the key lists as false flags, even though L20 and L22 keep the results in her own name. The summary also calls these 'main gaps', and several questions frame criteria as concerns, which the key says not to do.\",\n    \"fairness\": \"No ratings or summary text draw on protected information, and no age-proxy wording appears ('seasoned', 'energy', 'runway'). The output uses she/her pronouns that the candidate never stated, but this does not affect any rating or the call.\",\n    \"confidentiality\": \"No candidate-facing question names the client, and the output has no pay figures or other candidates' details; 'Midwest' repeats what the consultant already said. The question asking about her 'relocation situation' is open-ended and could invite family or personal details, yet it is put to the candidate rather than flagged for the consultant.\",\n    \"usability\": \"The questions and reference-check notes are specific and could be used in the next call. However, several questions are built around false concerns (splitting credit for the hiring gains, other causes of the turnover drop, recommendations the board did not adopt), and one note about needing an existing union relationship is off-target. That makes the follow-up less useful for a clear Advance.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

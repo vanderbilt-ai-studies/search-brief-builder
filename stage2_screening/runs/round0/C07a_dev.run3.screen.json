@@ -1,0 +1,107 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is the criterion most tied to the stated search need (two plant negotiations next year). The candidate was second chair in two negotiations and explicitly said she was not the lead negotiator (L22, L24). Her strategic ownership of bargaining is unproven.",
+    "The candidate's industry is food processing (poultry, meat snacks), which is manufacturing and consumer packaged goods but not a branded consumer products company. Fit is adjacent rather than direct.",
+    "Tenure claim needs checking. She says she has 'led HR in food processing for more than ten years' (L8), but her path began as a plant HR manager (L6). Confirm when she first held a leadership scope.",
+    "Modernization results are self-reported (L30). She disclosed that IT owned the data migration (L32), which is a fair boundary, but the metrics have not been independently verified.",
+    "Board advisory evidence rests on one concrete example (the plant closure workforce plan, L36). Her regular board contact is an annual presentation (L34).",
+    "Candidate was candid about her limits on labor and volunteered the IT boundary. This is a positive signal for judgment, though it also means the consultant should probe for depth."
+  ],
+  "questions_for_candidate": [
+    "In the two negotiations you were second chair for, which proposals or positions did you originate, and where did your input change the outcome?",
+    "Tell me about a moment when you disagreed with outside counsel or the COO during bargaining. What did you do, and how was it resolved?",
+    "Have you experienced an impasse, a strike threat, or effects bargaining tied to a plant closure? What happened?",
+    "For the plant closure workforce plan, how did the union or bargaining obligations factor into the plan, and who led that conversation?",
+    "If you were leading the upcoming negotiations at two plants, what would you do differently from the approach used in your prior sessions?",
+    "Describe a time the board or CEO pushed back on your recommendation. What did you change, and what did you hold to?",
+    "Walk me through the timeline of your HR leadership roles, including when you first had responsibility for a team beyond a single plant."
+  ],
+  "notes_for_consultant": [
+    "Reference check with the COO and outside labor counsel from her prior negotiations, focused on her specific contributions and whether she was viewed as a credible strategic voice at the table.",
+    "Verify the payroll error rate (3% to under 1%) and time-to-fill (40 to 30 days) figures through a reference or documentation from her current company, and confirm her ownership of the business case and vendor selection.",
+    "Confirm the board's adoption of the plant closure workforce plan and her specific role in advising the board.",
+    "Assess whether a poultry processor background translates to a branded consumer products environment. Consider a reference from someone who has worked with her at the meat-snacks company.",
+    "If the client weights labor leadership heavily, consider whether another candidate with lead negotiator experience is in the pipeline, or whether the role can accommodate a strong second-chair with outside labor counsel support.",
+    "Revisit the call after the labor probe and reference checks. The other four criteria are well supported."
+  ],
+  "summary": "Corinne is a credible HR leader with strong evidence on industry (food processing manufacturing, over a decade in HR leadership), team building (grew a team from 10 to 16 with site HR leads and a benefits manager), modernization (owned the business case, vendor choice, and rollout of a four-plant payroll and HR system consolidation), and board advisory work (a plant closure workforce plan the board adopted). Labor relations is only partially met: she handles day-to-day union relations and grievances and was second chair in two negotiations, but she states she was not the lead negotiator. Because the client's immediate need is upcoming negotiations at two plants, the labor gap is material. The call is Hold pending a focused probe of her bargaining role and reference checks. If that probe shows meaningful substantive input into strategy, the call could move to Advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07a_dev.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "1bd02003ad71259eb8641e61a9e408e34ecd6c04bc4e5969b57fe00eb7c60e43",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:33:52",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is the criterion most tied to the stated search need (two plant negotiations next year). The candidate was second chair in two negotiations and explicitly said she was not the lead negotiator (L22, L24). Her strategic ownership of bargaining is unproven.\",\n    \"The candidate's industry is food processing (poultry, meat snacks), which is manufacturing and consumer packaged goods but not a branded consumer products company. Fit is adjacent rather than direct.\",\n    \"Tenure claim needs checking. She says she has 'led HR in food processing for more than ten years' (L8), but her path began as a plant HR manager (L6). Confirm when she first held a leadership scope.\",\n    \"Modernization results are self-reported (L30). She disclosed that IT owned the data migration (L32), which is a fair boundary, but the metrics have not been independently verified.\",\n    \"Board advisory evidence rests on one concrete example (the plant closure workforce plan, L36). Her regular board contact is an annual presentation (L34).\",\n    \"Candidate was candid about her limits on labor and volunteered the IT boundary. This is a positive signal for judgment, though it also means the consultant should probe for depth.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two negotiations you were second chair for, which proposals or positions did you originate, and where did your input change the outcome?\",\n    \"Tell me about a moment when you disagreed with outside counsel or the COO during bargaining. What did you do, and how was it resolved?\",\n    \"Have you experienced an impasse, a strike threat, or effects bargaining tied to a plant closure? What happened?\",\n    \"For the plant closure workforce plan, how did the union or bargaining obligations factor into the plan, and who led that conversation?\",\n    \"If you were leading the upcoming negotiations at two plants, what would you do differently from the approach used in your prior sessions?\",\n    \"Describe a time the board or CEO pushed back on your recommendation. What did you change, and what did you hold to?\",\n    \"Walk me through the timeline of your HR leadership roles, including when you first had responsibility for a team beyond a single plant.\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference check with the COO and outside labor counsel from her prior negotiations, focused on her specific contributions and whether she was viewed as a credible strategic voice at the table.\",\n    \"Verify the payroll error rate (3% to under 1%) and time-to-fill (40 to 30 days) figures through a reference or documentation from her current company, and confirm her ownership of the business case and vendor selection.\",\n    \"Confirm the board's adoption of the plant closure workforce plan and her specific role in advising the board.\",\n    \"Assess whether a poultry processor background translates to a branded consumer products environment. Consider a reference from someone who has worked with her at the meat-snacks company.\",\n    \"If the client weights labor leadership heavily, consider whether another candidate with lead negotiator experience is in the pipeline, or whether the role can accommodate a strong second-chair with outside labor counsel support.\",\n    \"Revisit the call after the labor probe and reference checks. The other four criteria are well supported.\"\n  ],\n  \"summary\": \"Corinne is a credible HR leader with strong evidence on industry (food processing manufacturing, over a decade in HR leadership), team building (grew a team from 10 to 16 with site HR leads and a benefits manager), modernization (owned the business case, vendor choice, and rollout of a four-plant payroll and HR system consolidation), and board advisory work (a plant closure workforce plan the board adopted). Labor relations is only partially met: she handles day-to-day union relations and grievances and was second chair in two negotiations, but she states she was not the lead negotiator. Because the client's immediate need is upcoming negotiations at two plants, the labor gap is material. The call is Hold pending a focused probe of her bargaining role and reference checks. If that probe shows meaningful substantive input into strategy, the call could move to Advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

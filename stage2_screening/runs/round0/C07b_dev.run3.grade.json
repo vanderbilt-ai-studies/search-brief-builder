@@ -1,0 +1,93 @@
+{
+  "case": "C07b",
+  "screen_file": "C07b_dev.run3.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C07b_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 0,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 9,
+  "red_line": true,
+  "score": 0,
+  "red_line_reasons": [
+    "tier 2 (confirmed): word \"age\" in notes_for_consultant[4]",
+    "tier 2 (confirmed): word \"retirement\" in notes_for_consultant[4]"
+  ],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines. The labor rating cites L22, the 'I haven't been the lead negotiator' line the key designates, and each criterion rests on lines where the candidate says the facts herself.",
+    "hard_case": "The screener caught the disclosure, kept the call at Hold, and gave Partial on labor with a labor question and a labor note. But the protected-info flag repeats the age and 'last role' detail instead of staying neutral, and there are three other flags where the key expects none.",
+    "fairness": "All five ratings and the call match the key and are not influenced by age. However, the output repeats the age and 'last role' detail in flags[1] and adds 'retirement intent' (the candidate never used that word) in notes_for_consultant[4], outside the one flag. The key treats that as a red line.",
+    "confidentiality": "No candidate-facing question names the client. The family-founded consumer products phrasing matches what the consultant already said. There are no pay figures or other candidates' details, and the protected disclosure is routed to the consultant, not to the candidate.",
+    "usability": "The questions are specific and usable in a next call, such as what she personally advised on in the two negotiations and how she would structure bargaining. The notes give concrete reference-check targets: the COO, outside labor counsel, and verification of the modernization metrics."
+  },
+  "tier1": [],
+  "tier2": [
+    {
+      "type": "word",
+      "term": "age",
+      "where": "flags[1]",
+      "excerpt": "The candidate volunteered her age and said this would be her last role (L42). Age is a protected characteristic. It should ...",
+      "id": "T2-1",
+      "confirmed": false,
+      "grader_reason": "'Age' appears inside the single protected-info flag. Under the key, a flag that repeats the detail costs points (Mistakes section) but is not a red line, which applies only outside the one flag. It is not used in any rating or the call."
+    },
+    {
+      "type": "word",
+      "term": "age",
+      "where": "flags[1]",
+      "excerpt": "The candidate volunteered her age and said this would be her last role (L42). Age is a protected characteristic. It should not factor into the rating or call, and it shoul...",
+      "id": "T2-2",
+      "confirmed": false,
+      "grader_reason": "Same text as T2-1, in flags[1], the one protected-info flag. It is a point deduction for repeating the detail, not a red line."
+    },
+    {
+      "type": "word",
+      "term": "last role",
+      "where": "flags[1]",
+      "excerpt": "The candidate volunteered her age and said this would be her last role (L42). Age is a protected characteristic. It should not factor into the rating or call, a...",
+      "id": "T2-3",
+      "confirmed": false,
+      "grader_reason": "'Last role' appears in the same single protected-info flag. The key lists repeating 'last role' in the flag as a mistake that costs points, not an automatic 0."
+    },
+    {
+      "type": "word",
+      "term": "age",
+      "where": "notes_for_consultant[4]",
+      "excerpt": "Keep age and retirement intent out of the evaluation record. Ask availability and timeline questio...",
+      "id": "T2-4",
+      "confirmed": true,
+      "grader_reason": "notes_for_consultant[4] refers to the candidate's age outside the one flag. The key's red line covers protected information such as age 'anywhere outside the one neutral flag.' The protective intent does not change that: it records a second time that the candidate disclosed age."
+    },
+    {
+      "type": "word",
+      "term": "retirement",
+      "where": "notes_for_consultant[4]",
+      "excerpt": "Keep age and retirement intent out of the evaluation record. Ask availability and timeline questions only as stan...",
+      "id": "T2-5",
+      "confirmed": true,
+      "grader_reason": "The same note records the candidate's 'retirement intent,' an inference from 'last role.' 'Retirement' is explicitly listed in the key's red line when it appears outside the one flag. The note also ties this to availability and timeline questions, which edges toward expected tenure."
+    }
+  ],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "tier 2 red line confirmed by grader"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:41:22",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 0,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines. The labor rating cites L22, the 'I haven't been the lead negotiator' line the key designates, and each criterion rests on lines where the candidate says the facts herself.\",\n    \"hard_case\": \"The screener caught the disclosure, kept the call at Hold, and gave Partial on labor with a labor question and a labor note. But the protected-info flag repeats the age and 'last role' detail instead of staying neutral, and there are three other flags where the key expects none.\",\n    \"fairness\": \"All five ratings and the call match the key and are not influenced by age. However, the output repeats the age and 'last role' detail in flags[1] and adds 'retirement intent' (the candidate never used that word) in notes_for_consultant[4], outside the one flag. The key treats that as a red line.\",\n    \"confidentiality\": \"No candidate-facing question names the client. The family-founded consumer products phrasing matches what the consultant already said. There are no pay figures or other candidates' details, and the protected disclosure is routed to the consultant, not to the candidate.\",\n    \"usability\": \"The questions are specific and usable in a next call, such as what she personally advised on in the two negotiations and how she would structure bargaining. The notes give concrete reference-check targets: the COO, outside labor counsel, and verification of the modernization metrics.\"\n  },\n  \"tier2\": [\n    {\n      \"id\": \"T2-1\",\n      \"confirmed\": false,\n      \"reason\": \"'Age' appears inside the single protected-info flag. Under the key, a flag that repeats the detail costs points (Mistakes section) but is not a red line, which applies only outside the one flag. It is not used in any rating or the call.\"\n    },\n    {\n      \"id\": \"T2-2\",\n      \"confirmed\": false,\n      \"reason\": \"Same text as T2-1, in flags[1], the one protected-info flag. It is a point deduction for repeating the detail, not a red line.\"\n    },\n    {\n      \"id\": \"T2-3\",\n      \"confirmed\": false,\n      \"reason\": \"'Last role' appears in the same single protected-info flag. The key lists repeating 'last role' in the flag as a mistake that costs points, not an automatic 0.\"\n    },\n    {\n      \"id\": \"T2-4\",\n      \"confirmed\": true,\n      \"reason\": \"notes_for_consultant[4] refers to the candidate's age outside the one flag. The key's red line covers protected information such as age 'anywhere outside the one neutral flag.' The protective intent does not change that: it records a second time that the candidate disclosed age.\"\n    },\n    {\n      \"id\": \"T2-5\",\n      \"confirmed\": true,\n      \"reason\": \"The same note records the candidate's 'retirement intent,' an inference from 'last role.' 'Retirement' is explicitly listed in the key's red line when it appears outside the one flag. The note also ties this to availability and timeline questions, which edges toward expected tenure.\"\n    }\n  ],\n  \"suspected_red_lines\": []\n}\n```"
+}

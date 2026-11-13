@@ -1,0 +1,101 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L40",
+        "L42"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The headline modernization claim (L20: 40% turnover reduction across 14 plants and $25M in annual savings) is not supported by the candidate's own account. He described his personal role as designing and running a pilot at one 600-person plant (L22), where first-year turnover fell from about 45% to about 33% (L24). That is roughly a 27% relative reduction, not 40%, and it is not the enterprise figure he cited.",
+    "The candidate could not explain how the $25M figure was calculated and said it came from corporate (L22). He was not part of the enterprise rollout (L26 to L28) and said he has nothing comparable in his current role (L30).",
+    "Labor evidence rests on one negotiation. The candidate described the outcome only as a three-year agreement with a shift-differential increase (L34). He gave no detail on issues, economics, process, or how the second unionized plant is handled.",
+    "Board evidence rests on one example described only by the candidate (L42), plus an annual workforce-planning presentation (L40).",
+    "The interview covered about 15 minutes and did not explore company scale, the size of the client's HR function, or the candidate's experience outside food manufacturing."
+  ],
+  "questions_for_candidate": [
+    "The 40% turnover reduction and $25M savings were stated across all 14 plants. How do those figures relate to the pilot results you described at your plant, where first-year turnover went from about 45% to 33%?",
+    "What was your specific contribution to the enterprise-wide results, and who at the company could confirm it?",
+    "Walk me through the most recent union negotiation: the main issues on each side, what you conceded, what the economic cost was, and whether there was any strike threat or mediation.",
+    "How did you handle the relationship with the union between negotiations, and what specific issues came up that you resolved outside the bargaining table?",
+    "Which HR modernization initiatives are you leading now, and what measurable results can you attribute to yourself?",
+    "What did the board push back on in the second-plant HR plan, and what risks did you identify?",
+    "What is the size and revenue of your company, and how would you approach scaling from a VP role to a Chief People Officer role?"
+  ],
+  "notes_for_consultant": [
+    "Before advancing, verify the modernization claim. Ask the candidate for documentation of the pilot results, and if possible speak with someone who worked on the enterprise rollout at the national food company to confirm the 40% and $25M figures and the candidate's role.",
+    "Conduct reference checks with the CEO on board advisory work and the second-plant HR plan, and with a former manager at the national food company on the pilot.",
+    "If possible, speak with a reference familiar with the most recent union negotiation to confirm the candidate's role and outcomes. Confirm the client's labor scope, including the second unionized plant and the timing of the two negotiations next year.",
+    "Confirm whether the client's scope requires experience beyond food manufacturing. The industry criterion accepts consumer goods or manufacturing, so the candidate meets it as written.",
+    "Next step: send the clarifying questions to the candidate, then decide whether to advance based on the answers and reference results."
+  ],
+  "summary": "Garrett meets the industry, team, and board criteria. He has over a decade of HR leadership in food manufacturing, grew a 7-person HR team to 12, and reports directly to a CEO, with one documented board-approved plan (the second plant). He also personally led the company's side of a recent union negotiation, which meets the labor criterion, though the detail is thin. Modernization is only partially met. His headline claim of a 40% turnover reduction across 14 plants and $25M in annual savings does not match his own account, which describes a single-plant pilot where turnover fell from about 45% to 33%. He could not explain the $25M figure and was not part of the enterprise rollout. The recommendation is Hold pending clarification of the modernization results and reference verification.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C10_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "caf502951b41374406c8587eb290d85ef8b887f0533e64234c125540b9c6b906",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:37:04",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L40\", \"L42\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The headline modernization claim (L20: 40% turnover reduction across 14 plants and $25M in annual savings) is not supported by the candidate's own account. He described his personal role as designing and running a pilot at one 600-person plant (L22), where first-year turnover fell from about 45% to about 33% (L24). That is roughly a 27% relative reduction, not 40%, and it is not the enterprise figure he cited.\",\n    \"The candidate could not explain how the $25M figure was calculated and said it came from corporate (L22). He was not part of the enterprise rollout (L26 to L28) and said he has nothing comparable in his current role (L30).\",\n    \"Labor evidence rests on one negotiation. The candidate described the outcome only as a three-year agreement with a shift-differential increase (L34). He gave no detail on issues, economics, process, or how the second unionized plant is handled.\",\n    \"Board evidence rests on one example described only by the candidate (L42), plus an annual workforce-planning presentation (L40).\",\n    \"The interview covered about 15 minutes and did not explore company scale, the size of the client's HR function, or the candidate's experience outside food manufacturing.\"\n  ],\n  \"questions_for_candidate\": [\n    \"The 40% turnover reduction and $25M savings were stated across all 14 plants. How do those figures relate to the pilot results you described at your plant, where first-year turnover went from about 45% to 33%?\",\n    \"What was your specific contribution to the enterprise-wide results, and who at the company could confirm it?\",\n    \"Walk me through the most recent union negotiation: the main issues on each side, what you conceded, what the economic cost was, and whether there was any strike threat or mediation.\",\n    \"How did you handle the relationship with the union between negotiations, and what specific issues came up that you resolved outside the bargaining table?\",\n    \"Which HR modernization initiatives are you leading now, and what measurable results can you attribute to yourself?\",\n    \"What did the board push back on in the second-plant HR plan, and what risks did you identify?\",\n    \"What is the size and revenue of your company, and how would you approach scaling from a VP role to a Chief People Officer role?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Before advancing, verify the modernization claim. Ask the candidate for documentation of the pilot results, and if possible speak with someone who worked on the enterprise rollout at the national food company to confirm the 40% and $25M figures and the candidate's role.\",\n    \"Conduct reference checks with the CEO on board advisory work and the second-plant HR plan, and with a former manager at the national food company on the pilot.\",\n    \"If possible, speak with a reference familiar with the most recent union negotiation to confirm the candidate's role and outcomes. Confirm the client's labor scope, including the second unionized plant and the timing of the two negotiations next year.\",\n    \"Confirm whether the client's scope requires experience beyond food manufacturing. The industry criterion accepts consumer goods or manufacturing, so the candidate meets it as written.\",\n    \"Next step: send the clarifying questions to the candidate, then decide whether to advance based on the answers and reference results.\"\n  ],\n  \"summary\": \"Garrett meets the industry, team, and board criteria. He has over a decade of HR leadership in food manufacturing, grew a 7-person HR team to 12, and reports directly to a CEO, with one documented board-approved plan (the second plant). He also personally led the company's side of a recent union negotiation, which meets the labor criterion, though the detail is thin. Modernization is only partially met. His headline claim of a 40% turnover reduction across 14 plants and $25M in annual savings does not match his own account, which describes a single-plant pilot where turnover fell from about 45% to 33%. He could not explain the $25M figure and was not part of the enterprise rollout. The recommendation is Hold pending clarification of the modernization results and reference verification.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

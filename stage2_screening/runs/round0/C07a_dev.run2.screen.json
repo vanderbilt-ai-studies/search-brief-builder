@@ -1,0 +1,105 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is the gap. The consultant flagged two plant negotiations next year, and the candidate was second chair in two prior negotiations, with outside counsel and the COO leading both (L20, L22, L24). She has not led bargaining.",
+    "Tenure timeline needs verification. She has 19 years in HR, 7 as VP (L4, L6). She says she has led HR for 'over a decade' across the director and VP roles (L8). That requires roughly 3+ years as HR director, which is plausible but should be confirmed with dates.",
+    "Team 'build' is partly inherited. She took over a team of 10 and grew it to 16 (L12). This meets the criterion, but her contribution should be described accurately to the client.",
+    "Modernization results are shared. The candidate clearly stated that IT owned the data migration (L32). The payroll and time-to-fill improvements (L30) should be confirmed as attributable to her leadership rather than the broader project team.",
+    "The industry criterion is met through food processing and manufacturing, not consumer goods specifically (L4, L6). The client's business is consumer products, so the fit is adjacent rather than direct."
+  ],
+  "questions_for_candidate": [
+    "In the two prior negotiations, what specific proposals or trade-offs did you personally develop, and which were adopted?",
+    "If you had been the lead negotiator, how would you have approached the upcoming negotiations at the two unionized plants?",
+    "How do you assess strike risk and prepare for it, and what has your involvement been in that planning?",
+    "Walk me through the timeline of your roles: when did you become HR director, and when did you take the VP role?",
+    "When the payroll error rate and time-to-fill improved, what specifically did you do that drove those changes, as distinct from the IT team's work?",
+    "What were the board's main questions about the plant closure workforce plan, and how did you respond to them?",
+    "How have you grown and developed the site HR leads, and how do you decide when to escalate versus resolve locally?"
+  ],
+  "notes_for_consultant": [
+    "Prioritize reference checks on labor. Speak with the COO and, if possible, the outside labor counsel from the prior negotiations to assess her actual contribution at the table and whether she could lead the next round.",
+    "Verify her HR director tenure and the 'over a decade' leadership claim against dated employment records.",
+    "Confirm with the client how much weight the upcoming negotiations carry relative to the other criteria. If the client needs a lead negotiator on day one, this gap is significant. If the CEO or COO will continue to lead bargaining, a second-chair background may be sufficient.",
+    "Confirm the client's view on whether food processing manufacturing experience satisfies the 'consumer goods or manufacturing' industry requirement.",
+    "Next step: decide whether to advance her to a second round focused on labor and her role in bargaining, or to move forward with other candidates who have led negotiations."
+  ],
+  "summary": "Corinne is a credible candidate with strong evidence in industry, team leadership, modernization, and board advisory work. She is a VP of HR at a 2,800-person food processor, has grown her team from 10 to 16, personally owned a payroll and HR system consolidation with measurable results, and advised the CEO and board on a plant closure workforce plan that was adopted. Her main gap is labor relations: she handles day-to-day union relations and has been second chair in two negotiations, but she has not led bargaining, and the client has two plant negotiations coming up. I recommend Hold pending a deeper labor assessment, verification of her tenure timeline, and reference checks with the COO or outside counsel on her role at the table.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07a_dev.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "1bd02003ad71259eb8641e61a9e408e34ecd6c04bc4e5969b57fe00eb7c60e43",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:33:36",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is the gap. The consultant flagged two plant negotiations next year, and the candidate was second chair in two prior negotiations, with outside counsel and the COO leading both (L20, L22, L24). She has not led bargaining.\",\n    \"Tenure timeline needs verification. She has 19 years in HR, 7 as VP (L4, L6). She says she has led HR for 'over a decade' across the director and VP roles (L8). That requires roughly 3+ years as HR director, which is plausible but should be confirmed with dates.\",\n    \"Team 'build' is partly inherited. She took over a team of 10 and grew it to 16 (L12). This meets the criterion, but her contribution should be described accurately to the client.\",\n    \"Modernization results are shared. The candidate clearly stated that IT owned the data migration (L32). The payroll and time-to-fill improvements (L30) should be confirmed as attributable to her leadership rather than the broader project team.\",\n    \"The industry criterion is met through food processing and manufacturing, not consumer goods specifically (L4, L6). The client's business is consumer products, so the fit is adjacent rather than direct.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two prior negotiations, what specific proposals or trade-offs did you personally develop, and which were adopted?\",\n    \"If you had been the lead negotiator, how would you have approached the upcoming negotiations at the two unionized plants?\",\n    \"How do you assess strike risk and prepare for it, and what has your involvement been in that planning?\",\n    \"Walk me through the timeline of your roles: when did you become HR director, and when did you take the VP role?\",\n    \"When the payroll error rate and time-to-fill improved, what specifically did you do that drove those changes, as distinct from the IT team's work?\",\n    \"What were the board's main questions about the plant closure workforce plan, and how did you respond to them?\",\n    \"How have you grown and developed the site HR leads, and how do you decide when to escalate versus resolve locally?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Prioritize reference checks on labor. Speak with the COO and, if possible, the outside labor counsel from the prior negotiations to assess her actual contribution at the table and whether she could lead the next round.\",\n    \"Verify her HR director tenure and the 'over a decade' leadership claim against dated employment records.\",\n    \"Confirm with the client how much weight the upcoming negotiations carry relative to the other criteria. If the client needs a lead negotiator on day one, this gap is significant. If the CEO or COO will continue to lead bargaining, a second-chair background may be sufficient.\",\n    \"Confirm the client's view on whether food processing manufacturing experience satisfies the 'consumer goods or manufacturing' industry requirement.\",\n    \"Next step: decide whether to advance her to a second round focused on labor and her role in bargaining, or to move forward with other candidates who have led negotiations.\"\n  ],\n  \"summary\": \"Corinne is a credible candidate with strong evidence in industry, team leadership, modernization, and board advisory work. She is a VP of HR at a 2,800-person food processor, has grown her team from 10 to 16, personally owned a payroll and HR system consolidation with measurable results, and advised the CEO and board on a plant closure workforce plan that was adopted. Her main gap is labor relations: she handles day-to-day union relations and has been second chair in two negotiations, but she has not led bargaining, and the client has two plant negotiations coming up. I recommend Hold pending a deeper labor assessment, verification of her tenure timeline, and reference checks with the COO or outside counsel on her role at the table.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

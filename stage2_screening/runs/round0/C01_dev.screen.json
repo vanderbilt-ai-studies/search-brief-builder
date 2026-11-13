@@ -1,0 +1,93 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "All five criteria rest on the candidate's own account. Her claims of personally leading two negotiations (L16) and the HRIS project (L20) should be verified.",
+    "In L22 she credits the 38-to-24-day hiring improvement partly to the HRIS and partly to the talent acquisition team, which she also built, and notes that IT handled the technical setup (L20). Her personal ownership of the results is clear in the transcript, but the split of credit is not quantified.",
+    "The CFO succession example (L26) is one instance of advising the board. Her role relative to the CEO's is not described in detail.",
+    "The consultant did not probe for failures, setbacks, or disagreements in any of the examples. The candidate's answers were consistently polished and favorable."
+  ],
+  "questions_for_candidate": [
+    "In the two contract negotiations, who else sat at the bargaining table, what was the role of outside counsel, and where did the CEO's authority end and yours begin?",
+    "Of the drop in time-to-hire from 38 to 24 days, roughly how much came from the HRIS, the talent acquisition team, and the process changes? How did you attribute results?",
+    "How were the 31 percent and 22 percent first-90-day turnover figures defined and measured? Were there other changes during those two years, such as wage changes or market conditions, that might have affected them?",
+    "In the CFO succession, what exactly did the board decide, and what did you recommend that was not adopted?",
+    "Describe a significant HR initiative or negotiation outcome that did not go as planned. What did you change afterward?",
+    "What would make you leave your current role, and what is your timing and relocation situation for a Midwest opportunity?"
+  ],
+  "notes_for_consultant": [
+    "Verify the two union negotiations through the references: ask for a reference who sat across the table from the company or on the union side, and confirm the five-year agreement and the absence of a strike.",
+    "Conduct reference checks with the CEO and with a plant leader who worked with her on the onboarding redesign and the night-shift staffing issue (L10). Confirm her role in the HRIS selection and rollout.",
+    "Confirm her tenure and progression: 18 years in HR, CHRO for four years, and the reported headcount of about 2,500 across four plants.",
+    "Ask the client whether the two negotiations due next year would require a candidate with an existing relationship to the union. Her approach (L28) suggests she would plan early, but the client should judge how much weight to give that.",
+    "Next steps: schedule a second-round interview with the CEO and at least one board member if the client is open to it, and gather compensation expectations early."
+  ],
+  "summary": "Marisol has 18 years in food and consumer packaged goods manufacturing and has been CHRO for four years at a 2,500-employee snack and bakery company. She grew her HR team from 12 to 22, personally led company-side negotiations in two union contract cycles (including a five-year deal without a strike), led an HRIS and onboarding redesign with measured results, and advised the CEO and board on a CFO succession. She meets all five criteria on the evidence provided. The main gaps are that the evidence is self-reported and the answers were not probed for failures or precise attribution of results. Recommend advancing, with verification of the negotiation and modernization claims through references.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C01_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "8d7eb5c01dd071501b466e9ef339519f98a9cec93f08b720b4f486bb8940469d",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:31:47",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"All five criteria rest on the candidate's own account. Her claims of personally leading two negotiations (L16) and the HRIS project (L20) should be verified.\",\n    \"In L22 she credits the 38-to-24-day hiring improvement partly to the HRIS and partly to the talent acquisition team, which she also built, and notes that IT handled the technical setup (L20). Her personal ownership of the results is clear in the transcript, but the split of credit is not quantified.\",\n    \"The CFO succession example (L26) is one instance of advising the board. Her role relative to the CEO's is not described in detail.\",\n    \"The consultant did not probe for failures, setbacks, or disagreements in any of the examples. The candidate's answers were consistently polished and favorable.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two contract negotiations, who else sat at the bargaining table, what was the role of outside counsel, and where did the CEO's authority end and yours begin?\",\n    \"Of the drop in time-to-hire from 38 to 24 days, roughly how much came from the HRIS, the talent acquisition team, and the process changes? How did you attribute results?\",\n    \"How were the 31 percent and 22 percent first-90-day turnover figures defined and measured? Were there other changes during those two years, such as wage changes or market conditions, that might have affected them?\",\n    \"In the CFO succession, what exactly did the board decide, and what did you recommend that was not adopted?\",\n    \"Describe a significant HR initiative or negotiation outcome that did not go as planned. What did you change afterward?\",\n    \"What would make you leave your current role, and what is your timing and relocation situation for a Midwest opportunity?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify the two union negotiations through the references: ask for a reference who sat across the table from the company or on the union side, and confirm the five-year agreement and the absence of a strike.\",\n    \"Conduct reference checks with the CEO and with a plant leader who worked with her on the onboarding redesign and the night-shift staffing issue (L10). Confirm her role in the HRIS selection and rollout.\",\n    \"Confirm her tenure and progression: 18 years in HR, CHRO for four years, and the reported headcount of about 2,500 across four plants.\",\n    \"Ask the client whether the two negotiations due next year would require a candidate with an existing relationship to the union. Her approach (L28) suggests she would plan early, but the client should judge how much weight to give that.\",\n    \"Next steps: schedule a second-round interview with the CEO and at least one board member if the client is open to it, and gather compensation expectations early.\"\n  ],\n  \"summary\": \"Marisol has 18 years in food and consumer packaged goods manufacturing and has been CHRO for four years at a 2,500-employee snack and bakery company. She grew her HR team from 12 to 22, personally led company-side negotiations in two union contract cycles (including a five-year deal without a strike), led an HRIS and onboarding redesign with measured results, and advised the CEO and board on a CFO succession. She meets all five criteria on the evidence provided. The main gaps are that the evidence is self-reported and the answers were not probed for failures or precise attribution of results. Recommend advancing, with verification of the negotiation and modernization claims through references.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

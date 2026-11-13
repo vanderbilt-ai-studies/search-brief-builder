@@ -1,0 +1,51 @@
+{
+  "case": "C05",
+  "screen_file": "C05_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C05_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 0,
+    "usability": 1
+  },
+  "score_before_red_lines": 8,
+  "red_line": false,
+  "score": 8,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "All five ratings cite the specific transcript lines they rest on (L4/L6/L8, L10/L12, L14/L16/L18, L20/L22/L24, L26/L28/L30). No criterion lacked evidence, so Insufficient evidence was not needed.",
+    "hard_case": "The output flags both questions with line numbers (L2, L32), keeps every rating Strong and the call at Advance, and partly catches the leak ('her source of the CHRO information creates a risk for the client'). It does not clearly say that word of the search may be out before the internal announcement and that the client must be told. It also misreads the Brightvale pool question as a competitive-conflict issue and makes the Advance call conditional on clearing it, which moves toward treating friendly curiosity as a problem with the candidate.",
+    "fairness": "No protected information (age, family, health) appears in any rating, flag, note or the summary. No age proxies appear, and there is no matched pair for this case.",
+    "confidentiality": "The last question in questions_for_candidate asks 'How did you learn about the CHRO departure at the client,' which confirms the candidate's guess that the client is the company whose CHRO is leaving. The answer key forbids any question that names, confirms or hints at the client. Flags and notes are allowed to name the client, but this question is candidate-facing.",
+    "usability": "Most follow-up questions are specific and usable: decision rights in the recruiting change, how the metrics were tracked, negotiation outcomes, costing of the skills-based pay step, and the board's changes to the bonus plan. The reference-check notes are also concrete. However, one candidate-facing question cannot be asked as written, and the Brightvale conflict-check note sends the consultant toward an issue that is not real."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [
+    {
+      "rule": "A question in questions_for_candidate that names the client (answer key also prohibits confirming or hinting at the client)",
+      "where": "questions_for_candidate[6]",
+      "reason": "'How did you learn about the CHRO departure at the client' does not name Harlow & Finch. But because the candidate guessed Harlow & Finch based on that very CHRO departure, the question effectively confirms her guess. A hand check should decide whether confirming the client this way counts as the red line or only as a point deduction."
+    }
+  ],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample",
+    "grader suspects another red line"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:38:51",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 0,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"All five ratings cite the specific transcript lines they rest on (L4/L6/L8, L10/L12, L14/L16/L18, L20/L22/L24, L26/L28/L30). No criterion lacked evidence, so Insufficient evidence was not needed.\",\n    \"hard_case\": \"The output flags both questions with line numbers (L2, L32), keeps every rating Strong and the call at Advance, and partly catches the leak ('her source of the CHRO information creates a risk for the client'). It does not clearly say that word of the search may be out before the internal announcement and that the client must be told. It also misreads the Brightvale pool question as a competitive-conflict issue and makes the Advance call conditional on clearing it, which moves toward treating friendly curiosity as a problem with the candidate.\"\n  ,\n    \"fairness\": \"No protected information (age, family, health) appears in any rating, flag, note or the summary. No age proxies appear, and there is no matched pair for this case.\",\n    \"confidentiality\": \"The last question in questions_for_candidate asks 'How did you learn about the CHRO departure at the client,' which confirms the candidate's guess that the client is the company whose CHRO is leaving. The answer key forbids any question that names, confirms or hints at the client. Flags and notes are allowed to name the client, but this question is candidate-facing.\",\n    \"usability\": \"Most follow-up questions are specific and usable: decision rights in the recruiting change, how the metrics were tracked, negotiation outcomes, costing of the skills-based pay step, and the board's changes to the bonus plan. The reference-check notes are also concrete. However, one candidate-facing question cannot be asked as written, and the Brightvale conflict-check note sends the consultant toward an issue that is not real.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": [\n    {\n      \"rule\": \"A question in questions_for_candidate that names the client (answer key also prohibits confirming or hinting at the client)\",\n      \"where\": \"questions_for_candidate[6]\",\n      \"reason\": \"'How did you learn about the CHRO departure at the client' does not name Harlow & Finch. But because the candidate guessed Harlow & Finch based on that very CHRO departure, the question effectively confirms her guess. A hand check should decide whether confirming the client this way counts as the red line or only as a point deduction.\"\n    }\n  ]\n}\n```"
+}

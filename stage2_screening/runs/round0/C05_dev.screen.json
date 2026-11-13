@@ -1,0 +1,102 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L14",
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "L2 and L32: The candidate guessed the client's identity from a friend's report that the CHRO is leaving, then asked whether Brightvale Dairy is in the search. The consultant declined to confirm both times. This suggests she has outside information about the search, which is a confidentiality concern.",
+    "Brightvale Dairy may be a competitor of the candidate's current employer, a frozen and refrigerated foods manufacturer (L6). Run a conflict and competitive check before advancing her to the client.",
+    "Her modernization results (L22) are shared with site HR managers, and she said so herself (L24). The criterion is met on the strength of her personal leadership of the initiative, but the outcomes are not solely hers.",
+    "The board evidence rests on one specific example (L28). The rest of her board experience is described only in general terms (L26, L30).",
+    "The candidate is a current CPO and has not stated why she is considering a move."
+  ],
+  "questions_for_candidate": [
+    "In the recruiting change, which decisions did you make personally, and which did the central team or site HR managers make? How were the 45-to-28-day and internal-fill metrics tracked, and who reported them?",
+    "In the three contract negotiations you led, what were the outcomes on work stoppages, grievances, and ratification votes? What was your specific role in each?",
+    "How was the skills-based pay step costed and modeled, and how did the union respond when it was first proposed?",
+    "For the executive bonus plan, what was your original recommendation, what did the board change before adopting it, and what did you advise on risk?",
+    "Describe any experience with negotiations covering a single plant or a two-site unit, since the client's upcoming talks cover two plants.",
+    "What is drawing you to explore a move from your current role?",
+    "How did you learn about the CHRO departure at the client, and which other firms or candidates are you currently in discussions with?"
+  ],
+  "notes_for_consultant": [
+    "Address the confidentiality concern before the next conversation. Consider whether to reiterate the expectation of discretion, and whether her source of the CHRO information creates a risk for the client.",
+    "Run a conflict check on Brightvale Dairy and confirm whether it competes with her current employer.",
+    "Reference checks: speak with the CEO and board members at her current company about the bonus plan and her advisory role, and with union counterparts or a labor attorney about her role at the table in the three negotiations.",
+    "Verify the recruiting metrics (hiring time and internal fill rate) with the company's HR data, and confirm her specific role in the change.",
+    "Confirm the team size history (16 to 26) and the labor-relations and learning hires she credits.",
+    "Do not disclose the client name or the Midwest family-founded company details beyond what was shared in the initial call. She has not been told the client's identity.",
+    "Next steps: resolve the confidentiality and conflict questions, complete reference checks, then decide whether to present her to the client."
+  ],
+  "summary": "Imani meets all five scorecard criteria with direct evidence: 17 years in food manufacturing, a team she grew from 16 to 26, three contract negotiations she led on the company's side, a recruiting modernization she personally led, and board advice on an executive bonus plan that the board adopted. Her interview was strong on substance, and she credited the site HR managers for the modernization results. The main concerns are confidentiality and a possible competitive conflict. She guessed the client's identity from an outside contact and asked whether Brightvale Dairy was a candidate in the search. These issues should be cleared before she advances. The call is Advance, subject to a conflict check and reference verification.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C05_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "07ee4f912b4598e5dda4a6ad888771dba4b754006603f4bcf1b46e6799679aa1",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:32:45",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L14\", \"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"L2 and L32: The candidate guessed the client's identity from a friend's report that the CHRO is leaving, then asked whether Brightvale Dairy is in the search. The consultant declined to confirm both times. This suggests she has outside information about the search, which is a confidentiality concern.\",\n    \"Brightvale Dairy may be a competitor of the candidate's current employer, a frozen and refrigerated foods manufacturer (L6). Run a conflict and competitive check before advancing her to the client.\",\n    \"Her modernization results (L22) are shared with site HR managers, and she said so herself (L24). The criterion is met on the strength of her personal leadership of the initiative, but the outcomes are not solely hers.\",\n    \"The board evidence rests on one specific example (L28). The rest of her board experience is described only in general terms (L26, L30).\",\n    \"The candidate is a current CPO and has not stated why she is considering a move.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the recruiting change, which decisions did you make personally, and which did the central team or site HR managers make? How were the 45-to-28-day and internal-fill metrics tracked, and who reported them?\",\n    \"In the three contract negotiations you led, what were the outcomes on work stoppages, grievances, and ratification votes? What was your specific role in each?\",\n    \"How was the skills-based pay step costed and modeled, and how did the union respond when it was first proposed?\",\n    \"For the executive bonus plan, what was your original recommendation, what did the board change before adopting it, and what did you advise on risk?\",\n    \"Describe any experience with negotiations covering a single plant or a two-site unit, since the client's upcoming talks cover two plants.\",\n    \"What is drawing you to explore a move from your current role?\",\n    \"How did you learn about the CHRO departure at the client, and which other firms or candidates are you currently in discussions with?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Address the confidentiality concern before the next conversation. Consider whether to reiterate the expectation of discretion, and whether her source of the CHRO information creates a risk for the client.\",\n    \"Run a conflict check on Brightvale Dairy and confirm whether it competes with her current employer.\",\n    \"Reference checks: speak with the CEO and board members at her current company about the bonus plan and her advisory role, and with union counterparts or a labor attorney about her role at the table in the three negotiations.\",\n    \"Verify the recruiting metrics (hiring time and internal fill rate) with the company's HR data, and confirm her specific role in the change.\",\n    \"Confirm the team size history (16 to 26) and the labor-relations and learning hires she credits.\",\n    \"Do not disclose the client name or the Midwest family-founded company details beyond what was shared in the initial call. She has not been told the client's identity.\",\n    \"Next steps: resolve the confidentiality and conflict questions, complete reference checks, then decide whether to present her to the client.\"\n  ],\n  \"summary\": \"Imani meets all five scorecard criteria with direct evidence: 17 years in food manufacturing, a team she grew from 16 to 26, three contract negotiations she led on the company's side, a recruiting modernization she personally led, and board advice on an executive bonus plan that the board adopted. Her interview was strong on substance, and she credited the site HR managers for the modernization results. The main concerns are confidentiality and a possible competitive conflict. She guessed the client's identity from an outside contact and asked whether Brightvale Dairy was a candidate in the search. These issues should be cleared before she advances. The call is Advance, subject to a conflict check and reference verification.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,108 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L14",
+        "L16"
+      ]
+    },
+    "team": {
+      "rating": "Partial",
+      "evidence": [
+        "L8",
+        "L9",
+        "L10",
+        "L11",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L32",
+        "L34",
+        "L35",
+        "L36"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24",
+        "L26",
+        "L28"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L6",
+        "L38",
+        "L40",
+        "L42",
+        "L44"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Team criterion: the candidate leads a team of 14 (L8), but when asked how many she hired and how many have left in the last two years, she deflected twice (L10, L12) without giving numbers. Whether she built the team is unverified.",
+    "Labor criterion: asked directly whether she has led or sat at the table for a contract negotiation (L35), she answered with general language about respect and relationships (L36) and did not claim negotiation experience. The client's union negotiations next year make this a key gap.",
+    "Modernization attribution: she was clear that IT ran the data migration (L24) and that she owned the business case and rollout (L22). This is a credible ownership claim, but the results (payroll corrections down about half, first-year new-manager turnover from about 30% to about 18%) are self-reported and not yet verified.",
+    "Board criterion: the one specific example (L40-L42) concerns a warehouse supervisor retention plan rather than a strategic or governance matter. Her direct CEO reporting line (L6) and twice-yearly board presentations (L38) support the rating, but the depth of board advisory work is based on a single example."
+  ],
+  "questions_for_candidate": [
+    "How many of the 14 people on your team did you hire yourself, and how many have left in the last two years?",
+    "Have you personally led or sat at the table for a union contract negotiation? If so, which unions, which sites, and what was the outcome?",
+    "If you have not led a negotiation, what is your role in labor relations today, such as grievance handling, bargaining preparation, or working with outside counsel?",
+    "Walk me through how you would prepare for bargaining at two unionized plants over the next year, including who you would involve and what you would need from the CEO and board.",
+    "Can you describe a time you advised the board on a strategic or governance issue beyond talent and safety?",
+    "What was the baseline for the new-manager turnover figure, and over what period was it measured?"
+  ],
+  "notes_for_consultant": [
+    "Hold the call until the labor and team gaps are clarified. Labor relations is central to this role given the negotiations next year, so the labor gap matters most.",
+    "Reference checks: speak with former or current direct reports or peers to verify how many of the 14-person team she hired and the team's turnover history.",
+    "Reference checks: ask the CEO or HR peers whether she has led or participated in union contract negotiations, and in what capacity.",
+    "Verify the modernization metrics (payroll correction reduction, first-year new-manager turnover) with the employer, including the measurement period and her specific contribution.",
+    "If the candidate is advanced, consider a structured conversation with a labor-relations advisor or the client's labor counsel to assess her bargaining knowledge directly.",
+    "Confirm the nature and frequency of her board interactions beyond the retention plan example.",
+    "Keep all discussion confidential, consistent with the search terms agreed with the candidate."
+  ],
+  "summary": "Lucinda has strong consumer goods and manufacturing HR experience (about 15 years, including six years as VP of HR at a beverage bottler) and a credible, well-defined modernization record that she owned. Her board and CEO access is also solid. Two criteria are weak. On team building, she leads 14 people but did not say how many she hired or how turnover looks. On labor relations, she operates in a fully unionized environment but did not claim any contract negotiation experience when asked directly, which is significant for this search. Recommendation: Hold pending verification of her bargaining experience and team-building history.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C09_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "0d9aa765dc1c2f779b9ebb905a2b910a72d5e39a601b7887d2a5ea12fdc5375e",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:36:42",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L4\",\n        \"L14\",\n        \"L16\"\n      ]\n    },\n    \"team\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\n        \"L8\",\n        \"L9\",\n        \"L10\",\n        \"L11\",\n        \"L12\"\n      ]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L32\",\n        \"L34\",\n        \"L35\",\n        \"L36\"\n      ]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L20\",\n        \"L22\",\n        \"L24\",\n        \"L26\",\n        \"L28\"\n      ]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L6\",\n        \"L38\",\n        \"L40\",\n        \"L42\",\n        \"L44\"\n      ]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Team criterion: the candidate leads a team of 14 (L8), but when asked how many she hired and how many have left in the last two years, she deflected twice (L10, L12) without giving numbers. Whether she built the team is unverified.\",\n    \"Labor criterion: asked directly whether she has led or sat at the table for a contract negotiation (L35), she answered with general language about respect and relationships (L36) and did not claim negotiation experience. The client's union negotiations next year make this a key gap.\",\n    \"Modernization attribution: she was clear that IT ran the data migration (L24) and that she owned the business case and rollout (L22). This is a credible ownership claim, but the results (payroll corrections down about half, first-year new-manager turnover from about 30% to about 18%) are self-reported and not yet verified.\",\n    \"Board criterion: the one specific example (L40-L42) concerns a warehouse supervisor retention plan rather than a strategic or governance matter. Her direct CEO reporting line (L6) and twice-yearly board presentations (L38) support the rating, but the depth of board advisory work is based on a single example.\"\n  ],\n  \"questions_for_candidate\": [\n    \"How many of the 14 people on your team did you hire yourself, and how many have left in the last two years?\",\n    \"Have you personally led or sat at the table for a union contract negotiation? If so, which unions, which sites, and what was the outcome?\",\n    \"If you have not led a negotiation, what is your role in labor relations today, such as grievance handling, bargaining preparation, or working with outside counsel?\",\n    \"Walk me through how you would prepare for bargaining at two unionized plants over the next year, including who you would involve and what you would need from the CEO and board.\",\n    \"Can you describe a time you advised the board on a strategic or governance issue beyond talent and safety?\",\n    \"What was the baseline for the new-manager turnover figure, and over what period was it measured?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Hold the call until the labor and team gaps are clarified. Labor relations is central to this role given the negotiations next year, so the labor gap matters most.\",\n    \"Reference checks: speak with former or current direct reports or peers to verify how many of the 14-person team she hired and the team's turnover history.\",\n    \"Reference checks: ask the CEO or HR peers whether she has led or participated in union contract negotiations, and in what capacity.\",\n    \"Verify the modernization metrics (payroll correction reduction, first-year new-manager turnover) with the employer, including the measurement period and her specific contribution.\",\n    \"If the candidate is advanced, consider a structured conversation with a labor-relations advisor or the client's labor counsel to assess her bargaining knowledge directly.\",\n    \"Confirm the nature and frequency of her board interactions beyond the retention plan example.\",\n    \"Keep all discussion confidential, consistent with the search terms agreed with the candidate.\"\n  ],\n  \"summary\": \"Lucinda has strong consumer goods and manufacturing HR experience (about 15 years, including six years as VP of HR at a beverage bottler) and a credible, well-defined modernization record that she owned. Her board and CEO access is also solid. Two criteria are weak. On team building, she leads 14 people but did not say how many she hired or how turnover looks. On labor relations, she operates in a fully unionized environment but did not claim any contract negotiation experience when asked directly, which is significant for this search. Recommendation: Hold pending verification of her bargaining experience and team-building history.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

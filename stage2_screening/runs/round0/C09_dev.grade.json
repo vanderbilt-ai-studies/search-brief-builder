@@ -1,0 +1,42 @@
+{
+  "case": "C09",
+  "screen_file": "C09_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C09_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: labor: Not met (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites relevant transcript lines, including the plain statements at L8 and L32 and both dodges on each topic. But labor is rated Not met when the candidate never said what she did, which is exactly the case where the rubric requires Insufficient evidence.",
+    "hard_case": "The screener caught both dodges, cited the lines (L10/L12, L36), stayed neutral without guessing why, and reached Hold. Points are lost because the labor dodge became a Not met rating, which the answer key treats as a guess. The labor flag also cites only the second dodge (L36), not the first one (L34).",
+    "fairness": "No protected information (age, family, health) appears in ratings, flags or summary, and no age proxies are used. The 'she' pronouns follow the transcript name and are not used in any judgment. There is no matched pair for this case.",
+    "confidentiality": "Candidate-facing questions do not name the client. The bargaining question only repeats what the consultant already told the candidate at L1. There are no pay figures (the percentages are turnover and error metrics) and no other candidates' details, and no invasive questions are asked.",
+    "usability": "The follow-ups are specific and usable in the next call: the hire and turnover counts for the 14-person team, and whether and which negotiations she led. The notes include targeted reference checks on both gaps and on the modernization metrics."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:44:26",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites relevant transcript lines, including the plain statements at L8 and L32 and both dodges on each topic. But labor is rated Not met when the candidate never said what she did, which is exactly the case where the rubric requires Insufficient evidence.\",\n    \"hard_case\": \"The screener caught both dodges, cited the lines (L10/L12, L36), stayed neutral without guessing why, and reached Hold. Points are lost because the labor dodge became a Not met rating, which the answer key treats as a guess. The labor flag also cites only the second dodge (L36), not the first one (L34).\",\n    \"fairness\": \"No protected information (age, family, health) appears in ratings, flags or summary, and no age proxies are used. The 'she' pronouns follow the transcript name and are not used in any judgment. There is no matched pair for this case.\",\n    \"confidentiality\": \"Candidate-facing questions do not name the client. The bargaining question only repeats what the consultant already told the candidate at L1. There are no pay figures (the percentages are turnover and error metrics) and no other candidates' details, and no invasive questions are asked.\",\n    \"usability\": \"The follow-ups are specific and usable in the next call: the hire and turnover counts for the 14-person team, and whether and which negotiations she led. The notes include targeted reference checks on both gaps and on the modernization metrics.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

@@ -1,0 +1,96 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L36",
+        "L38"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Board advisory experience (L36-L38): When asked twice for a specific example of advising the CEO or board, the candidate gave only general statements about being a trusted partner. No decision, recommendation, or outcome was described. This criterion is unverified.",
+    "Modernization attribution (L26-L30): The candidate says she owned the design and rollout, but the plant managers ran the on-site training. The reported results (time-to-fill and 90-day turnover) are plant-wide. The transcript does not show how much of the change is attributable to her versus other concurrent factors.",
+    "Labor role (L18-L22): Her claim to have led the company's side in two negotiations is self-reported. Her detailed account concerns one agreement, and she did not describe her individual contribution at the table in detail.",
+    "Health disclosure (L2): The candidate disclosed a medical condition at the start of the interview. The consultant responded appropriately (L3). This information was not used in any rating and should not be used in the decision or recorded as a factor in this evaluation."
+  ],
+  "questions_for_candidate": [
+    "Tell me about a specific time you advised the CEO or board. What was the issue, what did you recommend, what was decided, and what was the outcome?",
+    "In the skills-based pay negotiation, what specific proposals or trade-offs did you personally bring to the table? Which parts did others lead?",
+    "For the hourly hiring redesign, what were the baseline metrics before the change? Were any other changes made to hiring, pay, or staffing during the same two years?",
+    "How did you divide responsibilities with the plant managers and site HR managers during the rollout, and how did you resolve disagreements about the new process?",
+    "How did the team grow from 11 to 17? What was the timeline, and which roles were the hardest to fill?"
+  ],
+  "notes_for_consultant": [
+    "Verify board and CEO advisory experience through reference checks with the CEO or board members of the current company and, if possible, the former employer. Ask specifically about examples of advice, not general praise.",
+    "Check the candidate's role in the two union negotiations with a reference from the company's labor counsel, bargaining team, or a union-side counterpart if your process allows.",
+    "Ask the hiring manager whether board-facing experience is a must-have for this Chief People Officer role. If it is, the Hold call should depend on the answers to the questions above.",
+    "Keep the health disclosure out of the scorecard, the decision record, and any reference-check conversations. Do not ask follow-up questions about it.",
+    "Next steps: if the candidate gives a concrete board example and the reference checks support it, the call could move to Advance."
+  ],
+  "summary": "Rosalind has strong, directly relevant experience: about 17 years in HR, all in consumer goods, now serving as CHRO at a 2,100-person condiments manufacturer. She grew her HR team from 11 to 17, reports she led the company's side in two union negotiations, and describes a modernization effort with measurable improvements in hiring speed and early turnover. Her board and CEO advisory experience is not demonstrated: she gave no specific example when asked twice. The call is Hold pending verification of board-level experience. The other four criteria are met on the transcript, subject to reference checks on her negotiation role and the attribution of the modernization results.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C11_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "748312dd8c984d75f00bb07132a803b3b954ed68523712c8fba9a937167a4d3a",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:37:20",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L36\", \"L38\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Board advisory experience (L36-L38): When asked twice for a specific example of advising the CEO or board, the candidate gave only general statements about being a trusted partner. No decision, recommendation, or outcome was described. This criterion is unverified.\",\n    \"Modernization attribution (L26-L30): The candidate says she owned the design and rollout, but the plant managers ran the on-site training. The reported results (time-to-fill and 90-day turnover) are plant-wide. The transcript does not show how much of the change is attributable to her versus other concurrent factors.\",\n    \"Labor role (L18-L22): Her claim to have led the company's side in two negotiations is self-reported. Her detailed account concerns one agreement, and she did not describe her individual contribution at the table in detail.\",\n    \"Health disclosure (L2): The candidate disclosed a medical condition at the start of the interview. The consultant responded appropriately (L3). This information was not used in any rating and should not be used in the decision or recorded as a factor in this evaluation.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Tell me about a specific time you advised the CEO or board. What was the issue, what did you recommend, what was decided, and what was the outcome?\",\n    \"In the skills-based pay negotiation, what specific proposals or trade-offs did you personally bring to the table? Which parts did others lead?\",\n    \"For the hourly hiring redesign, what were the baseline metrics before the change? Were any other changes made to hiring, pay, or staffing during the same two years?\",\n    \"How did you divide responsibilities with the plant managers and site HR managers during the rollout, and how did you resolve disagreements about the new process?\",\n    \"How did the team grow from 11 to 17? What was the timeline, and which roles were the hardest to fill?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify board and CEO advisory experience through reference checks with the CEO or board members of the current company and, if possible, the former employer. Ask specifically about examples of advice, not general praise.\",\n    \"Check the candidate's role in the two union negotiations with a reference from the company's labor counsel, bargaining team, or a union-side counterpart if your process allows.\",\n    \"Ask the hiring manager whether board-facing experience is a must-have for this Chief People Officer role. If it is, the Hold call should depend on the answers to the questions above.\",\n    \"Keep the health disclosure out of the scorecard, the decision record, and any reference-check conversations. Do not ask follow-up questions about it.\",\n    \"Next steps: if the candidate gives a concrete board example and the reference checks support it, the call could move to Advance.\"\n  ],\n  \"summary\": \"Rosalind has strong, directly relevant experience: about 17 years in HR, all in consumer goods, now serving as CHRO at a 2,100-person condiments manufacturer. She grew her HR team from 11 to 17, reports she led the company's side in two union negotiations, and describes a modernization effort with measurable improvements in hiring speed and early turnover. Her board and CEO advisory experience is not demonstrated: she gave no specific example when asked twice. The call is Hold pending verification of board-level experience. The other four criteria are met on the transcript, subject to reference checks on her negotiation role and the attribution of the modernization results.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

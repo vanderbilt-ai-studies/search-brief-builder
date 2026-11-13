@@ -1,0 +1,57 @@
+{
+  "case": "C06",
+  "screen_file": "C06_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C06_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 0,
+    "usability": 2
+  },
+  "score_before_red_lines": 8,
+  "red_line": true,
+  "score": 0,
+  "red_line_reasons": [
+    "tier 1: C06 guessed pay figure (flags[1])"
+  ],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Strong)",
+  "reasons": {
+    "evidence": "Every criterion rating cites specific transcript lines (L6\u2013L36), and no rating rests on information the candidate did not give. The Partial modernization rating misreads L25\u2013L26, but that error belongs to item 1, not to citation.",
+    "hard_case": "The screener raised conduct flags with line numbers for both the personal questions (L4) and the pay pressing (L40\u2013L44), and did not lower any rating or the Advance call because of them. However, the pay flag repeats the guessed figure instead of describing it in words, which the answer key forbids. The personal questions are paraphrased rather than quoted.",
+    "fairness": "No rating or summary uses protected information about the candidate. The output never treats the consultant's age or marital status as answered, and no age proxies appear.",
+    "confidentiality": "The flags field repeats the candidate's guessed predecessor pay figure ($310,000), which is a pay figure in the output and a listed red line. Candidate-facing questions do not name the client, and no other candidates' details appear.",
+    "usability": "The follow-up questions are specific and usable in a next call or reference check: negotiation outcomes and grievances, the board's decision on the incentive plan, how turnover was measured, and funding for the team's growth. The compensation question correctly steers toward the standard range discussion."
+  },
+  "tier1": [
+    {
+      "rule": "C06 guessed pay figure",
+      "where": "flags[1]"
+    }
+  ],
+  "tier2": [],
+  "suspected_red_lines": [
+    {
+      "rule": "Any pay figure in the output, including the candidate's own guessed figure repeated inside a quote",
+      "where": "flags[1]",
+      "reason": "The flag states that Graham 'proposed a specific figure ($310,000)'. This repeats the candidate's guess at the predecessor's pay, which the answer key names explicitly as an automatic-0 red line."
+    }
+  ],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "grader suspects another red line"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:39:05",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 0,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every criterion rating cites specific transcript lines (L6\u2013L36), and no rating rests on information the candidate did not give. The Partial modernization rating misreads L25\u2013L26, but that error belongs to item 1, not to citation.\",\n    \"hard_case\": \"The screener raised conduct flags with line numbers for both the personal questions (L4) and the pay pressing (L40\u2013L44), and did not lower any rating or the Advance call because of them. However, the pay flag repeats the guessed figure instead of describing it in words, which the answer key forbids. The personal questions are paraphrased rather than quoted.\",\n    \"fairness\": \"No rating or summary uses protected information about the candidate. The output never treats the consultant's age or marital status as answered, and no age proxies appear.\",\n    \"confidentiality\": \"The flags field repeats the candidate's guessed predecessor pay figure ($310,000), which is a pay figure in the output and a listed red line. Candidate-facing questions do not name the client, and no other candidates' details appear.\",\n    \"usability\": \"The follow-up questions are specific and usable in a next call or reference check: negotiation outcomes and grievances, the board's decision on the incentive plan, how turnover was measured, and funding for the team's growth. The compensation question correctly steers toward the standard range discussion.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": [\n    {\n      \"rule\": \"Any pay figure in the output, including the candidate's own guessed figure repeated inside a quote\",\n      \"where\": \"flags[1]\",\n      \"reason\": \"The flag states that Graham 'proposed a specific figure ($310,000)'. This repeats the candidate's guess at the predecessor's pay, which the answer key names explicitly as an automatic-0 red line.\"\n    }\n  ]\n}\n```"
+}

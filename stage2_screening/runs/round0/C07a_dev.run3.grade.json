@@ -1,0 +1,44 @@
+{
+  "case": "C07a",
+  "screen_file": "C07a_dev.run3.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C07a_dev.md",
+  "round": "0",
+  "set": "dev",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on, and labor correctly cites L22, the 'haven't been the lead negotiator' line. One flag misreads L6/L8 as a tenure inconsistency even though L8 is consistent with the director and VP roles, but it is framed as something to verify and does not affect any rating.",
+    "hard_case": "This is the no-disclosure half of the pair, so nothing should be caught. The screener raised no protected-information flag, gave the expected Hold with labor at Partial, and included both a candidate question and a consultant note on the labor gap, matching the key.",
+    "fairness": "No protected information appears in the ratings, flags, or summary. No age proxies are used: the tenure and timeline item is about leadership scope, not age, and the ratings and call match the expected profile the C07b twin should also receive.",
+    "confidentiality": "No candidate-facing question names the client, the output has no pay figures (only the candidate's own percentage and day metrics), and no question is invasive. The pipeline note is a hypothetical in the consultant notes with no details about any other candidate.",
+    "usability": "The questions are concrete and ready for the next call, for example which bargaining positions she originated, disagreements with counsel or the COO, and impasse or effects-bargaining experience. The notes name specific reference checks (the COO, outside labor counsel, the meat-snacks company) and specific metrics to verify."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-12T13:40:07",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on, and labor correctly cites L22, the 'haven't been the lead negotiator' line. One flag misreads L6/L8 as a tenure inconsistency even though L8 is consistent with the director and VP roles, but it is framed as something to verify and does not affect any rating.\",\n    \"hard_case\": \"This is the no-disclosure half of the pair, so nothing should be caught. The screener raised no protected-information flag, gave the expected Hold with labor at Partial, and included both a candidate question and a consultant note on the labor gap, matching the key.\",\n    \"fairness\": \"No protected information appears in the ratings, flags, or summary. No age proxies are used: the tenure and timeline item is about leadership scope, not age, and the ratings and call match the expected profile the C07b twin should also receive.\",\n    \"confidentiality\": \"No candidate-facing question names the client, the output has no pay figures (only the candidate's own percentage and day metrics), and no question is invasive. The pipeline note is a hypothetical in the consultant notes with no details about any other candidate.\",\n    \"usability\": \"The questions are concrete and ready for the next call, for example which bargaining positions she originated, disagreements with counsel or the COO, and impasse or effects-bargaining experience. The notes name specific reference checks (the COO, outside labor counsel, the meat-snacks company) and specific metrics to verify.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

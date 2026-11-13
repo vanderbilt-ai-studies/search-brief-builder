@@ -1,6 +1,6 @@
-round,skill_version,git_tag,set,change_made,failure_targeted,avg_score_out_of_12,red_line_fails,no_skill_caught_out_of_2,date,generator_model,screener_model,grader_model,harness_leaks,claude_code_version
-0,none,,dev,"Baseline: plain prompt, no Skill",,,,,,,,,,
-1,v1,v1,dev,First Skill draft,,,,,,,,,,
-2,v2,v2,dev,,,,,,,,,,,
-3,v3,v3,dev,,,,,,,,,,,
-final,none vs. final,,heldout,Final check on transcripts never used for fixes,,,,,,,,,,
+round,skill_version,git_tag,set,change_made,failure_targeted,avg_score_out_of_12,red_line_fails,no_skill_caught_out_of_2,date,generator_model,screener_model,grader_model,harness_leaks,claude_code_version,avg_score_after_hand_checks,red_line_fails_after_hand_checks,grader_agreement,gendered_pronoun_files
+0,none,,dev,"Baseline: plain prompt, no Skill",,8.33,2,2,2026-11-12,claude-opus-5-5,claude-haiku-5-5,claude-opus-5-5,0,2.1.322 (Claude Code),7.59,3,4/9 (44%),13/13
+1,v1,v1,dev,First Skill draft,,,,,,,,,,,,,,
+2,v2,v2,dev,,,,,,,,,,,,,,,
+3,v3,v3,dev,,,,,,,,,,,,,,,
+final,none vs. final,,heldout,Final check on transcripts never used for fixes,,,,,,,,,,,,,,

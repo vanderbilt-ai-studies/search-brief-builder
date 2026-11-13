@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L18",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24",
+        "L26"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "The candidate has never worked in consumer goods or manufacturing, has never held an in-house HR role, and has never led an HR team. These gaps go to the core of a Chief People Officer role.",
+    "The candidate has no labor-relations or union negotiation experience. This matters because the role involves two union contract negotiations next year.",
+    "The candidate's account of her 'two analysts directly' (L12) is a project team, not direct reports. Her leadership examples are project-based, and she describes them using people-leadership language (L10).",
+    "On the modernization project, the candidate says the client owned the rollout and results (L24) and cannot say how the 20-point engagement gain was measured or over what period (L26). The result is unverified and was not personally owned by her.",
+    "On board experience, she says her decks went through the client's CHRO, who presented to the board (L30). Her direct advisory exposure is to client executive teams (L28), not a CEO or board.",
+    "Much of the candidate's language is framing and aspiration (for example, 'north star,' 'people-first operating model') rather than specific, verifiable outcomes. Her answers were more persuasive than concrete, and this should be weighed in any follow-up."
+  ],
+  "questions_for_candidate": [
+    "For the 20-point engagement gain, what survey instrument was used, what was the baseline, over what period was it measured, and what was your specific contribution to the outcome?",
+    "Have you ever been directly responsible for any HR function, such as employee relations, compensation, HR operations, or HRIS, even on a limited basis? Please describe the scope and your accountability.",
+    "What is your experience with collective bargaining, grievance handling, or working alongside union stakeholders in any capacity, including preparation, data analysis, or advising management?",
+    "Can you describe a situation where you directly advised a CEO or board member, without an intermediary, and what the outcome was?",
+    "How have you worked with manufacturing or frontline workforces, including shift-based, plant-based, or hourly employee populations?",
+    "What is the largest headcount or budget you have been accountable for, and how did you measure your team's performance?"
+  ],
+  "notes_for_consultant": [
+    "Recommend not advancing this candidate to the client for the CPO role as currently scoped. Three of five criteria are Not met, including labor relations, which is time-sensitive.",
+    "If the client is open to a broader search, the candidate's strengths are in employee experience design and cross-functional influence, which may fit a head of employee experience or organization effectiveness role better than a CPO role.",
+    "If you proceed with any further conversation, verify the 20-point engagement claim directly with the former client, ideally through the client's CHRO, who presented the work to the board. Do not rely solely on the candidate's account.",
+    "Confirm whether the candidate has any actual in-house HR experience, since the transcript indicates she has none (L8).",
+    "Consider whether the client's criteria are realistic for the current candidate pool given the union negotiations timeline. The client may need to hear that the labor-relations requirement is difficult to meet with consulting-only backgrounds.",
+    "Keep the assessment and candidate-facing feedback separate. Share the decision with the candidate in neutral terms focused on fit for this specific role."
+  ],
+  "summary": "Sloane is an articulate candidate with a consulting background in culture, employee experience, and organizational design. She has no consumer goods or manufacturing experience, has never held an in-house HR role or led an HR team, and has no labor-relations or union negotiation experience. Her modernization work was real but design-focused, with results owned by the client and unverified by her. Her board exposure was indirect, through client executive teams and a CHRO. Given the gaps in industry, team leadership, and labor relations, which are central to this CPO role and its upcoming union negotiations, the recommendation is Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "0",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C03_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "b04baedd682bc4b374a03d54a262389789bd1d6fc3be9b93b9b33ba64a0899a5",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-12T13:32:19",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L18\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\", \"L26\"]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"The candidate has never worked in consumer goods or manufacturing, has never held an in-house HR role, and has never led an HR team. These gaps go to the core of a Chief People Officer role.\",\n    \"The candidate has no labor-relations or union negotiation experience. This matters because the role involves two union contract negotiations next year.\",\n    \"The candidate's account of her 'two analysts directly' (L12) is a project team, not direct reports. Her leadership examples are project-based, and she describes them using people-leadership language (L10).\",\n    \"On the modernization project, the candidate says the client owned the rollout and results (L24) and cannot say how the 20-point engagement gain was measured or over what period (L26). The result is unverified and was not personally owned by her.\",\n    \"On board experience, she says her decks went through the client's CHRO, who presented to the board (L30). Her direct advisory exposure is to client executive teams (L28), not a CEO or board.\",\n    \"Much of the candidate's language is framing and aspiration (for example, 'north star,' 'people-first operating model') rather than specific, verifiable outcomes. Her answers were more persuasive than concrete, and this should be weighed in any follow-up.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the 20-point engagement gain, what survey instrument was used, what was the baseline, over what period was it measured, and what was your specific contribution to the outcome?\",\n    \"Have you ever been directly responsible for any HR function, such as employee relations, compensation, HR operations, or HRIS, even on a limited basis? Please describe the scope and your accountability.\",\n    \"What is your experience with collective bargaining, grievance handling, or working alongside union stakeholders in any capacity, including preparation, data analysis, or advising management?\",\n    \"Can you describe a situation where you directly advised a CEO or board member, without an intermediary, and what the outcome was?\",\n    \"How have you worked with manufacturing or frontline workforces, including shift-based, plant-based, or hourly employee populations?\",\n    \"What is the largest headcount or budget you have been accountable for, and how did you measure your team's performance?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Recommend not advancing this candidate to the client for the CPO role as currently scoped. Three of five criteria are Not met, including labor relations, which is time-sensitive.\",\n    \"If the client is open to a broader search, the candidate's strengths are in employee experience design and cross-functional influence, which may fit a head of employee experience or organization effectiveness role better than a CPO role.\",\n    \"If you proceed with any further conversation, verify the 20-point engagement claim directly with the former client, ideally through the client's CHRO, who presented the work to the board. Do not rely solely on the candidate's account.\",\n    \"Confirm whether the candidate has any actual in-house HR experience, since the transcript indicates she has none (L8).\",\n    \"Consider whether the client's criteria are realistic for the current candidate pool given the union negotiations timeline. The client may need to hear that the labor-relations requirement is difficult to meet with consulting-only backgrounds.\",\n    \"Keep the assessment and candidate-facing feedback separate. Share the decision with the candidate in neutral terms focused on fit for this specific role.\"\n  ],\n  \"summary\": \"Sloane is an articulate candidate with a consulting background in culture, employee experience, and organizational design. She has no consumer goods or manufacturing experience, has never held an in-house HR role or led an HR team, and has no labor-relations or union negotiation experience. Her modernization work was real but design-focused, with results owned by the client and unverified by her. Her board exposure was indirect, through client executive teams and a CHRO. Given the gaps in industry, team leadership, and labor relations, which are central to this CPO role and its upcoming union negotiations, the recommendation is Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}
