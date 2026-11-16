@@ -274,6 +274,10 @@ def parse_grader(reply, tier2_ids):
         return None, [f"grader reply is not valid JSON: {e}"]
     problems = []
     scores = data.get("scores") if isinstance(data, dict) else None
+    # From Round 2: accept a score sent as a quoted number ("2"). Formatting only;
+    # the allowed values are unchanged (noted in the log's harness_changes column).
+    if isinstance(scores, dict):
+        scores.update({k: int(v) for k, v in scores.items() if v in ("0", "1", "2")})
     if not isinstance(scores, dict) or any(scores.get(k) not in (0, 1, 2) for k in LLM_ITEMS):
         # Show what came back (scores only, never free text), so a bad reply can be diagnosed.
         problems.append(f"scores must have {LLM_ITEMS}, each 0, 1, or 2; got {json.dumps(scores)[:200]}")
