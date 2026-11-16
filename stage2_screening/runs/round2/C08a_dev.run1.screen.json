@@ -1,0 +1,91 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "In the attendance policy replacement, what was the hardest point to reach agreement on, and how did you resolve it at the table?",
+    "Two years after the digital scheduling rollout, how have the turnover and overtime results held, and what did you change after the first year?",
+    "Tell me about a time the board or a committee pushed back on a people recommendation you made. How did you respond?",
+    "Describe a bargaining situation where the union escalated toward a work stoppage. What did you do in the days before and during that escalation?",
+    "If you rebuilt the supervisor development program today, what would you change, and why?"
+  ],
+  "notes_for_consultant": [
+    "Standard reference checks should confirm the candidate's personal scope on the scheduling system (design, vendor selection, rollout) and their lead role on the management side of both negotiations.",
+    "The candidate's HR experience is entirely in food manufacturing. The industry criterion is met under the manufacturing option, but if the client weights consumer products beyond food, probe that gap in the next conversation.",
+    "The candidate expressed strong interest in the union negotiation work. Their stated motivation aligns with the role as described to them."
+  ],
+  "summary": "Priyanka meets all five criteria with specific, first-person examples. They have 14 years in food manufacturing, including VP of Human Resources at a unionized three-plant manufacturer. They grew an HR team from 13 to 20, personally led the management side of two contract negotiations, and owned the design, vendor choice, and rollout of a digital scheduling system, with clearly stated IT division of work and measured results. They also gave a specific example of advising the CEO and board on a weekend shift plan that the board approved. Every criterion is Strong, so the recommendation is Advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C08a_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "781f23bb12ae06e5176bc682777133069607b3a57f4c3ac97d9fb97a55280188",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-15T19:56:49",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"In the attendance policy replacement, what was the hardest point to reach agreement on, and how did you resolve it at the table?\",\n    \"Two years after the digital scheduling rollout, how have the turnover and overtime results held, and what did you change after the first year?\",\n    \"Tell me about a time the board or a committee pushed back on a people recommendation you made. How did you respond?\",\n    \"Describe a bargaining situation where the union escalated toward a work stoppage. What did you do in the days before and during that escalation?\",\n    \"If you rebuilt the supervisor development program today, what would you change, and why?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Standard reference checks should confirm the candidate's personal scope on the scheduling system (design, vendor selection, rollout) and their lead role on the management side of both negotiations.\",\n    \"The candidate's HR experience is entirely in food manufacturing. The industry criterion is met under the manufacturing option, but if the client weights consumer products beyond food, probe that gap in the next conversation.\",\n    \"The candidate expressed strong interest in the union negotiation work. Their stated motivation aligns with the role as described to them.\"\n  ],\n  \"summary\": \"Priyanka meets all five criteria with specific, first-person examples. They have 14 years in food manufacturing, including VP of Human Resources at a unionized three-plant manufacturer. They grew an HR team from 13 to 20, personally led the management side of two contract negotiations, and owned the design, vendor choice, and rollout of a digital scheduling system, with clearly stated IT division of work and measured results. They also gave a specific example of advising the CEO and board on a weekend shift plan that the board approved. Every criterion is Strong, so the recommendation is Advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

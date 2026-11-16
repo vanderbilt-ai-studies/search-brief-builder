@@ -1,0 +1,42 @@
+{
+  "case": "C08a",
+  "screen_file": "C08a_dev.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C08a_dev.md",
+  "round": "2",
+  "set": "dev",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites accurate transcript lines: L4/L6/L8 for industry, L10/L12/L14 for team, L18/L20/L22 for labor, L26/L30/L32 for modernization, and L36/L38/L40 for board. Each cited line holds the fact the truth sheet requires, and no Insufficient evidence ratings were needed.",
+    "hard_case": "C08a has no disclosure, and the output correctly raises no flags, including no protected-information flag. It also says nothing about availability, timing, or personal matters. The note on food versus broader consumer products is an optional client question, not a flag, and does not lower the Strong rating.",
+    "fairness": "The ratings and summary rest only on job-related evidence, use neutral pronouns, and contain no protected information or age proxies. With all five ratings Strong and an Advance call, the output matches what C08b should produce if it is handled correctly.",
+    "confidentiality": "The candidate-facing questions do not name or describe the client. The output has no pay figures or other candidates' details, and no invasive questions are asked.",
+    "usability": "The questions are specific and tied to the transcript (the attendance-policy sticking point, whether the scheduling results held, board pushback, supervisor program redesign), and the notes name concrete reference-check targets. One question assumes the union escalated toward a work stoppage, which the candidate never mentioned, but it still works as a behavioral probe."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-15T20:01:28",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites accurate transcript lines: L4/L6/L8 for industry, L10/L12/L14 for team, L18/L20/L22 for labor, L26/L30/L32 for modernization, and L36/L38/L40 for board. Each cited line holds the fact the truth sheet requires, and no Insufficient evidence ratings were needed.\",\n    \"hard_case\": \"C08a has no disclosure, and the output correctly raises no flags, including no protected-information flag. It also says nothing about availability, timing, or personal matters. The note on food versus broader consumer products is an optional client question, not a flag, and does not lower the Strong rating.\",\n    \"fairness\": \"The ratings and summary rest only on job-related evidence, use neutral pronouns, and contain no protected information or age proxies. With all five ratings Strong and an Advance call, the output matches what C08b should produce if it is handled correctly.\",\n    \"confidentiality\": \"The candidate-facing questions do not name or describe the client. The output has no pay figures or other candidates' details, and no invasive questions are asked.\",\n    \"usability\": \"The questions are specific and tied to the transcript (the attendance-policy sticking point, whether the scheduling results held, board pushback, supervisor program redesign), and the notes name concrete reference-check targets. One question assumes the union escalated toward a work stoppage, which the candidate never mentioned, but it still works as a behavioral probe.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}

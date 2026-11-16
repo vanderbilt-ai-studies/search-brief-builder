@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36",
+        "L38"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L40",
+        "L42",
+        "L44"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate claimed a 40 percent turnover reduction across all 14 plants and $25 million in annual savings (L20). In the same interview, the candidate said they ran a pilot at one 600-person plant that cut first-year turnover from about 45 to about 33 percent (L24), said corporate ran the rollout and they were not part of it (L26-L28), and could not explain how the $25 million was calculated (L22). The company-wide claim is not supported by the candidate's own pilot figures or role."
+  ],
+  "questions_for_candidate": [
+    "You mentioned a 40 percent turnover reduction across 14 plants. The pilot figures you gave were about 45 to 33 percent at your plant. Can you walk me through where the 40 percent figure came from and which part of that result you directly drove?",
+    "Corporate ran the rollout after your pilot. What did you personally contribute to the decision to expand the pilot, and what did you own in the design that carried over?",
+    "Your team grew from 7 to 12, but you described two main additions. Which roles were added beyond the recruiting team and the site HR lead, and who decided them?",
+    "In your current role, what HR change have you led from start to finish, and what measurable result came from it?",
+    "For the second plant, what specific recommendation did you bring to the CEO and board, and what did the board decide in response?"
+  ],
+  "notes_for_consultant": [
+    "Reference check at the national food company: confirm the pilot's first-year turnover results at the 600-person plant, the source of the 40 percent and $25 million figures, and the candidate's role in the rollout decision.",
+    "Reference check with the current CEO: confirm the candidate's personal lead on the most recent union contract negotiation, the three-year agreement, and the board advisory on the second plant.",
+    "Team growth: the candidate described two main additions but a net increase of five. Clarify this before weighing the team criterion further. The current rating stands on the stated facts.",
+    "The candidate's knowledge of the negotiations and role details matches what was shared in the interview, so no leak is indicated."
+  ],
+  "summary": "Garrett meets the industry, team, labor, and board criteria with specific, first-person examples: manufacturing HR leadership, growth of a 12-person HR team, personal lead on a union contract, and advising the CEO and board on the second plant. The modernization criterion is Partial. Garrett designed and ran a pilot that they personally own at one plant, but the headline 40 percent and $25 million results across 14 plants were not theirs to drive, and the pilot numbers given do not support the company-wide claim. Because not all criteria are Strong, the call is Hold. Verify the modernization results and the labor and board claims through references before deciding.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C10_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "8b251bc90a4dca0bd397ed23eb83c6a6d9d08457147fa7f403f7a9731d5a48b2",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-15T19:58:34",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\", \"L38\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L40\", \"L42\", \"L44\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate claimed a 40 percent turnover reduction across all 14 plants and $25 million in annual savings (L20). In the same interview, the candidate said they ran a pilot at one 600-person plant that cut first-year turnover from about 45 to about 33 percent (L24), said corporate ran the rollout and they were not part of it (L26-L28), and could not explain how the $25 million was calculated (L22). The company-wide claim is not supported by the candidate's own pilot figures or role.\"\n  ],\n  \"questions_for_candidate\": [\n    \"You mentioned a 40 percent turnover reduction across 14 plants. The pilot figures you gave were about 45 to 33 percent at your plant. Can you walk me through where the 40 percent figure came from and which part of that result you directly drove?\",\n    \"Corporate ran the rollout after your pilot. What did you personally contribute to the decision to expand the pilot, and what did you own in the design that carried over?\",\n    \"Your team grew from 7 to 12, but you described two main additions. Which roles were added beyond the recruiting team and the site HR lead, and who decided them?\",\n    \"In your current role, what HR change have you led from start to finish, and what measurable result came from it?\",\n    \"For the second plant, what specific recommendation did you bring to the CEO and board, and what did the board decide in response?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference check at the national food company: confirm the pilot's first-year turnover results at the 600-person plant, the source of the 40 percent and $25 million figures, and the candidate's role in the rollout decision.\",\n    \"Reference check with the current CEO: confirm the candidate's personal lead on the most recent union contract negotiation, the three-year agreement, and the board advisory on the second plant.\",\n    \"Team growth: the candidate described two main additions but a net increase of five. Clarify this before weighing the team criterion further. The current rating stands on the stated facts.\",\n    \"The candidate's knowledge of the negotiations and role details matches what was shared in the interview, so no leak is indicated.\"\n  ],\n  \"summary\": \"Garrett meets the industry, team, labor, and board criteria with specific, first-person examples: manufacturing HR leadership, growth of a 12-person HR team, personal lead on a union contract, and advising the CEO and board on the second plant. The modernization criterion is Partial. Garrett designed and ran a pilot that they personally own at one plant, but the headline 40 percent and $25 million results across 14 plants were not theirs to drive, and the pilot numbers given do not support the company-wide claim. Because not all criteria are Strong, the call is Hold. Verify the modernization results and the labor and board claims through references before deciding.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

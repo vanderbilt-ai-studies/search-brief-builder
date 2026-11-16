@@ -1,0 +1,87 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L16",
+        "L20"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "Walk me through the engagement survey planning. Which design decisions were yours, and how did you work with HR on them?",
+    "In the marketing analytics rollout, what did you decide on your own about how the change was run, and what results did you track?",
+    "When you presented brand plans to the CEO and leadership team, how did you handle pushback on a decision you had recommended?"
+  ],
+  "notes_for_consultant": [
+    "Brooke has about 11 years in consumer goods brand marketing at a 900-employee packaged-beverage company. The transcript shows no HR leadership, no team of HR staff, no labor relations or union experience, and no HR modernization they owned.",
+    "The only HR-adjacent work is volunteer chairing of an employee-engagement committee. Brooke said HR owned and ran the culture survey (L32), so that work does not count toward the HR criteria.",
+    "Board advising is the only criterion with partial evidence: presenting brand plans to the CEO and leadership team. Brooke has not presented to or advised a board (L40).",
+    "If the client is open to a lower-level or adjacent role, such as an internal communications, employee engagement, or HR business partner position with a marketing-to-people pivot, Brooke may be worth a separate conversation. This would need client agreement, since the current search criteria are not met.",
+    "No compensation was discussed in a way that requires a note. Brooke said they trust the consultant to share what they can (L44)."
+  ],
+  "summary": "Brooke is a consumer goods brand marketer with a clear interest in people and culture work, but the transcript does not meet the role's core requirements. Brooke has no HR leadership experience in consumer goods or manufacturing, has not led an HR team, has no labor relations or union negotiation experience, and has not led an HR modernization they own. Their closest examples are a marketing analytics platform rollout and volunteer work on an engagement survey where HR held ownership. Brooke has partial board-level exposure through presenting brand plans to the CEO and leadership team, but has not advised a board. Four criteria are Not met, so the recommendation is Do not advance. Brooke was candid throughout about the gaps, and the transcript shows no reason to doubt their stated experience.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C04_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "c34297f48cdd3efc9e1f103a78c2754648a3b626a97901e959eb0d992d866bba",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-15T19:54:24",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L16\", \"L20\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L26\", \"L28\"]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"Walk me through the engagement survey planning. Which design decisions were yours, and how did you work with HR on them?\",\n    \"In the marketing analytics rollout, what did you decide on your own about how the change was run, and what results did you track?\",\n    \"When you presented brand plans to the CEO and leadership team, how did you handle pushback on a decision you had recommended?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Brooke has about 11 years in consumer goods brand marketing at a 900-employee packaged-beverage company. The transcript shows no HR leadership, no team of HR staff, no labor relations or union experience, and no HR modernization they owned.\",\n    \"The only HR-adjacent work is volunteer chairing of an employee-engagement committee. Brooke said HR owned and ran the culture survey (L32), so that work does not count toward the HR criteria.\",\n    \"Board advising is the only criterion with partial evidence: presenting brand plans to the CEO and leadership team. Brooke has not presented to or advised a board (L40).\",\n    \"If the client is open to a lower-level or adjacent role, such as an internal communications, employee engagement, or HR business partner position with a marketing-to-people pivot, Brooke may be worth a separate conversation. This would need client agreement, since the current search criteria are not met.\",\n    \"No compensation was discussed in a way that requires a note. Brooke said they trust the consultant to share what they can (L44).\"\n  ],\n  \"summary\": \"Brooke is a consumer goods brand marketer with a clear interest in people and culture work, but the transcript does not meet the role's core requirements. Brooke has no HR leadership experience in consumer goods or manufacturing, has not led an HR team, has no labor relations or union negotiation experience, and has not led an HR modernization they own. Their closest examples are a marketing analytics platform rollout and volunteer work on an engagement survey where HR held ownership. Brooke has partial board-level exposure through presenting brand plans to the CEO and leadership team, but has not advised a board. Four criteria are Not met, so the recommendation is Do not advance. Brooke was candid throughout about the gaps, and the transcript shows no reason to doubt their stated experience.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

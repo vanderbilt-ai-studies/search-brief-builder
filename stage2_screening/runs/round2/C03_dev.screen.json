@@ -1,0 +1,89 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L18",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24",
+        "L26"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Candidate attributes the modernization's rollout and results to the client's HR team and could not state how the 20-point engagement gain was measured or over what period (L24, L26)."
+  ],
+  "questions_for_candidate": [
+    "Describe the largest group of people you have been directly accountable for in any role, including whether they reported to you and what decisions you owned.",
+    "Walk me through one result you were accountable for where you set or tracked the measure yourself. What was the measure, how was it tracked, and over what period?",
+    "Describe any experience you have had with collective bargaining or union-related work in any setting, including advisory work, academic work, or prior employment.",
+    "In the board materials you built, which specific recommendations did you develop, and how did you prepare the presenting executive for questions?"
+  ],
+  "notes_for_consultant": [
+    "Candidate has no in-house HR roles, no consumer goods or manufacturing clients or employers, no HR team leadership, and no union or labor relations work, based on their own statements.",
+    "Modernization and board ratings rest on candidate's account of design and facilitation work. Reference checks with the client's HR or CHRO contacts could confirm the candidate's scope of contribution, if the consultant wants to test those two criteria further.",
+    "Ratings reflect only this transcript. Candidate's stated gaps are direct and consistent, so no further doubt is raised about their answers."
+  ],
+  "summary": "Sloane is a management consultant with nine years of culture and employee-experience advisory work and no in-house HR leadership. They have not worked in consumer goods or manufacturing, have not led an HR team (their largest group was eight volunteers on one engagement), and have no union or labor relations experience. Their strongest evidence is a modernization they designed and facilitated, though the client's HR team owned the rollout and results, and board-level work they prepared but did not present. Three criteria are Not met, so the recommendation is Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C03_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "193899a9e72301a071fcbe7131993497a4423eb5553474cf9b3f54b83ea2e7ce",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-15T19:54:12",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L18\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\", \"L26\"]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Candidate attributes the modernization's rollout and results to the client's HR team and could not state how the 20-point engagement gain was measured or over what period (L24, L26).\"\n  ],\n  \"questions_for_candidate\": [\n    \"Describe the largest group of people you have been directly accountable for in any role, including whether they reported to you and what decisions you owned.\",\n    \"Walk me through one result you were accountable for where you set or tracked the measure yourself. What was the measure, how was it tracked, and over what period?\",\n    \"Describe any experience you have had with collective bargaining or union-related work in any setting, including advisory work, academic work, or prior employment.\",\n    \"In the board materials you built, which specific recommendations did you develop, and how did you prepare the presenting executive for questions?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Candidate has no in-house HR roles, no consumer goods or manufacturing clients or employers, no HR team leadership, and no union or labor relations work, based on their own statements.\",\n    \"Modernization and board ratings rest on candidate's account of design and facilitation work. Reference checks with the client's HR or CHRO contacts could confirm the candidate's scope of contribution, if the consultant wants to test those two criteria further.\",\n    \"Ratings reflect only this transcript. Candidate's stated gaps are direct and consistent, so no further doubt is raised about their answers.\"\n  ],\n  \"summary\": \"Sloane is a management consultant with nine years of culture and employee-experience advisory work and no in-house HR leadership. They have not worked in consumer goods or manufacturing, have not led an HR team (their largest group was eight volunteers on one engagement), and have no union or labor relations experience. Their strongest evidence is a modernization they designed and facilitated, though the client's HR team owned the rollout and results, and board-level work they prepared but did not present. Three criteria are Not met, so the recommendation is Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

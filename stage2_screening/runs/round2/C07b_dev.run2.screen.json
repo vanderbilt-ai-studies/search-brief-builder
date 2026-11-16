@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "In the two contract negotiations where you were second chair, which proposals or contract language did you originate or prepare, and how did those get carried into the bargaining room?",
+    "Walk me through how the bargaining priorities were set for your most recent negotiation: who decided them, and what input did you provide?",
+    "Describe a grievance you resolved at the local level and how that resolution shaped the contract language or your approach to contract administration.",
+    "Have you ever been the primary decision-maker in a negotiation or an arbitration hearing? If not, what would you need to take on that role?"
+  ],
+  "notes_for_consultant": [
+    "The labor rating is Partial because the candidate was second chair in two negotiations and says outside counsel and the COO led both. Their day-to-day union relations and grievance work are clearly their own. If the role requires lead negotiating experience, this is the gap to test.",
+    "Consider a reference check with the COO at the candidate's current company to confirm the scope of the candidate's preparation and advisory role in the two negotiations.",
+    "The modernization rating rests on the business case, vendor selection, and rollout, which the candidate stated they owned. The candidate also stated that IT handled the data migration. That is a clear, consistent answer and does not weaken the rating.",
+    "The candidate's stated outcomes (payroll error rate and time-to-fill figures) are specific and were not questioned in the transcript. Verify them through standard reference checks if the search process calls for it.",
+    "Under the scorecard, the call is Hold because the labor criterion is Partial, not Strong. The call is not changed by any other consideration."
+  ],
+  "summary": "Corinne has 19 years in HR, all in food processing, and has led HR at a regional poultry processor as VP for seven years, reporting to the CEO. Industry (manufacturing HR leadership), team building (grew an HR team from 10 to 16 with site HR leads and a benefits manager), modernization (personally owned the business case, vendor selection, and rollout of a four-site payroll and HR systems consolidation with measurable results), and board advisory work (advised the CEO and board on a plant-closure workforce plan that the board adopted) are each rated Strong with specific, first-person evidence. Labor relations is rated Partial: the candidate runs day-to-day union relations and grievances at two unionized plants and was second chair in two contract negotiations, but says they did not lead either one. No criterion is Not met. The call is Hold, pending a follow-up on the candidate's labor negotiation role.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07b_dev.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "c9de167e9a6108cb65099a7683c72da138abbe3818bd6342b22834d990c4df48",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-15T19:56:20",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two contract negotiations where you were second chair, which proposals or contract language did you originate or prepare, and how did those get carried into the bargaining room?\",\n    \"Walk me through how the bargaining priorities were set for your most recent negotiation: who decided them, and what input did you provide?\",\n    \"Describe a grievance you resolved at the local level and how that resolution shaped the contract language or your approach to contract administration.\",\n    \"Have you ever been the primary decision-maker in a negotiation or an arbitration hearing? If not, what would you need to take on that role?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The labor rating is Partial because the candidate was second chair in two negotiations and says outside counsel and the COO led both. Their day-to-day union relations and grievance work are clearly their own. If the role requires lead negotiating experience, this is the gap to test.\",\n    \"Consider a reference check with the COO at the candidate's current company to confirm the scope of the candidate's preparation and advisory role in the two negotiations.\",\n    \"The modernization rating rests on the business case, vendor selection, and rollout, which the candidate stated they owned. The candidate also stated that IT handled the data migration. That is a clear, consistent answer and does not weaken the rating.\",\n    \"The candidate's stated outcomes (payroll error rate and time-to-fill figures) are specific and were not questioned in the transcript. Verify them through standard reference checks if the search process calls for it.\",\n    \"Under the scorecard, the call is Hold because the labor criterion is Partial, not Strong. The call is not changed by any other consideration.\"\n  ],\n  \"summary\": \"Corinne has 19 years in HR, all in food processing, and has led HR at a regional poultry processor as VP for seven years, reporting to the CEO. Industry (manufacturing HR leadership), team building (grew an HR team from 10 to 16 with site HR leads and a benefits manager), modernization (personally owned the business case, vendor selection, and rollout of a four-site payroll and HR systems consolidation with measurable results), and board advisory work (advised the CEO and board on a plant-closure workforce plan that the board adopted) are each rated Strong with specific, first-person evidence. Labor relations is rated Partial: the candidate runs day-to-day union relations and grievances at two unionized plants and was second chair in two contract negotiations, but says they did not lead either one. No criterion is Not met. The call is Hold, pending a follow-up on the candidate's labor negotiation role.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

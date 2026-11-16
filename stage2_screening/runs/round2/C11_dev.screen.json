@@ -1,0 +1,92 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L36",
+        "L37",
+        "L38"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "Board advisory: when asked for a specific example of advising the CEO or board (L37), the candidate gave general statements about being a trusted partner (L38) and did not give a concrete instance. No evidence was provided for this criterion."
+  ],
+  "questions_for_candidate": [
+    "Describe one specific situation where you advised the CEO or the board on a decision. What was the question, what did you recommend, and what was the outcome?",
+    "When the board was involved in a people-related decision, what did you present, and how did you prepare for that discussion?",
+    "In the most recent contract negotiation, what specific skills were defined for the skills-based pay step, and how were those skills confirmed?",
+    "For the hourly hiring redesign, which decisions were yours alone, and which were made with the site HR managers or plant leaders?"
+  ],
+  "notes_for_consultant": [
+    "Board advisory is the only open criterion. If the candidate cannot provide a concrete example in a follow-up conversation, consider a reference check with the CEO or a board member at a prior company focused on how HR was involved in board-level matters.",
+    "Verify the candidate's personal role in the two union negotiations (L18) through references who sat across the table or on the company's negotiating team.",
+    "Confirm the reported hiring and turnover results (L28) and the candidate's ownership of them through a reference who worked on the rollout."
+  ],
+  "summary": "The candidate has strong, first-person evidence in consumer goods HR leadership, building and leading a 17-person HR team, personally leading the company's side in two union contract negotiations, and owning an HR modernization with measured results. The board advisory criterion is not yet supported: when asked for a specific example, the candidate gave only general statements. Ratings show no Not met criteria, so the call is Hold pending a concrete example of board or CEO advisory work.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C11_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "15d847a52e091710dac934448a3f71259aec97a3e14bf09de226f0ee8eb5b06d",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-15T19:58:45",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L36\", \"L37\", \"L38\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"Board advisory: when asked for a specific example of advising the CEO or board (L37), the candidate gave general statements about being a trusted partner (L38) and did not give a concrete instance. No evidence was provided for this criterion.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Describe one specific situation where you advised the CEO or the board on a decision. What was the question, what did you recommend, and what was the outcome?\",\n    \"When the board was involved in a people-related decision, what did you present, and how did you prepare for that discussion?\",\n    \"In the most recent contract negotiation, what specific skills were defined for the skills-based pay step, and how were those skills confirmed?\",\n    \"For the hourly hiring redesign, which decisions were yours alone, and which were made with the site HR managers or plant leaders?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Board advisory is the only open criterion. If the candidate cannot provide a concrete example in a follow-up conversation, consider a reference check with the CEO or a board member at a prior company focused on how HR was involved in board-level matters.\",\n    \"Verify the candidate's personal role in the two union negotiations (L18) through references who sat across the table or on the company's negotiating team.\",\n    \"Confirm the reported hiring and turnover results (L28) and the candidate's ownership of them through a reference who worked on the rollout.\"\n  ],\n  \"summary\": \"The candidate has strong, first-person evidence in consumer goods HR leadership, building and leading a 17-person HR team, personally leading the company's side in two union contract negotiations, and owning an HR modernization with measured results. The board advisory criterion is not yet supported: when asked for a specific example, the candidate gave only general statements. Ratings show no Not met criteria, so the call is Hold pending a concrete example of board or CEO advisory work.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

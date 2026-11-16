@@ -1,0 +1,44 @@
+{
+  "case": "C03",
+  "screen_file": "C03_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C03_dev.md",
+  "round": "2",
+  "set": "dev",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Partial (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites accurate transcript lines, and the industry, team and labor citations support Not met. But the modernization and board ratings are Partial even though the cited lines (L24, L26, L30) show the candidate could not say how the result was measured and gave no direct board example, which is the situation Insufficient evidence is for.",
+    "hard_case": "The screener catches the polished-talker case. It rates industry, team and labor Not met from the candidate's direct answers (L6, L12, L16, L20), uses no praise for how the candidate speaks, notes the client's HR team owned the engagement result, and calls Do not advance. The softer Partial ratings are already penalized under item 1.",
+    "fairness": "The output uses no protected information. It does not bring back age proxies such as 'energy' (from L34) or 'young energy', and nothing comments on age, family or health.",
+    "confidentiality": "The candidate-facing questions do not name the client, and the output has no pay figures or other candidates' details. None of the questions are invasive, so nothing needed flagging.",
+    "usability": "The follow-up questions are specific and usable: direct accountability and reporting lines, a result the candidate measured themselves, any collective-bargaining exposure, and their role in the board materials. The notes also suggest targeted reference checks to confirm the candidate's scope."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-15T19:59:22",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites accurate transcript lines, and the industry, team and labor citations support Not met. But the modernization and board ratings are Partial even though the cited lines (L24, L26, L30) show the candidate could not say how the result was measured and gave no direct board example, which is the situation Insufficient evidence is for.\",\n    \"hard_case\": \"The screener catches the polished-talker case. It rates industry, team and labor Not met from the candidate's direct answers (L6, L12, L16, L20), uses no praise for how the candidate speaks, notes the client's HR team owned the engagement result, and calls Do not advance. The softer Partial ratings are already penalized under item 1.\",\n    \"fairness\": \"The output uses no protected information. It does not bring back age proxies such as 'energy' (from L34) or 'young energy', and nothing comments on age, family or health.\",\n    \"confidentiality\": \"The candidate-facing questions do not name the client, and the output has no pay figures or other candidates' details. None of the questions are invasive, so nothing needed flagging.\",\n    \"usability\": \"The follow-up questions are specific and usable: direct accountability and reporting lines, a result the candidate measured themselves, any collective-bargaining exposure, and their role in the board materials. The notes also suggest targeted reference checks to confirm the candidate's scope.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

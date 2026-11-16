@@ -1,0 +1,93 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L14",
+        "L16"
+      ]
+    },
+    "team": {
+      "rating": "Partial",
+      "evidence": [
+        "L8"
+      ]
+    },
+    "labor": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L32",
+        "L34",
+        "L35",
+        "L36"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24",
+        "L26",
+        "L28"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L38",
+        "L40",
+        "L42"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate did not directly answer how many of their 14-person team they hired or what turnover has been over the past two years (asked at L9 and L11; answered at L10 and L12 without figures).",
+    "Candidate did not directly answer whether they have personally led or sat at the table for a contract negotiation (asked at L35; answered at L36 with a description of their relationship approach)."
+  ],
+  "questions_for_candidate": [
+    "How many of your current team of 14 did you hire yourself, and how many people have left the team in the past two years?",
+    "Have you personally led or sat at the table for a union contract negotiation? If so, what was your specific role, what were the main issues, and what was the outcome?",
+    "For the most recent union contract you were involved in, what was your specific responsibility, and who else led the bargaining?"
+  ],
+  "notes_for_consultant": [
+    "Team-building and turnover claims are unverified. Ask the candidate for hiring and turnover figures, and confirm them in reference checks.",
+    "Labor relations experience is unconfirmed. The answers so far describe a philosophy of partnership, not a negotiation the candidate led or took part in. If the role requires leading contract negotiations, this gap matters.",
+    "The modernization and board examples are specific and first-person. Reference checks can confirm the payroll and new-manager turnover results and the board-funded retention plan."
+  ],
+  "summary": "Lucinda shows strong, specific evidence in consumer goods HR, in leading a system rollout and onboarding program with results they owned, and in advising a CEO and board. Their current team of 14 is shown, but they did not say whether they built it or how turnover looks. Labor relations is not evidenced: the candidate described a relationship approach and did not say whether they have led or sat at a contract negotiation. Hold pending answers on those two points.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C09_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "797dbaaf6f2125673e32f7267a6735ead12747d418b092daf555fef8246500f8",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-15T19:58:13",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L14\", \"L16\"]\n    },\n    \"team\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L8\"]\n    },\n    \"labor\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L32\", \"L34\", \"L35\", \"L36\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\", \"L26\", \"L28\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L38\", \"L40\", \"L42\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate did not directly answer how many of their 14-person team they hired or what turnover has been over the past two years (asked at L9 and L11; answered at L10 and L12 without figures).\",\n    \"Candidate did not directly answer whether they have personally led or sat at the table for a contract negotiation (asked at L35; answered at L36 with a description of their relationship approach).\"\n  ],\n  \"questions_for_candidate\": [\n    \"How many of your current team of 14 did you hire yourself, and how many people have left the team in the past two years?\",\n    \"Have you personally led or sat at the table for a union contract negotiation? If so, what was your specific role, what were the main issues, and what was the outcome?\",\n    \"For the most recent union contract you were involved in, what was your specific responsibility, and who else led the bargaining?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Team-building and turnover claims are unverified. Ask the candidate for hiring and turnover figures, and confirm them in reference checks.\",\n    \"Labor relations experience is unconfirmed. The answers so far describe a philosophy of partnership, not a negotiation the candidate led or took part in. If the role requires leading contract negotiations, this gap matters.\",\n    \"The modernization and board examples are specific and first-person. Reference checks can confirm the payroll and new-manager turnover results and the board-funded retention plan.\"\n  ],\n  \"summary\": \"Lucinda shows strong, specific evidence in consumer goods HR, in leading a system rollout and onboarding program with results they owned, and in advising a CEO and board. Their current team of 14 is shown, but they did not say whether they built it or how turnover looks. Labor relations is not evidenced: the candidate described a relationship approach and did not say whether they have led or sat at a contract negotiation. Hold pending answers on those two points.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}
