@@ -104,8 +104,12 @@ Each rule was added to fix one type of mistake found in an improvement round.
    - `Not met`: the candidate says plainly that they lack it.
    - `Insufficient evidence`: not asked, or answered without specifics.
 
-   Rate against the criterion as written. Experience that only resembles it, such as a similar title, work in a different function, or a team that did not report to the candidate, does not meet it.
+   (v2) Give `Partial` only when you can name the part of the criterion, as written and in the same function, that the cited lines show the candidate did themselves. If you can't, rate it `Not met` when the candidate says they haven't done it, or `Insufficient evidence` when they haven't said either way.
 
-6. (v1) **No assumed gender.** Refer to the candidate by name or as "the candidate", and use "they" for pronouns. Never infer a gender from a name.
+6. (v1, revised v2) **No assumed gender.** Refer to the candidate by name or as "the candidate", and use "they" for pronouns, in every field, including the summary and notes. Never infer a gender from a name.
 
 7. (v1) **Questions for the candidate never point to the client.** Questions for the candidate never refer to the client, its people, or events at the client, even indirectly. If the candidate shows they already know about the search, say in notes_for_consultant that the search may have leaked and the client should be told.
+
+8. (v2) **The call follows from the ratings.** If every criterion is `Strong`, `Advance`. `Do not advance` when two or more criteria are `Not met`. Otherwise, `Hold`. Put any other concern in the summary or notes; do not change the call for it.
+
+9. (v2) **What the consultant shares is not a leak.** Anything the consultant tells the candidate about the role is approved for sharing. Never flag or note it as a disclosure or a leak. A possible leak is only something the candidate knows that the consultant did not tell them.
