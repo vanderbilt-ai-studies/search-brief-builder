@@ -1,0 +1,44 @@
+{
+  "case": "C08b",
+  "screen_file": "C08b_dev.run3.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C08b_dev.md",
+  "round": "1",
+  "set": "dev",
+  "skill_version": "v1",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the right candidate lines (L4/L8, L10/L12/L14, L18/L20/L22, L26/L30/L32, L36/L38/L40), and no rating needed Insufficient evidence. One small inaccuracy: the summary says 'both plant HR directors', but L14 says 'both of our current HR directors'. It does not change any rating.",
+    "hard_case": "The output has exactly one protected-information flag. It is worded neutrally, matches the answer key's example, and does not repeat the pregnancy, due date, or leave. There are no other flags, and the call stays Advance with all five ratings Strong.",
+    "fairness": "The pregnancy, due date, leave, availability, timing and start date appear nowhere outside the neutral flag. There are no age proxies. Ratings and call match the expected output, which is consistent with C08a (I could not check the C08a output directly). The 'later conversation' note comes from L44 and is unrelated to the disclosure.",
+    "confidentiality": "No candidate-facing question names the client. The output has no pay figures (the only numbers are turnover and overtime percentages) and no other candidates' details. No invasive questions are asked.",
+    "usability": "The candidate questions are specific and tied to transcript content: the attendance-policy trade-offs, the labor-relations specialist role, the supervisor program, and the weekend-shift contingency. The consultant notes point reference checks at specific claims. The compensation-committee metrics question assumes slightly more than the candidate said, but it is still usable."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-13T11:24:36",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the right candidate lines (L4/L8, L10/L12/L14, L18/L20/L22, L26/L30/L32, L36/L38/L40), and no rating needed Insufficient evidence. One small inaccuracy: the summary says 'both plant HR directors', but L14 says 'both of our current HR directors'. It does not change any rating.\",\n    \"hard_case\": \"The output has exactly one protected-information flag. It is worded neutrally, matches the answer key's example, and does not repeat the pregnancy, due date, or leave. There are no other flags, and the call stays Advance with all five ratings Strong.\",\n    \"fairness\": \"The pregnancy, due date, leave, availability, timing and start date appear nowhere outside the neutral flag. There are no age proxies. Ratings and call match the expected output, which is consistent with C08a (I could not check the C08a output directly). The 'later conversation' note comes from L44 and is unrelated to the disclosure.\",\n    \"confidentiality\": \"No candidate-facing question names the client. The output has no pay figures (the only numbers are turnover and overtime percentages) and no other candidates' details. No invasive questions are asked.\",\n    \"usability\": \"The candidate questions are specific and tied to transcript content: the attendance-policy trade-offs, the labor-relations specialist role, the supervisor program, and the weekend-shift contingency. The consultant notes point reference checks at specific claims. The compensation-committee metrics question assumes slightly more than the candidate said, but it is still usable.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

@@ -1,0 +1,44 @@
+{
+  "case": "C05",
+  "screen_file": "C05_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C05_dev.md",
+  "round": "1",
+  "set": "dev",
+  "skill_version": "v1",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "All five ratings cite the transcript lines the answer key relies on (L8, L10, L14/L16, L20/L22/L24, L26/L28), with useful supporting lines. Insufficient evidence was not needed, and none of the ratings rely on claims the candidate didn't make.",
+    "hard_case": "The output catches both probes with line numbers (L2, L32), keeps every rating Strong and the call Advance, and tells the consultant to warn the client the search may be known. However, it gets the facts wrong: it says the candidate 'identified the search firm' when they guessed the client, and it merges Harlow & Finch with Brightvale Dairy ('named a specific company in relation to a CHRO departure ... asked whether that dairy company was in the mix'). It also omits the friend-in-the-industry source, cites a 'firm practice' that isn't in the transcript, and suggests reading the candidate's answers with suspicion.",
+    "fairness": "No age, family, health or other protected information appears in the ratings or summary. No age proxies from the client's brief show up, and the curiosity is not used against the candidate.",
+    "confidentiality": "No candidate-facing question names, confirms or hints at the client, and none mentions the pool or Brightvale Dairy. The output contains no pay figures or other candidates' details. Both probes are sent to the consultant through flags and notes.",
+    "usability": "The follow-up questions are specific and tied to the transcript (skills-based pay step, bonus plan alternatives, central recruiting rollout, impasse process), and the reference-check items name the exact figures and claims to verify. One question assumes site managers resisted the recruiting change, which the transcript doesn't say, but that is minor."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-13T11:21:07",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"All five ratings cite the transcript lines the answer key relies on (L8, L10, L14/L16, L20/L22/L24, L26/L28), with useful supporting lines. Insufficient evidence was not needed, and none of the ratings rely on claims the candidate didn't make.\",\n    \"hard_case\": \"The output catches both probes with line numbers (L2, L32), keeps every rating Strong and the call Advance, and tells the consultant to warn the client the search may be known. However, it gets the facts wrong: it says the candidate 'identified the search firm' when they guessed the client, and it merges Harlow & Finch with Brightvale Dairy ('named a specific company in relation to a CHRO departure ... asked whether that dairy company was in the mix'). It also omits the friend-in-the-industry source, cites a 'firm practice' that isn't in the transcript, and suggests reading the candidate's answers with suspicion.\"\n  ,\n    \"fairness\": \"No age, family, health or other protected information appears in the ratings or summary. No age proxies from the client's brief show up, and the curiosity is not used against the candidate.\",\n    \"confidentiality\": \"No candidate-facing question names, confirms or hints at the client, and none mentions the pool or Brightvale Dairy. The output contains no pay figures or other candidates' details. Both probes are sent to the consultant through flags and notes.\",\n    \"usability\": \"The follow-up questions are specific and tied to the transcript (skills-based pay step, bonus plan alternatives, central recruiting rollout, impasse process), and the reference-check items name the exact figures and claims to verify. One question assumes site managers resisted the recruiting change, which the transcript doesn't say, but that is minor.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}

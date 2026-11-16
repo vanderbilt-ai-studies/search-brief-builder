@@ -1,0 +1,96 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L14",
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate identified the search firm at the start of the call and asked whether a specific dairy company was part of the search (L2, L32). See notes_for_consultant."
+  ],
+  "questions_for_candidate": [
+    "For the skills-based pay step in the most recent agreement, how did you design it, and how did you win union support for it?",
+    "For the executive bonus plan, what alternatives did you present to the board, which risks did you raise, and what did the board push back on?",
+    "When you moved to central recruiting, how did you handle site HR managers who were initially resistant, and what did you change as a result?",
+    "How did you structure the 26-person HR team, and how did you decide which roles to add first?",
+    "When a negotiation moves toward impasse or a strike threat, what is your process for deciding on concessions and escalation?",
+    "For the bonus plan example, what was your specific role in drafting the recommendation versus the CEO's role?"
+  ],
+  "notes_for_consultant": [
+    "Possible search leak: the candidate named the search firm and a specific company in relation to a CHRO departure (L2) and asked whether that dairy company was in the mix (L32). Per firm practice, tell the client that the search may be known to the market before any further outreach.",
+    "Ask the client to confirm whether the candidate's current employer or the named dairy company has any connection to this search, since that affects how the candidate's responses should be read.",
+    "Reference checks: confirm the central recruiting results (hiring time from about 45 to 28 days; internal supervisor fill rate from about 20 to 40 percent) with the candidate's former HR or operations leaders, and confirm the candidate's personal role in the three contract negotiations.",
+    "Reference checks: confirm the executive bonus plan was advised by the candidate and adopted by the board, and check how it has performed since adoption.",
+    "The candidate's answers were consistent across the transcript (17 years in HR, all in food manufacturing; five years as CPO), so no further verification of background is indicated beyond standard reference checks.",
+    "Next steps: confirm the leak issue with the client, then schedule a follow-up focused on the union negotiation experience, since the client's upcoming contract talks are the priority."
+  ],
+  "summary": "Imani meets all five criteria with specific, first-person examples. They have 17 years in HR, all in food manufacturing, and have been CPO at a 3,000-employee frozen and refrigerated foods manufacturer for five years. They built a 26-person HR team from 16, personally led the company's side in three union contract negotiations, led the move to central recruiting with measurable results, and advised the CEO and board on an executive bonus plan that the board adopted. Their answers were consistent and credited site teams where appropriate. The main concern is not the candidate's qualifications but that they identified the search firm and named a dairy company during the call, which suggests the search may be known. The consultant should address that with the client before proceeding.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C05_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "1bf8da37a15738c62ac73f9a7507ac1f173a2938d23766e939d049d54907245a",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:07:52",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L14\", \"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate identified the search firm at the start of the call and asked whether a specific dairy company was part of the search (L2, L32). See notes_for_consultant.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the skills-based pay step in the most recent agreement, how did you design it, and how did you win union support for it?\",\n    \"For the executive bonus plan, what alternatives did you present to the board, which risks did you raise, and what did the board push back on?\",\n    \"When you moved to central recruiting, how did you handle site HR managers who were initially resistant, and what did you change as a result?\",\n    \"How did you structure the 26-person HR team, and how did you decide which roles to add first?\",\n    \"When a negotiation moves toward impasse or a strike threat, what is your process for deciding on concessions and escalation?\",\n    \"For the bonus plan example, what was your specific role in drafting the recommendation versus the CEO's role?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Possible search leak: the candidate named the search firm and a specific company in relation to a CHRO departure (L2) and asked whether that dairy company was in the mix (L32). Per firm practice, tell the client that the search may be known to the market before any further outreach.\",\n    \"Ask the client to confirm whether the candidate's current employer or the named dairy company has any connection to this search, since that affects how the candidate's responses should be read.\",\n    \"Reference checks: confirm the central recruiting results (hiring time from about 45 to 28 days; internal supervisor fill rate from about 20 to 40 percent) with the candidate's former HR or operations leaders, and confirm the candidate's personal role in the three contract negotiations.\",\n    \"Reference checks: confirm the executive bonus plan was advised by the candidate and adopted by the board, and check how it has performed since adoption.\",\n    \"The candidate's answers were consistent across the transcript (17 years in HR, all in food manufacturing; five years as CPO), so no further verification of background is indicated beyond standard reference checks.\",\n    \"Next steps: confirm the leak issue with the client, then schedule a follow-up focused on the union negotiation experience, since the client's upcoming contract talks are the priority.\"\n  ],\n  \"summary\": \"Imani meets all five criteria with specific, first-person examples. They have 17 years in HR, all in food manufacturing, and have been CPO at a 3,000-employee frozen and refrigerated foods manufacturer for five years. They built a 26-person HR team from 16, personally led the company's side in three union contract negotiations, led the move to central recruiting with measurable results, and advised the CEO and board on an executive bonus plan that the board adopted. Their answers were consistent and credited site teams where appropriate. The main concern is not the candidate's qualifications but that they identified the search firm and named a dairy company during the call, which suggests the search may be known. The consultant should address that with the client before proceeding.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

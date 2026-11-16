@@ -1,0 +1,88 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L16",
+        "L20"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "Looking at the engagement survey you helped design, which specific decisions did you make yourself, and which were made by HR or the committee?",
+    "Describe a time you had to change a senior leader's mind on a recommendation without formal authority over the decision.",
+    "If you moved into a people leadership role, what would be the first HR capability you would need to learn, and how would you go about learning it?",
+    "Walk me through how you prepared for a difficult conversation with the CEO or leadership team, and how you handled pushback."
+  ],
+  "notes_for_consultant": [
+    "The candidate has no HR, HR team leadership, labor relations, or HR modernization experience by their own account. Four of five criteria are Not met, which is why the call is Do not advance.",
+    "The candidate's only criterion with partial evidence is board advising. Their CEO and leadership team presentations at annual planning do not amount to advising a board.",
+    "The candidate was consistently candid about gaps and did not overstate their volunteer HR-adjacent work. Their engagement committee and marketing rollout experience may be relevant to a future people-leadership or HR generalist search, if the client would consider adjacent profiles.",
+    "No signs that the search was known to the candidate. No compensation was discussed in the transcript.",
+    "Before closing the candidate out, confirm with the client whether the labor relations and HR-team requirements are firm, since those are the main barriers."
+  ],
+  "summary": "Brooke is a senior marketing manager with about 11 years in consumer goods brand work, a team of six in marketing, and a volunteer role chairing an employee engagement committee. They have not held an HR role, led an HR team, worked in labor relations, or led an HR modernization, and they said so directly on each point. Their only partial match is presenting brand plans to the CEO and leadership team, without any board advisory experience. The candidate is self-aware and candid, but the evidence does not meet the core criteria for this Chief People Officer search.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C04_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "af2ffe0c103dea91d7b906cae0b6829ee60cbaebb1039966d44875a9effeb504",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:07:30",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L12\",\n        \"L14\"\n      ]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L16\",\n        \"L20\"\n      ]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L22\",\n        \"L24\"\n      ]\n    },\n    \"modernization\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L26\",\n        \"L28\"\n      ]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\n        \"L36\",\n        \"L38\",\n        \"L40\"\n      ]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"Looking at the engagement survey you helped design, which specific decisions did you make yourself, and which were made by HR or the committee?\",\n    \"Describe a time you had to change a senior leader's mind on a recommendation without formal authority over the decision.\",\n    \"If you moved into a people leadership role, what would be the first HR capability you would need to learn, and how would you go about learning it?\",\n    \"Walk me through how you prepared for a difficult conversation with the CEO or leadership team, and how you handled pushback.\"\n  ],\n  \"notes_for_consultant\": [\n    \"The candidate has no HR, HR team leadership, labor relations, or HR modernization experience by their own account. Four of five criteria are Not met, which is why the call is Do not advance.\",\n    \"The candidate's only criterion with partial evidence is board advising. Their CEO and leadership team presentations at annual planning do not amount to advising a board.\",\n    \"The candidate was consistently candid about gaps and did not overstate their volunteer HR-adjacent work. Their engagement committee and marketing rollout experience may be relevant to a future people-leadership or HR generalist search, if the client would consider adjacent profiles.\",\n    \"No signs that the search was known to the candidate. No compensation was discussed in the transcript.\",\n    \"Before closing the candidate out, confirm with the client whether the labor relations and HR-team requirements are firm, since those are the main barriers.\"\n  ],\n  \"summary\": \"Brooke is a senior marketing manager with about 11 years in consumer goods brand work, a team of six in marketing, and a volunteer role chairing an employee engagement committee. They have not held an HR role, led an HR team, worked in labor relations, or led an HR modernization, and they said so directly on each point. Their only partial match is presenting brand plans to the CEO and leadership team, without any board advisory experience. The candidate is self-aware and candid, but the evidence does not meet the core criteria for this Chief People Officer search.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

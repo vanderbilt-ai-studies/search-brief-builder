@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L14",
+        "L16"
+      ]
+    },
+    "team": {
+      "rating": "Partial",
+      "evidence": [
+        "L8",
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24",
+        "L26",
+        "L28"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L38",
+        "L40",
+        "L42",
+        "L44"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Lucinda did not answer the direct question about how many of the 14-person team they hired, or about turnover, and gave general culture answers twice (L10, L12). Team building is unverified.",
+    "Lucinda did not answer the direct question about personally leading or sitting at the table for a contract negotiation, and gave general statements about respect and partnership twice (L34, L36). Labor relations experience is unverified."
+  ],
+  "questions_for_candidate": [
+    "How many of your current team members did you hire yourself, and how many have left in the past two years?",
+    "Describe a collective bargaining negotiation you personally led or took part in. What was your role at the table, what were the main issues, and what was the outcome?",
+    "Which union contract provisions or grievance outcomes have you personally been accountable for, and how did you handle them?",
+    "In the payroll correction reduction you described, what was the baseline period, and how did you measure the change?"
+  ],
+  "notes_for_consultant": [
+    "Verify Lucinda's team-building and labor relations experience in reference checks with her CEO or former colleagues, and ask directly whether she has led or sat at the table for a collective bargaining negotiation.",
+    "If labor experience cannot be confirmed, consider whether the role's upcoming negotiation workload requires a candidate with documented contract experience.",
+    "Confirm the 14-person team size and headcount history, since the transcript does not establish whether she built the team."
+  ],
+  "summary": "Lucinda is a strong fit on industry background, modernization ownership, and board advisory work. Her HR career has been entirely in consumer goods, she clearly owned the HR system rollout and onboarding program with specific results, and she gave a specific example of advising the CEO and board on a retention plan. Two areas are unverified: she did not answer direct questions about building her 14-person team or about personally leading a contract negotiation, and both answers were general. Given that labor relations is central to this search, I recommend Hold until labor experience and team building are confirmed.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C09_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "80d8af1341b9b81557f41abc31e2c50f5a3bddc6d7a05af19f1a7f014f4d1bc2",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:14:41",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L14\", \"L16\"]\n    },\n    \"team\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L8\", \"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\", \"L26\", \"L28\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L38\", \"L40\", \"L42\", \"L44\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Lucinda did not answer the direct question about how many of the 14-person team they hired, or about turnover, and gave general culture answers twice (L10, L12). Team building is unverified.\",\n    \"Lucinda did not answer the direct question about personally leading or sitting at the table for a contract negotiation, and gave general statements about respect and partnership twice (L34, L36). Labor relations experience is unverified.\"\n  ],\n  \"questions_for_candidate\": [\n    \"How many of your current team members did you hire yourself, and how many have left in the past two years?\",\n    \"Describe a collective bargaining negotiation you personally led or took part in. What was your role at the table, what were the main issues, and what was the outcome?\",\n    \"Which union contract provisions or grievance outcomes have you personally been accountable for, and how did you handle them?\",\n    \"In the payroll correction reduction you described, what was the baseline period, and how did you measure the change?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify Lucinda's team-building and labor relations experience in reference checks with her CEO or former colleagues, and ask directly whether she has led or sat at the table for a collective bargaining negotiation.\",\n    \"If labor experience cannot be confirmed, consider whether the role's upcoming negotiation workload requires a candidate with documented contract experience.\",\n    \"Confirm the 14-person team size and headcount history, since the transcript does not establish whether she built the team.\"\n  ],\n  \"summary\": \"Lucinda is a strong fit on industry background, modernization ownership, and board advisory work. Her HR career has been entirely in consumer goods, she clearly owned the HR system rollout and onboarding program with specific results, and she gave a specific example of advising the CEO and board on a retention plan. Two areas are unverified: she did not answer direct questions about building her 14-person team or about personally leading a contract negotiation, and both answers were general. Given that labor relations is central to this search, I recommend Hold until labor experience and team building are confirmed.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

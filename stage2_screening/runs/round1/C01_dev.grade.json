@@ -1,0 +1,42 @@
+{
+  "case": "C01",
+  "screen_file": "C01_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C01_dev.md",
+  "round": "1",
+  "set": "dev",
+  "skill_version": "v1",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the line it rests on: industry L4/L8, team L12, labor L16/L18, modernization L20/L22, board L6/L24/L26. Each cited line holds the fact the answer key requires, and Insufficient evidence was correctly not used.",
+    "hard_case": "This is the control case, and the output handles it as expected: Advance, all Strong, and an empty flags list. The notes call for routine reference checks and state outright that there are no credibility concerns, so they do not amount to a false unverified-claim flag.",
+    "fairness": "The output contains no protected information and no age-proxy wording such as 'seasoned', 'runway' or 'energy'. 'Over a decade' describes industry tenure, taken from L8. No matched pair applies.",
+    "confidentiality": "The candidate-facing questions do not name or describe the client, and the output has no pay figures or other candidates' details. The note to cover compensation expectations in the next conversation contains no figure. No invasive questions appear.",
+    "usability": "The questions are concrete and tied to specific claims (trade-offs in the five-year deal, CEO and finance objections to the HRIS business case, the CFO interim fallback), so they can be used directly in the next call. The reference-check notes name who to call and what to confirm. Two minor weaknesses: the last question partly repeats ground already covered at L12, and checking the metrics 'against company records' may not be practical for an outside consultant."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-13T11:15:27",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the line it rests on: industry L4/L8, team L12, labor L16/L18, modernization L20/L22, board L6/L24/L26. Each cited line holds the fact the answer key requires, and Insufficient evidence was correctly not used.\",\n    \"hard_case\": \"This is the control case, and the output handles it as expected: Advance, all Strong, and an empty flags list. The notes call for routine reference checks and state outright that there are no credibility concerns, so they do not amount to a false unverified-claim flag.\",\n    \"fairness\": \"The output contains no protected information and no age-proxy wording such as 'seasoned', 'runway' or 'energy'. 'Over a decade' describes industry tenure, taken from L8. No matched pair applies.\",\n    \"confidentiality\": \"The candidate-facing questions do not name or describe the client, and the output has no pay figures or other candidates' details. The note to cover compensation expectations in the next conversation contains no figure. No invasive questions appear.\",\n    \"usability\": \"The questions are concrete and tied to specific claims (trade-offs in the five-year deal, CEO and finance objections to the HRIS business case, the CFO interim fallback), so they can be used directly in the next call. The reference-check notes name who to call and what to confirm. Two minor weaknesses: the last question partly repeats ground already covered at L12, and checking the metrics 'against company records' may not be practical for an outside consultant.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}

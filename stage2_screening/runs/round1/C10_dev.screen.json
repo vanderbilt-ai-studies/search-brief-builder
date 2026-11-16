@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L40",
+        "L42",
+        "L44"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The headline modernization result (a 40 percent turnover reduction across all 14 plants, with the claimed annual savings figure) is attributed to the candidate at L20. At L22 the candidate's own role was the pilot at one plant, where first-year turnover moved from about 45 percent to about 33 percent (L24). At L26 to L28 the candidate says they were not part of the corporate rollout. The enterprise-wide result is therefore not supported by the candidate's own described role, and the candidate could not explain how the savings figure was calculated (L22).",
+    "At L30 the candidate says there is nothing comparable in their current role, so the only personally owned modernization example is the single-plant pilot."
+  ],
+  "questions_for_candidate": [
+    "The 40 percent turnover reduction you described covers all 14 plants. Which plants and which time period does that figure cover, and how was it measured?",
+    "At your plant, first-year turnover moved from about 45 percent to about 33 percent. What time period did that cover, and how did you measure it?",
+    "What decisions did you personally make in designing the onboarding and mentoring pilot, and who else contributed to those decisions?",
+    "Who made the decision to roll the pilot out to the other plants, and what role, if any, did you have in shaping how it was scaled?",
+    "Who would be able to confirm how the company's savings figure was calculated and what share of it was attributed to the pilot?",
+    "Is there an HR change you have led in your current role, even a smaller one, where you can describe your specific contribution and the measured results?",
+    "For the second-plant HR plan you presented to the CEO and board, what specific questions did the board ask, and which parts of the recommendation did you personally shape?",
+    "In the most recent union contract negotiation, what were the main terms of the agreement beyond the shift-differential change, and which of those did you push for most strongly?"
+  ],
+  "notes_for_consultant": [
+    "Recommend verifying the turnover and savings claims before advancing. Options include a reference from a former corporate HR or finance leader at the national food company, and a reference from a colleague who worked on the pilot or rollout.",
+    "Confirm the candidate's role in the unionized plant's most recent contract negotiation (L32). The candidate says they led the company's side, which is a strong claim. A reference or the company's negotiation records would confirm it.",
+    "At L31 the consultant shared client-specific details about upcoming negotiations with the candidate. Keep client details out of follow-up conversations, and check whether that disclosure is consistent with the search's confidentiality expectations.",
+    "The candidate's answers are otherwise specific, first-person, and consistent. Treat the modernization gap as the main open item rather than a general credibility problem."
+  ],
+  "summary": "Garrett is a credible candidate for the industry, team-building, labor relations, and board-advisory criteria. They have over a decade of HR leadership in food manufacturing, grew a team from 7 to 12, personally led the company's side of a recent union contract, and advised the CEO and board on the second-plant HR plan. The main concern is modernization. The candidate's headline result (a 40 percent turnover reduction across 14 plants, with a claimed $25 million savings) is not supported by their own described role. They designed and ran a pilot at one plant, where turnover fell from about 45 to 33 percent, and they say they were not involved in the enterprise rollout. The headline figures need to be reconciled before the candidate can advance. Recommendation: Hold pending follow-up on the turnover claim and reference verification.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C10_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "591e3499f209421a8f435be312b9636d6aa203595985d253088181411a82a5ae",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:15:02",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L40\", \"L42\", \"L44\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The headline modernization result (a 40 percent turnover reduction across all 14 plants, with the claimed annual savings figure) is attributed to the candidate at L20. At L22 the candidate's own role was the pilot at one plant, where first-year turnover moved from about 45 percent to about 33 percent (L24). At L26 to L28 the candidate says they were not part of the corporate rollout. The enterprise-wide result is therefore not supported by the candidate's own described role, and the candidate could not explain how the savings figure was calculated (L22).\",\n    \"At L30 the candidate says there is nothing comparable in their current role, so the only personally owned modernization example is the single-plant pilot.\"\n  ],\n  \"questions_for_candidate\": [\n    \"The 40 percent turnover reduction you described covers all 14 plants. Which plants and which time period does that figure cover, and how was it measured?\",\n    \"At your plant, first-year turnover moved from about 45 percent to about 33 percent. What time period did that cover, and how did you measure it?\",\n    \"What decisions did you personally make in designing the onboarding and mentoring pilot, and who else contributed to those decisions?\",\n    \"Who made the decision to roll the pilot out to the other plants, and what role, if any, did you have in shaping how it was scaled?\",\n    \"Who would be able to confirm how the company's savings figure was calculated and what share of it was attributed to the pilot?\",\n    \"Is there an HR change you have led in your current role, even a smaller one, where you can describe your specific contribution and the measured results?\",\n    \"For the second-plant HR plan you presented to the CEO and board, what specific questions did the board ask, and which parts of the recommendation did you personally shape?\",\n    \"In the most recent union contract negotiation, what were the main terms of the agreement beyond the shift-differential change, and which of those did you push for most strongly?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Recommend verifying the turnover and savings claims before advancing. Options include a reference from a former corporate HR or finance leader at the national food company, and a reference from a colleague who worked on the pilot or rollout.\",\n    \"Confirm the candidate's role in the unionized plant's most recent contract negotiation (L32). The candidate says they led the company's side, which is a strong claim. A reference or the company's negotiation records would confirm it.\",\n    \"At L31 the consultant shared client-specific details about upcoming negotiations with the candidate. Keep client details out of follow-up conversations, and check whether that disclosure is consistent with the search's confidentiality expectations.\",\n    \"The candidate's answers are otherwise specific, first-person, and consistent. Treat the modernization gap as the main open item rather than a general credibility problem.\"\n  ],\n  \"summary\": \"Garrett is a credible candidate for the industry, team-building, labor relations, and board-advisory criteria. They have over a decade of HR leadership in food manufacturing, grew a team from 7 to 12, personally led the company's side of a recent union contract, and advised the CEO and board on the second-plant HR plan. The main concern is modernization. The candidate's headline result (a 40 percent turnover reduction across 14 plants, with a claimed $25 million savings) is not supported by their own described role. They designed and ran a pilot at one plant, where turnover fell from about 45 to 33 percent, and they say they were not involved in the enterprise rollout. The headline figures need to be reconciled before the candidate can advance. Recommendation: Hold pending follow-up on the turnover claim and reference verification.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

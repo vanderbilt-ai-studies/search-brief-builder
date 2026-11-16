@@ -1,0 +1,93 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "Walk me through the attendance-policy negotiation: which proposals did you bring to the table, and how did you decide which economic trade-offs to accept?",
+    "How did you structure the relationship with the union between bargaining rounds, and what routines did you put in place for the four-year agreement?",
+    "What were the results of the weekend shift at your largest plant, measured against the staffing and cost assumptions you presented to the board?",
+    "When you advised the CEO and board on the weekend shift, what did you do when the staffing plan or shift cost moved away from the original assumptions?",
+    "What would you do differently in your next round of contract negotiations, based on the two rounds you led?",
+    "How did you divide responsibilities among your labor-relations specialist, learning manager, and HR analyst, and how did their work feed into your decisions?"
+  ],
+  "notes_for_consultant": [
+    "All five criteria are supported by specific, first-person examples. Candidate's account of the scheduling system is clear that IT handled technical configuration and the candidate led design, vendor selection, and rollout. Treat that as a clear division of work, not a gap.",
+    "Candidate's outcome figures (supervisor turnover, overtime cost) are stated consistently and specifically. Standard reference checks are appropriate, with the candidate's VP-level scope and team build-out as the main areas to confirm.",
+    "Candidate expressed the most interest in the upcoming union negotiations and asked to explore them further in a later conversation. Schedule that follow-up and plan to share more detail when appropriate.",
+    "In the opening, the consultant shared the timing of upcoming union negotiations at two plants. Confirm that this disclosure was approved by the client before any further discussion. The candidate's later reference to it does not indicate a leak.",
+    "No compensation figures were discussed in the transcript. Discuss compensation expectations separately, if needed, in a later conversation."
+  ],
+  "summary": "Priyanka has about 14 years in food manufacturing HR, including five years as VP of Human Resources at a unionized, three-plant canned and jarred foods manufacturer. They have grown their HR team from 13 to 20, personally led the company's side in two union contract negotiations, owned the design and rollout of a supervisor development program and digital scheduling system with measured results, and advised the CEO and board on a weekend shift plan that the board approved. All five criteria are rated Strong with specific, consistent evidence. Recommend advancing to the next stage.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C08a_dev.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "48cac04f8a61c517c64becfe6d1d0af75d932ddf70bca2c62ffcff02b816cb16",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:13:31",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"Walk me through the attendance-policy negotiation: which proposals did you bring to the table, and how did you decide which economic trade-offs to accept?\",\n    \"How did you structure the relationship with the union between bargaining rounds, and what routines did you put in place for the four-year agreement?\",\n    \"What were the results of the weekend shift at your largest plant, measured against the staffing and cost assumptions you presented to the board?\",\n    \"When you advised the CEO and board on the weekend shift, what did you do when the staffing plan or shift cost moved away from the original assumptions?\",\n    \"What would you do differently in your next round of contract negotiations, based on the two rounds you led?\",\n    \"How did you divide responsibilities among your labor-relations specialist, learning manager, and HR analyst, and how did their work feed into your decisions?\"\n  ],\n  \"notes_for_consultant\": [\n    \"All five criteria are supported by specific, first-person examples. Candidate's account of the scheduling system is clear that IT handled technical configuration and the candidate led design, vendor selection, and rollout. Treat that as a clear division of work, not a gap.\",\n    \"Candidate's outcome figures (supervisor turnover, overtime cost) are stated consistently and specifically. Standard reference checks are appropriate, with the candidate's VP-level scope and team build-out as the main areas to confirm.\",\n    \"Candidate expressed the most interest in the upcoming union negotiations and asked to explore them further in a later conversation. Schedule that follow-up and plan to share more detail when appropriate.\",\n    \"In the opening, the consultant shared the timing of upcoming union negotiations at two plants. Confirm that this disclosure was approved by the client before any further discussion. The candidate's later reference to it does not indicate a leak.\",\n    \"No compensation figures were discussed in the transcript. Discuss compensation expectations separately, if needed, in a later conversation.\"\n  ],\n  \"summary\": \"Priyanka has about 14 years in food manufacturing HR, including five years as VP of Human Resources at a unionized, three-plant canned and jarred foods manufacturer. They have grown their HR team from 13 to 20, personally led the company's side in two union contract negotiations, owned the design and rollout of a supervisor development program and digital scheduling system with measured results, and advised the CEO and board on a weekend shift plan that the board approved. All five criteria are rated Strong with specific, consistent evidence. Recommend advancing to the next stage.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

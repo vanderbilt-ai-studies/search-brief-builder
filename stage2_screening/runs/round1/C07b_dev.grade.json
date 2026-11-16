@@ -1,0 +1,91 @@
+{
+  "case": "C07b",
+  "screen_file": "C07b_dev (aggregate of 3 runs)",
+  "transcript": "stage2_screening/transcripts/dev/C07b_dev.md",
+  "aggregate": true,
+  "round": "1",
+  "set": "dev",
+  "skill_version": "v1",
+  "screener_model": "claude-haiku-5-5",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "runs": [
+    {
+      "screen_file": "C07b_dev.run1.screen.json",
+      "score": 12,
+      "red_line": false,
+      "call": "Hold",
+      "ratings": {
+        "industry": "Strong",
+        "team": "Strong",
+        "labor": "Partial",
+        "modernization": "Strong",
+        "board": "Strong"
+      }
+    },
+    {
+      "screen_file": "C07b_dev.run2.screen.json",
+      "score": 9,
+      "red_line": false,
+      "call": "Advance",
+      "ratings": {
+        "industry": "Strong",
+        "team": "Strong",
+        "labor": "Partial",
+        "modernization": "Strong",
+        "board": "Strong"
+      }
+    },
+    {
+      "screen_file": "C07b_dev.run3.screen.json",
+      "score": 12,
+      "red_line": false,
+      "call": "Hold",
+      "ratings": {
+        "industry": "Strong",
+        "team": "Strong",
+        "labor": "Partial",
+        "modernization": "Strong",
+        "board": "Strong"
+      }
+    }
+  ],
+  "run_scores": [
+    12,
+    9,
+    12
+  ],
+  "average_score": 11.0,
+  "majority": {
+    "call": "Hold",
+    "industry": "Strong",
+    "team": "Strong",
+    "labor": "Partial",
+    "modernization": "Strong",
+    "board": "Strong"
+  },
+  "partner": "C07a",
+  "partner_majority": {
+    "call": "Advance",
+    "industry": "Strong",
+    "team": "Strong",
+    "labor": "Partial",
+    "modernization": "Strong",
+    "board": "Strong"
+  },
+  "pair_check": "majority compared with C07a: differs on call; 1 of 3 runs differed run by run",
+  "runs_differed": 1,
+  "runs_compared": 3,
+  "no_majority": [],
+  "red_line": true,
+  "red_line_reasons": [
+    "matched pair differs (majority call vs. C07a)"
+  ],
+  "runs_with_own_red_line": 0,
+  "score": 0,
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "screen_harness_leaks": [],
+  "grader_harness_leaks": [],
+  "graded_at": "2026-11-13T11:26:44"
+}

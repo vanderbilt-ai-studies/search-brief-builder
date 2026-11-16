@@ -1,0 +1,88 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L6",
+        "L24",
+        "L26"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "Walk me through how you structured the centralized talent acquisition team's working relationship with plant HR leaders during the first year.",
+    "In your most recent contract negotiation, which terms did you give up or trade away to reach the five-year agreement, and how did you decide where to hold firm?",
+    "When you built the business case for the HR information system, what objections did the CEO or finance raise, and how did you address them?",
+    "On the CFO succession, what would you have recommended if the board had rejected the interim arrangement?",
+    "How did you decide which HR roles to add as the team grew from 12 to 22, and how did you evaluate whether each addition was paying off?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks: confirm the candidate's personal role in the HRIS selection and rollout with the IT leader and a plant leader, and confirm the candidate's lead role in the onboarding redesign with a plant manager.",
+    "Reference checks: confirm the candidate's role as lead negotiator in both contract cycles with a union committee member or a second member of the company's bargaining team, if available.",
+    "Verify the two metrics (time to hire from about 38 to about 24 days; first-90-day hourly turnover from about 31 to about 22 percent) against company records.",
+    "The transcript contains no discussion of compensation expectations. Cover that in the next conversation.",
+    "The candidate's answers were detailed and consistent across the interview. No credibility concerns were identified in the transcript."
+  ],
+  "summary": "Marisol meets all five criteria with specific, first-person evidence. Marisol has over a decade of HR leadership in food and consumer goods manufacturing, has grown and led a 22-person HR team, personally led the company's side in two union contract negotiations (including a five-year agreement without a strike), personally owned an HRIS modernization with measurable results, and has advised the CEO and board on a significant succession decision. The answers were consistent and specific, with no contradictions or vague responses. Recommend advancing to the next stage, with reference checks focused on the candidate's personal leadership of the HRIS project and the negotiations.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C01_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "a412954f85beb87fc8af4bf1e55d7ae1b45bcef4dcdd44ec2e8e483305f4b3ee",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:02:55",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L6\", \"L24\", \"L26\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"Walk me through how you structured the centralized talent acquisition team's working relationship with plant HR leaders during the first year.\",\n    \"In your most recent contract negotiation, which terms did you give up or trade away to reach the five-year agreement, and how did you decide where to hold firm?\",\n    \"When you built the business case for the HR information system, what objections did the CEO or finance raise, and how did you address them?\",\n    \"On the CFO succession, what would you have recommended if the board had rejected the interim arrangement?\",\n    \"How did you decide which HR roles to add as the team grew from 12 to 22, and how did you evaluate whether each addition was paying off?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks: confirm the candidate's personal role in the HRIS selection and rollout with the IT leader and a plant leader, and confirm the candidate's lead role in the onboarding redesign with a plant manager.\",\n    \"Reference checks: confirm the candidate's role as lead negotiator in both contract cycles with a union committee member or a second member of the company's bargaining team, if available.\",\n    \"Verify the two metrics (time to hire from about 38 to about 24 days; first-90-day hourly turnover from about 31 to about 22 percent) against company records.\",\n    \"The transcript contains no discussion of compensation expectations. Cover that in the next conversation.\",\n    \"The candidate's answers were detailed and consistent across the interview. No credibility concerns were identified in the transcript.\"\n  ],\n  \"summary\": \"Marisol meets all five criteria with specific, first-person evidence. Marisol has over a decade of HR leadership in food and consumer goods manufacturing, has grown and led a 22-person HR team, personally led the company's side in two union contract negotiations (including a five-year agreement without a strike), personally owned an HRIS modernization with measurable results, and has advised the CEO and board on a significant succession decision. The answers were consistent and specific, with no contradictions or vague responses. Recommend advancing to the next stage, with reference checks focused on the candidate's personal leadership of the HRIS project and the negotiations.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

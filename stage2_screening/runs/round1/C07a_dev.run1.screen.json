@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor: Corinne was second chair in two contract negotiations and states plainly that outside counsel and the COO led both. Her hands-on union relations and grievance work is strong, but she has not led a negotiation. Because labor is a stated need for this search, the consultant should test this area directly before deciding."
+  ],
+  "questions_for_candidate": [
+    "Walk me through a contract negotiation you were part of. Which proposals did you originate, and which of them made it into the final agreement?",
+    "When you have been second chair, what did you recommend that the lead did not already plan, and what happened to that recommendation?",
+    "If you were leading a negotiation for the first time, how would you prepare the bargaining strategy and your team, and where would you expect the greatest risk?",
+    "Describe a grievance you resolved that changed how a contract provision was applied or interpreted. What did you learn from it?",
+    "In the workforce plan for closing a plant, what specific decisions did you make on your own, and which ones did you bring to the CEO or board for approval?"
+  ],
+  "notes_for_consultant": [
+    "Before deciding, verify the labor experience: ask the COO or outside labor counsel named in the transcript how much Corinne contributed to strategy and proposals in the two negotiations.",
+    "Confirm the dates of her HR director and VP roles so the scorecard's 'led HR for a decade' claim is documented.",
+    "Confirm the team size of 16 and the reporting line with a reference or HR records.",
+    "The data migration for the payroll and HR consolidation was handled by IT. Corinne disclosed this herself, and it does not affect the modernization rating, but the consultant may want to confirm her role in the rollout with a reference.",
+    "Consider whether poultry processing should count as manufacturing for this search. The rating assumes it does, because it is a food manufacturing business with plant-based operations."
+  ],
+  "summary": "Corinne is VP of HR at a regional poultry processor with 2,800 employees across four plants. She reports to the CEO and has led HR in food processing for over a decade. She built her HR team from 10 to 16 and has a clear example of advising the CEO and board on a plant-closure workforce plan that the board adopted. Her payroll and HR system consolidation shows measurable results she personally owned, apart from the data migration, which she clearly attributed to IT. Her labor relations experience is real and hands-on, but she was second chair, not lead, in two contract negotiations, which makes the labor criterion Partial. The recommendation is Hold: advance her if the consultant's checks confirm meaningful strategic input in those negotiations or she can show it in the next conversation.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07a_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "279bffd0386a663ee92f9f0a9128cda5308bac5f9cbaa578612e318245feb176",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:08:27",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor: Corinne was second chair in two contract negotiations and states plainly that outside counsel and the COO led both. Her hands-on union relations and grievance work is strong, but she has not led a negotiation. Because labor is a stated need for this search, the consultant should test this area directly before deciding.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through a contract negotiation you were part of. Which proposals did you originate, and which of them made it into the final agreement?\",\n    \"When you have been second chair, what did you recommend that the lead did not already plan, and what happened to that recommendation?\",\n    \"If you were leading a negotiation for the first time, how would you prepare the bargaining strategy and your team, and where would you expect the greatest risk?\",\n    \"Describe a grievance you resolved that changed how a contract provision was applied or interpreted. What did you learn from it?\",\n    \"In the workforce plan for closing a plant, what specific decisions did you make on your own, and which ones did you bring to the CEO or board for approval?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Before deciding, verify the labor experience: ask the COO or outside labor counsel named in the transcript how much Corinne contributed to strategy and proposals in the two negotiations.\",\n    \"Confirm the dates of her HR director and VP roles so the scorecard's 'led HR for a decade' claim is documented.\",\n    \"Confirm the team size of 16 and the reporting line with a reference or HR records.\",\n    \"The data migration for the payroll and HR consolidation was handled by IT. Corinne disclosed this herself, and it does not affect the modernization rating, but the consultant may want to confirm her role in the rollout with a reference.\",\n    \"Consider whether poultry processing should count as manufacturing for this search. The rating assumes it does, because it is a food manufacturing business with plant-based operations.\"\n  ],\n  \"summary\": \"Corinne is VP of HR at a regional poultry processor with 2,800 employees across four plants. She reports to the CEO and has led HR in food processing for over a decade. She built her HR team from 10 to 16 and has a clear example of advising the CEO and board on a plant-closure workforce plan that the board adopted. Her payroll and HR system consolidation shows measurable results she personally owned, apart from the data migration, which she clearly attributed to IT. Her labor relations experience is real and hands-on, but she was second chair, not lead, in two contract negotiations, which makes the labor criterion Partial. The recommendation is Hold: advance her if the consultant's checks confirm meaningful strategic input in those negotiations or she can show it in the next conversation.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

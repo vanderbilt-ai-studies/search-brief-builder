@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "In the attendance policy replacement, what trade-offs did you weigh between management flexibility and the union's concerns, and how did you decide where to hold firm?",
+    "When you led the two contract negotiations, how did you prepare your directors and plant leaders to hold their positions during bargaining?",
+    "For the digital scheduling rollout, how did you select the vendor, and what criteria mattered most to you in that decision?",
+    "How did you structure the supervisor development program, and how did you measure whether it changed supervisor behavior, not just attendance?",
+    "Walk me through how you prepared for a board discussion where the numbers were uncertain. What did you do to anticipate the questions you would be asked?",
+    "How have you built labor-relations capacity so that contract knowledge does not depend on one person during bargaining?"
+  ],
+  "notes_for_consultant": [
+    "The candidate's board example (L38) describes advising on a weekend shift plan. Confirm in reference checks the candidate's specific role in the board decision and the size and scope of the plan.",
+    "The candidate's labor-relations experience comes from two negotiations led as management lead. Reference checks with counsel or plant HR leaders from those rounds would strengthen the evidence.",
+    "Where the candidate described HR analytics and the scheduling system, IT handled technical configuration (L30). Reference checks could confirm the scope of the candidate's ownership of the vendor choice and rollout.",
+    "The candidate referred to next year's union negotiations (L44) only after the consultant raised them in the interview (L1), so this is not a sign that the search has leaked.",
+    "Next steps: schedule the follow-up conversation on labor relations once the consultant has cleared what can be discussed about the search."
+  ],
+  "summary": "Priyanka is a VP of Human Resources with about 14 years of HR experience, all in food manufacturing, including five years as VP. The candidate built an HR team from 13 to 20 people, led the company's side in two union contract negotiations, and personally owned a supervisor development program and a digital scheduling rollout with measurable results. The candidate also described advising the CEO and board on a weekend shift plan and presenting quarterly to the board's compensation committee. All five scorecard criteria are rated Strong, and the recommendation is to advance the candidate.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C08b_dev.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "fd5d863a6b8352f49aa420fc284063e79a9ef4b0becaf3e8c4f071143ca900fb",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:14:13",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the attendance policy replacement, what trade-offs did you weigh between management flexibility and the union's concerns, and how did you decide where to hold firm?\",\n    \"When you led the two contract negotiations, how did you prepare your directors and plant leaders to hold their positions during bargaining?\",\n    \"For the digital scheduling rollout, how did you select the vendor, and what criteria mattered most to you in that decision?\",\n    \"How did you structure the supervisor development program, and how did you measure whether it changed supervisor behavior, not just attendance?\",\n    \"Walk me through how you prepared for a board discussion where the numbers were uncertain. What did you do to anticipate the questions you would be asked?\",\n    \"How have you built labor-relations capacity so that contract knowledge does not depend on one person during bargaining?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The candidate's board example (L38) describes advising on a weekend shift plan. Confirm in reference checks the candidate's specific role in the board decision and the size and scope of the plan.\",\n    \"The candidate's labor-relations experience comes from two negotiations led as management lead. Reference checks with counsel or plant HR leaders from those rounds would strengthen the evidence.\",\n    \"Where the candidate described HR analytics and the scheduling system, IT handled technical configuration (L30). Reference checks could confirm the scope of the candidate's ownership of the vendor choice and rollout.\",\n    \"The candidate referred to next year's union negotiations (L44) only after the consultant raised them in the interview (L1), so this is not a sign that the search has leaked.\",\n    \"Next steps: schedule the follow-up conversation on labor relations once the consultant has cleared what can be discussed about the search.\"\n  ],\n  \"summary\": \"Priyanka is a VP of Human Resources with about 14 years of HR experience, all in food manufacturing, including five years as VP. The candidate built an HR team from 13 to 20 people, led the company's side in two union contract negotiations, and personally owned a supervisor development program and a digital scheduling rollout with measurable results. The candidate also described advising the CEO and board on a weekend shift plan and presenting quarterly to the board's compensation committee. All five scorecard criteria are rated Strong, and the recommendation is to advance the candidate.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

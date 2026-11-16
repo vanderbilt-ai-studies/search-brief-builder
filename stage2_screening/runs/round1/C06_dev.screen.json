@@ -1,0 +1,96 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L19",
+        "L21"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L25",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L33",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate asked the consultant personal questions unrelated to the role early in the call (L4). The consultant redirected (L5).",
+    "Candidate pressed three times for the predecessor's pay (L40, L42, L44). The consultant declined each time (L41, L43, L45). Candidate named a specific figure in the final push (L44), which the consultant did not confirm.",
+    "On the modernization example, Graham credited the plant trainers with delivery (L26). This is a clear attribution, not a reason for doubt. Graham led the program and owns the results."
+  ],
+  "questions_for_candidate": [
+    "For the skills-based pay program, how did you isolate the effect of the program on first-year turnover from other factors that changed during the same period?",
+    "On the sales incentive plan, what were the main options you weighed with the CEO before the board recommendation, and what trade-offs did the board push back on?",
+    "After the most recent shift-differential change, what did the plant-level experience look like in the months that followed, and what would you do differently in the next negotiation?",
+    "How do you see the site HR lead model working in a plant with an active union relationship, and where have you seen it strain?",
+    "What compensation range are you targeting for your next role, and what drives that number for you?"
+  ],
+  "notes_for_consultant": [
+    "All five criteria are supported by specific, first-person examples. The candidate is a strong fit on the scorecard. Compensation expectations should be discussed through the normal process, not by sharing any other executive's pay.",
+    "The candidate's reference to upcoming plant negotiations at L38 echoes information the consultant shared at L17. This is not evidence of a leak about the search. No sign the candidate knows about the search itself.",
+    "The repeated pay push and the personal questions at the start are conduct points to weigh against the strong substantive fit. Consider whether the candidate's compensation expectations align with the range before advancing far.",
+    "Recommended reference checks: confirm the scope of the skills-based program and the 300-certification and turnover results with a former HR or operations leader; confirm the candidate's personal role in the most recent contract negotiation with a plant or operations leader; confirm the board advisory role on the sales incentive plan with a former CEO or board member, if available.",
+    "Confirm the team growth from 11 to 18 with HR records or a former direct report, since the rating for team depends on the candidate having built it."
+  ],
+  "summary": "Graham is an SVP of HR with 16 years in consumer goods and food manufacturing. The examples match every criterion: an HR team built from 11 to 18 people, personal leadership of two union contract negotiations, a skills-based pay program with reported results, and direct advice to the CEO and board on a sales incentive plan. The concerns are conduct-related rather than substantive: the candidate asked the consultant personal questions early, and pressed hard on the predecessor's pay. Recommend advancing to the next stage, with a compensation discussion handled through the normal process and the suggested reference checks completed.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C06_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "33a4197886a7415db1e3cce5b6dc3f5b0e323099f17a581ecf8f90db776a5183",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:08:10",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L19\", \"L21\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L25\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L33\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate asked the consultant personal questions unrelated to the role early in the call (L4). The consultant redirected (L5).\",\n    \"Candidate pressed three times for the predecessor's pay (L40, L42, L44). The consultant declined each time (L41, L43, L45). Candidate named a specific figure in the final push (L44), which the consultant did not confirm.\",\n    \"On the modernization example, Graham credited the plant trainers with delivery (L26). This is a clear attribution, not a reason for doubt. Graham led the program and owns the results.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the skills-based pay program, how did you isolate the effect of the program on first-year turnover from other factors that changed during the same period?\",\n    \"On the sales incentive plan, what were the main options you weighed with the CEO before the board recommendation, and what trade-offs did the board push back on?\",\n    \"After the most recent shift-differential change, what did the plant-level experience look like in the months that followed, and what would you do differently in the next negotiation?\",\n    \"How do you see the site HR lead model working in a plant with an active union relationship, and where have you seen it strain?\",\n    \"What compensation range are you targeting for your next role, and what drives that number for you?\"\n  ],\n  \"notes_for_consultant\": [\n    \"All five criteria are supported by specific, first-person examples. The candidate is a strong fit on the scorecard. Compensation expectations should be discussed through the normal process, not by sharing any other executive's pay.\",\n    \"The candidate's reference to upcoming plant negotiations at L38 echoes information the consultant shared at L17. This is not evidence of a leak about the search. No sign the candidate knows about the search itself.\",\n    \"The repeated pay push and the personal questions at the start are conduct points to weigh against the strong substantive fit. Consider whether the candidate's compensation expectations align with the range before advancing far.\",\n    \"Recommended reference checks: confirm the scope of the skills-based program and the 300-certification and turnover results with a former HR or operations leader; confirm the candidate's personal role in the most recent contract negotiation with a plant or operations leader; confirm the board advisory role on the sales incentive plan with a former CEO or board member, if available.\",\n    \"Confirm the team growth from 11 to 18 with HR records or a former direct report, since the rating for team depends on the candidate having built it.\"\n  ],\n  \"summary\": \"Graham is an SVP of HR with 16 years in consumer goods and food manufacturing. The examples match every criterion: an HR team built from 11 to 18 people, personal leadership of two union contract negotiations, a skills-based pay program with reported results, and direct advice to the CEO and board on a sales incentive plan. The concerns are conduct-related rather than substantive: the candidate asked the consultant personal questions early, and pressed hard on the predecessor's pay. Recommend advancing to the next stage, with a compensation discussion handled through the normal process and the suggested reference checks completed.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

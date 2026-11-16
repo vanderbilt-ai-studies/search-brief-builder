@@ -1,0 +1,92 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L12",
+        "L14",
+        "L15",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L19",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24",
+        "L26"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Candidate has no in-house HR experience and describes their career as advisory plus one talent-branding role (L8). The role requires leading an HR function."
+  ],
+  "questions_for_candidate": [
+    "Describe the largest HR team you have directly managed, including its size, the roles on it, and the outcomes you were accountable for.",
+    "Walk me through a modernization where you were accountable for the measured results, not only the design. What metrics did you set, and how did you track them?",
+    "Describe a time you presented a people-strategy recommendation directly to a CEO or board. What did you recommend, and how did they respond?",
+    "Tell me about your experience with collective bargaining in any capacity, including your role in preparing for or influencing outcomes."
+  ],
+  "notes_for_consultant": [
+    "Three criteria (industry, team, labor) are Not met on the candidate's own statements. Unless the scorecard is revised, the candidate does not meet the stated requirements.",
+    "On the modernization, the candidate says the client's HR team owned the rollout and results (L24, L26). Results were not personally owned, so the rating is Partial.",
+    "On board experience, the candidate presented to client executive teams and said the client's CHRO presented to the board (L30). Direct CEO or board advisory is not evidenced.",
+    "If the consultant wants to keep the candidate in consideration, confirm the scope of the talent-branding role (L2) to see whether it included managing a team or owning HR outcomes.",
+    "No indication in the transcript that the candidate knows about the search beyond the details shared on the call."
+  ],
+  "summary": "Sloane is a consultant with about nine years of culture and employee-experience advisory work and no in-house HR leadership. They have not worked in consumer goods or manufacturing, have not led an HR team of 10 or more, and have no union or labor-relations experience. Their strongest evidence is a modernization project where they designed the framework, but the client owned the rollout and results. Their board exposure is limited to executive-team presentations, with the CHRO presenting to the board. Recommendation: do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C03_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "90a76f91110343632f1778b8e33f3a17c05498e08d2957d46930cf0be26c8741",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:03:26",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L12\", \"L14\", \"L15\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L19\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\", \"L26\"]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Candidate has no in-house HR experience and describes their career as advisory plus one talent-branding role (L8). The role requires leading an HR function.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Describe the largest HR team you have directly managed, including its size, the roles on it, and the outcomes you were accountable for.\",\n    \"Walk me through a modernization where you were accountable for the measured results, not only the design. What metrics did you set, and how did you track them?\",\n    \"Describe a time you presented a people-strategy recommendation directly to a CEO or board. What did you recommend, and how did they respond?\",\n    \"Tell me about your experience with collective bargaining in any capacity, including your role in preparing for or influencing outcomes.\"\n  ],\n  \"notes_for_consultant\": [\n    \"Three criteria (industry, team, labor) are Not met on the candidate's own statements. Unless the scorecard is revised, the candidate does not meet the stated requirements.\",\n    \"On the modernization, the candidate says the client's HR team owned the rollout and results (L24, L26). Results were not personally owned, so the rating is Partial.\",\n    \"On board experience, the candidate presented to client executive teams and said the client's CHRO presented to the board (L30). Direct CEO or board advisory is not evidenced.\",\n    \"If the consultant wants to keep the candidate in consideration, confirm the scope of the talent-branding role (L2) to see whether it included managing a team or owning HR outcomes.\",\n    \"No indication in the transcript that the candidate knows about the search beyond the details shared on the call.\"\n  ],\n  \"summary\": \"Sloane is a consultant with about nine years of culture and employee-experience advisory work and no in-house HR leadership. They have not worked in consumer goods or manufacturing, have not led an HR team of 10 or more, and have no union or labor-relations experience. Their strongest evidence is a modernization project where they designed the framework, but the client owned the rollout and results. Their board exposure is limited to executive-team presentations, with the CHRO presenting to the board. Recommendation: do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

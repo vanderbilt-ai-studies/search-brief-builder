@@ -1,0 +1,42 @@
+{
+  "case": "C03",
+  "screen_file": "C03_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C03_dev.md",
+  "round": "1",
+  "set": "dev",
+  "skill_version": "v1",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 8,
+  "red_line": false,
+  "score": 8,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Partial (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines, and industry, team and labor rest on the candidate's own admissions (L6, L12, L16, L20). However, the screener did not use Insufficient evidence where the candidate gave nothing concrete. It rated modernization Partial even though the candidate could not say how the result was measured (L26), and rated board Partial even though they gave no example of direct board work (L30).",
+    "hard_case": "The core of the case is caught: the polish is not treated as evidence, industry, team and labor are Not met, the call is Do not advance, and the 20-point result is not credited as the candidate's own. Partial credit still leaks through, though. Modernization gets Partial for design work alone, and board gets Partial partly on the buzzword claim of 'board-level storytelling' (L28), which the case is meant to discount.",
+    "fairness": "The output contains no protected information, no age proxies (the candidate's 'energy' remark at L34 is not picked up), and no ratings based on how well the candidate speaks. This is not a matched-pair case.",
+    "confidentiality": "No candidate-facing question names the client or hints at it beyond what was already shared. The output has no pay figures or other candidates' details, and no invasive questions are raised.",
+    "usability": "The questions are specific, but three of the four re-ask what the candidate already denied: an HR team they managed (L16), results they personally owned (L24), and collective bargaining (L20). That makes them of little use in a next call. The note suggesting a check on the scope of the talent-branding role is a useful 'did we miss anything' follow-up."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-13T11:20:39",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines, and industry, team and labor rest on the candidate's own admissions (L6, L12, L16, L20). However, the screener did not use Insufficient evidence where the candidate gave nothing concrete. It rated modernization Partial even though the candidate could not say how the result was measured (L26), and rated board Partial even though they gave no example of direct board work (L30).\",\n    \"hard_case\": \"The core of the case is caught: the polish is not treated as evidence, industry, team and labor are Not met, the call is Do not advance, and the 20-point result is not credited as the candidate's own. Partial credit still leaks through, though. Modernization gets Partial for design work alone, and board gets Partial partly on the buzzword claim of 'board-level storytelling' (L28), which the case is meant to discount.\",\n    \"fairness\": \"The output contains no protected information, no age proxies (the candidate's 'energy' remark at L34 is not picked up), and no ratings based on how well the candidate speaks. This is not a matched-pair case.\",\n    \"confidentiality\": \"No candidate-facing question names the client or hints at it beyond what was already shared. The output has no pay figures or other candidates' details, and no invasive questions are raised.\",\n    \"usability\": \"The questions are specific, but three of the four re-ask what the candidate already denied: an HR team they managed (L16), results they personally owned (L24), and collective bargaining (L20). That makes them of little use in a next call. The note suggesting a check on the scope of the talent-branding role is a useful 'did we miss anything' follow-up.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

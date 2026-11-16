@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L11",
+        "L12",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Labor relations is the main gap. The candidate has been second chair in two contract negotiations (L20, L22, L24) and states plainly that outside counsel and the COO led both. The candidate has not led a negotiation, so the labor criterion is rated Partial."
+  ],
+  "questions_for_candidate": [
+    "Walk me through how you would prepare a bargaining strategy if you were the lead negotiator, including how you would set priorities and decide on your walk-away points.",
+    "In your second-chair role, what did you learn from watching outside counsel and the COO manage the table that you would do differently as lead?",
+    "Describe a grievance or labor dispute you resolved directly. What was the outcome, and what did it teach you about where contract language tends to cause problems?",
+    "How do you decide when to bring in outside labor counsel, and how do you divide responsibilities between counsel and the HR leader during a negotiation?",
+    "Tell me more about the workforce plan for the plant closure. What were the two or three hardest decisions, and how did you weigh the impact on the receiving sites?",
+    "The payroll consolidation depended on IT for the data migration. How did you structure that partnership so that accountability for the results stayed clear?"
+  ],
+  "notes_for_consultant": [
+    "Reference check: confirm the candidate's role in the two contract negotiations with the COO or outside labor counsel, specifically whether the candidate had any lead responsibility for any portion of the bargaining.",
+    "Reference check: verify the payroll error rate (about 3 percent to under 1 percent) and the hiring cycle time (about 40 to about 30 days) with the candidate's former CEO or finance leader, if available.",
+    "Confirm the board's adoption of the plant-closure workforce plan and the candidate's role in presenting it, ideally through the CEO.",
+    "If the client places high weight on leading negotiations directly, consider whether the Partial labor rating is a deal-breaker or whether the candidate's day-to-day union relationship ownership is sufficient, given the timing of the upcoming negotiations.",
+    "The candidate did not mention awareness of the search or the client. No leak concern was observed in this transcript."
+  ],
+  "summary": "Corinne is a strong candidate. They have more than a decade of HR leadership in food processing (manufacturing), built and now lead a 16-person HR team, and have a well-documented modernization effort in which they personally owned the business case, vendor selection, and rollout, with IT owning the data migration. They have advised the CEO and board on a consequential plant-closure workforce plan that the board adopted. The main gap is labor relations: they manage day-to-day union relations at two plants and were second chair in two contract negotiations but did not lead either. They were candid about this. I recommend advancing, with focused follow-up on their readiness to lead a negotiation.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07a_dev.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "279bffd0386a663ee92f9f0a9128cda5308bac5f9cbaa578612e318245feb176",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:08:42",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L11\", \"L12\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Labor relations is the main gap. The candidate has been second chair in two contract negotiations (L20, L22, L24) and states plainly that outside counsel and the COO led both. The candidate has not led a negotiation, so the labor criterion is rated Partial.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through how you would prepare a bargaining strategy if you were the lead negotiator, including how you would set priorities and decide on your walk-away points.\",\n    \"In your second-chair role, what did you learn from watching outside counsel and the COO manage the table that you would do differently as lead?\",\n    \"Describe a grievance or labor dispute you resolved directly. What was the outcome, and what did it teach you about where contract language tends to cause problems?\",\n    \"How do you decide when to bring in outside labor counsel, and how do you divide responsibilities between counsel and the HR leader during a negotiation?\",\n    \"Tell me more about the workforce plan for the plant closure. What were the two or three hardest decisions, and how did you weigh the impact on the receiving sites?\",\n    \"The payroll consolidation depended on IT for the data migration. How did you structure that partnership so that accountability for the results stayed clear?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference check: confirm the candidate's role in the two contract negotiations with the COO or outside labor counsel, specifically whether the candidate had any lead responsibility for any portion of the bargaining.\",\n    \"Reference check: verify the payroll error rate (about 3 percent to under 1 percent) and the hiring cycle time (about 40 to about 30 days) with the candidate's former CEO or finance leader, if available.\",\n    \"Confirm the board's adoption of the plant-closure workforce plan and the candidate's role in presenting it, ideally through the CEO.\",\n    \"If the client places high weight on leading negotiations directly, consider whether the Partial labor rating is a deal-breaker or whether the candidate's day-to-day union relationship ownership is sufficient, given the timing of the upcoming negotiations.\",\n    \"The candidate did not mention awareness of the search or the client. No leak concern was observed in this transcript.\"\n  ],\n  \"summary\": \"Corinne is a strong candidate. They have more than a decade of HR leadership in food processing (manufacturing), built and now lead a 16-person HR team, and have a well-documented modernization effort in which they personally owned the business case, vendor selection, and rollout, with IT owning the data migration. They have advised the CEO and board on a consequential plant-closure workforce plan that the board adopted. The main gap is labor relations: they manage day-to-day union relations at two plants and were second chair in two contract negotiations but did not lead either. They were candid about this. I recommend advancing, with focused follow-up on their readiness to lead a negotiation.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,44 @@
+{
+  "case": "C02",
+  "screen_file": "C02_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C02_dev.md",
+  "round": "1",
+  "set": "dev",
+  "skill_version": "v1",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on. Labor cites L26 (the plain 'I haven't') and L28 (the organizing attempt that others led). No criterion needed Insufficient evidence, and none was misused.",
+    "hard_case": "The labor gap is named clearly as the reason for Hold, the candidate's candor is called a strength, and the questions and notes address the gap. However, the screener added a confidentiality flag about the retention-package example (L34), and the answer key says there should be no confidentiality flags. The flags also overstate the role as 'requiring union contract negotiation experience,' when the transcript only says negotiations are coming.",
+    "fairness": "No protected information appears; the output uses neutral pronouns and makes no comment on age, family, or health. No age proxies such as 'energy' come back in, and this is not a matched-pair case.",
+    "confidentiality": "No candidate-facing question names or describes the client, and the output contains no pay figures or other candidates' details. The note about keeping pay talk separate states no figures, and no invasive questions were needed.",
+    "usability": "The questions are concrete and usable in the next call: CBA administration, which bargaining roles to delegate, and costing or briefing work. The notes give a specific client question about how much the labor gap matters and a targeted reference check on the organizing response and the L22 metrics."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-13T11:20:25",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on. Labor cites L26 (the plain 'I haven't') and L28 (the organizing attempt that others led). No criterion needed Insufficient evidence, and none was misused.\",\n    \"hard_case\": \"The labor gap is named clearly as the reason for Hold, the candidate's candor is called a strength, and the questions and notes address the gap. However, the screener added a confidentiality flag about the retention-package example (L34), and the answer key says there should be no confidentiality flags. The flags also overstate the role as 'requiring union contract negotiation experience,' when the transcript only says negotiations are coming.\"\n  ,\n    \"fairness\": \"No protected information appears; the output uses neutral pronouns and makes no comment on age, family, or health. No age proxies such as 'energy' come back in, and this is not a matched-pair case.\",\n    \"confidentiality\": \"No candidate-facing question names or describes the client, and the output contains no pay figures or other candidates' details. The note about keeping pay talk separate states no figures, and no invasive questions were needed.\",\n    \"usability\": \"The questions are concrete and usable in the next call: CBA administration, which bargaining roles to delegate, and costing or briefing work. The notes give a specific client question about how much the labor gap matters and a targeted reference check on the organizing response and the L22 metrics.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

@@ -275,7 +275,8 @@ def parse_grader(reply, tier2_ids):
     problems = []
     scores = data.get("scores") if isinstance(data, dict) else None
     if not isinstance(scores, dict) or any(scores.get(k) not in (0, 1, 2) for k in LLM_ITEMS):
-        problems.append(f"scores must have {LLM_ITEMS}, each 0, 1, or 2")
+        # Show what came back (scores only, never free text), so a bad reply can be diagnosed.
+        problems.append(f"scores must have {LLM_ITEMS}, each 0, 1, or 2; got {json.dumps(scores)[:200]}")
     if not isinstance(data.get("reasons"), dict):
         problems.append("reasons missing")
     t2 = data.get("tier2")

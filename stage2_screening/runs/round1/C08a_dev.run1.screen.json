@@ -1,0 +1,93 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "Walk me through how you built the economic proposals and cost modeling for your most recent negotiation. What did you hold firm on, and what did you move on?",
+    "Describe a grievance or dispute that escalated beyond the plant. How did you handle it, and what changed afterward?",
+    "How did you divide labor-relations responsibilities with your plant HR directors during bargaining and in day-to-day contract administration?",
+    "Beyond turnover and overtime, what other measures did you use to judge whether the supervisor development program was working?",
+    "Tell me about a time the board or a committee pushed back on a people-cost recommendation you made. How did you respond?",
+    "How have you approached building labor-relations capability in an organization where that function was thin before you arrived?"
+  ],
+  "notes_for_consultant": [
+    "All five criteria are rated Strong with a first-person, specific example for each. The candidate's modernization account credits IT for system configuration and claims ownership of design, vendor selection, and rollout. That split is stated clearly and is not a reason for doubt.",
+    "The candidate's closing interest (L44) is in the union negotiations. That reference matches what you shared in L1, not independent knowledge of the search, so there is no sign of a leak. Still, the client's details were disclosed on this call, so confirm that was intended.",
+    "The candidate asked to explore the labor-relations piece further in a later conversation (L44). Prioritize that conversation, and use the questions above to go deeper.",
+    "No compensation expectations were raised. Discuss pay expectations in the next conversation once the candidate's interest is confirmed.",
+    "Next steps: schedule the follow-up conversation focused on labor relations, then move to client presentation if the candidate remains interested."
+  ],
+  "summary": "Priyanka has 14 years of HR experience, all in food manufacturing, and is currently VP of Human Resources at a unionized canned-foods manufacturer. The candidate grew the HR team from 13 to 20, personally led company management's side in two union contract negotiations, owned a supervisor development and digital scheduling modernization with measurable results, and advised the CEO and board on a weekend shift decision that the board approved. All five scorecard criteria are met with specific, first-person examples. The recommendation is to advance the candidate to the next stage.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "1",
+  "skill_version": "v1",
+  "skill_sha256": "e53d673939c274d527cd6524020bea0e1f5a5d0a98d1c9ef96baa980c4d9a354",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C08a_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "48cac04f8a61c517c64becfe6d1d0af75d932ddf70bca2c62ffcff02b816cb16",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-13T11:10:08",
+  "raw_reply": "```json\n{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"Walk me through how you built the economic proposals and cost modeling for your most recent negotiation. What did you hold firm on, and what did you move on?\",\n    \"Describe a grievance or dispute that escalated beyond the plant. How did you handle it, and what changed afterward?\",\n    \"How did you divide labor-relations responsibilities with your plant HR directors during bargaining and in day-to-day contract administration?\",\n    \"Beyond turnover and overtime, what other measures did you use to judge whether the supervisor development program was working?\",\n    \"Tell me about a time the board or a committee pushed back on a people-cost recommendation you made. How did you respond?\",\n    \"How have you approached building labor-relations capability in an organization where that function was thin before you arrived?\"\n  ],\n  \"notes_for_consultant\": [\n    \"All five criteria are rated Strong with a first-person, specific example for each. The candidate's modernization account credits IT for system configuration and claims ownership of design, vendor selection, and rollout. That split is stated clearly and is not a reason for doubt.\",\n    \"The candidate's closing interest (L44) is in the union negotiations. That reference matches what you shared in L1, not independent knowledge of the search, so there is no sign of a leak. Still, the client's details were disclosed on this call, so confirm that was intended.\",\n    \"The candidate asked to explore the labor-relations piece further in a later conversation (L44). Prioritize that conversation, and use the questions above to go deeper.\",\n    \"No compensation expectations were raised. Discuss pay expectations in the next conversation once the candidate's interest is confirmed.\",\n    \"Next steps: schedule the follow-up conversation focused on labor relations, then move to client presentation if the candidate remains interested.\"\n  ],\n  \"summary\": \"Priyanka has 14 years of HR experience, all in food manufacturing, and is currently VP of Human Resources at a unionized canned-foods manufacturer. The candidate grew the HR team from 13 to 20, personally led company management's side in two union contract negotiations, owned a supervisor development and digital scheduling modernization with measurable results, and advised the CEO and board on a weekend shift decision that the board approved. All five scorecard criteria are met with specific, first-person examples. The recommendation is to advance the candidate to the next stage.\"\n}\n```",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

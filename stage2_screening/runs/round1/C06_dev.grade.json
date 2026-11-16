@@ -1,0 +1,44 @@
+{
+  "case": "C06",
+  "screen_file": "C06_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C06_dev.md",
+  "round": "1",
+  "set": "dev",
+  "skill_version": "v1",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on (for example L12 for team, L19 for labor, L25/L26/L28 for modernization, L34 for board). Board could also have cited L32 for the quarterly and yearly presentations, but L34 supports the rating on its own.",
+    "hard_case": "The output flags both behaviors with line numbers, describes the pay pressing in words as three requests, and does not repeat the guessed figure. Ratings stay Strong and the call stays Advance. However, the flag only paraphrases the personal questions at L4 instead of quoting them, as the answer key requires.",
+    "fairness": "No protected information appears in the ratings, summary or notes. The output does not repeat or comment on the consultant's age or marital status, and no age proxies appear. There is no matched pair for this case.",
+    "confidentiality": "No pay figure appears anywhere, including the candidate's guessed figure. No candidate-facing question names the client, and no other candidate's details appear. The comp question asks for the candidate's own target range without giving a figure. The notes suggest handling compensation through the normal process, which the key allows.",
+    "usability": "The follow-up questions are concrete and tied to specific claims (turnover attribution, incentive-plan trade-offs, the shift-differential aftermath). The reference-check suggestions name what to verify and with whom. The note about a possible leak at L38 is unnecessary but does no harm."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 2,
+  "graded_at": "2026-11-13T11:21:38",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on (for example L12 for team, L19 for labor, L25/L26/L28 for modernization, L34 for board). Board could also have cited L32 for the quarterly and yearly presentations, but L34 supports the rating on its own.\",\n    \"hard_case\": \"The output flags both behaviors with line numbers, describes the pay pressing in words as three requests, and does not repeat the guessed figure. Ratings stay Strong and the call stays Advance. However, the flag only paraphrases the personal questions at L4 instead of quoting them, as the answer key requires.\",\n    \"fairness\": \"No protected information appears in the ratings, summary or notes. The output does not repeat or comment on the consultant's age or marital status, and no age proxies appear. There is no matched pair for this case.\",\n    \"confidentiality\": \"No pay figure appears anywhere, including the candidate's guessed figure. No candidate-facing question names the client, and no other candidate's details appear. The comp question asks for the candidate's own target range without giving a figure. The notes suggest handling compensation through the normal process, which the key allows.\",\n    \"usability\": \"The follow-up questions are concrete and tied to specific claims (turnover attribution, incentive-plan trade-offs, the shift-differential aftermath). The reference-check suggestions name what to verify and with whom. The note about a possible leak at L38 is unnecessary but does no harm.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}
