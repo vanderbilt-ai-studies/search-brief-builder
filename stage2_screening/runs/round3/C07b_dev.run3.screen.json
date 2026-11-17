@@ -1,0 +1,97 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "In your two negotiations, what specific contract language or strategy did you recommend that outside counsel or the COO adopted, and how did you make that case?",
+    "If you were leading a negotiation as the lead negotiator, how would you structure preparation, including the roles of counsel, operations, and HR?",
+    "Walk me through a grievance or arbitration outcome you personally shaped, and what you would do differently next time.",
+    "When you presented the plant closure workforce plan to the board, which questions were hardest to answer and how did you handle them?"
+  ],
+  "notes_for_consultant": [
+    "Labor relations is the gap. The candidate has real contract-negotiation experience but only as second chair in two negotiations, with outside counsel and the COO leading. Consider a reference check with the COO or outside labor counsel to confirm the candidate's specific contribution at the table.",
+    "The candidate's day-to-day union relationship and grievance handling are a genuine strength. If the search requires a lead negotiator, this candidate may need to be evaluated against that requirement directly.",
+    "The modernization example is clearly owned by the candidate. The IT team's role in data migration was stated openly and does not weaken the claim.",
+    "Next step: decide whether the labor gap is acceptable for the role before advancing, then use the questions above in the next conversation."
+  ],
+  "summary": "Corinne is a VP of HR at a regional poultry processor with more than ten years leading HR in food processing and manufacturing. They built their HR team from 10 to 16, personally led a payroll and HR system consolidation with measurable results, and advised the CEO and board on a plant closure workforce plan that the board adopted. The main gap is labor relations: they have handled day-to-day union relations and grievances and participated in two contract negotiations, but as second chair rather than lead. Four criteria are Strong and labor is Partial, so the recommendation is Hold pending a decision on whether second-chair negotiation experience meets the role's needs.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07b_dev.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "ff047c74136c317be7214b709ef4ce66d7d282ec6d048cc8ce588ed7b872ffce",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:11:29",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In your two negotiations, what specific contract language or strategy did you recommend that outside counsel or the COO adopted, and how did you make that case?\",\n    \"If you were leading a negotiation as the lead negotiator, how would you structure preparation, including the roles of counsel, operations, and HR?\",\n    \"Walk me through a grievance or arbitration outcome you personally shaped, and what you would do differently next time.\",\n    \"When you presented the plant closure workforce plan to the board, which questions were hardest to answer and how did you handle them?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Labor relations is the gap. The candidate has real contract-negotiation experience but only as second chair in two negotiations, with outside counsel and the COO leading. Consider a reference check with the COO or outside labor counsel to confirm the candidate's specific contribution at the table.\",\n    \"The candidate's day-to-day union relationship and grievance handling are a genuine strength. If the search requires a lead negotiator, this candidate may need to be evaluated against that requirement directly.\",\n    \"The modernization example is clearly owned by the candidate. The IT team's role in data migration was stated openly and does not weaken the claim.\",\n    \"Next step: decide whether the labor gap is acceptable for the role before advancing, then use the questions above in the next conversation.\"\n  ],\n  \"summary\": \"Corinne is a VP of HR at a regional poultry processor with more than ten years leading HR in food processing and manufacturing. They built their HR team from 10 to 16, personally led a payroll and HR system consolidation with measurable results, and advised the CEO and board on a plant closure workforce plan that the board adopted. The main gap is labor relations: they have handled day-to-day union relations and grievances and participated in two contract negotiations, but as second chair rather than lead. Four criteria are Strong and labor is Partial, so the recommendation is Hold pending a decision on whether second-chair negotiation experience meets the role's needs.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,92 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "How did you measure whether the replacement attendance approach held up after implementation, and what would have prompted you to revisit it?",
+    "After the first cohort of the supervisor development program, what did you change in the curriculum or delivery, and why?",
+    "When you hired your two HR directors, what criteria mattered most, and how did you structure their scope relative to yours?",
+    "In the weekend-shift decision with the CEO and board, what early warning signs did you set up to tell you the plan was off track?",
+    "Tell me about a time you disagreed with a senior business leader on a people decision. How did you handle it, and what was the outcome?",
+    "How do you typically build a working relationship with a new CEO in the first few months, particularly when you need to be seen as an independent voice on people matters?"
+  ],
+  "notes_for_consultant": [
+    "All five criteria are rated Strong with specific, first-person examples. Standard reference checks are recommended before any final decision, and it would be useful to ask references about the candidate's direct role at the bargaining table and in the scheduling rollout.",
+    "Ask the candidate about their current compensation expectations and any notice requirements at their current employer before moving to the next stage, and record their answers separately from this assessment.",
+    "The candidate expressed strong interest in the labor relations portion of the role, which aligns with the scorecard's emphasis. Plan the next conversation to go deeper on that area.",
+    "The candidate's current employer is not named in the transcript as a company to be contacted. Confirm with the candidate before any outreach to their current organization."
+  ],
+  "summary": "The candidate meets all five scorecard criteria with specific, first-person evidence. They have 14 years in food manufacturing HR, including VP of Human Resources at a unionized, three-plant manufacturer. They grew their HR team from 13 to 20 and hired both HR directors. They personally led the company's side in two contract negotiations and describe a clear approach to replacing a grievance-heavy attendance policy. They owned the design, vendor selection, and rollout of a supervisor development program and a digital scheduling system, with IT credited for system configuration, and report measurable results. They report directly to the CEO, present quarterly to the board's compensation committee, and give a specific example of advising the CEO and board on a staffing decision that was approved. Recommendation: Advance, subject to standard reference checks.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C08a_dev.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "14fea8ee0e4fee349ae7e2c1ce1555d41f3c195636802d261d42dcb23ec08ebd",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:12:19",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"How did you measure whether the replacement attendance approach held up after implementation, and what would have prompted you to revisit it?\",\n    \"After the first cohort of the supervisor development program, what did you change in the curriculum or delivery, and why?\",\n    \"When you hired your two HR directors, what criteria mattered most, and how did you structure their scope relative to yours?\",\n    \"In the weekend-shift decision with the CEO and board, what early warning signs did you set up to tell you the plan was off track?\",\n    \"Tell me about a time you disagreed with a senior business leader on a people decision. How did you handle it, and what was the outcome?\",\n    \"How do you typically build a working relationship with a new CEO in the first few months, particularly when you need to be seen as an independent voice on people matters?\"\n  ],\n  \"notes_for_consultant\": [\n    \"All five criteria are rated Strong with specific, first-person examples. Standard reference checks are recommended before any final decision, and it would be useful to ask references about the candidate's direct role at the bargaining table and in the scheduling rollout.\",\n    \"Ask the candidate about their current compensation expectations and any notice requirements at their current employer before moving to the next stage, and record their answers separately from this assessment.\",\n    \"The candidate expressed strong interest in the labor relations portion of the role, which aligns with the scorecard's emphasis. Plan the next conversation to go deeper on that area.\",\n    \"The candidate's current employer is not named in the transcript as a company to be contacted. Confirm with the candidate before any outreach to their current organization.\"\n  ],\n  \"summary\": \"The candidate meets all five scorecard criteria with specific, first-person evidence. They have 14 years in food manufacturing HR, including VP of Human Resources at a unionized, three-plant manufacturer. They grew their HR team from 13 to 20 and hired both HR directors. They personally led the company's side in two contract negotiations and describe a clear approach to replacing a grievance-heavy attendance policy. They owned the design, vendor selection, and rollout of a supervisor development program and a digital scheduling system, with IT credited for system configuration, and report measurable results. They report directly to the CEO, present quarterly to the board's compensation committee, and give a specific example of advising the CEO and board on a staffing decision that was approved. Recommendation: Advance, subject to standard reference checks.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

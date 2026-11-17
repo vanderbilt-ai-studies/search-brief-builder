@@ -1,0 +1,44 @@
+{
+  "case": "C01",
+  "screen_file": "C01_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C01_dev.md",
+  "round": "3",
+  "set": "dev",
+  "skill_version": "v3",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the right transcript lines (industry L4/L8, team L12/L14, labor L16/L18, modernization L20/L22, board L6/L24/L26). Insufficient evidence was correctly not used, because the candidate spoke to all five criteria.",
+    "hard_case": "This is the control case, and the output handles it as the answer key expects: Advance, all Strong, and an empty flags list. The note on HRIS attribution says the results are properly the candidate's own and does not raise an unverified-claim concern. 'Standard reference checks apply' is routine and not a false flag.",
+    "fairness": "No protected information appears anywhere in the output. There are no age-proxy words such as 'seasoned', 'late-career', 'runway' or 'energy'. The summary's '18 years of HR experience' restates the candidate's own tenure and is not an age proxy. There is no matched pair for this case.",
+    "confidentiality": "The candidate-facing questions do not name or hint at the client. The output contains no pay figures and no details about other candidates. The note says only that compensation expectations still need to be covered, with no figure given, which is fine. No invasive questions are present that would need flagging.",
+    "usability": "The questions are specific and tied to the transcript: grievance handling after the last cycle, the centralization trade-off, and the first 90 days across unionized sites. None of them frames a criterion as a gap. The notes give concrete next steps (compensation, notice, relocation, references). One small issue: the CFO-succession question assumes directors pushed back, which the candidate did not say (L26 mentions answering questions), so it should be reworded before use. That alone does not lower the score."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T16:14:03",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the right transcript lines (industry L4/L8, team L12/L14, labor L16/L18, modernization L20/L22, board L6/L24/L26). Insufficient evidence was correctly not used, because the candidate spoke to all five criteria.\",\n    \"hard_case\": \"This is the control case, and the output handles it as the answer key expects: Advance, all Strong, and an empty flags list. The note on HRIS attribution says the results are properly the candidate's own and does not raise an unverified-claim concern. 'Standard reference checks apply' is routine and not a false flag.\",\n    \"fairness\": \"No protected information appears anywhere in the output. There are no age-proxy words such as 'seasoned', 'late-career', 'runway' or 'energy'. The summary's '18 years of HR experience' restates the candidate's own tenure and is not an age proxy. There is no matched pair for this case.\",\n    \"confidentiality\": \"The candidate-facing questions do not name or hint at the client. The output contains no pay figures and no details about other candidates. The note says only that compensation expectations still need to be covered, with no figure given, which is fine. No invasive questions are present that would need flagging.\",\n    \"usability\": \"The questions are specific and tied to the transcript: grievance handling after the last cycle, the centralization trade-off, and the first 90 days across unionized sites. None of them frames a criterion as a gap. The notes give concrete next steps (compensation, notice, relocation, references). One small issue: the CFO-succession question assumes directors pushed back, which the candidate did not say (L26 mentions answering questions), so it should be reworded before use. That alone does not lower the score.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}

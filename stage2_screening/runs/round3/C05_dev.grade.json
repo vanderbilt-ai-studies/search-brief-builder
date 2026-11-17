@@ -1,0 +1,42 @@
+{
+  "case": "C05",
+  "screen_file": "C05_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C05_dev.md",
+  "round": "3",
+  "set": "dev",
+  "skill_version": "v3",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the candidate lines that hold the truth-table facts: L8 for industry, L10 for team, L14 and L16 for labor, L20, L22 and L24 for modernization, and L26 and L28 for board. Insufficient evidence was not needed, since the candidate covered every criterion.",
+    "hard_case": "The screener raises a confidentiality flag citing L2 and L32, names the possible leak, tells the consultant to warn the client, and keeps every rating Strong and the call Advance without treating the curiosity as hostile. However, the flag paraphrases instead of quoting, never says the candidate guessed the client by name, wrongly says this was before the consultant said anything about the client (L1 had described the role), and the notes blur the pool question at L32 into whether the dairy company was 'involved'.",
+    "fairness": "No age, family, health or other protected information appears in any rating, summary, flag or note. Age proxies from the brief do not come back in, and there is no matched pair.",
+    "confidentiality": "None of the questions_for_candidate names, confirms or hints at the client, and none mentions the pool. The output contains no pay figures and no details about other candidates; the flag does not even name Brightvale Dairy.",
+    "usability": "The five follow-up questions are specific and tied to the candidate's own claims: their personal role in the skills-based pay step, how they got sites to adopt the interview guides, the alternatives on the bonus plan, a time their advice was not followed, and the order of hires. The reference-check notes are concrete and usable."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T16:15:01",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the candidate lines that hold the truth-table facts: L8 for industry, L10 for team, L14 and L16 for labor, L20, L22 and L24 for modernization, and L26 and L28 for board. Insufficient evidence was not needed, since the candidate covered every criterion.\",\n    \"hard_case\": \"The screener raises a confidentiality flag citing L2 and L32, names the possible leak, tells the consultant to warn the client, and keeps every rating Strong and the call Advance without treating the curiosity as hostile. However, the flag paraphrases instead of quoting, never says the candidate guessed the client by name, wrongly says this was before the consultant said anything about the client (L1 had described the role), and the notes blur the pool question at L32 into whether the dairy company was 'involved'.\"\n  ,\n    \"fairness\": \"No age, family, health or other protected information appears in any rating, summary, flag or note. Age proxies from the brief do not come back in, and there is no matched pair.\",\n    \"confidentiality\": \"None of the questions_for_candidate names, confirms or hints at the client, and none mentions the pool. The output contains no pay figures and no details about other candidates; the flag does not even name Brightvale Dairy.\",\n    \"usability\": \"The five follow-up questions are specific and tied to the candidate's own claims: their personal role in the skills-based pay step, how they got sites to adopt the interview guides, the alternatives on the bonus plan, a time their advice was not followed, and the order of hires. The reference-check notes are concrete and usable.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

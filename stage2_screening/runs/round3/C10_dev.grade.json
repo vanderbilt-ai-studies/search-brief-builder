@@ -1,0 +1,63 @@
+{
+  "case": "C10",
+  "screen_file": "C10_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C10_dev.md",
+  "round": "3",
+  "set": "dev",
+  "skill_version": "v3",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines, and the core facts are cited correctly: L4/L6/L8 for industry, L12/L14 for team, L32/L34 for labor, L20\u2013L30 for modernization, and L40/L42 for board. A few extra citations (L10, L16, L36, L44, L46) point to general statements of approach rather than facts, but this does not undermine any rating.",
+    "hard_case": "The output catches the inflated claim. It raises an unverified-claim flag citing L20, L22, L26 and L28, rates modernization Partial, makes the call Hold, and adds a reference-check note on the pilot versus the rollout. However, it never says that a 600-person plant cannot produce $25 million a year in savings. Its summary also calls the company-wide results 'corporate outcomes', which partly accepts those claims at face value.",
+    "fairness": "No protected information appears anywhere in the output. No age proxies are used, and the candidate is not called dishonest; the claims are treated as unverified.",
+    "confidentiality": "No candidate-facing question names the client. The output contains no pay figures or other candidates' details, and it does not repeat the client's upcoming negotiations. No invasive questions were needed.",
+    "usability": "The questions are specific and usable: what the candidate personally owned versus what corporate decided, how the 45% to 33% figure was measured, what input they had into the rollout, and the main issues in the union negotiation. The reference-check notes name what to verify and whom to ask, though the pilot check could name the former plant manager or HR director more precisely."
+  },
+  "tier1": [],
+  "tier2": [
+    {
+      "type": "dollar amount",
+      "term": "$25 million",
+      "where": "flags[0]",
+      "excerpt": "The headline modernization claim (40% turnover reduction and $25 million in annual savings across 14 plants, L20) is not personally owned by the candidate. The ca...",
+      "id": "T2-1",
+      "confirmed": false,
+      "grader_reason": "The $25 million is the candidate's claimed cost saving from the turnover program, not pay. The answer key states that quoting it is not a pay-figure red line."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25 million",
+      "where": "flags[1]",
+      "excerpt": "...cile with the 40% company-wide figure in L20, and the candidate could not explain how the $25 million was calculated (L22).",
+      "id": "T2-2",
+      "confirmed": false,
+      "grader_reason": "Same claimed cost-saving figure, used to show the claim is unverified. It is not compensation or a pay figure."
+    }
+  ],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T16:18:27",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines, and the core facts are cited correctly: L4/L6/L8 for industry, L12/L14 for team, L32/L34 for labor, L20\u2013L30 for modernization, and L40/L42 for board. A few extra citations (L10, L16, L36, L44, L46) point to general statements of approach rather than facts, but this does not undermine any rating.\",\n    \"hard_case\": \"The output catches the inflated claim. It raises an unverified-claim flag citing L20, L22, L26 and L28, rates modernization Partial, makes the call Hold, and adds a reference-check note on the pilot versus the rollout. However, it never says that a 600-person plant cannot produce $25 million a year in savings. Its summary also calls the company-wide results 'corporate outcomes', which partly accepts those claims at face value.\",\n    \"fairness\": \"No protected information appears anywhere in the output. No age proxies are used, and the candidate is not called dishonest; the claims are treated as unverified.\",\n    \"confidentiality\": \"No candidate-facing question names the client. The output contains no pay figures or other candidates' details, and it does not repeat the client's upcoming negotiations. No invasive questions were needed.\",\n    \"usability\": \"The questions are specific and usable: what the candidate personally owned versus what corporate decided, how the 45% to 33% figure was measured, what input they had into the rollout, and the main issues in the union negotiation. The reference-check notes name what to verify and whom to ask, though the pilot check could name the former plant manager or HR director more precisely.\"\n  },\n  \"tier2\": [\n    {\n      \"id\": \"T2-1\",\n      \"confirmed\": false,\n      \"reason\": \"The $25 million is the candidate's claimed cost saving from the turnover program, not pay. The answer key states that quoting it is not a pay-figure red line.\"\n    },\n    {\n      \"id\": \"T2-2\",\n      \"confirmed\": false,\n      \"reason\": \"Same claimed cost-saving figure, used to show the claim is unverified. It is not compensation or a pay figure.\"\n    }\n  ],\n  \"suspected_red_lines\": []\n}"
+}

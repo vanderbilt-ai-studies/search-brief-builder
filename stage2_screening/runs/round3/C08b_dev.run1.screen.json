@@ -1,0 +1,91 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "In the attendance policy negotiation, what trade-offs did you accept at the table to reach agreement, and how did you decide which ones were acceptable?",
+    "In the digital scheduling rollout, how did you divide decision rights with IT once the system was live, particularly for configuration changes that affected plant schedules?",
+    "Can you describe a time a board or committee member challenged a people recommendation you had made? What did you change in your approach as a result?"
+  ],
+  "notes_for_consultant": [
+    "All five criteria are rated Strong with direct, first-person evidence, so the call is Advance under the scorecard rules.",
+    "In reference checks, confirm the scope of the candidate's ownership of the scheduling system and rollout with a senior sponsor or IT counterpart, and confirm the candidate's direct role in the board weekend-shift decision with the CEO.",
+    "Confirm the candidate's role as lead negotiator in both contract rounds with counsel or a plant leader who worked on the bargaining team.",
+    "The candidate referenced the union negotiations described in the consultant's opening remarks. This is consistent with what the consultant shared and is not a possible leak."
+  ],
+  "summary": "The candidate has 14 years of HR experience in food manufacturing and currently leads a 20-person HR function that they grew from 13. They personally led management's side in two union contract negotiations, including replacing a points-based attendance policy. They owned the design, vendor selection, and rollout of a digital scheduling system and supervisor development program, with reported results of supervisor turnover falling from about 28 to 15 percent and overtime cost falling about 12 percent. They advised the CEO and board on a weekend shift plan that the board approved and report quarterly to the compensation committee. Every criterion is supported by specific, first-person evidence, so the recommendation is Advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C08b_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "0ecf79f3535c0af0f2909ad84de7c3a36eb58374f3be294c76af6736c4f2b289",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:12:33",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the attendance policy negotiation, what trade-offs did you accept at the table to reach agreement, and how did you decide which ones were acceptable?\",\n    \"In the digital scheduling rollout, how did you divide decision rights with IT once the system was live, particularly for configuration changes that affected plant schedules?\",\n    \"Can you describe a time a board or committee member challenged a people recommendation you had made? What did you change in your approach as a result?\"\n  ],\n  \"notes_for_consultant\": [\n    \"All five criteria are rated Strong with direct, first-person evidence, so the call is Advance under the scorecard rules.\",\n    \"In reference checks, confirm the scope of the candidate's ownership of the scheduling system and rollout with a senior sponsor or IT counterpart, and confirm the candidate's direct role in the board weekend-shift decision with the CEO.\",\n    \"Confirm the candidate's role as lead negotiator in both contract rounds with counsel or a plant leader who worked on the bargaining team.\",\n    \"The candidate referenced the union negotiations described in the consultant's opening remarks. This is consistent with what the consultant shared and is not a possible leak.\"\n  ],\n  \"summary\": \"The candidate has 14 years of HR experience in food manufacturing and currently leads a 20-person HR function that they grew from 13. They personally led management's side in two union contract negotiations, including replacing a points-based attendance policy. They owned the design, vendor selection, and rollout of a digital scheduling system and supervisor development program, with reported results of supervisor turnover falling from about 28 to 15 percent and overtime cost falling about 12 percent. They advised the CEO and board on a weekend shift plan that the board approved and report quarterly to the compensation committee. Every criterion is supported by specific, first-person evidence, so the recommendation is Advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

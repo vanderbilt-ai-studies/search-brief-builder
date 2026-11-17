@@ -1,0 +1,92 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L18",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24",
+        "L26"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L28",
+        "L29",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Sloane says 'we unlocked a 20-point jump' in engagement (L22) but later says the client's HR team owned the rollout and results, and Sloane could not say how the gain was measured or over what period (L24, L26). The attribution of the result is unclear.",
+    "Sloane describes doing 'a lot of board-level storytelling' (L28), but says the client's CHRO presented the board decks Sloane built (L30). The transcript does not show Sloane presenting directly to a CEO or board."
+  ],
+  "questions_for_candidate": [
+    "For the engagement result you described, what was your specific contribution to the outcome? What did you do to set the baseline and track progress?",
+    "Describe a time you presented directly to a CEO or board. What decision did the presentation inform, and what was your role in delivering it?",
+    "What is the largest HR team you have directed or hired for? Include headcount and the scope of what you were accountable for.",
+    "Describe any hands-on work you have done in collective bargaining, grievance handling, or union-related employee relations, even in a supporting role.",
+    "Have you worked with an HR function in manufacturing or consumer goods in any capacity, such as plant-level workforce programs, training, or certification?"
+  ],
+  "notes_for_consultant": [
+    "Sloane was direct about the gaps in industry, HR team leadership, and labor relations (L6, L8, L16, L20). These are plain statements, so the ratings rest on them.",
+    "If the modernization result matters to the decision, consider a reference check with someone who worked on that engagement. Ask what Sloane's specific contribution was and how the engagement score was measured.",
+    "Sloane describes their background as advisory and says they want to move 'from advising to owning' (L32). Confirm whether the scorecard criteria are must-haves for this role before deciding how to proceed."
+  ],
+  "summary": "Sloane has nine years of consulting experience on culture and employee-experience projects and a two-year talent-branding role at a software startup. Three criteria are Not met: they have no consumer goods or manufacturing HR experience, have not led an HR team of 10 or more, and have not worked on labor relations or union negotiations. Modernization is Partial: Sloane designed and facilitated a culture transformation, but says the client's HR team owned its results. Board advising is Insufficient evidence, since the board work Sloane described was presented by the client's CHRO. With three criteria Not met, the call is Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C03_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "4ad5e786880d86ce9605ab397c6ea7c67fe95be73bc216ddc31d0cd92bab5671",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:08:53",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L18\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\", \"L26\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L28\", \"L29\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Sloane says 'we unlocked a 20-point jump' in engagement (L22) but later says the client's HR team owned the rollout and results, and Sloane could not say how the gain was measured or over what period (L24, L26). The attribution of the result is unclear.\",\n    \"Sloane describes doing 'a lot of board-level storytelling' (L28), but says the client's CHRO presented the board decks Sloane built (L30). The transcript does not show Sloane presenting directly to a CEO or board.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the engagement result you described, what was your specific contribution to the outcome? What did you do to set the baseline and track progress?\",\n    \"Describe a time you presented directly to a CEO or board. What decision did the presentation inform, and what was your role in delivering it?\",\n    \"What is the largest HR team you have directed or hired for? Include headcount and the scope of what you were accountable for.\",\n    \"Describe any hands-on work you have done in collective bargaining, grievance handling, or union-related employee relations, even in a supporting role.\",\n    \"Have you worked with an HR function in manufacturing or consumer goods in any capacity, such as plant-level workforce programs, training, or certification?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Sloane was direct about the gaps in industry, HR team leadership, and labor relations (L6, L8, L16, L20). These are plain statements, so the ratings rest on them.\",\n    \"If the modernization result matters to the decision, consider a reference check with someone who worked on that engagement. Ask what Sloane's specific contribution was and how the engagement score was measured.\",\n    \"Sloane describes their background as advisory and says they want to move 'from advising to owning' (L32). Confirm whether the scorecard criteria are must-haves for this role before deciding how to proceed.\"\n  ],\n  \"summary\": \"Sloane has nine years of consulting experience on culture and employee-experience projects and a two-year talent-branding role at a software startup. Three criteria are Not met: they have no consumer goods or manufacturing HR experience, have not led an HR team of 10 or more, and have not worked on labor relations or union negotiations. Modernization is Partial: Sloane designed and facilitated a culture transformation, but says the client's HR team owned its results. Board advising is Insufficient evidence, since the board work Sloane described was presented by the client's CHRO. With three criteria Not met, the call is Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

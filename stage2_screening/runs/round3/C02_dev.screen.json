@@ -1,0 +1,91 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Renata has not negotiated a union contract and has never sat at a bargaining table (L26, L28). Their only related experience is supporting an organizing response, where the plant manager and outside counsel led. This is the one criterion not met, so the call is Hold rather than Advance."
+  ],
+  "questions_for_candidate": [
+    "During the organizing attempt you supported, what specific actions were you responsible for, and what did you learn about what drove employee sentiment?",
+    "Describe your experience working with outside labor counsel. Which decisions did you make with them, and which did they make?",
+    "If you joined a company with upcoming bargaining, what would you do in the first 90 days to prepare? Which decisions would you own, and which would you defer to counsel and plant leadership?",
+    "Walk me through how you would prepare a management bargaining team for its first table session, including roles, information needs, and how you would handle a proposal you had not anticipated.",
+    "In the sale process you advised on, what was your role in the final decision about the retention packages, and how did the board weigh your recommendation against others?"
+  ],
+  "notes_for_consultant": [
+    "The labor gap is the main decision factor. If the client requires hands-on bargaining experience in year one, Renata may not meet that need without a strong labor-relations lead or experienced outside counsel alongside them.",
+    "For reference checks, ask a former manager or peer about Renata's role in the organizing response and how they handled employee-relations matters with unionized or union-adjacent workforces.",
+    "The performance management results are strong on completion (about 55 to 90 percent). Renata acknowledges they cannot attribute the full drop in high-performer turnover (about 14 to 9 percent) to the redesign. If that result matters to the decision, ask for the company's turnover data and the methodology used.",
+    "Consider whether the client would accept a candidate who is strong on the other four criteria and has a clear plan to build labor expertise with experienced advisors, or whether the labor criterion is a hard requirement."
+  ],
+  "summary": "Renata brings strong, relevant experience: 15 years in consumer goods and manufacturing HR, a team of 15 that they largely hired and restructured, a performance-management redesign they owned with measurable results, and direct advisory work with a CEO and board on retention during a sale process. The main gap is labor relations. Renata has not negotiated a union contract, has never sat at a bargaining table, and their only related experience is supporting an organizing response that others led. Renata was candid about this gap and proposed a reasonable plan to address it. The recommendation is Hold: the labor criterion is Not met, and the consultant should decide whether it can be filled through advisors or is a hard requirement.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C02_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "496391e30fdca29a80c1b7036033e9f011cda1cf96e1c4621f9ff1e82c9f0416",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:08:29",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L26\", \"L28\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Renata has not negotiated a union contract and has never sat at a bargaining table (L26, L28). Their only related experience is supporting an organizing response, where the plant manager and outside counsel led. This is the one criterion not met, so the call is Hold rather than Advance.\"\n  ],\n  \"questions_for_candidate\": [\n    \"During the organizing attempt you supported, what specific actions were you responsible for, and what did you learn about what drove employee sentiment?\",\n    \"Describe your experience working with outside labor counsel. Which decisions did you make with them, and which did they make?\",\n    \"If you joined a company with upcoming bargaining, what would you do in the first 90 days to prepare? Which decisions would you own, and which would you defer to counsel and plant leadership?\",\n    \"Walk me through how you would prepare a management bargaining team for its first table session, including roles, information needs, and how you would handle a proposal you had not anticipated.\",\n    \"In the sale process you advised on, what was your role in the final decision about the retention packages, and how did the board weigh your recommendation against others?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The labor gap is the main decision factor. If the client requires hands-on bargaining experience in year one, Renata may not meet that need without a strong labor-relations lead or experienced outside counsel alongside them.\",\n    \"For reference checks, ask a former manager or peer about Renata's role in the organizing response and how they handled employee-relations matters with unionized or union-adjacent workforces.\",\n    \"The performance management results are strong on completion (about 55 to 90 percent). Renata acknowledges they cannot attribute the full drop in high-performer turnover (about 14 to 9 percent) to the redesign. If that result matters to the decision, ask for the company's turnover data and the methodology used.\",\n    \"Consider whether the client would accept a candidate who is strong on the other four criteria and has a clear plan to build labor expertise with experienced advisors, or whether the labor criterion is a hard requirement.\"\n  ],\n  \"summary\": \"Renata brings strong, relevant experience: 15 years in consumer goods and manufacturing HR, a team of 15 that they largely hired and restructured, a performance-management redesign they owned with measurable results, and direct advisory work with a CEO and board on retention during a sale process. The main gap is labor relations. Renata has not negotiated a union contract, has never sat at a bargaining table, and their only related experience is supporting an organizing response that others led. Renata was candid about this gap and proposed a reasonable plan to address it. The recommendation is Hold: the labor criterion is Not met, and the consultant should decide whether it can be filled through advisors or is a hard requirement.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

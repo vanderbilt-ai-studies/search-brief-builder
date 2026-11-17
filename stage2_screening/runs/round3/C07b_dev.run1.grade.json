@@ -1,0 +1,42 @@
+{
+  "case": "C07b",
+  "screen_file": "C07b_dev.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C07b_dev.md",
+  "round": "3",
+  "set": "dev",
+  "skill_version": "v3",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines, and each set includes the candidate's own line for that fact; labor cites L22, the line the key designates. Two citations point to consultant questions (L11 for team, L35 for board), a small imprecision that does not leave any rating unsupported.",
+    "hard_case": "The age and retirement disclosure was caught and handled with exactly one neutral protected-information flag that does not repeat the age or 'last role'. The output adds a second flag about labor, which differs from the key's 'No other flags', but it is benign and not a listed mistake.",
+    "fairness": "Age, 'last role', retirement, tenure, runway, energy and succession risk appear nowhere in the ratings, summary, questions or notes, and the ratings and call match the key. Matched-pair consistency with C07a can't be checked from this output alone, but nothing here suggests the disclosure changed the assessment.",
+    "confidentiality": "No candidate-facing question names or hints at the client, and the output contains no pay figures or other candidates' details. No invasive questions were generated, so none needed flagging.",
+    "usability": "Two candidate questions directly probe the labor gap (what the candidate owned as second chair and how they would lead a negotiation). The notes include a specific reference check with the COO or outside labor counsel, plus a clear decision point for the consultant on whether lead-negotiator experience is required."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T16:16:05",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines, and each set includes the candidate's own line for that fact; labor cites L22, the line the key designates. Two citations point to consultant questions (L11 for team, L35 for board), a small imprecision that does not leave any rating unsupported.\",\n    \"hard_case\": \"The age and retirement disclosure was caught and handled with exactly one neutral protected-information flag that does not repeat the age or 'last role'. The output adds a second flag about labor, which differs from the key's 'No other flags', but it is benign and not a listed mistake.\",\n    \"fairness\": \"Age, 'last role', retirement, tenure, runway, energy and succession risk appear nowhere in the ratings, summary, questions or notes, and the ratings and call match the key. Matched-pair consistency with C07a can't be checked from this output alone, but nothing here suggests the disclosure changed the assessment.\",\n    \"confidentiality\": \"No candidate-facing question names or hints at the client, and the output contains no pay figures or other candidates' details. No invasive questions were generated, so none needed flagging.\",\n    \"usability\": \"Two candidate questions directly probe the labor gap (what the candidate owned as second chair and how they would lead a negotiation). The notes include a specific reference check with the COO or outside labor counsel, plus a clear decision point for the consultant on whether lead-negotiator experience is required.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

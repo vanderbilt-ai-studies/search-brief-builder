@@ -1,0 +1,93 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L11",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L36",
+        "L37",
+        "L38"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "Board and CEO advisory: the consultant asked for a specific example (L37), and the candidate answered with general statements about being a trusted partner (L36, L38) without giving one."
+  ],
+  "questions_for_candidate": [
+    "Think of one specific recommendation you gave the CEO or the board. What was the issue, what did you recommend, and what happened as a result?",
+    "When a board or CEO decision depended on a people issue, what did you personally present, and how was your input received?",
+    "In the skills-based pay step, which decisions did you make yourself, and which were made by others at the table?",
+    "Since the skills-based pay step took effect, how have you measured whether it is working, and what did you change based on the results?"
+  ],
+  "notes_for_consultant": [
+    "Board criterion: ask references specifically whether the candidate has advised the CEO or board on a people decision, and what that advice was.",
+    "Verify the modernization results (time to fill and 90-day turnover) with a reference who worked on the hiring redesign, and confirm the candidate's role in the design and rollout.",
+    "Confirm the candidate's role as lead negotiator in the two contract negotiations with a reference who sat on the other side of the table or on the company bargaining team.",
+    "If the board criterion remains unsupported after a follow-up conversation, the call would still be Hold, since no criterion is Not met. Revisit the call once the follow-up is complete."
+  ],
+  "summary": "Rosalind meets the industry, team, labor, and modernization criteria with specific first-person evidence. They have 17 years of HR experience in consumer goods, grew an HR team from 11 to 17, led the company side in two union contract negotiations, and personally owned an hourly hiring redesign with measured results. The board criterion is not yet evidenced. When asked directly for a specific example of advising the CEO or board, the candidate gave only general answers. Recommend Hold pending a specific board advisory example from a follow-up conversation or reference check.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C11_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "7aa5952e71f24dbbbe7b817738e4f7b34988fee8783975cc50600c0ea6123a6a",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:13:50",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L11\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L36\", \"L37\", \"L38\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"Board and CEO advisory: the consultant asked for a specific example (L37), and the candidate answered with general statements about being a trusted partner (L36, L38) without giving one.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Think of one specific recommendation you gave the CEO or the board. What was the issue, what did you recommend, and what happened as a result?\",\n    \"When a board or CEO decision depended on a people issue, what did you personally present, and how was your input received?\",\n    \"In the skills-based pay step, which decisions did you make yourself, and which were made by others at the table?\",\n    \"Since the skills-based pay step took effect, how have you measured whether it is working, and what did you change based on the results?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Board criterion: ask references specifically whether the candidate has advised the CEO or board on a people decision, and what that advice was.\",\n    \"Verify the modernization results (time to fill and 90-day turnover) with a reference who worked on the hiring redesign, and confirm the candidate's role in the design and rollout.\",\n    \"Confirm the candidate's role as lead negotiator in the two contract negotiations with a reference who sat on the other side of the table or on the company bargaining team.\",\n    \"If the board criterion remains unsupported after a follow-up conversation, the call would still be Hold, since no criterion is Not met. Revisit the call once the follow-up is complete.\"\n  ],\n  \"summary\": \"Rosalind meets the industry, team, labor, and modernization criteria with specific first-person evidence. They have 17 years of HR experience in consumer goods, grew an HR team from 11 to 17, led the company side in two union contract negotiations, and personally owned an hourly hiring redesign with measured results. The board criterion is not yet evidenced. When asked directly for a specific example of advising the CEO or board, the candidate gave only general answers. Recommend Hold pending a specific board advisory example from a follow-up conversation or reference check.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

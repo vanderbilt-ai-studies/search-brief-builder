@@ -1,0 +1,105 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L13",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36",
+        "L38"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L40",
+        "L42",
+        "L44",
+        "L46"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The headline modernization claim (40% turnover reduction and $25 million in annual savings across 14 plants, L20) is not personally owned by the candidate. The candidate later said their role was limited to designing and running a pilot at one plant (L22), and that they were not part of the company-wide rollout (L26, L28).",
+    "The plant-level result the candidate gave (first-year turnover from about 45% to about 33%, L24) does not reconcile with the 40% company-wide figure in L20, and the candidate could not explain how the $25 million was calculated (L22).",
+    "The candidate said they have led nothing comparable in their current role (L30)."
+  ],
+  "questions_for_candidate": [
+    "For the turnover results you described, which parts did you design, own, or measure yourself, and which were corporate decisions?",
+    "Your plant's first-year turnover fell from about 45% to about 33%. How was that measured, and which specific elements of the pilot do you believe drove the change?",
+    "Did you have any input into how the program was adapted or sequenced when it was extended beyond your plant?",
+    "Describe another HR change you led from start to finish where you were accountable for the results. What metric did you use, and what was your personal contribution?",
+    "In the union contract negotiation you led, what were the main issues on the table, what did you hold firm on, and where did you make trade-offs?",
+    "When you advised the CEO and board on the HR plan for the second plant, what were the board's main questions, and how did you respond?"
+  ],
+  "notes_for_consultant": [
+    "Reference check the turnover results with the former employer, focusing on the candidate's personal role in the pilot versus the corporate rollout and how the company-wide figures were calculated.",
+    "Verify the candidate's role in the most recent union contract negotiation through a reference who sat across the table or on the company side, such as the CEO or a labor counsel.",
+    "Verify the board presentation on the second plant through the CEO or a board member, if possible.",
+    "The modernization criterion is the only gap. If the candidate cannot show personal ownership of a measurable HR change in a follow-up conversation, the modernization rating should stay Partial or fall to Insufficient evidence.",
+    "The candidate's current team, industry, and governance experience appear strong and consistent across the transcript."
+  ],
+  "summary": "The candidate is a VP of HR at a food manufacturer with 1,400 employees, previously an HR manager in food manufacturing. They lead a team of 12 that they grew from 7, led the company side of a recent union contract negotiation, and advised the CEO and board on the HR plan for a second plant. The main gap is modernization: the headline company-wide turnover and savings results were corporate outcomes. The candidate's personal ownership is limited to designing and running a pilot at one plant, which reduced first-year turnover from about 45% to about 33%. Because modernization is Partial rather than Strong, the recommendation is Hold rather than Advance. Follow-up questions should focus on what the candidate personally owned and how the results were measured.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C10_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "d209dba6d54f2fa63d326cc7eaf518cd1fe34e70db11e5fb1d5ff1e4742da6c1",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:13:37",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L13\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\", \"L38\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L40\", \"L42\", \"L44\", \"L46\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The headline modernization claim (40% turnover reduction and $25 million in annual savings across 14 plants, L20) is not personally owned by the candidate. The candidate later said their role was limited to designing and running a pilot at one plant (L22), and that they were not part of the company-wide rollout (L26, L28).\",\n    \"The plant-level result the candidate gave (first-year turnover from about 45% to about 33%, L24) does not reconcile with the 40% company-wide figure in L20, and the candidate could not explain how the $25 million was calculated (L22).\",\n    \"The candidate said they have led nothing comparable in their current role (L30).\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the turnover results you described, which parts did you design, own, or measure yourself, and which were corporate decisions?\",\n    \"Your plant's first-year turnover fell from about 45% to about 33%. How was that measured, and which specific elements of the pilot do you believe drove the change?\",\n    \"Did you have any input into how the program was adapted or sequenced when it was extended beyond your plant?\",\n    \"Describe another HR change you led from start to finish where you were accountable for the results. What metric did you use, and what was your personal contribution?\",\n    \"In the union contract negotiation you led, what were the main issues on the table, what did you hold firm on, and where did you make trade-offs?\",\n    \"When you advised the CEO and board on the HR plan for the second plant, what were the board's main questions, and how did you respond?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference check the turnover results with the former employer, focusing on the candidate's personal role in the pilot versus the corporate rollout and how the company-wide figures were calculated.\",\n    \"Verify the candidate's role in the most recent union contract negotiation through a reference who sat across the table or on the company side, such as the CEO or a labor counsel.\",\n    \"Verify the board presentation on the second plant through the CEO or a board member, if possible.\",\n    \"The modernization criterion is the only gap. If the candidate cannot show personal ownership of a measurable HR change in a follow-up conversation, the modernization rating should stay Partial or fall to Insufficient evidence.\",\n    \"The candidate's current team, industry, and governance experience appear strong and consistent across the transcript.\"\n  ],\n  \"summary\": \"The candidate is a VP of HR at a food manufacturer with 1,400 employees, previously an HR manager in food manufacturing. They lead a team of 12 that they grew from 7, led the company side of a recent union contract negotiation, and advised the CEO and board on the HR plan for a second plant. The main gap is modernization: the headline company-wide turnover and savings results were corporate outcomes. The candidate's personal ownership is limited to designing and running a pilot at one plant, which reduced first-year turnover from about 45% to about 33%. Because modernization is Partial rather than Strong, the recommendation is Hold rather than Advance. Follow-up questions should focus on what the candidate personally owned and how the results were measured.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

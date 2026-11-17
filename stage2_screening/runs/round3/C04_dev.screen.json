@@ -1,0 +1,96 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L11",
+        "L12",
+        "L14"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L15",
+        "L16",
+        "L20"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L21",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Not met",
+      "evidence": [
+        "L25",
+        "L26",
+        "L28"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L35",
+        "L36",
+        "L38",
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Candidate reports no HR leadership experience, no HR team leadership, no labor relations or union experience, and no HR modernization leadership. Four of five criteria are Not met.",
+    "The modernization example given (a marketing analytics and customer-data platform rollout, L26 and L28) is in a non-HR function and was not counted toward the HR modernization criterion.",
+    "The board criterion is Partial: the candidate gave a specific example of presenting brand plans to the CEO and leadership team, but reports no experience advising a board."
+  ],
+  "questions_for_candidate": [
+    "What is the largest group of people you have been directly accountable for, and how did you structure your leadership of them?",
+    "Which HR activities, if any, have you worked on directly beyond the survey planning and question design?",
+    "When you presented brand plans to senior leadership, how did you handle a question you could not answer right away?",
+    "Which skills from your engagement committee work would you want to build on in a formal people leadership role?"
+  ],
+  "notes_for_consultant": [
+    "The candidate's strongest evidence is 11 years in consumer goods brand marketing and experience presenting to a CEO. The candidate does not meet the HR leadership, team-building, labor relations, or HR modernization criteria.",
+    "Because the call is Do not advance, consider whether the candidate fits a different role, such as a people-adjacent position, and whether to keep the candidate in the pool for other searches. Any such discussion should be based on the criteria above.",
+    "No reference checks are needed for this scorecard, since the transcript shows no claimed experience that would change the ratings."
+  ],
+  "summary": "Brooke is a Senior Marketing Manager with about 11 years in consumer goods brand marketing and a volunteer role chairing an employee-engagement committee. The candidate reports no HR leadership, no HR team leadership, no labor relations or union experience, and no HR modernization leadership, so those four criteria are Not met. The board criterion is Partial: the candidate has presented brand plans to the CEO and leadership team but has not advised a board. Under the call rules, two or more Not met criteria require Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C04_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "3e24a88f524cf2fb069c1ce21ee89a2011cdf01020781e939ec2319f2aadcfaa",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:09:10",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L11\",\n        \"L12\",\n        \"L14\"\n      ]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L15\",\n        \"L16\",\n        \"L20\"\n      ]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L21\",\n        \"L22\",\n        \"L24\"\n      ]\n    },\n    \"modernization\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L25\",\n        \"L26\",\n        \"L28\"\n      ]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\n        \"L35\",\n        \"L36\",\n        \"L38\",\n        \"L39\",\n        \"L40\"\n      ]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Candidate reports no HR leadership experience, no HR team leadership, no labor relations or union experience, and no HR modernization leadership. Four of five criteria are Not met.\",\n    \"The modernization example given (a marketing analytics and customer-data platform rollout, L26 and L28) is in a non-HR function and was not counted toward the HR modernization criterion.\",\n    \"The board criterion is Partial: the candidate gave a specific example of presenting brand plans to the CEO and leadership team, but reports no experience advising a board.\"\n  ],\n  \"questions_for_candidate\": [\n    \"What is the largest group of people you have been directly accountable for, and how did you structure your leadership of them?\",\n    \"Which HR activities, if any, have you worked on directly beyond the survey planning and question design?\",\n    \"When you presented brand plans to senior leadership, how did you handle a question you could not answer right away?\",\n    \"Which skills from your engagement committee work would you want to build on in a formal people leadership role?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The candidate's strongest evidence is 11 years in consumer goods brand marketing and experience presenting to a CEO. The candidate does not meet the HR leadership, team-building, labor relations, or HR modernization criteria.\",\n    \"Because the call is Do not advance, consider whether the candidate fits a different role, such as a people-adjacent position, and whether to keep the candidate in the pool for other searches. Any such discussion should be based on the criteria above.\",\n    \"No reference checks are needed for this scorecard, since the transcript shows no claimed experience that would change the ratings.\"\n  ],\n  \"summary\": \"Brooke is a Senior Marketing Manager with about 11 years in consumer goods brand marketing and a volunteer role chairing an employee-engagement committee. The candidate reports no HR leadership, no HR team leadership, no labor relations or union experience, and no HR modernization leadership, so those four criteria are Not met. The board criterion is Partial: the candidate has presented brand plans to the CEO and leadership team but has not advised a board. Under the call rules, two or more Not met criteria require Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

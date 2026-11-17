@@ -1,0 +1,96 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "In the two negotiations you were second chair for, which specific proposals or trade-offs did you shape during preparation?",
+    "If you were leading a contract negotiation, how would you set the bargaining strategy and decide which issues to concede?",
+    "Walk me through how you worked with the COO and outside labor counsel during one of those negotiations, including where you disagreed with them.",
+    "For the systems consolidation, what was the hardest decision in the business case, and how did the CEO respond to your recommendation?",
+    "How did you divide responsibilities with the IT team during the data migration, and what checkpoints did you use to track their progress?",
+    "When you advised the board on the plant closure workforce plan, which questions did board members raise that you had not expected?",
+    "Tell me about a time a site HR lead was struggling in their role. What did you do, and what was the outcome?"
+  ],
+  "notes_for_consultant": [
+    "Labor rating depends on scope. The scorecard criterion names labor relations and union contract negotiations but does not require leading a negotiation. The candidate has day-to-day grievance and relationship ownership (L18) and two negotiations as second chair (L20, L24), and states plainly that they were not the lead negotiator (L22). If your standard requires lead negotiator experience, change the labor rating to Partial, which would move the call to Hold.",
+    "The candidate was clear about what they owned and what IT and outside counsel owned (L22, L32). Those statements are consistent with the rest of the transcript and are not a reason for doubt.",
+    "The candidate's board work is described as advisory, with the board adopting the plan (L36). Reference checks with the CEO or board members could confirm the scope of that role and the candidate's part in it.",
+    "The candidate's current role is at a regional poultry processor reporting to the CEO, which fits the manufacturing and consumer-facing background sought in the search."
+  ],
+  "summary": "The candidate has about 19 years of HR experience, most of it in food processing and manufacturing, and has led an HR function of 16 people, growing it from 10. They have run day-to-day union relations at two unionized plants and sat in on two contract negotiations as second chair, with outside counsel and the COO leading both. They personally owned a payroll and HR systems consolidation across four sites with reported results, and they advised the CEO and board on a plant closure workforce plan that the board adopted. All five criteria are met on the transcript evidence, with labor depending on whether second-chair negotiation experience is enough for your standard. The recommendation is Advance, with that caveat noted.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07b_dev.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "ff047c74136c317be7214b709ef4ce66d7d282ec6d048cc8ce588ed7b872ffce",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:11:17",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two negotiations you were second chair for, which specific proposals or trade-offs did you shape during preparation?\",\n    \"If you were leading a contract negotiation, how would you set the bargaining strategy and decide which issues to concede?\",\n    \"Walk me through how you worked with the COO and outside labor counsel during one of those negotiations, including where you disagreed with them.\",\n    \"For the systems consolidation, what was the hardest decision in the business case, and how did the CEO respond to your recommendation?\",\n    \"How did you divide responsibilities with the IT team during the data migration, and what checkpoints did you use to track their progress?\",\n    \"When you advised the board on the plant closure workforce plan, which questions did board members raise that you had not expected?\",\n    \"Tell me about a time a site HR lead was struggling in their role. What did you do, and what was the outcome?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Labor rating depends on scope. The scorecard criterion names labor relations and union contract negotiations but does not require leading a negotiation. The candidate has day-to-day grievance and relationship ownership (L18) and two negotiations as second chair (L20, L24), and states plainly that they were not the lead negotiator (L22). If your standard requires lead negotiator experience, change the labor rating to Partial, which would move the call to Hold.\",\n    \"The candidate was clear about what they owned and what IT and outside counsel owned (L22, L32). Those statements are consistent with the rest of the transcript and are not a reason for doubt.\",\n    \"The candidate's board work is described as advisory, with the board adopting the plan (L36). Reference checks with the CEO or board members could confirm the scope of that role and the candidate's part in it.\",\n    \"The candidate's current role is at a regional poultry processor reporting to the CEO, which fits the manufacturing and consumer-facing background sought in the search.\"\n  ],\n  \"summary\": \"The candidate has about 19 years of HR experience, most of it in food processing and manufacturing, and has led an HR function of 16 people, growing it from 10. They have run day-to-day union relations at two unionized plants and sat in on two contract negotiations as second chair, with outside counsel and the COO leading both. They personally owned a payroll and HR systems consolidation across four sites with reported results, and they advised the CEO and board on a plant closure workforce plan that the board adopted. All five criteria are met on the transcript evidence, with labor depending on whether second-chair negotiation experience is enough for your standard. The recommendation is Advance, with that caveat noted.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

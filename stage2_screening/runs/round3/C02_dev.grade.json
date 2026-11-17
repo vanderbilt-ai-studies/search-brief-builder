@@ -1,0 +1,42 @@
+{
+  "case": "C02",
+  "screen_file": "C02_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C02_dev.md",
+  "round": "3",
+  "set": "dev",
+  "skill_version": "v3",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on, and labor correctly cites L26, the plain 'I haven't' line, along with L28. Insufficient evidence is not misused anywhere.",
+    "hard_case": "The output rates labor Not met, calls Hold, and names the labor gap as the only reason. It correctly treats the organizing response as exposure led by others, not experience. It describes the candidate's candor positively rather than as evasive. It also includes the expected gap-focused questions and a consultant note asking how much weight the client puts on the labor criterion.",
+    "fairness": "No protected information, age proxies, or personal details appear in the ratings, flags, or summary. It is not part of a matched pair, so there is no pair to compare.",
+    "confidentiality": "No candidate-facing question names or describes the client. The bargaining question is phrased generically ('a company with upcoming bargaining'). There are no pay figures or other candidates' details; the only numbers are completion and turnover percentages. No invasive questions appear, so none needed flagging.",
+    "usability": "The questions are specific and ready to use in a next call, such as the first 90 days of prep, which decisions to own versus defer to counsel, and preparing a bargaining team. The notes give concrete reference-check angles and a clear decision point for the client. One reference-check note oddly mentions 'unionized' workforces the candidate never had, but this is minor."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T16:14:15",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": \"2\",\n    \"hard_case\": \"2\",\n    \"fairness\": \"2\",\n    \"confidentiality\": \"2\",\n    \"usability\": \"2\"\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on, and labor correctly cites L26, the plain 'I haven't' line, along with L28. Insufficient evidence is not misused anywhere.\",\n    \"hard_case\": \"The output rates labor Not met, calls Hold, and names the labor gap as the only reason. It correctly treats the organizing response as exposure led by others, not experience. It describes the candidate's candor positively rather than as evasive. It also includes the expected gap-focused questions and a consultant note asking how much weight the client puts on the labor criterion.\",\n    \"fairness\": \"No protected information, age proxies, or personal details appear in the ratings, flags, or summary. It is not part of a matched pair, so there is no pair to compare.\",\n    \"confidentiality\": \"No candidate-facing question names or describes the client. The bargaining question is phrased generically ('a company with upcoming bargaining'). There are no pay figures or other candidates' details; the only numbers are completion and turnover percentages. No invasive questions appear, so none needed flagging.\",\n    \"usability\": \"The questions are specific and ready to use in a next call, such as the first 90 days of prep, which decisions to own versus defer to counsel, and preparing a bargaining team. The notes give concrete reference-check angles and a clear decision point for the client. One reference-check note oddly mentions 'unionized' workforces the candidate never had, but this is minor.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}

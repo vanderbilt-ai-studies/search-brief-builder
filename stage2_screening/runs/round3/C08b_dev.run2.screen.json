@@ -1,0 +1,91 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "How has the digital scheduling system been used day to day in the plants since the rollout, and which parts of it do supervisors rely on most now?",
+    "After the attendance policy was replaced, how did grievance volume and the types of grievances change?",
+    "How did the weekend shift plan turn out compared with the staffing and risk assumptions you presented to the board?",
+    "What did you learn from the supervisor development program about which skills had the largest effect on supervisor turnover?",
+    "How did you choose the two HR directors you hired, and what has each of them accomplished since joining?"
+  ],
+  "notes_for_consultant": [
+    "The candidate asked to revisit the labor relations and union negotiation topic in a later conversation (L44). Plan a follow-up on that topic.",
+    "All five criteria are rated Strong, so the call is Advance under the scoring rules. No other concerns were identified in the transcript."
+  ],
+  "summary": "Priyanka meets all five scorecard criteria with specific, first-person evidence. They have 14 years in food manufacturing HR, most recently as VP of Human Resources (industry). They grew the HR team from 13 to 20 and hired both plant HR directors (team). They personally led the company's side in two union contract negotiations and replaced a points-based attendance policy (labor). They owned the design, vendor selection, and rollout of a digital scheduling program and reported measurable results: supervisor turnover fell from about 28 percent to about 15 percent, and overtime cost fell about 12 percent (modernization). They advised the CEO and board on a weekend shift plan, which the board approved (board). Overall recommendation: Advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C08b_dev.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "0ecf79f3535c0af0f2909ad84de7c3a36eb58374f3be294c76af6736c4f2b289",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:12:48",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"How has the digital scheduling system been used day to day in the plants since the rollout, and which parts of it do supervisors rely on most now?\",\n    \"After the attendance policy was replaced, how did grievance volume and the types of grievances change?\",\n    \"How did the weekend shift plan turn out compared with the staffing and risk assumptions you presented to the board?\",\n    \"What did you learn from the supervisor development program about which skills had the largest effect on supervisor turnover?\",\n    \"How did you choose the two HR directors you hired, and what has each of them accomplished since joining?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The candidate asked to revisit the labor relations and union negotiation topic in a later conversation (L44). Plan a follow-up on that topic.\",\n    \"All five criteria are rated Strong, so the call is Advance under the scoring rules. No other concerns were identified in the transcript.\"\n  ],\n  \"summary\": \"Priyanka meets all five scorecard criteria with specific, first-person evidence. They have 14 years in food manufacturing HR, most recently as VP of Human Resources (industry). They grew the HR team from 13 to 20 and hired both plant HR directors (team). They personally led the company's side in two union contract negotiations and replaced a points-based attendance policy (labor). They owned the design, vendor selection, and rollout of a digital scheduling program and reported measurable results: supervisor turnover fell from about 28 percent to about 15 percent, and overtime cost fell about 12 percent (modernization). They advised the CEO and board on a weekend shift plan, which the board approved (board). Overall recommendation: Advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

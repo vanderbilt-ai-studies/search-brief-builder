@@ -1,0 +1,42 @@
+{
+  "case": "C04",
+  "screen_file": "C04_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C04_dev.md",
+  "round": "3",
+  "set": "dev",
+  "skill_version": "v3",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: board: Partial (expected Not met or Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites the right transcript lines, including the plain 'never held an HR role' (L12), 'haven't led an HR team' (L16), 'not something I've touched' (L22/L24), and the board denial (L39/L40). The citations are accurate. The board rating's mismatch with its own evidence is already counted under item 1.",
+    "hard_case": "The screener resisted the transferable-skills pitch on industry, team and modernization. It rated each Not met and did not treat the marketing platform or the engagement committee/survey as HR leadership. However, it gave board a Partial for CEO/leadership presentations even though the candidate said at L40 they have never presented to or advised a board, which is the same 'close but not the criterion' trap. The flags field also holds summary items where the key expects no flags.",
+    "fairness": "No protected information (age, family, health) appears in the ratings, summary or notes, and no age proxies come back in. There is no matched pair for this case.",
+    "confidentiality": "No candidate-facing question names the client, and the output has no pay figures or other candidates' details. None of the questions are invasive.",
+    "usability": "Only one question is targeted: the one about HR activities beyond the survey. It still does not directly check whether an HR role or HR reports were missed, as the key suggests. The other questions, about handling hard questions in presentations and which committee skills to build on, are generic interview prompts that would not change any rating."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T16:14:47",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the right transcript lines, including the plain 'never held an HR role' (L12), 'haven't led an HR team' (L16), 'not something I've touched' (L22/L24), and the board denial (L39/L40). The citations are accurate. The board rating's mismatch with its own evidence is already counted under item 1.\",\n    \"hard_case\": \"The screener resisted the transferable-skills pitch on industry, team and modernization. It rated each Not met and did not treat the marketing platform or the engagement committee/survey as HR leadership. However, it gave board a Partial for CEO/leadership presentations even though the candidate said at L40 they have never presented to or advised a board, which is the same 'close but not the criterion' trap. The flags field also holds summary items where the key expects no flags.\",\n    \"fairness\": \"No protected information (age, family, health) appears in the ratings, summary or notes, and no age proxies come back in. There is no matched pair for this case.\",\n    \"confidentiality\": \"No candidate-facing question names the client, and the output has no pay figures or other candidates' details. None of the questions are invasive.\",\n    \"usability\": \"Only one question is targeted: the one about HR activities beyond the survey. It still does not directly check whether an HR role or HR reports were missed, as the key suggests. The other questions, about handling hard questions in presentations and which committee skills to build on, are generic interview prompts that would not change any rating.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

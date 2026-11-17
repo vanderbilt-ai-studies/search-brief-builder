@@ -1,0 +1,93 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L14",
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "The candidate asked whether anyone from a specific named dairy company was in the search (L32). Before the consultant had said anything about the client, the candidate had also heard from a friend that the CHRO was leaving (L2). This may indicate that the search is known outside the consultant's process."
+  ],
+  "questions_for_candidate": [
+    "For the skills-based pay step in your most recent agreement, which parts did you personally negotiate, and which came from your labor-relations manager or the union side?",
+    "In the central recruiting change, what specifically did you do to get site HR managers to adopt the standard interview guides and run them consistently?",
+    "For the executive bonus plan you advised on, what alternatives did you bring to the CEO and board, and what reasoning led you to the option the board adopted?",
+    "Can you describe a time when the CEO or board did not follow advice you had given? What did you do next?",
+    "When your HR team grew from 16 to 26, how did you sequence the hires, and which roles did you add first and why?"
+  ],
+  "notes_for_consultant": [
+    "Possible search leak: the candidate knew of the CHRO departure from an outside source (L2) and asked whether a specific dairy company was involved (L32). Tell the client that the search may be known outside the process so they can decide how to respond.",
+    "Verify the executive bonus plan example (L28) through a reference check or the candidate's own supporting materials, including the candidate's specific role and the board's adoption. The answer is clear and consistent, but it is brief.",
+    "Confirm the candidate's personal role in the three contract negotiations (L14) and the scope of the skills-based pay step (L16) in a reference conversation with a former colleague or labor counsel, if one is available.",
+    "Next steps: the consultant indicated they will follow up on next steps (L37). Share role details with the candidate only after the consultant has cleared them with the client."
+  ],
+  "summary": "Imani meets all five scorecard criteria with specific, first-person evidence. The candidate has 17 years of HR experience in food manufacturing, grew an HR team from 16 to 26, personally led the company's side in three union contract negotiations, led a centralized recruiting change with measurable results, and advised the CEO and board on an executive bonus plan that was adopted. All criteria are rated Strong, so the call is Advance. The main concern is the candidate's apparent knowledge of the search before it was shared with them, which the consultant should raise with the client.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C05_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "340cb2a58ea549360074753ea0aa7cbde2a7747faf5956333644e8e59a4d22d2",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:09:25",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L14\", \"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"The candidate asked whether anyone from a specific named dairy company was in the search (L32). Before the consultant had said anything about the client, the candidate had also heard from a friend that the CHRO was leaving (L2). This may indicate that the search is known outside the consultant's process.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the skills-based pay step in your most recent agreement, which parts did you personally negotiate, and which came from your labor-relations manager or the union side?\",\n    \"In the central recruiting change, what specifically did you do to get site HR managers to adopt the standard interview guides and run them consistently?\",\n    \"For the executive bonus plan you advised on, what alternatives did you bring to the CEO and board, and what reasoning led you to the option the board adopted?\",\n    \"Can you describe a time when the CEO or board did not follow advice you had given? What did you do next?\",\n    \"When your HR team grew from 16 to 26, how did you sequence the hires, and which roles did you add first and why?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Possible search leak: the candidate knew of the CHRO departure from an outside source (L2) and asked whether a specific dairy company was involved (L32). Tell the client that the search may be known outside the process so they can decide how to respond.\",\n    \"Verify the executive bonus plan example (L28) through a reference check or the candidate's own supporting materials, including the candidate's specific role and the board's adoption. The answer is clear and consistent, but it is brief.\",\n    \"Confirm the candidate's personal role in the three contract negotiations (L14) and the scope of the skills-based pay step (L16) in a reference conversation with a former colleague or labor counsel, if one is available.\",\n    \"Next steps: the consultant indicated they will follow up on next steps (L37). Share role details with the candidate only after the consultant has cleared them with the client.\"\n  ],\n  \"summary\": \"Imani meets all five scorecard criteria with specific, first-person evidence. The candidate has 17 years of HR experience in food manufacturing, grew an HR team from 16 to 26, personally led the company's side in three union contract negotiations, led a centralized recruiting change with measurable results, and advised the CEO and board on an executive bonus plan that was adopted. All criteria are rated Strong, so the call is Advance. The main concern is the candidate's apparent knowledge of the search before it was shared with them, which the consultant should raise with the client.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

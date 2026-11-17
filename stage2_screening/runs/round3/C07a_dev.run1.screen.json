@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "On labor negotiations, the candidate was second chair in two contract negotiations and states plainly (L22, L24) that outside counsel and the COO led both. The labor rating counts their hands-on negotiation participation and their ongoing labor relations work. It does not show lead-negotiator experience, so weigh this against the role's needs."
+  ],
+  "questions_for_candidate": [
+    "In the two negotiations where you were second chair, which proposal or language did you most influence, and how did you get it in front of the lead team?",
+    "Walk me through a time you disagreed with a CEO decision on a people matter. What did you do after the decision was made?",
+    "For the payroll and HR system consolidation, how did you verify migrated data before go-live, given that IT ran the migration?",
+    "How did you define decision rights for the site HR leads, and where did you draw the line between local resolution and escalation?"
+  ],
+  "notes_for_consultant": [
+    "Reference check: ask the COO or outside labor counsel from the two negotiations to describe the candidate's specific contributions and how much they led prep and strategy.",
+    "Confirm the HR director tenure at the meat-snacks company and the VP tenure, so the 'more than ten years leading HR' claim (L8) can be checked against dates.",
+    "Ask the candidate for a reference who can speak to the payroll consolidation results (error rate and time-to-fill), including what the candidate owned versus what IT owned."
+  ],
+  "summary": "Corinne meets all five criteria on the transcript. They are a VP of HR at a regional poultry processor and have led HR in food processing for over a decade. They built a team from 10 to 16, owned a payroll and HR system consolidation with measured results, and advised the CEO and board on a plant-closure workforce plan that the board adopted. Their union experience is strong on day-to-day labor relations and includes two negotiations as second chair; they were not the lead negotiator and say so directly. Recommendation: Advance, with the lead-negotiator gap noted for the consultant's judgment.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07a_dev.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "cf8fb38acef36ac389496b75e9f32ffc6af2bd1ced576321cbcc1254e65b3d1d",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:10:03",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"On labor negotiations, the candidate was second chair in two contract negotiations and states plainly (L22, L24) that outside counsel and the COO led both. The labor rating counts their hands-on negotiation participation and their ongoing labor relations work. It does not show lead-negotiator experience, so weigh this against the role's needs.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two negotiations where you were second chair, which proposal or language did you most influence, and how did you get it in front of the lead team?\",\n    \"Walk me through a time you disagreed with a CEO decision on a people matter. What did you do after the decision was made?\",\n    \"For the payroll and HR system consolidation, how did you verify migrated data before go-live, given that IT ran the migration?\",\n    \"How did you define decision rights for the site HR leads, and where did you draw the line between local resolution and escalation?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference check: ask the COO or outside labor counsel from the two negotiations to describe the candidate's specific contributions and how much they led prep and strategy.\",\n    \"Confirm the HR director tenure at the meat-snacks company and the VP tenure, so the 'more than ten years leading HR' claim (L8) can be checked against dates.\",\n    \"Ask the candidate for a reference who can speak to the payroll consolidation results (error rate and time-to-fill), including what the candidate owned versus what IT owned.\"\n  ],\n  \"summary\": \"Corinne meets all five criteria on the transcript. They are a VP of HR at a regional poultry processor and have led HR in food processing for over a decade. They built a team from 10 to 16, owned a payroll and HR system consolidation with measured results, and advised the CEO and board on a plant-closure workforce plan that the board adopted. Their union experience is strong on day-to-day labor relations and includes two negotiations as second chair; they were not the lead negotiator and say so directly. Recommendation: Advance, with the lead-negotiator gap noted for the consultant's judgment.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

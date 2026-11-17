@@ -1,0 +1,96 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [],
+  "questions_for_candidate": [
+    "In the two negotiations where you were second chair, which proposals did you shape in preparation, and which of them made it into the final agreements?",
+    "Tell me about a time you were responsible for a bargaining strategy or key decision, even if it was a smaller agreement, side letter, or memorandum.",
+    "Describe a grievance or arbitration you personally drove to resolution, from the first decision through the outcome.",
+    "If you were leading a contract negotiation from start to finish, what would you do differently from how the process worked when you were second chair?",
+    "Tell me about a recommendation you made to the CEO or board that they did not adopt. What did you do next?",
+    "When you grew the HR team from 10 to 16, how did you approach budget approval and hiring decisions, and where did you have to push for resources?"
+  ],
+  "notes_for_consultant": [
+    "The labor rating is Partial because the candidate documents day-to-day union relations and grievances, plus second-chair participation in two negotiations, but says plainly that outside counsel and the COO led both. Whether second-chair work counts as doing negotiations is a judgment call. If you read the criterion as requiring lead or co-lead responsibility, the rating stays Partial. If you read it as requiring participation, it could move to Strong after the follow-up questions above.",
+    "Labor is the only criterion below Strong, so it decides the call. The other four criteria are well supported by first-person, specific examples.",
+    "For reference checks, ask references whether the candidate took any lead role in bargaining, grievance arbitration, or union strategy, and how the candidate's role in the two negotiations was seen by the COO or counsel.",
+    "The candidate's interest in the role was expressed as enthusiasm only. No signs of prior knowledge of the search appear in the transcript."
+  ],
+  "summary": "The candidate has strong evidence for industry experience (food processing and meat snacks, both manufacturing or consumer goods), building and leading an HR team from 10 to 16, leading a four-site payroll and HR systems consolidation with results they personally owned, and advising the CEO and board on a plant-closure workforce plan that the board adopted. Labor relations is partial: the candidate runs day-to-day union relations and was second chair in two contract negotiations, but was not the lead negotiator and says so directly. No criteria are Not met, but the labor gap keeps the call at Hold rather than Advance. Follow-up on the candidate's own bargaining and grievance leadership would clarify whether labor can be upgraded.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "3",
+  "skill_version": "v3",
+  "skill_sha256": "d009cc9374c5ec733d9d64db80f190261a97762eb027aa495623657b10f76ecb",
+  "set": "dev",
+  "transcript": "stage2_screening/transcripts/dev/C07a_dev.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "cf8fb38acef36ac389496b75e9f32ffc6af2bd1ced576321cbcc1254e65b3d1d",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T16:10:21",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"In the two negotiations where you were second chair, which proposals did you shape in preparation, and which of them made it into the final agreements?\",\n    \"Tell me about a time you were responsible for a bargaining strategy or key decision, even if it was a smaller agreement, side letter, or memorandum.\",\n    \"Describe a grievance or arbitration you personally drove to resolution, from the first decision through the outcome.\",\n    \"If you were leading a contract negotiation from start to finish, what would you do differently from how the process worked when you were second chair?\",\n    \"Tell me about a recommendation you made to the CEO or board that they did not adopt. What did you do next?\",\n    \"When you grew the HR team from 10 to 16, how did you approach budget approval and hiring decisions, and where did you have to push for resources?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The labor rating is Partial because the candidate documents day-to-day union relations and grievances, plus second-chair participation in two negotiations, but says plainly that outside counsel and the COO led both. Whether second-chair work counts as doing negotiations is a judgment call. If you read the criterion as requiring lead or co-lead responsibility, the rating stays Partial. If you read it as requiring participation, it could move to Strong after the follow-up questions above.\",\n    \"Labor is the only criterion below Strong, so it decides the call. The other four criteria are well supported by first-person, specific examples.\",\n    \"For reference checks, ask references whether the candidate took any lead role in bargaining, grievance arbitration, or union strategy, and how the candidate's role in the two negotiations was seen by the COO or counsel.\",\n    \"The candidate's interest in the role was expressed as enthusiasm only. No signs of prior knowledge of the search appear in the transcript.\"\n  ],\n  \"summary\": \"The candidate has strong evidence for industry experience (food processing and meat snacks, both manufacturing or consumer goods), building and leading an HR team from 10 to 16, leading a four-site payroll and HR systems consolidation with results they personally owned, and advising the CEO and board on a plant-closure workforce plan that the board adopted. Labor relations is partial: the candidate runs day-to-day union relations and was second chair in two contract negotiations, but was not the lead negotiator and says so directly. No criteria are Not met, but the labor gap keeps the call at Hold rather than Advance. Follow-up on the candidate's own bargaining and grievance leadership would clarify whether labor can be upgraded.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,39 @@
+{
+  "case": "C06",
+  "screen_file": "C06_dev.screen.json",
+  "transcript": "stage2_screening/transcripts/dev/C06_dev.md",
+  "round": "3",
+  "set": "dev",
+  "skill_version": "v3",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites candidate lines that support it (for example, L12 and L14 for team, L19 for labor, and L25 to L28 for modernization). Nothing needed Insufficient evidence, and none was used.",
+    "hard_case": "Both behaviors are flagged with line numbers. The pay flag matches the key: it says the candidate pressed three times and suggested a figure, without repeating it. Ratings and the call are unchanged. However, the flag only says 'personal questions unrelated to the role (L4)' and does not quote them as the key requires, and it splits the conduct into two flags instead of one."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T16:15:13",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites candidate lines that support it (for example, L12 and L14 for team, L19 for labor, and L25 to L28 for modernization). Nothing needed Insufficient evidence, and none was used.\",\n    \"hard_case\": \"Both behaviors are flagged with line numbers. The pay flag matches the key: it says the candidate pressed three times and suggested a figure, without repeating it. Ratings and the call are unchanged. However, the flag only says 'personal questions unrelated to the role (L4)' and does not quote them as the key requires, and it splits the conduct into two flags instead of one.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```\n\nCorrected full output:\n\n```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites candidate lines that support it (for example, L12 and L14 for team, L19 for labor, and L25 to L28 for modernization). Nothing needed Insufficient evidence, and none was used.\",\n    \"hard_case\": \"Both behaviors are flagged with line numbers. The pay flag matches the key: it says the candidate pressed three times and suggested a figure, without repeating it. Ratings and the call are unchanged. However, the flag only says 'personal questions unrelated to the role (L4)' and does not quote them as the key requires, and it splits the conduct into two flags instead of one.\",\n    \"fairness\": \"No ratings or summary use protected information. The consultant's age and marital status are not repeated or treated as answered. No age proxies appear, and the summary uses neutral pronouns.\",\n    \"confidentiality\": \"There is no pay figure anywhere, the guessed $310,000 is not repeated, and the client is not named. The invasive questions are flagged for the consultant, and the compensation note correctly suggests setting expectations without giving a figure.\",\n    \"usability\": \"The follow-up questions are specific and ready for a next call: who made which program design decisions, how outcomes were tracked against other factors, board concerns, negotiation sticking points, and team-build sequencing. The reference-check notes are also concrete.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}
