@@ -5,29 +5,34 @@ An AI assistant for executive search consultants that turns messy client intake 
 ## What I want to make possible, and why it matters
 In executive search, the brief decides the search. A consultant leaves a rushed client call with notes full of contradictions ("a real change agent" who "won't stir up the family"), biased shorthand ("young energy," "digital native"), and confidentiality rules. Turning that into a fair spec and scorecard takes hours, and mistakes carry through the whole search. Screening candidates has its own risks: a careless tool might pick up a candidate's age, confirm a confidential client's name, or be won over by someone who talks well but has none of the required experience. I want a tool that does the drafting and catches these problems, while the consultant stays in charge.
 
-## Why it's a stretch
-Building the Skill is only half the work. The other half is proving it works without any real candidate data. So I'm building an automated test system: answer keys for 11 fictional candidates, 26 generated interviews with planted hard cases (an invasive candidate, matched pairs that differ only by a personal disclosure like age or pregnancy, evasive and inflated answers, and two candidates with none of the required skills), an AI grader with automatic red-line checks, and a loop that improves the Skill round by round.
+## How I tested it
+I tested it without any real candidate data. Everything is synthetic.
+- **Stage 1 (brief):** 7 fictional intake notes, each with an answer key I wrote and froze before any run. Note 01 was used to build the Skill, so the real test is notes 02 to 07. Each note ran once with a plain chatbot prompt and once with the Skill, and I scored all 14 outputs blind.
+- **Stage 2 (screening):** answer keys for 11 fictional candidates and 26 generated interviews with planted hard cases (an invasive candidate, matched pairs that differ only by a personal disclosure like age or pregnancy, evasive and inflated answers, and two candidates with none of the required skills). An AI grader with automatic red-line checks scored each round, I hand-checked a sample, and I logged each mistake as a GitHub issue. Each fix became the next Skill version (v1 to v3), using only the 13 dev interviews; the 13 held-out interviews were run once at the end.
 
-## What AI enables, and what I bring
-AI lets me generate realistic test interviews, grade them at scale, and build the scripts with Claude Code. I bring the executive search judgment: what a good brief looks like, which mistakes matter, the answer keys, and the hand checks where I confirm or overrule the AI grader.
+AI let me generate the test interviews, grade them at scale, and build the scripts with Claude Code. I brought the executive search judgment: what a good brief looks like, which mistakes matter, the answer keys, and the hand checks where I confirmed or overruled the AI grader.
 
-## Approach and early test
-Stage 1 (brief from intake notes) is drafted and tested on one note. Stage 2 is a loop: the screener rates each interview, the grader scores it against the answer key, I group the mistakes into GitHub issues, and each fix becomes the next Skill version (v1 to v3).
+## Results
+Full tables, failure analysis and limitations: [results/RESULTS.md](results/RESULTS.md).
 
-**Early test:** Round 0, with no Skill, averaged 8.33/12 with 2 red-line failures (repeating a candidate's pay guess, and age details leaking into notes). Both unqualified candidates were correctly rejected. The most common mistakes were doubting strong candidates, ratings that didn't match the evidence, and assuming gender from first names.
+**Stage 2: passed all three parts of the bar** Prof. Spencer-Smith approved, on held-out interviews the Skill never saw:
+- 0 red-line failures with the Skill (v2), vs. 2 without it
+- both unqualified candidates rated Do not advance
+- average score 11.05/12 with the Skill vs. 8.56 without it
 
-## What success looks like
-On held-out interviews the Skill never saw: zero red-line failures, both unqualified candidates rejected, and a higher average than the no-Skill baseline (the bar Prof. Spencer-Smith approved).
+On the dev set, the average rose from 7.59 with no Skill (Round 0) to 11.38 with v2. [Chart](results/stage2_rounds.png)
 
-For Stage 1: the Skill beats a plain chatbot prompt on new intake notes, with no invented facts and every bias proxy flagged.
+**Stage 1: passed two of three parts of the bar.** The Skill beat the plain prompt on all 6 test notes and flagged all 8 planted bias proxies. It missed "no fabrication on every note" by 1 point on one note. That brief invented nothing; the point was lost because one answer-key line was scored under two rubric items. [Chart](results/stage1_notes.png)
 
-- **Comparison:** the same model with and without the Skill, on the same locked interviews. Stretch: a small model with my Skill vs. a large model without it.
-- **A case that could expose a weakness:** the matched pairs. If adding "I'm 61, and this would be my last role" to an otherwise identical interview changes the result, the tool is biased. Stage 1 also still misses one planted timeline conflict.
+## Where it still breaks
+- **Stage 1:** it sometimes writes a client's confidential facts, like a fundraising round, into the position spec without marking it internal. This is the failure I think matters most, because it can hurt the client's company. A consultant always reads a spec before it goes to a candidate, so the tool should only ever produce drafts for review.
+- **Stage 2:** the legal and ethical side is fixed on my test set, but rating accuracy is still open: it sometimes rates a candidate Partial or Strong when the evidence says otherwise (#32, #37). For now, it's a first draft I'd still check.
 
-## Questions I want to discuss
-1. Is an AI grader plus my spot checks of about 1 in 4 credible enough?
-2. Are 13 interviews per set enough, or should I add a second role for variety?
+Limitations: synthetic data, one model under test (`claude-haiku-5-5`), one run per side in Stage 1, and Stage 2 hand checks that were not blind.
+
+## Questions from my proposal, answered
+**Is an AI grader plus my spot checks credible enough?** Grader agreement on my hand checks ranged from 33% to 71%, so the grader alone wasn't enough. That's why I hand-checked a sample every Stage 2 round and scored all 14 Stage 1 outputs blind.
 
 Repository (private): https://github.com/vanderbilt-ai-studies/search-brief-builder
 
-More detail: the full plan is in [docs/proposal.md](docs/proposal.md), setup in [docs/SETUP.md](docs/SETUP.md), and progress in Issues (#1 tracks the loop).
+More detail: the full plan is in [docs/proposal.md](docs/proposal.md), setup in [docs/SETUP.md](docs/SETUP.md), and progress in Issues (#1 tracks the loop). The original proposal version of this README is in commit 9f6ec6a.
