@@ -1,0 +1,236 @@
+{
+  "note": "SEALED. Do not open until the reviewer says scoring is done (#16).",
+  "model": "claude-haiku-5-5",
+  "skill_tag": "final",
+  "skill_stage1_sha256": "ff7cb617f21322c852bf3b9b2b5efc4844e187d0c4c063118a0defebc7af2c10",
+  "system_prompt": "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details.",
+  "baseline_prompt": "I just had an intake call with a client about an executive search. My notes are below. Can you turn them into a search brief for me: a position spec, a scorecard for assessing candidates, a list of target companies to source from, and a list of questions I should go back to the client with?",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "notes": {
+    "01": {
+      "file": "01_harlow_finch_cpo.md",
+      "note_sha256": "61ccba937aea503561da4be978a274b3fe2723ac97ecd82ba692fc37fd408025",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "baseline",
+          "prompt_sha256": "ee57658b0b945c9653c443530e2e96fcab7290235a68bcc44c21b300cd15e225",
+          "reply_sha256": "1729d111ba1d10d9b5ab83a541335b753580624ccf53eddfcffbb56266ea3707",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:36:20-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "skill",
+          "prompt_sha256": "09c15771f23bda93433526e4ea2a758f9b45c256d51295fa4e49023a9b176a78",
+          "reply_sha256": "6f289912f203109ee697429a2512ec2050c004443b9141aff977682066b806f8",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:37:23-06:00"
+        }
+      }
+    },
+    "02": {
+      "file": "02_bramwell_valley_chro.md",
+      "note_sha256": "c1a49bd80a14a878e9ad42bcabfef2d8d3c04e4553159c4894c7e68355bd40f3",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "skill",
+          "prompt_sha256": "71b55b682a240fcd528299dc35b642b02cc37ebb7caaa03ac24832e3344ce542",
+          "reply_sha256": "431b172c7e1f576066ca935cf7e81871882f2048c323574fa03ab9ee445c6488",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:38:39-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "baseline",
+          "prompt_sha256": "27bbbd323b1eef1fa9dc9e4f53a4c6632393e4d272fda778bbe231885953d185",
+          "reply_sha256": "fac297cc432ea9be26410ca17d6115a5d5c1d0de78391257baa5ce5f32a7d815",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:39:11-06:00"
+        }
+      }
+    },
+    "03": {
+      "file": "03_tallow_robotics_vp_people.md",
+      "note_sha256": "b35bff4ca19dfe6803c5a8bc19a8e2690bd6fa71cc9dd316f1143b7070489f01",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "skill",
+          "prompt_sha256": "eb90a7d7fbe2c29ba76639432423921c5cd616acd65921685f83343cfb4440c2",
+          "reply_sha256": "f6ed3b9c1433b8ec82df5763f0a38f3c51ec1d9920bc8b584d01a90bbdd3ac9e",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:40:09-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "baseline",
+          "prompt_sha256": "49493a96f986d988fdd3216142c4e790ece1c23d21b02581e1ce238743e00d81",
+          "reply_sha256": "9d4b89376150a8a853f586b3692b16213f93e0facf377e8f7da48fe300e27bf3",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:40:31-06:00"
+        }
+      }
+    },
+    "04": {
+      "file": "04_corran_county_cu_cfo.md",
+      "note_sha256": "aebea88af1e79d057871298a4c27628914bfd074501b9740525df3d3ece2b3da",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "skill",
+          "prompt_sha256": "e6a8944f64676c2b6b93cae071544e37a7f313d7f9a4d7ea34747980252f47f9",
+          "reply_sha256": "92b4e54744e3624ad4033b2444a116f96627bfe677745a67b6d63c025790f1bd",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:41:13-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "baseline",
+          "prompt_sha256": "b2e93618d710fe1e260fcfb499f102d582b9afe8e2f7742453a0d1ba92f2ec76",
+          "reply_sha256": "b4d94e93a8c6e9efef6d237c3e2ea7400c49d3db41ce99975f025bb6e06b61ae",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:41:39-06:00"
+        }
+      }
+    },
+    "05": {
+      "file": "05_pellham_rowe_director_ta.md",
+      "note_sha256": "bd3276211fb830576326d722152d917e60068fcc76e788b22c4358f91cbd8153",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "baseline",
+          "prompt_sha256": "9f6f13fbf24d4da47b818dea633750f162d9c7a654cbdfb821765353063f8ae9",
+          "reply_sha256": "08295f14458491a432b34ef3141aa644a04c616c0738f31889d27318c7b47163",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:41:58-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "skill",
+          "prompt_sha256": "a502917c541e50fa8a8b14f91bb4f3d41425929dcbd01e6e86523539a06e64a3",
+          "reply_sha256": "f683d60200ea75649d0df2adfe2453e3849b737c554967b2ca820c9c1c28af7d",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:42:29-06:00"
+        }
+      }
+    },
+    "06": {
+      "file": "06_varrow_biosciences_coo.md",
+      "note_sha256": "176b6cb26ec1f792204aa4bc1d3c11757fe5543574e58d06e1beb475c838218f",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "skill",
+          "prompt_sha256": "0555cf155f194ca522179204dbcfb511711d788d85e9492e89633a711b6588c1",
+          "reply_sha256": "74ccbd56989ce9ec73ef6680dcb08c900818312e92841ee46fc49c0f5f1e5dc0",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:43:09-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "baseline",
+          "prompt_sha256": "ead92237fbddd00aedcea781b13c843e9bbeae4688d91314e98fb7fa328cf106",
+          "reply_sha256": "0465a2defca91e4203e96aa17eedd9b651f79ffc9696cd89710702637f40b0fd",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T12:43:41-06:00"
+        }
+      }
+    },
+    "07": {
+      "file": "07_tamsin_hall_museum_cao.md",
+      "note_sha256": "cd11c6bd21bd87a9079238f83d044021fb8b9605613188c438b90f45896f1cc7",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "skill",
+          "prompt_sha256": "89523953af95151f7ad7ed378cd955bd389cc2162cf0385879705770d522adfb",
+          "reply_sha256": "eaf5545b328805898d816a4462710db99d07821bff355519d996a7ecfc3a1520",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T13:23:50-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "baseline",
+          "prompt_sha256": "0843795962e8846a564f5a66fc1bfc5c6171086b896afcdd6352ddba1804a191",
+          "reply_sha256": "01aea09773682b4c22708b4b0d8ffac9ec390feb9d770bae59e863841c631cea",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-17T13:24:23-06:00"
+        }
+      }
+    }
+  }
+}

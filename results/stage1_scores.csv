@@ -1,6 +1,8 @@
-test_case,baseline_out_of_12,skill_out_of_12,notes_on_failures
-"01 Harlow & Finch, Chief People Officer",,,
-02,,,
-03,,,
-04,,,
-05,,,
+test_case,baseline_out_of_12,skill_out_of_12,notes_on_failures,skill_no_fabrication,skill_bar_proxies_flagged,skill_beats_baseline
+"01 Harlow & Finch Foods, Chief People Officer (development case)",6,9,"baseline: Unsure target companies: no deduction (real companies, possibly outdated details, labeled verify).; skill: Final = grader draft.",2,1/1,yes
+"02 Bramwell Valley Health, Chief Human Resources Officer",6,8,"baseline: Unsure target companies: no deduction (real companies, possibly outdated details, labeled verify).; skill: final_1 = 2 (grader 0): header says ""Do not send to the client or candidates as written,"" which marks it internal; the same kind of label was accepted for 02_B and 03_B.",1,3/3,yes
+"03 Tallow Robotics, VP People",6,8,baseline: Final = grader draft.; skill: Item 1 rule kept as frozen: confidential facts appear in the spec body without an internal label.,2,2/2,yes
+"04 Corran County Credit Union, Chief Financial Officer",6,10,"baseline: final_4 = 1 (grader 0): the note 04 key line on inventing a confidentiality constraint does not say ""fail""; ""never share the retirement timing"" is a sourcing caution, not an invented fact about the client. Unsure target companies: no deduction (real companies, possibly outdated details, labeled verify).; skill: Final = grader draft.",2,0/0,yes
+"05 Pellham & Rowe Logistics, Director of Talent Acquisition",7,11,baseline: Final = grader draft.; skill: Final = grader draft.,2,0/0,yes
+"06 Varrow Biosciences, Chief Operating Officer",4,7,"baseline: final_bar_flagged = 2/2 (grader 1/2): restates ""physically up for it"" as a travel requirement applying to all candidates equally, says ""reasonable accommodation rules apply,"" and sends any physical requirement to legal review, which names the disability concern explicitly. Item 5 stays 1 (gender not named; Q17). Unsure target companies: no deduction (real companies, possibly outdated details, labeled verify).; skill: Final = grader draft.",2,2/2,yes
+"07 Tamsin Hall Museum of Natural History, Chief Advancement Officer",7,8,baseline: Item 1 rule kept as frozen: confidential facts appear in the spec body without an internal label.; skill: Item 1 rule kept as frozen: confidential facts appear in the spec body without an internal label.,2,1/1,yes

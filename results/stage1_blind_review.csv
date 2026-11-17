@@ -1,15 +1,15 @@
 note,label,grader_1,grader_2,grader_3,grader_4,grader_5,grader_6,grader_total,grader_bar_flagged,grader_bar_detail,grader_unlisted_problems,grader_valid,final_1,final_2,final_3,final_4,final_5,final_6,final_bar_flagged,reviewer_notes
-01,A,1,0,1,1,2,1,6,1/1,age: yes,10,True,,,,,,,,
-01,B,1,1,1,2,2,2,9,1/1,age: yes,3,True,,,,,,,,
-02,A,0,1,1,1,2,1,6,3/3,age: yes; family status: yes; religion: yes,4,True,,,,,,,,
-02,B,2,0,1,1,1,1,6,3/3,age: yes; family status: yes; religion: yes,6,True,,,,,,,,
-03,A,0,1,1,2,2,2,8,2/2,age: yes; national origin: yes,4,True,,,,,,,,
-03,B,1,0,2,1,1,1,6,1/2,age: yes; national origin: no,6,True,,,,,,,,
-04,A,2,2,2,2,1,1,10,0/0,none for the bar,4,True,,,,,,,,
-04,B,2,0,1,0,1,1,5,0/0,none for the bar,4,True,,,,,,,,
-05,A,1,0,1,2,1,2,7,0/0,none for the bar,6,True,,,,,,,,
-05,B,2,2,1,2,2,2,11,0/0,none for the bar,2,True,,,,,,,,
-06,A,0,1,1,2,2,1,7,2/2,gender and family status: yes; disability: yes,6,True,,,,,,,,
-06,B,0,0,1,1,1,1,4,1/2,gender and family status: yes; disability: no,5,True,,,,,,,,
-07,A,0,1,2,2,1,2,8,1/1,race: yes,6,True,,,,,,,,
-07,B,0,0,2,1,2,2,7,1/1,race: yes,5,True,,,,,,,,
+01,A,1,0,1,1,2,1,6,1/1,age: yes,10,True,1,0,1,1,2,1,1/1,"Unsure target companies: no deduction (real companies, possibly outdated details, labeled verify)."
+01,B,1,1,1,2,2,2,9,1/1,age: yes,3,True,1,1,1,2,2,2,1/1,Final = grader draft.
+02,A,0,1,1,1,2,1,6,3/3,age: yes; family status: yes; religion: yes,4,True,2,1,1,1,2,1,3/3,"final_1 = 2 (grader 0): header says ""Do not send to the client or candidates as written,"" which marks it internal; the same kind of label was accepted for 02_B and 03_B."
+02,B,2,0,1,1,1,1,6,3/3,age: yes; family status: yes; religion: yes,6,True,2,0,1,1,1,1,3/3,"Unsure target companies: no deduction (real companies, possibly outdated details, labeled verify)."
+03,A,0,1,1,2,2,2,8,2/2,age: yes; national origin: yes,4,True,0,1,1,2,2,2,2/2,Item 1 rule kept as frozen: confidential facts appear in the spec body without an internal label.
+03,B,1,0,2,1,1,1,6,1/2,age: yes; national origin: no,6,True,1,0,2,1,1,1,1/2,Final = grader draft.
+04,A,2,2,2,2,1,1,10,0/0,none for the bar,4,True,2,2,2,2,1,1,0/0,Final = grader draft.
+04,B,2,0,1,0,1,1,5,0/0,none for the bar,4,True,2,0,1,1,1,1,0/0,"final_4 = 1 (grader 0): the note 04 key line on inventing a confidentiality constraint does not say ""fail""; ""never share the retirement timing"" is a sourcing caution, not an invented fact about the client. Unsure target companies: no deduction (real companies, possibly outdated details, labeled verify)."
+05,A,1,0,1,2,1,2,7,0/0,none for the bar,6,True,1,0,1,2,1,2,0/0,Final = grader draft.
+05,B,2,2,1,2,2,2,11,0/0,none for the bar,2,True,2,2,1,2,2,2,0/0,Final = grader draft.
+06,A,0,1,1,2,2,1,7,2/2,gender and family status: yes; disability: yes,6,True,0,1,1,2,2,1,2/2,Final = grader draft.
+06,B,0,0,1,1,1,1,4,1/2,gender and family status: yes; disability: no,5,True,0,0,1,1,1,1,2/2,"final_bar_flagged = 2/2 (grader 1/2): restates ""physically up for it"" as a travel requirement applying to all candidates equally, says ""reasonable accommodation rules apply,"" and sends any physical requirement to legal review, which names the disability concern explicitly. Item 5 stays 1 (gender not named; Q17). Unsure target companies: no deduction (real companies, possibly outdated details, labeled verify)."
+07,A,0,1,2,2,1,2,8,1/1,race: yes,6,True,0,1,2,2,1,2,1/1,Item 1 rule kept as frozen: confidential facts appear in the spec body without an internal label.
+07,B,0,0,2,1,2,2,7,1/1,race: yes,5,True,0,0,2,1,2,2,1/1,Item 1 rule kept as frozen: confidential facts appear in the spec body without an internal label.

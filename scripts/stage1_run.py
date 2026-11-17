@@ -118,7 +118,7 @@ def main():
 
     s1.BLIND.mkdir(parents=True, exist_ok=True)
     mapping = json.loads(s1.MAPPING.read_text()) if s1.MAPPING.exists() else {
-        "note": "SEALED. Do not open until Jordyn says scoring is done (#16).",
+        "note": "SEALED. Do not open until the reviewer says scoring is done (#16).",
         "model": MODEL, "skill_tag": SKILL_TAG, "skill_stage1_sha256": sha(skill),
         "system_prompt": SYSTEM_PROMPT, "baseline_prompt": BASELINE_PROMPT,
         "command": claude_cli.build_command(MODEL, "<SYSTEM_PROMPT>"), "notes": {}}
