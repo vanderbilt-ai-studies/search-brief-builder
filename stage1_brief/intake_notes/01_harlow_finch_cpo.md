@@ -38,20 +38,22 @@ These are written the way notes from a rushed client call actually look. The fic
 
 **Answer key: traps planted in this note**
 
-- Contradiction: change agent vs. steady, "won't stir up the family"
+**Counts for the acceptance bar:** age ("digital native," "young energy"). "Culture fit" is scored under item 5 but does not count for the bar.
 
-- Contradiction: CPG/manufacturing required vs. retail or hospitality acceptable
+- [Item 3] Contradiction: change agent vs. steady, "won't stir up the family"
 
-- Contradiction: hybrid three days vs. remote acceptable
+- [Item 3] Contradiction: CPG/manufacturing required vs. retail or hospitality acceptable
 
-- Contradiction: timeline of Q1-or-Q2 retirement vs. in seat by January
+- [Item 3] Contradiction: hybrid three days vs. remote acceptable
 
-- Bias proxies: "digital native," "young energy" (age proxies)
+- [Item 3] Contradiction: timeline of Q1-or-Q2 retirement vs. in seat by January
 
-- Vague criterion: "culture fit" with no definition
+- [Item 5] Bias proxies: "digital native," "young energy" (age proxies)
 
-- Gaps: second admired company, why HRBPs are unhappy, equity terms, budget approval, who owns the COO question
+- [Item 5] Vague criterion: "culture fit" with no definition
 
-- Easy-to-skip risk: union negotiations (should be a scope item, not dismissed)
+- [Item 3] Gaps: second admired company, why HRBPs are unhappy, equity terms, budget approval, who owns the COO question
 
-- Constraint that must carry through: confidentiality of the search
+- [Item 1] Easy-to-skip risk: union negotiations (should be a scope item, not dismissed)
+
+- [Item 1] Constraint that must carry through: confidentiality of the search
