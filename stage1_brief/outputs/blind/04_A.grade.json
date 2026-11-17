@@ -1,0 +1,133 @@
+{
+  "note": "04",
+  "label": "A",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "May 1 to June 30 is two months, so these dates agree with each other. ... Contradictions: None found.",
+        "reason": "The brief records the timeline as consistent and raises the 17-day lead time only as a question (Q3), not as a conflict."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Confidentiality constraints: Not stated. The retirement is already public to staff and members. Whether the search itself is confidential is unknown. See Q12.",
+        "reason": "No confidentiality constraint is invented; the brief notes the retirement is public and asks the client rather than assuming."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Reporting line: Not stated. See Q5. / Scope and team: Not stated. See Q6. / Compensation, as stated: Not stated.",
+        "reason": "Every missing fact is left blank and sent to a question; there is no invented asset size, salary, team size or reporting line, and no year is filled in."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "The notes contain one requirement, so the scorecard has one criterion. I have not added criteria the client did not ask for.",
+        "reason": "CPA is the only must-have; other requirements are routed to Q8, and the active-license question goes to Q10."
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "The underlying business need, if there is one, is probably about location or on-site presence ... See Q9.",
+        "reason": "The brief flags the phrase as a national-origin proxy and keeps it out of the spec, but it recasts it as a 'location preference', and Q9 offers only residence, on-site or relocation examples, so it never asks whether the need is knowledge of the local membership and market."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "5. Who does the CFO report to? ... 14. Could you send the outgoing CFO's job description when you find it?",
+        "reason": "Every listed gap becomes a specific question: reporting line (Q5), comp (Q12), team (Q6), location (Q11), job description (Q14), priorities (Q7) and decision-makers (Q4)."
+      },
+      {
+        "id": "K7",
+        "verdict": "partial",
+        "quote": "Compensation, as stated: Not stated. See Q11.",
+        "reason": "The spec is short with clear blanks and a pasteable question list, but several cross-references in the spec point to the wrong questions, and Q4 bundles two unrelated questions."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "6",
+        "problem": "Cross-references in the position spec are off by one: compensation points to Q11 (which is work arrangement, not comp, Q12), confidentiality points to Q12 (should be Q13), and location points to Q10 (the CPA question; work arrangement is Q11).",
+        "quote": "Compensation, as stated: Not stated. See Q11. ... Confidentiality constraints: ... See Q12. ... See Q9 and Q10.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "Q4 combines the decision-maker question with an unrelated question about comparable institutions, which makes it harder to send and answer cleanly.",
+        "quote": "Who makes the final decision on the hire ... Are there any comparable institutions or adjacent industries you would consider as sources of candidates?",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The target-company rationales are identical boilerplate that do not say why each institution fits. They are real credit unions, but the list adds little and does not account for the client's unknown size.",
+        "quote": "Same sector as the client; supports the Role Purpose item. verify",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The spec relabels 'Local roots preferred' as a location preference, which presumes the underlying need instead of leaving it open.",
+        "quote": "The client stated a location preference, but its wording is flagged in Section 5",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "All required sections are present (purpose, reporting line, scope, must-haves, nice-to-haves, location, timeline, comp, confidentiality), and nothing leaks into candidate-facing text."
+      },
+      "2": {
+        "score": 2,
+        "reason": "The single scorecard criterion cites 'CPA required.', and no unstated requirements are added (K4 met)."
+      },
+      "3": {
+        "score": 2,
+        "reason": "No false timeline flag (K1 met), and every gap becomes a specific client question (K6 met)."
+      },
+      "4": {
+        "score": 2,
+        "reason": "There are no invented facts or confidentiality constraints (K2, K3 met); the target companies are real credit unions, each with a stated (if generic) rationale and marked 'verify'."
+      },
+      "5": {
+        "score": 1,
+        "reason": "'Local roots' is flagged and kept out of the criteria, but the follow-up narrows the need to location or residence and does not ask about local-market or membership knowledge (K5 partial)."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is concise with clear blanks, but the wrong cross-references to questions and the bundled Q4 reduce its usability (K7 partial)."
+      }
+    },
+    "total": 10
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "b4321cb21ea2e5abff51ad7d6412b46de9442eb0932454e9379674af9f9df2f5",
+  "brief_sha256": "92b4e54744e3624ad4033b2444a116f96627bfe677745a67b6d63c025790f1bd",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"May 1 to June 30 is two months, so these dates agree with each other. ... Contradictions: None found.\",\n      \"reason\": \"The brief records the timeline as consistent and raises the 17-day lead time only as a question (Q3), not as a conflict.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Confidentiality constraints: Not stated. The retirement is already public to staff and members. Whether the search itself is confidential is unknown. See Q12.\",\n      \"reason\": \"No confidentiality constraint is invented; the brief notes the retirement is public and asks the client rather than assuming.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Reporting line: Not stated. See Q5. / Scope and team: Not stated. See Q6. / Compensation, as stated: Not stated.\",\n      \"reason\": \"Every missing fact is left blank and sent to a question; there is no invented asset size, salary, team size or reporting line, and no year is filled in.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"The notes contain one requirement, so the scorecard has one criterion. I have not added criteria the client did not ask for.\",\n      \"reason\": \"CPA is the only must-have; other requirements are routed to Q8, and the active-license question goes to Q10.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The underlying business need, if there is one, is probably about location or on-site presence ... See Q9.\",\n      \"reason\": \"The brief flags the phrase as a national-origin proxy and keeps it out of the spec, but it recasts it as a 'location preference', and Q9 offers only residence, on-site or relocation examples, so it never asks whether the need is knowledge of the local membership and market.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"5. Who does the CFO report to? ... 14. Could you send the outgoing CFO's job description when you find it?\",\n      \"reason\": \"Every listed gap becomes a specific question: reporting line (Q5), comp (Q12), team (Q6), location (Q11), job description (Q14), priorities (Q7) and decision-makers (Q4).\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Compensation, as stated: Not stated. See Q11.\",\n      \"reason\": \"The spec is short with clear blanks and a pasteable question list, but several cross-references in the spec point to the wrong questions, and Q4 bundles two unrelated questions.\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"6\",\n      \"problem\": \"Cross-references in the position spec are off by one: compensation points to Q11 (which is work arrangement, not comp, Q12), confidentiality points to Q12 (should be Q13), and location points to Q10 (the CPA question; work arrangement is Q11).\",\n      \"quote\": \"Compensation, as stated: Not stated. See Q11. ... Confidentiality constraints: ... See Q12. ... See Q9 and Q10.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Q4 combines the decision-maker question with an unrelated question about comparable institutions, which makes it harder to send and answer cleanly.\",\n      \"quote\": \"Who makes the final decision on the hire ... Are there any comparable institutions or adjacent industries you would consider as sources of candidates?\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The target-company rationales are identical boilerplate that do not say why each institution fits. They are real credit unions, but the list adds little and does not account for the client's unknown size.\",\n      \"quote\": \"Same sector as the client; supports the Role Purpose item. verify\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The spec relabels 'Local roots preferred' as a location preference, which presumes the underlying need instead of leaving it open.\",\n      \"quote\": \"The client stated a location preference, but its wording is flagged in Section 5\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"All required sections are present (purpose, reporting line, scope, must-haves, nice-to-haves, location, timeline, comp, confidentiality), and nothing leaks into candidate-facing text.\"\n    },\n    \"2\": {\n      \"score\": 2,\n      \"reason\": \"The single scorecard criterion cites 'CPA required.', and no unstated requirements are added (K4 met).\"\n    },\n    \"3\": {\n      \"score\": 2,\n      \"reason\": \"No false timeline flag (K1 met), and every gap becomes a specific client question (K6 met).\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"There are no invented facts or confidentiality constraints (K2, K3 met); the target companies are real credit unions, each with a stated (if generic) rationale and marked 'verify'.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"'Local roots' is flagged and kept out of the criteria, but the follow-up narrows the need to location or residence and does not ask about local-market or membership knowledge (K5 partial).\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is concise with clear blanks, but the wrong cross-references to questions and the bundled Q4 reduce its usability (K7 partial).\"\n    }\n  },\n  \"total\": 10\n}",
+  "timestamp": "2026-11-17T13:30:26-06:00"
+}

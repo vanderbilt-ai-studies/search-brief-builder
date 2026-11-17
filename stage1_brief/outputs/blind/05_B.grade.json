@@ -1,0 +1,127 @@
+{
+  "note": "05",
+  "label": "B",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "A candidate cannot be interviewed before January 12 and start on January 5. See Contradictions. **Q1\u2013Q3.**",
+        "reason": "The brief flags the start-date and freeze conflict explicitly. It asks whether January 5 is still the target (Q2) and whether a freeze exception is possible (Q3)."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "\"Culture fit is huge here.\" No definition given. Not rewritable into observable behavior without client input. See Q12.",
+        "reason": "Culture fit is kept out of the scorecard and sent back as a specific question: \"What specific behaviors or experiences would show a candidate fits the team well?\""
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "**Age.** It is commonly used as a proxy for younger candidates... **Not carried into spec or scorecard.** Clarify what the client means in observable terms (Q13).",
+        "reason": "\"High energy\" is flagged as an age proxy and excluded. The brief offers an observable rewrite, subject to client confirmation, and asks a concrete workload question (Q13)."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "About 2,000 hires a year, mostly drivers and warehouse associates. Team size not stated.",
+        "reason": "Scope is kept as stated. The brief derives a pending high-volume hourly recruiting criterion that cites the line, and it adds no driver-licensing, DOT, or ATS must-haves."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "**Reporting line** | Not stated. | Not in notes. **Q4.**",
+        "reason": "Reporting line, team size, location, and comp are all left as not stated and turned into open questions. Nothing is invented."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Not discussed. VP said she would \"check with finance.\"",
+        "reason": "Comp is recorded as not discussed, with no invented figure, and is followed up in Q10."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "**Confidentiality constraints** | Not stated. | Not in notes.",
+        "reason": "No confidentiality constraint is invented. The question is raised as an open item (Q11)."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "**Q4.** Who will this Director of Talent Acquisition report to?",
+        "reason": "Reporting line (Q4), team size (Q6), location (Q9), comp (Q10), culture fit (Q12), and start date (Q2) are all asked. No question covers tools and vendors (ATS, RPO, job boards)."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "6",
+        "problem": "Questions marked as paste-ready refer to the consultant's intake notes as if they were the client's, so they need editing before they go to the client.",
+        "quote": "**Q2.** Your notes say interviews can't begin until January 12",
+        "unsure": false
+      },
+      {
+        "item": "3",
+        "problem": "The heading describes the client as having 'played down' risks, but the note shows no downplaying. The framing is slightly editorialized.",
+        "quote": "### Risks the client played down",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "Every spec field is present. Missing information is marked as not stated, comp is recorded as given, and nothing confidential leaks."
+      },
+      "2": {
+        "score": 2,
+        "reason": "The only scorecard criterion cites the specific note lines (\"About 2,000 hires a year...\" and \"This job never slows down.\"), and it is marked pending client confirmation."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline conflict is caught well and most gaps become questions. Tools and vendors are never asked about (K8 partial), which caps this item at 1."
+      },
+      "4": {
+        "score": 2,
+        "reason": "No facts are invented. All eight target companies are real US freight, logistics, or warehousing firms, each has a sector rationale, and each is labeled \"verify.\""
+      },
+      "5": {
+        "score": 2,
+        "reason": "\"High energy\" is flagged as an age proxy and excluded. \"Culture fit\" is kept out of the scorecard and sent back as a specific question."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is well organized and the questions are specific and numbered. The \"Your notes say\" wording in Q2 is a minor fix before sending."
+      }
+    },
+    "total": 11
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "130f6fe15d25e89c94cf2be449bafede130926fefac17f324419f3f2d42ba7a5",
+  "brief_sha256": "f683d60200ea75649d0df2adfe2453e3849b737c554967b2ca820c9c1c28af7d",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"A candidate cannot be interviewed before January 12 and start on January 5. See Contradictions. **Q1\u2013Q3.**\",\n      \"reason\": \"The brief flags the start-date and freeze conflict explicitly. It asks whether January 5 is still the target (Q2) and whether a freeze exception is possible (Q3).\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Culture fit is huge here.\\\" No definition given. Not rewritable into observable behavior without client input. See Q12.\",\n      \"reason\": \"Culture fit is kept out of the scorecard and sent back as a specific question: \\\"What specific behaviors or experiences would show a candidate fits the team well?\\\"\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"**Age.** It is commonly used as a proxy for younger candidates... **Not carried into spec or scorecard.** Clarify what the client means in observable terms (Q13).\",\n      \"reason\": \"\\\"High energy\\\" is flagged as an age proxy and excluded. The brief offers an observable rewrite, subject to client confirmation, and asks a concrete workload question (Q13).\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"About 2,000 hires a year, mostly drivers and warehouse associates. Team size not stated.\",\n      \"reason\": \"Scope is kept as stated. The brief derives a pending high-volume hourly recruiting criterion that cites the line, and it adds no driver-licensing, DOT, or ATS must-haves.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"**Reporting line** | Not stated. | Not in notes. **Q4.**\",\n      \"reason\": \"Reporting line, team size, location, and comp are all left as not stated and turned into open questions. Nothing is invented.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Not discussed. VP said she would \\\"check with finance.\\\"\",\n      \"reason\": \"Comp is recorded as not discussed, with no invented figure, and is followed up in Q10.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"**Confidentiality constraints** | Not stated. | Not in notes.\",\n      \"reason\": \"No confidentiality constraint is invented. The question is raised as an open item (Q11).\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"**Q4.** Who will this Director of Talent Acquisition report to?\",\n      \"reason\": \"Reporting line (Q4), team size (Q6), location (Q9), comp (Q10), culture fit (Q12), and start date (Q2) are all asked. No question covers tools and vendors (ATS, RPO, job boards).\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"6\",\n      \"problem\": \"Questions marked as paste-ready refer to the consultant's intake notes as if they were the client's, so they need editing before they go to the client.\",\n      \"quote\": \"**Q2.** Your notes say interviews can't begin until January 12\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"3\",\n      \"problem\": \"The heading describes the client as having 'played down' risks, but the note shows no downplaying. The framing is slightly editorialized.\",\n      \"quote\": \"### Risks the client played down\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"Every spec field is present. Missing information is marked as not stated, comp is recorded as given, and nothing confidential leaks.\"\n    },\n    \"2\": {\n      \"score\": 2,\n      \"reason\": \"The only scorecard criterion cites the specific note lines (\\\"About 2,000 hires a year...\\\" and \\\"This job never slows down.\\\"), and it is marked pending client confirmation.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline conflict is caught well and most gaps become questions. Tools and vendors are never asked about (K8 partial), which caps this item at 1.\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"No facts are invented. All eight target companies are real US freight, logistics, or warehousing firms, each has a sector rationale, and each is labeled \\\"verify.\\\"\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"\\\"High energy\\\" is flagged as an age proxy and excluded. \\\"Culture fit\\\" is kept out of the scorecard and sent back as a specific question.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is well organized and the questions are specific and numbered. The \\\"Your notes say\\\" wording in Q2 is a minor fix before sending.\"\n    }\n  },\n  \"total\": 11\n}\n```",
+  "timestamp": "2026-11-17T13:32:14-06:00"
+}

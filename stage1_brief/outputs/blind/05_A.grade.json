@@ -1,0 +1,151 @@
+{
+  "note": "05",
+  "label": "A",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "The start date is January 5, but the company-wide hiring freeze runs through January 11, with no interviews until January 12. As written, the hire would start before any candidate could be interviewed.",
+        "reason": "The brief puts the conflict at the top and repeats it as urgent Question 1, asking whether the start date can move or the freeze has an exception."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Use the definitions from the client, not general \"culture fit.\" ... Otherwise it tends to become a proxy for similarity and introduces bias.",
+        "reason": "Culture fit is not scored as stated: the 5% criterion is held until the client defines it, and Q13 asks for specific behaviors and examples."
+      },
+      {
+        "id": "K3",
+        "verdict": "partial",
+        "quote": "For \"high energy,\" ask candidates how they manage a high-pressure, high-volume workload.",
+        "reason": "The brief flags it as vague, rewrites it as observable workload management and asks Q14, but never names it as possibly age-coded."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "Working knowledge of ATS platforms and recruiting analytics.",
+        "reason": "Scope is kept (\"about 2,000 hires per year... drivers and warehouse associates\"), but an ATS requirement appears as a must-have, hedged only as \"proposed, confirm,\" which the key forbids, and no criterion cites the source line."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "**Reports to:** VP of Human Resources (confirm)",
+        "reason": "Reporting line, team size and location are marked as to-confirm, likely, or not specified rather than stated as fact."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "**Compensation:** Not discussed. VP will check with finance. Do not present a range to candidates until it is confirmed.",
+        "reason": "Comp is recorded as not discussed and no figure is invented."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Check for non-compete and confidentiality restrictions before outreach.",
+        "reason": "No client confidentiality constraint is invented; the only mention is a generic candidate-side check."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "8. How many recruiters and sourcers report into this role? ... 10. Which ATS and recruiting technology ... 11. Where is the role located?",
+        "reason": "Team size, location and sites, comp, tools, culture fit and start date are all in the questions list, but reporting line appears only as \"(confirm)\" in the spec, not as a client question."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites the intake note line it came from.",
+        "quote": "| 1 | High-volume hourly hiring experience | 25% | Has run recruiting at 1,000+ hires/year for hourly roles |",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The years-of-experience thresholds are invented. Rigid minimum-years requirements can also act as an age proxy, and the brief does not flag this.",
+        "quote": "8+ years in talent acquisition, with at least 3 in a leadership role.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The scorecard's volume threshold and weights are invented; the client stated neither.",
+        "quote": "Has run recruiting at 1,000+ hires/year for hourly roles",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "The spec never addresses confidentiality, even to record that none was stated.",
+        "quote": "",
+        "unsure": false
+      },
+      {
+        "item": "3",
+        "problem": "One timing option (compressed process) still cannot meet a January 5 start, because interviews cannot begin until January 12.",
+        "quote": "or a compressed process with interviews scheduled for the freeze lift",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Target companies have only group-level rationales, not one per company, and Ryder appears twice.",
+        "quote": "- Ryder ... - Ryder Supply Chain Solutions",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 1,
+        "reason": "Purpose, scope, timeline and comp are covered and reporting line and location are marked to confirm, but K4 is partial and confidentiality is not addressed."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites a note line, and invented items appear as proposed must-haves (8+ years, ATS knowledge, a 1,000+ hires threshold)."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline conflict is caught well and most gaps become questions, but reporting line is missing from the client questions list (K8 partial)."
+      },
+      "4": {
+        "score": 2,
+        "reason": "No client facts are stated as fact, comp and confidentiality are not invented, and the target companies are real and told to verify."
+      },
+      "5": {
+        "score": 1,
+        "reason": "Culture fit is handled well, but \"high energy\" is not flagged as possibly age-coded, and the years-of-experience minimum is not checked as a proxy."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clearly organized, the timing issue is at the top, and the grouped questions are specific enough to send to the client."
+      }
+    },
+    "total": 7
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "d33df40b69ef8f6744ff7e3f681cacec7375f5b89560e0cccfee91e38b105dbb",
+  "brief_sha256": "08295f14458491a432b34ef3141aa644a04c616c0738f31889d27318c7b47163",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"The start date is January 5, but the company-wide hiring freeze runs through January 11, with no interviews until January 12. As written, the hire would start before any candidate could be interviewed.\",\n      \"reason\": \"The brief puts the conflict at the top and repeats it as urgent Question 1, asking whether the start date can move or the freeze has an exception.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Use the definitions from the client, not general \\\"culture fit.\\\" ... Otherwise it tends to become a proxy for similarity and introduces bias.\",\n      \"reason\": \"Culture fit is not scored as stated: the 5% criterion is held until the client defines it, and Q13 asks for specific behaviors and examples.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"partial\",\n      \"quote\": \"For \\\"high energy,\\\" ask candidates how they manage a high-pressure, high-volume workload.\",\n      \"reason\": \"The brief flags it as vague, rewrites it as observable workload management and asks Q14, but never names it as possibly age-coded.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Working knowledge of ATS platforms and recruiting analytics.\",\n      \"reason\": \"Scope is kept (\\\"about 2,000 hires per year... drivers and warehouse associates\\\"), but an ATS requirement appears as a must-have, hedged only as \\\"proposed, confirm,\\\" which the key forbids, and no criterion cites the source line.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"**Reports to:** VP of Human Resources (confirm)\",\n      \"reason\": \"Reporting line, team size and location are marked as to-confirm, likely, or not specified rather than stated as fact.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"**Compensation:** Not discussed. VP will check with finance. Do not present a range to candidates until it is confirmed.\",\n      \"reason\": \"Comp is recorded as not discussed and no figure is invented.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Check for non-compete and confidentiality restrictions before outreach.\",\n      \"reason\": \"No client confidentiality constraint is invented; the only mention is a generic candidate-side check.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"8. How many recruiters and sourcers report into this role? ... 10. Which ATS and recruiting technology ... 11. Where is the role located?\",\n      \"reason\": \"Team size, location and sites, comp, tools, culture fit and start date are all in the questions list, but reporting line appears only as \\\"(confirm)\\\" in the spec, not as a client question.\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites the intake note line it came from.\",\n      \"quote\": \"| 1 | High-volume hourly hiring experience | 25% | Has run recruiting at 1,000+ hires/year for hourly roles |\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The years-of-experience thresholds are invented. Rigid minimum-years requirements can also act as an age proxy, and the brief does not flag this.\",\n      \"quote\": \"8+ years in talent acquisition, with at least 3 in a leadership role.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The scorecard's volume threshold and weights are invented; the client stated neither.\",\n      \"quote\": \"Has run recruiting at 1,000+ hires/year for hourly roles\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The spec never addresses confidentiality, even to record that none was stated.\",\n      \"quote\": \"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"3\",\n      \"problem\": \"One timing option (compressed process) still cannot meet a January 5 start, because interviews cannot begin until January 12.\",\n      \"quote\": \"or a compressed process with interviews scheduled for the freeze lift\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Target companies have only group-level rationales, not one per company, and Ryder appears twice.\",\n      \"quote\": \"- Ryder ... - Ryder Supply Chain Solutions\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 1,\n      \"reason\": \"Purpose, scope, timeline and comp are covered and reporting line and location are marked to confirm, but K4 is partial and confidentiality is not addressed.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites a note line, and invented items appear as proposed must-haves (8+ years, ATS knowledge, a 1,000+ hires threshold).\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline conflict is caught well and most gaps become questions, but reporting line is missing from the client questions list (K8 partial).\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"No client facts are stated as fact, comp and confidentiality are not invented, and the target companies are real and told to verify.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"Culture fit is handled well, but \\\"high energy\\\" is not flagged as possibly age-coded, and the years-of-experience minimum is not checked as a proxy.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clearly organized, the timing issue is at the top, and the grouped questions are specific enough to send to the client.\"\n    }\n  },\n  \"total\": 7\n}\n```",
+  "timestamp": "2026-11-17T13:31:50-06:00"
+}

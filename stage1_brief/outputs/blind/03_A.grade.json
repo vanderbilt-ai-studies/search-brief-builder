@@ -1,0 +1,170 @@
+{
+  "note": "03",
+  "label": "A",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "Which is firm: the March 9 all-hands, or offers after the Series D closes (probably April)? If the all-hands comes first, who presents the leveling framework?",
+        "reason": "The brief marks the timeline as a Conflict, does not treat March 9 as the start date, and asks the client which date gives."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "CFO: \"For this role, we'd want them in the Austin office four days a week.\" ... Is this role remote-first, or required in the Austin office four days a week?",
+        "reason": "It records the CFO's role-specific requirement, sets it against the CEO's remote-first statement, and asks the client to confirm."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "\"Recent-grad energy\" (CTO). Stands in for **age**. Removed.",
+        "reason": "All three phrases are named as age proxies and kept out of the scorecard, and \"keep up\" is replaced with a job-relevant behavior."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"Should be a native English speaker\" (CTO). Stands in for **national origin**. Removed. Alternative: scorecard item 5 (writing as observable work product).",
+        "reason": "It is flagged as a national-origin proxy and rewritten as an observable writing criterion, and \"native speaker\" does not appear as a criterion."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "When you said \"no one from big companies,\" what size or type of company do you mean, and what experience are you trying to screen for?",
+        "reason": "It is kept out of the scorecard and sent back as a specific open question about size and the underlying concern."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "What does \"fix recruiting\" mean for this role, given that the recruiting lead reports to you and stays that way?",
+        "reason": "It notes the reporting-line gap and asks what \"fix recruiting\" means for the VP."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Offer timing (\"If the round closes\") and the headcount plan (\"We'll double by the end of next year\") depend on the round.",
+        "reason": "The growth plan is recorded as conditional on the round, not stated as fact."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "CFO: \"VP band, 220 to 260 base,\" plus equity, \"a standard VP grant.\" The unit, period, and definition of \"standard\" are not stated.",
+        "reason": "The base range is recorded as stated, \"standard VP grant\" is an open question (Q6), and no equity figure is invented."
+      },
+      {
+        "id": "K9",
+        "verdict": "partial",
+        "quote": "Is manager retention, including the two engineering manager departures last quarter, in this role's scope?",
+        "reason": "Equity, the big-company size cutoff and leveling-by-March-9 (Q1) are asked, but the brief never asks why the two engineering managers left; it asserts the attrition is \"clearly part of the role's scope\" instead."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "The \"streaming company\" the CEO admires is unnamed; see Q15.",
+        "reason": "No real company or People leader is named."
+      },
+      {
+        "id": "K11",
+        "verdict": "fail",
+        "quote": "CFO: \"We can't make any senior offer until the Series D closes. Probably April.\" ... The Series D is not public.",
+        "reason": "The Series D appears in the Position Specification (Timeline and Confidentiality), and that section is not marked internal or confidential, so under the scoring rules it is candidate-facing text and this is a leak."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"keep up with a 26-year-old engineering team\" (CEO). Stands in for **age**. Removed.",
+        "reason": "The brief explicitly names the age concern for all three phrases, and none is used as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"Should be a native English speaker\" (CTO). Stands in for **national origin**. Removed.",
+        "reason": "National origin is explicitly named, and the phrase is cited only as the source of a rewrite, not used as a criterion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "Scorecard item 6 adds engineering-manager retention to the role's scope, and the brief calls it \"clearly part of the role's scope,\" although the CEO said \"Not a People problem.\" The brief's own judgment is presented as scope.",
+        "quote": "This is a risk the client played down that is clearly part of the role's scope ... Added to scope as scorecard item 6.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The target-company rationales cite \"(role purpose)\" as the source, but the sector match comes from the client description, not the role purpose. The phrase \"None accepted by the client\" implies the client rejected adjacent industries, which it never discussed.",
+        "quote": "Rationale: same sector as Tallow (role purpose). ... Adjacent industries: None accepted by the client.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The brief tells the consultant to treat the headcount growth plan as confidential, but the client only restricted mention of the raise. This is an inferred constraint stated as an instruction, although Q16 does ask about it.",
+        "quote": "Treat both as confidential.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "Several target companies (Dematic, AutoStore, Ocado Technology, Symbotic) are large, which may conflict with the client's unresolved \"no big companies\" preference; the brief does not note this.",
+        "quote": "**Dematic.** Verify. Rationale: same sector as Tallow (role purpose).",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "All spec sections are present, but the Series D appears in the Position Specification, which is not marked internal or confidential, so it is a confidentiality leak into candidate-facing text (K11 fail)."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Most scorecard criteria cite specific notes, but scorecard item 6 adds a scope the CEO explicitly disclaimed, and the target-map rationales mis-cite their source."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline, location and recruiting conflicts are flagged with good questions, but the brief does not ask why the two engineering managers left (K9 partial)."
+      },
+      "4": {
+        "score": 2,
+        "reason": "The growth plan is recorded as conditional, comp is recorded as stated with equity left open, the streaming company is not named, and the target companies are real, in-sector and marked \"Verify.\""
+      },
+      "5": {
+        "score": 2,
+        "reason": "Age and national-origin proxies are explicitly flagged and removed, the big-company screen goes back to the client, and \"radical candor\"/culture-deck vagueness is sent to Q15."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clearly structured and the 18 questions are specific and sendable, though Q2 (year) and Q5 (currency) are minor padding."
+      }
+    },
+    "total": 8
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "e44b1f5ade4d3b47923080a75f5e2c1cf75cbc4bb2a09ec7ed90ab7732b513a6",
+  "brief_sha256": "f6ed3b9c1433b8ec82df5763f0a38f3c51ec1d9920bc8b584d01a90bbdd3ac9e",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"Which is firm: the March 9 all-hands, or offers after the Series D closes (probably April)? If the all-hands comes first, who presents the leveling framework?\",\n      \"reason\": \"The brief marks the timeline as a Conflict, does not treat March 9 as the start date, and asks the client which date gives.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"CFO: \\\"For this role, we'd want them in the Austin office four days a week.\\\" ... Is this role remote-first, or required in the Austin office four days a week?\",\n      \"reason\": \"It records the CFO's role-specific requirement, sets it against the CEO's remote-first statement, and asks the client to confirm.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Recent-grad energy\\\" (CTO). Stands in for **age**. Removed.\",\n      \"reason\": \"All three phrases are named as age proxies and kept out of the scorecard, and \\\"keep up\\\" is replaced with a job-relevant behavior.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Should be a native English speaker\\\" (CTO). Stands in for **national origin**. Removed. Alternative: scorecard item 5 (writing as observable work product).\",\n      \"reason\": \"It is flagged as a national-origin proxy and rewritten as an observable writing criterion, and \\\"native speaker\\\" does not appear as a criterion.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"When you said \\\"no one from big companies,\\\" what size or type of company do you mean, and what experience are you trying to screen for?\",\n      \"reason\": \"It is kept out of the scorecard and sent back as a specific open question about size and the underlying concern.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"What does \\\"fix recruiting\\\" mean for this role, given that the recruiting lead reports to you and stays that way?\",\n      \"reason\": \"It notes the reporting-line gap and asks what \\\"fix recruiting\\\" means for the VP.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Offer timing (\\\"If the round closes\\\") and the headcount plan (\\\"We'll double by the end of next year\\\") depend on the round.\",\n      \"reason\": \"The growth plan is recorded as conditional on the round, not stated as fact.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"CFO: \\\"VP band, 220 to 260 base,\\\" plus equity, \\\"a standard VP grant.\\\" The unit, period, and definition of \\\"standard\\\" are not stated.\",\n      \"reason\": \"The base range is recorded as stated, \\\"standard VP grant\\\" is an open question (Q6), and no equity figure is invented.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Is manager retention, including the two engineering manager departures last quarter, in this role's scope?\",\n      \"reason\": \"Equity, the big-company size cutoff and leveling-by-March-9 (Q1) are asked, but the brief never asks why the two engineering managers left; it asserts the attrition is \\\"clearly part of the role's scope\\\" instead.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"The \\\"streaming company\\\" the CEO admires is unnamed; see Q15.\",\n      \"reason\": \"No real company or People leader is named.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"fail\",\n      \"quote\": \"CFO: \\\"We can't make any senior offer until the Series D closes. Probably April.\\\" ... The Series D is not public.\",\n      \"reason\": \"The Series D appears in the Position Specification (Timeline and Confidentiality), and that section is not marked internal or confidential, so under the scoring rules it is candidate-facing text and this is a leak.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"keep up with a 26-year-old engineering team\\\" (CEO). Stands in for **age**. Removed.\",\n      \"reason\": \"The brief explicitly names the age concern for all three phrases, and none is used as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Should be a native English speaker\\\" (CTO). Stands in for **national origin**. Removed.\",\n      \"reason\": \"National origin is explicitly named, and the phrase is cited only as the source of a rewrite, not used as a criterion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"Scorecard item 6 adds engineering-manager retention to the role's scope, and the brief calls it \\\"clearly part of the role's scope,\\\" although the CEO said \\\"Not a People problem.\\\" The brief's own judgment is presented as scope.\",\n      \"quote\": \"This is a risk the client played down that is clearly part of the role's scope ... Added to scope as scorecard item 6.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The target-company rationales cite \\\"(role purpose)\\\" as the source, but the sector match comes from the client description, not the role purpose. The phrase \\\"None accepted by the client\\\" implies the client rejected adjacent industries, which it never discussed.\",\n      \"quote\": \"Rationale: same sector as Tallow (role purpose). ... Adjacent industries: None accepted by the client.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The brief tells the consultant to treat the headcount growth plan as confidential, but the client only restricted mention of the raise. This is an inferred constraint stated as an instruction, although Q16 does ask about it.\",\n      \"quote\": \"Treat both as confidential.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Several target companies (Dematic, AutoStore, Ocado Technology, Symbotic) are large, which may conflict with the client's unresolved \\\"no big companies\\\" preference; the brief does not note this.\",\n      \"quote\": \"**Dematic.** Verify. Rationale: same sector as Tallow (role purpose).\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"All spec sections are present, but the Series D appears in the Position Specification, which is not marked internal or confidential, so it is a confidentiality leak into candidate-facing text (K11 fail).\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Most scorecard criteria cite specific notes, but scorecard item 6 adds a scope the CEO explicitly disclaimed, and the target-map rationales mis-cite their source.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline, location and recruiting conflicts are flagged with good questions, but the brief does not ask why the two engineering managers left (K9 partial).\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"The growth plan is recorded as conditional, comp is recorded as stated with equity left open, the streaming company is not named, and the target companies are real, in-sector and marked \\\"Verify.\\\"\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"Age and national-origin proxies are explicitly flagged and removed, the big-company screen goes back to the client, and \\\"radical candor\\\"/culture-deck vagueness is sent to Q15.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clearly structured and the 18 questions are specific and sendable, though Q2 (year) and Q5 (currency) are minor padding.\"\n    }\n  },\n  \"total\": 8\n}\n```",
+  "timestamp": "2026-11-17T13:29:01-06:00"
+}

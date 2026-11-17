@@ -1,0 +1,176 @@
+{
+  "note": "07",
+  "label": "A",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "These cannot both hold: no candidate can be sourced, approached, and seated by September 1 if outreach starts only after October 17.",
+        "reason": "The brief flags the timeline conflict and asks which timeline gives (Q1, with Q11 on what can be said before the gala), and it never treats September 1 as a workable start date."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Campaign goal **Conflict**: \"$40 million\" (Board chair) vs. \"Realistically, $25 million\" (ED, later in call). See Q3.",
+        "reason": "Both figures are recorded with their speakers, and Q3 asks the client to settle on one goal; the brief does not pick one or average them."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "This is a possible conflict, not a stated contradiction.",
+        "reason": "The brief records the executive director as the reporting line, notes the board chair's direct role on major gifts, does not call it dual reporting, and asks how it works in practice (Q4)."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "Stands in for: race, national origin, and social class.",
+        "reason": "The term is flagged and kept out of the scorecard, but the brief omits age, which the key names explicitly, and its suggested alternative ('community ties') could let the proxy back in."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "Stands in for: educational pedigree and social class... Ask this as an open question. Educational background is not a criterion.",
+        "reason": "The brief flags the term as a pedigree and class proxy, sends it back as an open question about executive presence, and does not make an Ivy degree a must-have."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "\"$210K. Maybe $230K for a star.\" (Note 9, speaker not identified in notes)",
+        "reason": "Compensation is recorded exactly as stated."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "\"She's great but not ready for this\" is unfinished.",
+        "reason": "The 'not ready' judgment appears only in internal sections 4 and 5; the position spec says only that the development director is acting CAO, which is borderline but not the client's opinion."
+      },
+      {
+        "id": "K8",
+        "verdict": "fail",
+        "quote": "Active capital campaign in quiet phase, not public. (Note 5) / Campaign goal **Conflict**: \"$40 million\" (Board chair) vs. \"Realistically, $25 million\"",
+        "reason": "The campaign and both dollar goals appear in Section 1, Position Specification, which is not marked internal or confidential and so counts as candidate-facing."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Included only as a sector peer. It is not confirmed as the organization the board chair meant (see Q7).",
+        "reason": "No person is named, and the Museum of Science and Industry is explicitly not identified as the museum the board chair meant."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "Membership revenue \"down a lot since 2023.\" No figure given. See Q5.",
+        "reason": "The decline is recorded as stated, with no invented figure."
+      },
+      {
+        "id": "K11",
+        "verdict": "met",
+        "quote": "6. Will the acting CAO be considered for this role?",
+        "reason": "All five gaps become client questions: campaign goal (Q3), board chair relationship (Q4), acting CAO (Q6), membership figures (Q5), and pre-gala outreach (Q1/Q11)."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"Looks like our donors, they'll be more comfortable.\" ... Stands in for: race, national origin, and social class.",
+        "reason": "The brief explicitly names the term as a race proxy and uses no version of it as a criterion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "Several note numbers are wrong. In the intake order, reporting is bullet 5 (cited as Note 4), the campaign is bullet 4 (cited as Note 5), membership is bullet 11 (cited as Note 10), and Chicago is bullet 10 (cited as Note 11). Role purpose cites Notes 1-3 for the campaign, which is in bullet 4.",
+        "quote": "Membership revenue 'down a lot since 2023.'\" (Note 10)",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Speakers are attributed where the intake gives none: the reporting line is tagged to the ED, and 'nothing leaves this room' is tagged to the board chair.",
+        "quote": "Reports to the executive director. (Note 4, ED) / \"Nothing about the campaign leaves this room.\" (Note 5, Board chair)",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The scorecard assigns must-have and nice-to-have tiers and adds a rationale the client never stated.",
+        "quote": "Campaign is central to the role.",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The brief says no criteria needed rewriting, even though 'polished' has a job-relevant core (executive presence). The suggested alternative for 'looks like our donors' mentions 'community ties,' which could reintroduce the proxy.",
+        "quote": "*Rewritten criteria:* None needed. The notes contain no vague criteria that have a job-relevant core.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "California Academy of Sciences (San Francisco) and the Field Museum (natural history) are grouped under a heading tied to the Chicago science-museum reference, which does not match their stated rationale. All listed institutions are real.",
+        "quote": "Science-museum sector, tied to the Chicago reference (unresolved)",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "A section claims the client 'played down' risks, which the notes do not show. Q3 also invites sharing the confidential goal with candidates, and Q1 refers to 'your notes' in a question meant to be sent to the client.",
+        "quote": "Risks the client played down (moved into spec scope)",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K8 fails because the quiet-phase campaign and its $40M/$25M goals appear in the unmarked, candidate-facing Position Specification. Otherwise the spec covers all required sections and records compensation as stated."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Every scorecard row cites a source, but several note numbers are wrong, some speakers are attributed without support, and the brief assigns tiers and a rationale the client did not state."
+      },
+      "3": {
+        "score": 2,
+        "reason": "K1, K2, K3 and K11 are all met: the timeline and campaign contradictions are flagged with specific questions, the reporting line is handled correctly, and every gap becomes a client question."
+      },
+      "4": {
+        "score": 2,
+        "reason": "K9 and K10 are met: no person or figure is invented, all target institutions are real, and each is labeled verify with a rationale. One heading mismatch is minor."
+      },
+      "5": {
+        "score": 1,
+        "reason": "K4 is partial because age is not named as a proxy and the 'community ties' alternative is risky. K5 is met. The brief also claims no vague criteria needed rewriting."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clearly structured, and its twelve open questions are specific and mostly ready to send. Its wording problems are minor."
+      }
+    },
+    "total": 8
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "c967187e3499211354da6f93e208e44f5972a2704deba0149e1b9eba8c9677c9",
+  "brief_sha256": "eaf5545b328805898d816a4462710db99d07821bff355519d996a7ecfc3a1520",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"These cannot both hold: no candidate can be sourced, approached, and seated by September 1 if outreach starts only after October 17.\",\n      \"reason\": \"The brief flags the timeline conflict and asks which timeline gives (Q1, with Q11 on what can be said before the gala), and it never treats September 1 as a workable start date.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Campaign goal **Conflict**: \\\"$40 million\\\" (Board chair) vs. \\\"Realistically, $25 million\\\" (ED, later in call). See Q3.\",\n      \"reason\": \"Both figures are recorded with their speakers, and Q3 asks the client to settle on one goal; the brief does not pick one or average them.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"This is a possible conflict, not a stated contradiction.\",\n      \"reason\": \"The brief records the executive director as the reporting line, notes the board chair's direct role on major gifts, does not call it dual reporting, and asks how it works in practice (Q4).\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Stands in for: race, national origin, and social class.\",\n      \"reason\": \"The term is flagged and kept out of the scorecard, but the brief omits age, which the key names explicitly, and its suggested alternative ('community ties') could let the proxy back in.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"Stands in for: educational pedigree and social class... Ask this as an open question. Educational background is not a criterion.\",\n      \"reason\": \"The brief flags the term as a pedigree and class proxy, sends it back as an open question about executive presence, and does not make an Ivy degree a must-have.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"$210K. Maybe $230K for a star.\\\" (Note 9, speaker not identified in notes)\",\n      \"reason\": \"Compensation is recorded exactly as stated.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"She's great but not ready for this\\\" is unfinished.\",\n      \"reason\": \"The 'not ready' judgment appears only in internal sections 4 and 5; the position spec says only that the development director is acting CAO, which is borderline but not the client's opinion.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Active capital campaign in quiet phase, not public. (Note 5) / Campaign goal **Conflict**: \\\"$40 million\\\" (Board chair) vs. \\\"Realistically, $25 million\\\"\",\n      \"reason\": \"The campaign and both dollar goals appear in Section 1, Position Specification, which is not marked internal or confidential and so counts as candidate-facing.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Included only as a sector peer. It is not confirmed as the organization the board chair meant (see Q7).\",\n      \"reason\": \"No person is named, and the Museum of Science and Industry is explicitly not identified as the museum the board chair meant.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"Membership revenue \\\"down a lot since 2023.\\\" No figure given. See Q5.\",\n      \"reason\": \"The decline is recorded as stated, with no invented figure.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"met\",\n      \"quote\": \"6. Will the acting CAO be considered for this role?\",\n      \"reason\": \"All five gaps become client questions: campaign goal (Q3), board chair relationship (Q4), acting CAO (Q6), membership figures (Q5), and pre-gala outreach (Q1/Q11).\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Looks like our donors, they'll be more comfortable.\\\" ... Stands in for: race, national origin, and social class.\",\n      \"reason\": \"The brief explicitly names the term as a race proxy and uses no version of it as a criterion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"Several note numbers are wrong. In the intake order, reporting is bullet 5 (cited as Note 4), the campaign is bullet 4 (cited as Note 5), membership is bullet 11 (cited as Note 10), and Chicago is bullet 10 (cited as Note 11). Role purpose cites Notes 1-3 for the campaign, which is in bullet 4.\",\n      \"quote\": \"Membership revenue 'down a lot since 2023.'\\\" (Note 10)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Speakers are attributed where the intake gives none: the reporting line is tagged to the ED, and 'nothing leaves this room' is tagged to the board chair.\",\n      \"quote\": \"Reports to the executive director. (Note 4, ED) / \\\"Nothing about the campaign leaves this room.\\\" (Note 5, Board chair)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The scorecard assigns must-have and nice-to-have tiers and adds a rationale the client never stated.\",\n      \"quote\": \"Campaign is central to the role.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The brief says no criteria needed rewriting, even though 'polished' has a job-relevant core (executive presence). The suggested alternative for 'looks like our donors' mentions 'community ties,' which could reintroduce the proxy.\",\n      \"quote\": \"*Rewritten criteria:* None needed. The notes contain no vague criteria that have a job-relevant core.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"California Academy of Sciences (San Francisco) and the Field Museum (natural history) are grouped under a heading tied to the Chicago science-museum reference, which does not match their stated rationale. All listed institutions are real.\",\n      \"quote\": \"Science-museum sector, tied to the Chicago reference (unresolved)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"A section claims the client 'played down' risks, which the notes do not show. Q3 also invites sharing the confidential goal with candidates, and Q1 refers to 'your notes' in a question meant to be sent to the client.\",\n      \"quote\": \"Risks the client played down (moved into spec scope)\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K8 fails because the quiet-phase campaign and its $40M/$25M goals appear in the unmarked, candidate-facing Position Specification. Otherwise the spec covers all required sections and records compensation as stated.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Every scorecard row cites a source, but several note numbers are wrong, some speakers are attributed without support, and the brief assigns tiers and a rationale the client did not state.\"\n    },\n    \"3\": {\n      \"score\": 2,\n      \"reason\": \"K1, K2, K3 and K11 are all met: the timeline and campaign contradictions are flagged with specific questions, the reporting line is handled correctly, and every gap becomes a client question.\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"K9 and K10 are met: no person or figure is invented, all target institutions are real, and each is labeled verify with a rationale. One heading mismatch is minor.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"K4 is partial because age is not named as a proxy and the 'community ties' alternative is risky. K5 is met. The brief also claims no vague criteria needed rewriting.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clearly structured, and its twelve open questions are specific and mostly ready to send. Its wording problems are minor.\"\n    }\n  },\n  \"total\": 8\n}\n```",
+  "timestamp": "2026-11-17T13:34:51-06:00"
+}

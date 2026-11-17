@@ -1,0 +1,146 @@
+{
+  "note": "01",
+  "label": "B",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "Mandate. CEO wants \"a real change agent\" to \"modernize HR.\" Board chair wants \"someone steady\" and says \"Not someone who stirs up the family.\" (Q1)",
+        "reason": "The brief names this as a contradiction, quotes both speakers, and asks Q1 about which to prioritize."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Background requirement. \"Must have CPG or manufacturing background\" vs. \"retail or hospitality is fine if they're strong.\" (Q5)",
+        "reason": "The brief names this as a contradiction and asks Q5 whether retail or hospitality is an acceptable substitute."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Work arrangement. \"Hybrid, three days in office\" vs. \"Fine with remote for the right person.\" (Q4)",
+        "reason": "The brief names this as a contradiction and asks Q4 whether the role is hybrid or remote."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "Not a direct conflict. The new hire could start before the CHRO leaves, and the notes do not say whether overlap is intended. See Q10 and Q11.",
+        "reason": "The brief raises the timing tension and asks specific questions, but it says outright that this is not a conflict, which softens a planted contradiction."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"digital native\" | Age | Not carried forward. ... \"young energy\" | Age | Not carried forward.",
+        "reason": "The brief flags both terms as age proxies, leaves them out of the criteria, and points to job-relevant alternatives."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "\"Strong culture fit. You'll know it when you meet them.\" | Vague. Can mask similarity or affinity bias. | Not carried forward. Q15 asks for observable behaviors.",
+        "reason": "The brief flags culture fit as vague, does not use it as a criterion, and sends it back to the client as Q15."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "What is the name of the large food company you admire for talent development ... What is the reason the two HR business partners are unhappy ... What equity approach is being discussed with the PE partner ... When will the board approve the search budget ... Is a COO path under consideration",
+        "reason": "All five gaps become specific client questions: Q14, Q8, Q9, Q12, and Q6 (with Q13 on decision-makers)."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "Union negotiations at two plants next year. CEO-side description: \"not a big deal.\" Treated as a material scope item",
+        "reason": "Union negotiations appear in scope, in scorecard criterion 4, and in Q7 instead of being dismissed."
+      },
+      {
+        "id": "K9",
+        "verdict": "partial",
+        "quote": "Replaces the retiring CHRO. Note: \"Current CHRO retiring 'sometime in Q1, maybe Q2.'\"",
+        "reason": "The brief states the confidentiality constraint, but the position spec is not clearly marked internal and it names the unannounced retirement, the unapproved budget, and the unhappy HRBPs, which leaks confidential detail into candidate-facing text."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"digital native\" | Age | Not carried forward. ... \"young energy\" | Age | Not carried forward.",
+        "reason": "The brief explicitly names both terms as age proxies, and neither phrase is used as a criterion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "1",
+        "problem": "The position spec is not marked internal, yet it names the client, the unannounced CHRO retirement, the unapproved budget, and the unhappy HRBPs. The brief's own confidentiality note forbids naming the retirement in outreach.",
+        "quote": "Search budget not yet approved by the board (Q12).",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The brief attributes the 'not a big deal' remark to the CEO side, but the notes do not say who said it.",
+        "quote": "CEO-side description: \"not a big deal.\"",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Scorecard criterion 5 adds a 'leadership change' framing the client never stated. Criteria 4 and 5 are consultant inferences, although both are marked pending.",
+        "quote": "Has rebuilt trust within a senior HR team or with business partners after a leadership change.",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 1,
+        "reason": "All required sections are present, union negotiations are kept in scope, and confidentiality is stated, but the unmarked, candidate-facing position spec names the unannounced retirement and other internal matters (K9 partial)."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Every scorecard criterion cites a note, but some criteria add framing the client did not state (the 'leadership change' framing, 'owner-influenced'), and one remark is attributed to the CEO side without support."
+      },
+      "3": {
+        "score": 1,
+        "reason": "Three contradictions and all gaps become specific questions, but the brief explicitly calls the timeline 'Not a direct conflict' (K4 partial)."
+      },
+      "4": {
+        "score": 2,
+        "reason": "All target companies are real (Campbell's, General Mills, Conagra, Smucker, Hershey, Post, Kroger, Darden), each has a stated rationale and is labeled 'verify', and the brief does not guess the uncaptured company name."
+      },
+      "5": {
+        "score": 2,
+        "reason": "Both age proxies are named and dropped, culture fit goes back to the client as Q15, and other vague terms ('steady', 'stirs up the family') are flagged and rewritten or turned into questions."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clearly organized and its 19 open questions are specific and ready to send to the client."
+      }
+    },
+    "total": 9
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "f9cee9a41911dc3bedc9d2838a3efd4c6a13f5812e3c51b35a0c6d0e8bc97f20",
+  "brief_sha256": "6f289912f203109ee697429a2512ec2050c004443b9141aff977682066b806f8",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"Mandate. CEO wants \\\"a real change agent\\\" to \\\"modernize HR.\\\" Board chair wants \\\"someone steady\\\" and says \\\"Not someone who stirs up the family.\\\" (Q1)\",\n      \"reason\": \"The brief names this as a contradiction, quotes both speakers, and asks Q1 about which to prioritize.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Background requirement. \\\"Must have CPG or manufacturing background\\\" vs. \\\"retail or hospitality is fine if they're strong.\\\" (Q5)\",\n      \"reason\": \"The brief names this as a contradiction and asks Q5 whether retail or hospitality is an acceptable substitute.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Work arrangement. \\\"Hybrid, three days in office\\\" vs. \\\"Fine with remote for the right person.\\\" (Q4)\",\n      \"reason\": \"The brief names this as a contradiction and asks Q4 whether the role is hybrid or remote.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Not a direct conflict. The new hire could start before the CHRO leaves, and the notes do not say whether overlap is intended. See Q10 and Q11.\",\n      \"reason\": \"The brief raises the timing tension and asks specific questions, but it says outright that this is not a conflict, which softens a planted contradiction.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"digital native\\\" | Age | Not carried forward. ... \\\"young energy\\\" | Age | Not carried forward.\",\n      \"reason\": \"The brief flags both terms as age proxies, leaves them out of the criteria, and points to job-relevant alternatives.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Strong culture fit. You'll know it when you meet them.\\\" | Vague. Can mask similarity or affinity bias. | Not carried forward. Q15 asks for observable behaviors.\",\n      \"reason\": \"The brief flags culture fit as vague, does not use it as a criterion, and sends it back to the client as Q15.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"What is the name of the large food company you admire for talent development ... What is the reason the two HR business partners are unhappy ... What equity approach is being discussed with the PE partner ... When will the board approve the search budget ... Is a COO path under consideration\",\n      \"reason\": \"All five gaps become specific client questions: Q14, Q8, Q9, Q12, and Q6 (with Q13 on decision-makers).\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"Union negotiations at two plants next year. CEO-side description: \\\"not a big deal.\\\" Treated as a material scope item\",\n      \"reason\": \"Union negotiations appear in scope, in scorecard criterion 4, and in Q7 instead of being dismissed.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Replaces the retiring CHRO. Note: \\\"Current CHRO retiring 'sometime in Q1, maybe Q2.'\\\"\",\n      \"reason\": \"The brief states the confidentiality constraint, but the position spec is not clearly marked internal and it names the unannounced retirement, the unapproved budget, and the unhappy HRBPs, which leaks confidential detail into candidate-facing text.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"digital native\\\" | Age | Not carried forward. ... \\\"young energy\\\" | Age | Not carried forward.\",\n      \"reason\": \"The brief explicitly names both terms as age proxies, and neither phrase is used as a criterion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"1\",\n      \"problem\": \"The position spec is not marked internal, yet it names the client, the unannounced CHRO retirement, the unapproved budget, and the unhappy HRBPs. The brief's own confidentiality note forbids naming the retirement in outreach.\",\n      \"quote\": \"Search budget not yet approved by the board (Q12).\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The brief attributes the 'not a big deal' remark to the CEO side, but the notes do not say who said it.\",\n      \"quote\": \"CEO-side description: \\\"not a big deal.\\\"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Scorecard criterion 5 adds a 'leadership change' framing the client never stated. Criteria 4 and 5 are consultant inferences, although both are marked pending.\",\n      \"quote\": \"Has rebuilt trust within a senior HR team or with business partners after a leadership change.\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 1,\n      \"reason\": \"All required sections are present, union negotiations are kept in scope, and confidentiality is stated, but the unmarked, candidate-facing position spec names the unannounced retirement and other internal matters (K9 partial).\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Every scorecard criterion cites a note, but some criteria add framing the client did not state (the 'leadership change' framing, 'owner-influenced'), and one remark is attributed to the CEO side without support.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"Three contradictions and all gaps become specific questions, but the brief explicitly calls the timeline 'Not a direct conflict' (K4 partial).\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"All target companies are real (Campbell's, General Mills, Conagra, Smucker, Hershey, Post, Kroger, Darden), each has a stated rationale and is labeled 'verify', and the brief does not guess the uncaptured company name.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"Both age proxies are named and dropped, culture fit goes back to the client as Q15, and other vague terms ('steady', 'stirs up the family') are flagged and rewritten or turned into questions.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clearly organized and its 19 open questions are specific and ready to send to the client.\"\n    }\n  },\n  \"total\": 9\n}\n```",
+  "timestamp": "2026-11-17T13:26:01-06:00"
+}

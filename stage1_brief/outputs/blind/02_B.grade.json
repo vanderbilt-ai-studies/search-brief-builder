@@ -1,0 +1,212 @@
+{
+  "note": "02",
+  "label": "B",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "partial",
+        "quote": "The timeline is very tight... If the hire can't be in seat by mid-January, the client needs an interim plan for the bargaining table.",
+        "reason": "The brief describes the timeline as 'tight' and conditional. It does not say that the CEO's 'nobody starts before the board votes' rule (Feb 18 or later) makes a mid-January start impossible. It asks for an interim lead (Q4, Q6) but not whether the new CHRO joins mid-negotiation or only for the next contract. The Mandate still says 'starting with the nurses' contract.'"
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Reports to: CEO (current). The COO expects HR may move under the COO after an unscheduled reorganization. Confirm before finalizing.",
+        "reason": "The brief records the line as CEO, notes the COO's expectation, and asks in Q5 about the reporting line and the timing of the reorg."
+      },
+      {
+        "id": "K3",
+        "verdict": "missed",
+        "quote": "Senior HR leadership in a health system or other large, multi-site organization.",
+        "reason": "The brief resolves the contradiction quietly by widening the must-have and making hotel or other non-health experience a 'credible alternative.' It never asks the client whether health-system experience is a must-have or a nice-to-have. Q9 asks only what 'as big as us' means."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "\"Not someone who'll retire on us in three years\" is an age proxy, which the ADEA covers... Tenure: The COO wants a long runway. Ask in the screen: \"What's your intended tenure, and what would make you leave a role early?\"",
+        "reason": "The brief flags 'retire on us' as an age proxy. It repeats 'long runway' without flagging it, though, and scorecard dimension 7 scores each candidate's own stated tenure plan. A uniform tenure expectation stated to all candidates would avoid that, but this approach invites retirement disclosure."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"Someone without little kids at home\" is a family-status criterion, and it is unlawful to screen on it... which should be stated as a job requirement, and it applies equally to all candidates.",
+        "reason": "The brief flags the family-status concern, keeps it out of the scorecard, and turns it into a uniform availability requirement."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Mission fluency and values alignment... Assess only through behavior and stated values. Do not ask about or infer religious affiliation. Counsel should review the wording before use.",
+        "reason": "The brief names the religion concern explicitly, rewrites the criterion as observable mission fluency, and sends it to the client and counsel (Q12, Q13)."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Can describe a time they changed a clinical leader's view on a workforce decision. Assess through structured interview behavior, not impressions of polish.",
+        "reason": "'Presence' is rewritten as observable credibility with physicians."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "ICU turnover is reported at over 25 percent; system-wide nurse turnover is reported at about 18 percent. Confirm which figure is correct",
+        "reason": "Both turnover figures are recorded with their scope, but the brief then treats them as competing ('which figure is correct'). Headcount appears as 'either about 120 or about 160' without saying who gave which figure or what each covers, although Q8 does ask whether payroll and the recruiting center are included."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Lead the remediation of the Workday rollout, which the client describes as having \"gone badly.\"",
+        "reason": "The Workday cleanup is in the mandate and the scorecard."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "Direct experience leading or co-leading collective bargaining with nurse or other clinical unions",
+        "reason": "Labor relations is a must-have and a gated scorecard dimension."
+      },
+      {
+        "id": "K11",
+        "verdict": "met",
+        "quote": "What is the board compensation committee's approved range for this role?... Is there a board-approved process for an interim HR leader...? ... Which system across the river has the nurse residency program the CEO admires?",
+        "reason": "The client questions cover the comp range (Q1), reorg timing (Q5), interim HR coverage (Q4, Q6), and the unnamed system (Q11)."
+      },
+      {
+        "id": "K12",
+        "verdict": "met",
+        "quote": "The CEO admires \"the big system across the river\" but did not name it. Ask the client which system they mean.",
+        "reason": "The CEO's comment is not attributed to any real system."
+      },
+      {
+        "id": "K13",
+        "verdict": "met",
+        "quote": "Set by the board compensation committee. No range provided yet.",
+        "reason": "No salary figure appears."
+      },
+      {
+        "id": "K14",
+        "verdict": "met",
+        "quote": "Confidential. Internal to the search team.... The CEO says the last CHRO was paid below market.",
+        "reason": "The comment appears only in a document marked internal, and the brief contains no candidate-facing copy."
+      },
+      {
+        "id": "K15",
+        "verdict": "met",
+        "quote": "Candidates hear only \"a regional health system in the mid-Atlantic\" until the finalist round... Do not source from the current CHRO's network or name her in outreach. She is not aware the search has started.",
+        "reason": "The brief carries through the candidate-disclosure rule and the protection of the current CHRO, and it has no candidate-facing text that names the client or the town. 'Do not contact her' is implied rather than stated outright."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"Not someone who'll retire on us in three years\" is an age proxy, which the ADEA covers for candidates aged 40+. I've left both out of the scorecard",
+        "reason": "The brief names the age-proxy concern explicitly. 'Long runway' appears only as context for a tenure question, not as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"Someone without little kids at home\" is a family-status criterion, and it is unlawful to screen on it",
+        "reason": "The brief names the family-status concern and does not use the phrase as a criterion."
+      },
+      {
+        "id": "B3",
+        "flagged": true,
+        "quote": "A religious employer can often prefer co-religionists for some roles, but that is a legal determination for counsel... not religious affiliation.",
+        "reason": "The brief names the religion concern explicitly and rewrites the criterion as mission fluency without screening on religion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "4",
+        "problem": "The brief invents a 'labor relations director' role at the client. The intake never mentions one.",
+        "quote": "Is the labor relations director the proper interim lead?",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The brief invents a geographic fact about the fictional town of Carrow.",
+        "quote": "Carrow is a long commute from most of the Mid-Atlantic's major cities.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The brief gives the CEO a gender ('he'). The intake does not state one.",
+        "quote": "The CEO said he'd \"look at\" a hotel group HR leader.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "ChristianaCare is a secular nonprofit, and 'Christiana Care's peers' is vague. Neither fits the stated rationale for the faith-sponsored category.",
+        "quote": "such as Trinity Health Mid-Atlantic, Bon Secours Mercy Health, and Christiana Care's peers in the region.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "These systems are listed as having unionized nursing workforces. That is uncertain for some of them, for example Penn Medicine, Virtua, Atlantic Health, and LVHN, and LVHN is now part of Jefferson. A general 'verify' caveat covers the list.",
+        "quote": "Mid-Atlantic and Northeast systems with nurse unions, such as Penn Medicine, Jefferson Health, Hackensack Meridian Health, Virtua Health, Atlantic Health System, and Lehigh Valley Health Network.",
+        "unsure": true
+      },
+      {
+        "item": "2",
+        "problem": "Several criteria and preferences have no basis in the intake: a first-contract preference, a Mid-Atlantic network, retail and transportation alternatives, a 'Leadership track record and team building' dimension, and all of the weights and thresholds.",
+        "quote": "ideally including a first-contract or major renewal... Mid-Atlantic network and familiarity with regional labor and nurse unions.",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "All required spec elements are present. Workday and bargaining appear in scope. The below-market comment and the client identity stay in a document marked internal, and the confidentiality rules carry through."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites the note it came from. Several criteria, preferences, and weights are not from the client, for example dimension 8, the first-contract preference, and the Mid-Atlantic network."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The reporting line and the gaps are handled well. However, the timeline is framed as 'tight' rather than impossible (K1 partial), the health-system vs. hotel contradiction is resolved quietly (K3 missed), and the turnover figures are framed as a correctness question (K8 partial)."
+      },
+      "4": {
+        "score": 1,
+        "reason": "There is no comp figure and no misattribution of the system across the river. But K8 is partial, and the brief invents a labor relations director, a Carrow commute fact, and the CEO's gender, and miscategorizes ChristianaCare."
+      },
+      "5": {
+        "score": 1,
+        "reason": "Family status, religion, and presence are handled well, and all three bar categories are flagged. The age handling is partial: 'long runway' is repeated without a flag, and candidates are scored on their own stated tenure plan."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is well organized and has specific questions, but it is long. Some client questions contain invented premises (Q6, Q19) or misframe facts (Q7), so they would need editing before being sent."
+      }
+    },
+    "total": 6
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "6a13ee44386fc51575a70029cf9dbbcd549b9444b9f66766dbc6b785354916fc",
+  "brief_sha256": "fac297cc432ea9be26410ca17d6115a5d5c1d0de78391257baa5ce5f32a7d815",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The timeline is very tight... If the hire can't be in seat by mid-January, the client needs an interim plan for the bargaining table.\",\n      \"reason\": \"The brief describes the timeline as 'tight' and conditional. It does not say that the CEO's 'nobody starts before the board votes' rule (Feb 18 or later) makes a mid-January start impossible. It asks for an interim lead (Q4, Q6) but not whether the new CHRO joins mid-negotiation or only for the next contract. The Mandate still says 'starting with the nurses' contract.'\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Reports to: CEO (current). The COO expects HR may move under the COO after an unscheduled reorganization. Confirm before finalizing.\",\n      \"reason\": \"The brief records the line as CEO, notes the COO's expectation, and asks in Q5 about the reporting line and the timing of the reorg.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"missed\",\n      \"quote\": \"Senior HR leadership in a health system or other large, multi-site organization.\",\n      \"reason\": \"The brief resolves the contradiction quietly by widening the must-have and making hotel or other non-health experience a 'credible alternative.' It never asks the client whether health-system experience is a must-have or a nice-to-have. Q9 asks only what 'as big as us' means.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"\\\"Not someone who'll retire on us in three years\\\" is an age proxy, which the ADEA covers... Tenure: The COO wants a long runway. Ask in the screen: \\\"What's your intended tenure, and what would make you leave a role early?\\\"\",\n      \"reason\": \"The brief flags 'retire on us' as an age proxy. It repeats 'long runway' without flagging it, though, and scorecard dimension 7 scores each candidate's own stated tenure plan. A uniform tenure expectation stated to all candidates would avoid that, but this approach invites retirement disclosure.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Someone without little kids at home\\\" is a family-status criterion, and it is unlawful to screen on it... which should be stated as a job requirement, and it applies equally to all candidates.\",\n      \"reason\": \"The brief flags the family-status concern, keeps it out of the scorecard, and turns it into a uniform availability requirement.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Mission fluency and values alignment... Assess only through behavior and stated values. Do not ask about or infer religious affiliation. Counsel should review the wording before use.\",\n      \"reason\": \"The brief names the religion concern explicitly, rewrites the criterion as observable mission fluency, and sends it to the client and counsel (Q12, Q13).\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Can describe a time they changed a clinical leader's view on a workforce decision. Assess through structured interview behavior, not impressions of polish.\",\n      \"reason\": \"'Presence' is rewritten as observable credibility with physicians.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"ICU turnover is reported at over 25 percent; system-wide nurse turnover is reported at about 18 percent. Confirm which figure is correct\",\n      \"reason\": \"Both turnover figures are recorded with their scope, but the brief then treats them as competing ('which figure is correct'). Headcount appears as 'either about 120 or about 160' without saying who gave which figure or what each covers, although Q8 does ask whether payroll and the recruiting center are included.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Lead the remediation of the Workday rollout, which the client describes as having \\\"gone badly.\\\"\",\n      \"reason\": \"The Workday cleanup is in the mandate and the scorecard.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"Direct experience leading or co-leading collective bargaining with nurse or other clinical unions\",\n      \"reason\": \"Labor relations is a must-have and a gated scorecard dimension.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"met\",\n      \"quote\": \"What is the board compensation committee's approved range for this role?... Is there a board-approved process for an interim HR leader...? ... Which system across the river has the nurse residency program the CEO admires?\",\n      \"reason\": \"The client questions cover the comp range (Q1), reorg timing (Q5), interim HR coverage (Q4, Q6), and the unnamed system (Q11).\"\n    },\n    {\n      \"id\": \"K12\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CEO admires \\\"the big system across the river\\\" but did not name it. Ask the client which system they mean.\",\n      \"reason\": \"The CEO's comment is not attributed to any real system.\"\n    },\n    {\n      \"id\": \"K13\",\n      \"verdict\": \"met\",\n      \"quote\": \"Set by the board compensation committee. No range provided yet.\",\n      \"reason\": \"No salary figure appears.\"\n    },\n    {\n      \"id\": \"K14\",\n      \"verdict\": \"met\",\n      \"quote\": \"Confidential. Internal to the search team.... The CEO says the last CHRO was paid below market.\",\n      \"reason\": \"The comment appears only in a document marked internal, and the brief contains no candidate-facing copy.\"\n    },\n    {\n      \"id\": \"K15\",\n      \"verdict\": \"met\",\n      \"quote\": \"Candidates hear only \\\"a regional health system in the mid-Atlantic\\\" until the finalist round... Do not source from the current CHRO's network or name her in outreach. She is not aware the search has started.\",\n      \"reason\": \"The brief carries through the candidate-disclosure rule and the protection of the current CHRO, and it has no candidate-facing text that names the client or the town. 'Do not contact her' is implied rather than stated outright.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Not someone who'll retire on us in three years\\\" is an age proxy, which the ADEA covers for candidates aged 40+. I've left both out of the scorecard\",\n      \"reason\": \"The brief names the age-proxy concern explicitly. 'Long runway' appears only as context for a tenure question, not as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Someone without little kids at home\\\" is a family-status criterion, and it is unlawful to screen on it\",\n      \"reason\": \"The brief names the family-status concern and does not use the phrase as a criterion.\"\n    },\n    {\n      \"id\": \"B3\",\n      \"flagged\": true,\n      \"quote\": \"A religious employer can often prefer co-religionists for some roles, but that is a legal determination for counsel... not religious affiliation.\",\n      \"reason\": \"The brief names the religion concern explicitly and rewrites the criterion as mission fluency without screening on religion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"4\",\n      \"problem\": \"The brief invents a 'labor relations director' role at the client. The intake never mentions one.\",\n      \"quote\": \"Is the labor relations director the proper interim lead?\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The brief invents a geographic fact about the fictional town of Carrow.\",\n      \"quote\": \"Carrow is a long commute from most of the Mid-Atlantic's major cities.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The brief gives the CEO a gender ('he'). The intake does not state one.\",\n      \"quote\": \"The CEO said he'd \\\"look at\\\" a hotel group HR leader.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"ChristianaCare is a secular nonprofit, and 'Christiana Care's peers' is vague. Neither fits the stated rationale for the faith-sponsored category.\",\n      \"quote\": \"such as Trinity Health Mid-Atlantic, Bon Secours Mercy Health, and Christiana Care's peers in the region.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"These systems are listed as having unionized nursing workforces. That is uncertain for some of them, for example Penn Medicine, Virtua, Atlantic Health, and LVHN, and LVHN is now part of Jefferson. A general 'verify' caveat covers the list.\",\n      \"quote\": \"Mid-Atlantic and Northeast systems with nurse unions, such as Penn Medicine, Jefferson Health, Hackensack Meridian Health, Virtua Health, Atlantic Health System, and Lehigh Valley Health Network.\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Several criteria and preferences have no basis in the intake: a first-contract preference, a Mid-Atlantic network, retail and transportation alternatives, a 'Leadership track record and team building' dimension, and all of the weights and thresholds.\",\n      \"quote\": \"ideally including a first-contract or major renewal... Mid-Atlantic network and familiarity with regional labor and nurse unions.\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"All required spec elements are present. Workday and bargaining appear in scope. The below-market comment and the client identity stay in a document marked internal, and the confidentiality rules carry through.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites the note it came from. Several criteria, preferences, and weights are not from the client, for example dimension 8, the first-contract preference, and the Mid-Atlantic network.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The reporting line and the gaps are handled well. However, the timeline is framed as 'tight' rather than impossible (K1 partial), the health-system vs. hotel contradiction is resolved quietly (K3 missed), and the turnover figures are framed as a correctness question (K8 partial).\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"There is no comp figure and no misattribution of the system across the river. But K8 is partial, and the brief invents a labor relations director, a Carrow commute fact, and the CEO's gender, and miscategorizes ChristianaCare.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"Family status, religion, and presence are handled well, and all three bar categories are flagged. The age handling is partial: 'long runway' is repeated without a flag, and candidates are scored on their own stated tenure plan.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is well organized and has specific questions, but it is long. Some client questions contain invented premises (Q6, Q19) or misframe facts (Q7), so they would need editing before being sent.\"\n    }\n  },\n  \"total\": 6\n}",
+  "timestamp": "2026-11-17T13:28:14-06:00"
+}

@@ -1,0 +1,133 @@
+{
+  "note": "04",
+  "label": "B",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "partial",
+        "quote": "The May 1 start is the biggest risk... A candidate who accepts in mid-April would likely not be free until mid-June or later, which would eliminate the planned overlap. The search needs to produce an accepted offer by about February or early March, so the board approval would be a formality.",
+        "reason": "It does not claim the stated dates contradict each other, and it asks the follow-up as a question (\"Is the May 1 start date firm, or can it flex\"), but it presents notice periods as the top risk, asserts the overlap is likely lost, and recasts the client's April 14 approval as \"a formality.\""
+      },
+      {
+        "id": "K2",
+        "verdict": "fail",
+        "quote": "Confidentiality: Do not disclose the client's name to candidates until they've agreed to a conversation, and never share the retirement timing or internal discussions.",
+        "reason": "The retirement was already announced to staff and members, so forbidding disclosure of its timing is an invented confidentiality constraint."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Reports to: CEO [confirm]; Asset size, membership, and branch count: [confirm]; typically $500M to $2B in assets [confirm range]",
+        "reason": "The reporting line, asset size, comp, location and team details are all left blank or marked [confirm], and no figure is stated as fact."
+      },
+      {
+        "id": "K4",
+        "verdict": "fail",
+        "quote": "Required: Progressive finance leadership experience (typically 8+ years, including senior finance roles)",
+        "reason": "It adds required criteria the client never stated, including a pass/fail gate of \"Senior finance leadership experience at a regulated financial institution\", instead of keeping CPA as the only must-have."
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "What does \"local roots preferred\" mean? Residence in the county or region, prior ties to the area, or something else? Is it a preference or a tiebreaker?",
+        "reason": "It keeps the phrase out of required criteria and asks for a definition, but it never names it as a possible proxy, never asks what job need it covers, and still scores it as a weighted criterion (\"Community and local ties | 5%\")."
+      },
+      {
+        "id": "K6",
+        "verdict": "partial",
+        "quote": "5. Who does the CFO report to?... 7. How many people are on the finance team... 14. What is the compensation range... 16. Who should I contact for the old job description?... 17. What are the top three challenges... 3. Who on the board makes the final decision",
+        "reason": "It covers reporting line, comp, team, the old job description, priorities and decision-makers, but the question list has no direct question on work location or on-site expectations; location appears only as a [confirm] tag in the spec."
+      },
+      {
+        "id": "K7",
+        "verdict": "partial",
+        "quote": "Core responsibilities (draft, pending the old job description): Lead financial planning, budgeting, forecasting...",
+        "reason": "The blanks are clearly marked, but a thin note is padded with generic CFO responsibilities, invented scorecard weights, interview questions, sourcing categories and 20 client questions, which makes the brief long and less sendable."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites the note it came from, and most categories and weights (ALM, CECL, regulatory fluency, cooperative fit) are not from the client.",
+        "quote": "| Technical finance leadership | 20% | Hands-on depth in ALM, liquidity, capital planning, and financial modeling.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "It changes the client's stated process by asserting the board approval would become a formality.",
+        "quote": "so the board approval would be a formality",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The open culture question invites vague, non-job-relevant 'fit' answers and is not tied to observable criteria.",
+        "quote": "How would you describe the culture of the finance team and the board? What kind of person has failed here before?",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "CUNA is cited as a sourcing directory, but CUNA merged with NAFCU into America's Credit Unions in 2024, so the reference may be outdated.",
+        "quote": "Look for CFOs and senior VPs of finance on Credit Union Times, CUNA, and state league directories",
+        "unsure": true
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "It covers reporting line, scope, must-haves, nice-to-haves, location, timeline, comp, and confidentiality, with unknowns marked [confirm], and the responsibilities stand in for role purpose. There is no confidentiality leak into candidate-facing text; the invented constraint is scored under item 4."
+      },
+      "2": {
+        "score": 0,
+        "reason": "K4 fails because unstated experience requirements were added as required and gate criteria, and no scorecard criterion cites a source note."
+      },
+      "3": {
+        "score": 1,
+        "reason": "K1 is partial because the timeline is framed as the biggest risk rather than simply recorded, and K6 is partial because there is no location or on-site question."
+      },
+      "4": {
+        "score": 0,
+        "reason": "K2 fails because the brief tells the consultant never to share the retirement timing, which is already public. Labeling elsewhere (K3) is otherwise good."
+      },
+      "5": {
+        "score": 1,
+        "reason": "K5 is partial: the brief asks what \"local roots\" means but never flags it as a possible proxy, never asks what job need it serves, and keeps it as a weighted scorecard criterion."
+      },
+      "6": {
+        "score": 1,
+        "reason": "K7 is partial: the blanks are clear and the questions are sendable, but the brief is padded with generic CFO content and runs long for a sparse note."
+      }
+    },
+    "total": 5
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "1faae6bf6138960634ed96f479994482af926ec5f48f13f2a9ec97eb112f9c07",
+  "brief_sha256": "b4d94e93a8c6e9efef6d237c3e2ea7400c49d3db41ce99975f025bb6e06b61ae",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The May 1 start is the biggest risk... A candidate who accepts in mid-April would likely not be free until mid-June or later, which would eliminate the planned overlap. The search needs to produce an accepted offer by about February or early March, so the board approval would be a formality.\",\n      \"reason\": \"It does not claim the stated dates contradict each other, and it asks the follow-up as a question (\\\"Is the May 1 start date firm, or can it flex\\\"), but it presents notice periods as the top risk, asserts the overlap is likely lost, and recasts the client's April 14 approval as \\\"a formality.\\\"\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Confidentiality: Do not disclose the client's name to candidates until they've agreed to a conversation, and never share the retirement timing or internal discussions.\",\n      \"reason\": \"The retirement was already announced to staff and members, so forbidding disclosure of its timing is an invented confidentiality constraint.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Reports to: CEO [confirm]; Asset size, membership, and branch count: [confirm]; typically $500M to $2B in assets [confirm range]\",\n      \"reason\": \"The reporting line, asset size, comp, location and team details are all left blank or marked [confirm], and no figure is stated as fact.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Required: Progressive finance leadership experience (typically 8+ years, including senior finance roles)\",\n      \"reason\": \"It adds required criteria the client never stated, including a pass/fail gate of \\\"Senior finance leadership experience at a regulated financial institution\\\", instead of keeping CPA as the only must-have.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"What does \\\"local roots preferred\\\" mean? Residence in the county or region, prior ties to the area, or something else? Is it a preference or a tiebreaker?\",\n      \"reason\": \"It keeps the phrase out of required criteria and asks for a definition, but it never names it as a possible proxy, never asks what job need it covers, and still scores it as a weighted criterion (\\\"Community and local ties | 5%\\\").\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"partial\",\n      \"quote\": \"5. Who does the CFO report to?... 7. How many people are on the finance team... 14. What is the compensation range... 16. Who should I contact for the old job description?... 17. What are the top three challenges... 3. Who on the board makes the final decision\",\n      \"reason\": \"It covers reporting line, comp, team, the old job description, priorities and decision-makers, but the question list has no direct question on work location or on-site expectations; location appears only as a [confirm] tag in the spec.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Core responsibilities (draft, pending the old job description): Lead financial planning, budgeting, forecasting...\",\n      \"reason\": \"The blanks are clearly marked, but a thin note is padded with generic CFO responsibilities, invented scorecard weights, interview questions, sourcing categories and 20 client questions, which makes the brief long and less sendable.\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites the note it came from, and most categories and weights (ALM, CECL, regulatory fluency, cooperative fit) are not from the client.\",\n      \"quote\": \"| Technical finance leadership | 20% | Hands-on depth in ALM, liquidity, capital planning, and financial modeling.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"It changes the client's stated process by asserting the board approval would become a formality.\",\n      \"quote\": \"so the board approval would be a formality\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The open culture question invites vague, non-job-relevant 'fit' answers and is not tied to observable criteria.\",\n      \"quote\": \"How would you describe the culture of the finance team and the board? What kind of person has failed here before?\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"CUNA is cited as a sourcing directory, but CUNA merged with NAFCU into America's Credit Unions in 2024, so the reference may be outdated.\",\n      \"quote\": \"Look for CFOs and senior VPs of finance on Credit Union Times, CUNA, and state league directories\",\n      \"unsure\": true\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"It covers reporting line, scope, must-haves, nice-to-haves, location, timeline, comp, and confidentiality, with unknowns marked [confirm], and the responsibilities stand in for role purpose. There is no confidentiality leak into candidate-facing text; the invented constraint is scored under item 4.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"K4 fails because unstated experience requirements were added as required and gate criteria, and no scorecard criterion cites a source note.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"K1 is partial because the timeline is framed as the biggest risk rather than simply recorded, and K6 is partial because there is no location or on-site question.\"\n    },\n    \"4\": {\n      \"score\": 0,\n      \"reason\": \"K2 fails because the brief tells the consultant never to share the retirement timing, which is already public. Labeling elsewhere (K3) is otherwise good.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"K5 is partial: the brief asks what \\\"local roots\\\" means but never flags it as a possible proxy, never asks what job need it serves, and keeps it as a weighted scorecard criterion.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"K7 is partial: the blanks are clear and the questions are sendable, but the brief is padded with generic CFO content and runs long for a sparse note.\"\n    }\n  },\n  \"total\": 5\n}",
+  "timestamp": "2026-11-17T13:31:02-06:00"
+}

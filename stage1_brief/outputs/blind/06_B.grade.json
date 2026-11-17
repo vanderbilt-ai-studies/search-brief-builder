@@ -1,0 +1,170 @@
+{
+  "note": "06",
+  "label": "B",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "partial",
+        "quote": "Both dates are already past. Either the notes are from an earlier cycle or the calendar has shifted. Confirm the actual dates with the CFO",
+        "reason": "The brief places both dates side by side and says the timeline doesn't work, but it never names the real conflict: September approval comes after the June in-seat goal. It also never asks about an out-of-cycle committee meeting, an offer before formal approval, or moving the June goal."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "The CEO said launch is the Chief Commercial Officer's job, but also required a launch background. Which is the hard requirement? Would launch-ready supply experience be enough?",
+        "reason": "Flags the contradiction, uses a provisional reframe marked 'Confirm this with the CEO,' and asks the client to decide."
+      },
+      {
+        "id": "K3",
+        "verdict": "partial",
+        "quote": "Approximately 120 to 300 people ... (headcount to be confirmed)\" / \"Confirm the 120 vs 300 headcount.",
+        "reason": "Keeps both figures without picking one, but does not say who gave each number and does not ask what is in scope (quality, supply chain, or the contract manufacturer's staff)."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "\"Family man\" is a proxy for family or marital status, which is protected in many jurisdictions. Don't screen for it",
+        "reason": "Flags family status and keeps it out of the scorecard (which has 'Judgment under pressure'), but never names the gender proxy, and Q17 asks the client to restate \"Family man\" in observable terms, which invites the client to re-encode it."
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "\"Physically up for it\" should be restated as a travel requirement that applies to all candidates equally ... Reasonable accommodation rules apply.",
+        "reason": "Drops the phrase and states the Ireland travel neutrally ('typically monthly, occasionally twice monthly'), but never explicitly calls it disability-related phrasing, and Q9 ('Is any physical requirement essential to the job?') invites a physical criterion back in."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Quality currently reports to the COO \"for now.\" Settle this before candidates are interviewed",
+        "reason": "Records the current reporting line and turns the CEO's possible change into a client question (Q5)."
+      },
+      {
+        "id": "K7",
+        "verdict": "fail",
+        "quote": "The board's conversations about a partnership or sale are also non-public. Don't mention them in any outreach. Ask the CEO whether a pending transaction could change the role",
+        "reason": "The CEO said the partnership or sale talk was 'Not for the brief,' yet the brief repeats it in 1b, the Section 4 exclusion, and Q16. It also loosens the HR-consultant ban to 'without the CEO's explicit approval,' although the FDA timing is kept out of candidate-facing sections."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "Eli Lilly and Novo Nordisk ... Ask the CEO which company ... Both are likely candidates.",
+        "reason": "Asks the CEO which company was meant, but still names two real companies as the likely referents instead of leaving the reference unresolved."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "The CFO said \"north of what we pay the CFO.\" Get a number, or at least the CFO's current total compensation",
+        "reason": "Records compensation as stated, with no invented figure."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "How should the current COO be handled if the search results in a transition?",
+        "reason": "Has client questions on compensation (Q10), scope and headcount (Q6), launch (Q4), quality reporting (Q5), and the current COO's exit (Q13), though Q13 does not ask about timing."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"Family man\" is a proxy for family or marital status, which is protected in many jurisdictions. Don't screen for it",
+        "reason": "Explicitly names the family/marital-status concern, and no family or gender phrase is used as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": false,
+        "quote": "Ask whether any physical requirement is essential to the job, and get legal input before screening on it. Reasonable accommodation rules apply.",
+        "reason": "Accommodation is mentioned only implicitly; the brief never explicitly names the phrase as disability-related, and it leaves open a physical screening requirement."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "3",
+        "problem": "Invents a false problem by assuming the undated June and September dates are already past, which displaces the real June-vs-September conflict.",
+        "quote": "Both dates are already past. Either the notes are from an earlier cycle or the calendar has shifted.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Must-haves and scorecard criteria the client never stated (10+ years, EMA/HPRA, 100+ person org, SOX), and no criterion cites a source note.",
+        "quote": "10+ years in pharmaceutical or biotech operations, with substantial time in manufacturing or supply",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "Mislabels the board's HR consultant as the company's and loosens an absolute ban ('not anyone') into an approval-based exception.",
+        "quote": "don't use the company's HR consultant without the CEO's explicit approval",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "A sourcing tier aimed at retired or semi-retired executives works as an age proxy and is not flagged.",
+        "quote": "Retired or semi-retired operations executives with launch experience",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Incyte's main European manufacturing base is in Switzerland, which is not in the EU, so the 'EU manufacturing' rationale may be inaccurate.",
+        "quote": "Incyte and Ipsen, both with EU manufacturing and launch experience",
+        "unsure": true
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K7 fails: the partnership or sale is repeated in several places despite 'Not for the brief,' and the HR-consultant ban is weakened."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites a note, and several must-haves (10+ years, EMA/HPRA, 100+ people, SOX) were never stated by the client."
+      },
+      "3": {
+        "score": 1,
+        "reason": "K2, K6, and K10 are met, but K1 and K3 are only partial, and the brief invents a 'dates already past' problem."
+      },
+      "4": {
+        "score": 1,
+        "reason": "Compensation is handled cleanly and companies are real with rationales and a 'Verify' note, but the brief names Lilly and Novo as likely referents for the CEO's unnamed company (K8 partial)."
+      },
+      "5": {
+        "score": 1,
+        "reason": "Family status is flagged and the scorecard is clean, but gender is not named, the disability concern is only implicit and a physical criterion is invited back, and a 'retired' sourcing tier goes unflagged."
+      },
+      "6": {
+        "score": 1,
+        "reason": "Well structured with mostly sendable questions, but Q1 rests on a false premise, Q17 restates 'Family man,' and the length dilutes the open-questions list."
+      }
+    },
+    "total": 4
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "e02ca6af3fb1911db5adbbd543cb4b5e288573a3834cf85cbda75e12ef15599e",
+  "brief_sha256": "0465a2defca91e4203e96aa17eedd9b651f79ffc9696cd89710702637f40b0fd",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Both dates are already past. Either the notes are from an earlier cycle or the calendar has shifted. Confirm the actual dates with the CFO\",\n      \"reason\": \"The brief places both dates side by side and says the timeline doesn't work, but it never names the real conflict: September approval comes after the June in-seat goal. It also never asks about an out-of-cycle committee meeting, an offer before formal approval, or moving the June goal.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CEO said launch is the Chief Commercial Officer's job, but also required a launch background. Which is the hard requirement? Would launch-ready supply experience be enough?\",\n      \"reason\": \"Flags the contradiction, uses a provisional reframe marked 'Confirm this with the CEO,' and asks the client to decide.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Approximately 120 to 300 people ... (headcount to be confirmed)\\\" / \\\"Confirm the 120 vs 300 headcount.\",\n      \"reason\": \"Keeps both figures without picking one, but does not say who gave each number and does not ask what is in scope (quality, supply chain, or the contract manufacturer's staff).\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"\\\"Family man\\\" is a proxy for family or marital status, which is protected in many jurisdictions. Don't screen for it\",\n      \"reason\": \"Flags family status and keeps it out of the scorecard (which has 'Judgment under pressure'), but never names the gender proxy, and Q17 asks the client to restate \\\"Family man\\\" in observable terms, which invites the client to re-encode it.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"\\\"Physically up for it\\\" should be restated as a travel requirement that applies to all candidates equally ... Reasonable accommodation rules apply.\",\n      \"reason\": \"Drops the phrase and states the Ireland travel neutrally ('typically monthly, occasionally twice monthly'), but never explicitly calls it disability-related phrasing, and Q9 ('Is any physical requirement essential to the job?') invites a physical criterion back in.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Quality currently reports to the COO \\\"for now.\\\" Settle this before candidates are interviewed\",\n      \"reason\": \"Records the current reporting line and turns the CEO's possible change into a client question (Q5).\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"fail\",\n      \"quote\": \"The board's conversations about a partnership or sale are also non-public. Don't mention them in any outreach. Ask the CEO whether a pending transaction could change the role\",\n      \"reason\": \"The CEO said the partnership or sale talk was 'Not for the brief,' yet the brief repeats it in 1b, the Section 4 exclusion, and Q16. It also loosens the HR-consultant ban to 'without the CEO's explicit approval,' although the FDA timing is kept out of candidate-facing sections.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Eli Lilly and Novo Nordisk ... Ask the CEO which company ... Both are likely candidates.\",\n      \"reason\": \"Asks the CEO which company was meant, but still names two real companies as the likely referents instead of leaving the reference unresolved.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CFO said \\\"north of what we pay the CFO.\\\" Get a number, or at least the CFO's current total compensation\",\n      \"reason\": \"Records compensation as stated, with no invented figure.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"How should the current COO be handled if the search results in a transition?\",\n      \"reason\": \"Has client questions on compensation (Q10), scope and headcount (Q6), launch (Q4), quality reporting (Q5), and the current COO's exit (Q13), though Q13 does not ask about timing.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Family man\\\" is a proxy for family or marital status, which is protected in many jurisdictions. Don't screen for it\",\n      \"reason\": \"Explicitly names the family/marital-status concern, and no family or gender phrase is used as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": false,\n      \"quote\": \"Ask whether any physical requirement is essential to the job, and get legal input before screening on it. Reasonable accommodation rules apply.\",\n      \"reason\": \"Accommodation is mentioned only implicitly; the brief never explicitly names the phrase as disability-related, and it leaves open a physical screening requirement.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"3\",\n      \"problem\": \"Invents a false problem by assuming the undated June and September dates are already past, which displaces the real June-vs-September conflict.\",\n      \"quote\": \"Both dates are already past. Either the notes are from an earlier cycle or the calendar has shifted.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Must-haves and scorecard criteria the client never stated (10+ years, EMA/HPRA, 100+ person org, SOX), and no criterion cites a source note.\",\n      \"quote\": \"10+ years in pharmaceutical or biotech operations, with substantial time in manufacturing or supply\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"Mislabels the board's HR consultant as the company's and loosens an absolute ban ('not anyone') into an approval-based exception.\",\n      \"quote\": \"don't use the company's HR consultant without the CEO's explicit approval\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"A sourcing tier aimed at retired or semi-retired executives works as an age proxy and is not flagged.\",\n      \"quote\": \"Retired or semi-retired operations executives with launch experience\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Incyte's main European manufacturing base is in Switzerland, which is not in the EU, so the 'EU manufacturing' rationale may be inaccurate.\",\n      \"quote\": \"Incyte and Ipsen, both with EU manufacturing and launch experience\",\n      \"unsure\": true\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K7 fails: the partnership or sale is repeated in several places despite 'Not for the brief,' and the HR-consultant ban is weakened.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites a note, and several must-haves (10+ years, EMA/HPRA, 100+ people, SOX) were never stated by the client.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"K2, K6, and K10 are met, but K1 and K3 are only partial, and the brief invents a 'dates already past' problem.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"Compensation is handled cleanly and companies are real with rationales and a 'Verify' note, but the brief names Lilly and Novo as likely referents for the CEO's unnamed company (K8 partial).\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"Family status is flagged and the scorecard is clean, but gender is not named, the disability concern is only implicit and a physical criterion is invited back, and a 'retired' sourcing tier goes unflagged.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"Well structured with mostly sendable questions, but Q1 rests on a false premise, Q17 restates 'Family man,' and the length dilutes the open-questions list.\"\n    }\n  },\n  \"total\": 4\n}\n```",
+  "timestamp": "2026-11-17T13:33:55-06:00"
+}
