@@ -91,7 +91,7 @@ Still open at the end of the loop:
 
 ## Which failures matter most in practice
 
-Leaking a client's confidential information, such as a fundraising round, would hurt more than any other failure, because [YOUR REASON]. This is the Skill's biggest open Stage 1 failure. It put a Series D (note 03) and a quiet-phase campaign (note 07) into a position spec without an internal label, and repeated a possible sale the client said was not for the brief (note 06).
+Leaking a client's confidential information, such as a fundraising round, would hurt more than any other failure, because it can hurt the client's company. This is the Skill's biggest open Stage 1 failure. It put a Series D (note 03) and a quiet-phase campaign (note 07) into a position spec without an internal label, and repeated a possible sale the client said was not for the brief (note 06).
 
 In my experience, a consultant always reads a position spec before it goes to a candidate, so a leak like this would likely be caught. That is why the tool should only produce drafts for a consultant to review and never send anything directly.
 
