@@ -14,3 +14,6 @@ venv/
 # Editors
 .vscode/
 .idea/
+
+# Stage 1 blind mapping: sealed until Jordyn finishes scoring (#16)
+stage1_brief/outputs/blind/SEALED_mapping.json
