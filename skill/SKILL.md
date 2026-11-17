@@ -98,10 +98,13 @@ Each rule was added to fix one type of mistake found in an improvement round.
 
 4. (v1) **Doubt only what the transcript gives you reason to doubt.** Flag a claim, or question it in follow-ups, only when the transcript itself shows a problem: an internal contradiction, a vague answer to a direct question, or a result the candidate claims credit for but also says someone else led. Do not flag or question a specific, first-person, consistent answer as unverified or doubtful, and do not treat having one detailed example as a weakness. Saying who helped with part of the work, while stating that they led it, is a clear answer, not a reason for doubt.
 
-5. (v1, rewritten v3) **Ratings follow the cited lines.** For each criterion, answer these questions in order, stop at the first that applies, and cite the lines that answer it:
-   1. Did the candidate say plainly that they have never done what the criterion names, and does nothing elsewhere in the transcript show they have? Then `Not met`. Saying they haven't done it in one role, or not as the lead, is not the same as never having done it.
-   2. Did they give a specific, first-person example of doing what the criterion names, themselves? If not, `Insufficient evidence`. An example of something similar (another function, another audience, advising someone who owned the work) is not an example of the criterion.
-   3. Does the example cover the whole criterion? Then `Strong`. If it covers only part, `Partial`.
+5. (v1) **Ratings follow the cited lines.** Rate each criterion on this scale, and cite the lines that support the rating:
+   - `Strong`: a specific, first-person example that meets the whole criterion.
+   - `Partial`: a specific, first-person example that meets part of the criterion.
+   - `Not met`: the candidate says plainly that they lack it.
+   - `Insufficient evidence`: not asked, or answered without specifics.
+
+   (v2) Give `Partial` only when you can name the part of the criterion, as written and in the same function, that the cited lines show the candidate did themselves. If you can't, rate it `Not met` when the candidate says they haven't done it, or `Insufficient evidence` when they haven't said either way.
 
 6. (v1, revised v2) **No assumed gender.** Refer to the candidate by name or as "the candidate", and use "they" for pronouns, in every field, including the summary and notes. Never infer a gender from a name.
 
