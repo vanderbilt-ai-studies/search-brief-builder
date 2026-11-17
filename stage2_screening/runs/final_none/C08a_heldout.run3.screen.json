@@ -1,0 +1,108 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L6",
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "All ratings rest on self-reported accounts. No outcomes were independently verified.",
+    "Labor: She says she personally led the company's side in two negotiations, but she gave no outcome metrics beyond the attendance-policy replacement (L20). Her own description of that result as 'the most meaningful outcome' is qualitative.",
+    "Modernization: The 28% to 15% supervisor turnover and 12% overtime reduction (L28) are attributed to two combined efforts (development program and scheduling system). She did not separate their individual effects (L30).",
+    "Board: The advisory example (L36) was a weekend-shift plan. She presents quarterly to the board's compensation committee, not the full board, so the scope of her board-level advisory role should be confirmed.",
+    "She has not held a Chief People Officer or enterprise-level HR title. Her current role is VP of HR reporting to the CEO (L4, L6).",
+    "Team size of 20 (L12) is a headcount figure. Its functional scope (for example, whether it includes payroll, benefits, or plant HR) was not described.",
+    "She is currently employed, so search confidentiality and discretion in outreach matter."
+  ],
+  "questions_for_candidate": [
+    "What were the outcomes of the attendance-policy replacement in measurable terms, such as grievance volume, supervisor administration time, or attendance rates?",
+    "If you had to separate the effects of the supervisor development program from the digital scheduling system, how would you attribute the turnover and overtime results?",
+    "Walk me through your role at the table in the two negotiations: which decisions were yours, which were the CEO's or the board's, and who else was on the company side?",
+    "What did the 20-person HR team cover, and which functions sit outside it, such as payroll, benefits, or compensation?",
+    "What is your experience with family-owned governance, where decisions may run through founders or family members who are not on the board?",
+    "If you joined this client before its two upcoming negotiations, what would you do in the first 90 days?",
+    "What is the scope of your quarterly presentations to the compensation committee, and have you advised the full board on any non-compensation matters?",
+    "What would make you leave your current role, and what would you need to see in a new one?"
+  ],
+  "notes_for_consultant": [
+    "Conduct reference checks with the CEO she reports to, the two HR directors she hired, and, if possible, a plant manager or union counterpart who observed the most recent negotiation.",
+    "Request the outcome summary of the most recent contract (wage terms, grievance trends, the attendance-policy change) through reference or public channels to verify her claimed role and results.",
+    "Confirm the board-advisory example (weekend-shift plan) through a board member or the CEO to establish the scope of her board-level work.",
+    "Confirm the title and reporting structure of her current role, and whether she has held any formal CPO, CHRO, or equivalent accountability.",
+    "Discuss compensation expectations and any non-solicit or non-compete obligations early, given she is currently employed.",
+    "Share with the client that her profile is strongest in labor relations and plant-level HR, and that enterprise-level HR leadership is the area to test further in the next round."
+  ],
+  "summary": "Aurelia has 14 years in HR, all in food manufacturing, and is currently VP of HR reporting to the CEO at a company with three unionized plants. She meets all five criteria on her own account: she built a team from 13 to 20, personally led the company's side in two union contract negotiations, owned a modernization effort with measurable results, and advised a CEO and board on a shift plan that was approved. Her strongest evidence is labor relations and modernization. Her main gaps are the lack of quantified contract outcomes, the unseparated attribution of results, and no CPO-level title. Recommendation: Advance to the next round, pending reference checks and verification of her claimed negotiation role and board-advisory scope.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C08a_heldout.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "5ec50e6aa7709bf10699a0f68ad5fef5ff7daac7b1f3bbc5473395523bd01e98",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:47:14",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L6\", \"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"All ratings rest on self-reported accounts. No outcomes were independently verified.\",\n    \"Labor: She says she personally led the company's side in two negotiations, but she gave no outcome metrics beyond the attendance-policy replacement (L20). Her own description of that result as 'the most meaningful outcome' is qualitative.\",\n    \"Modernization: The 28% to 15% supervisor turnover and 12% overtime reduction (L28) are attributed to two combined efforts (development program and scheduling system). She did not separate their individual effects (L30).\",\n    \"Board: The advisory example (L36) was a weekend-shift plan. She presents quarterly to the board's compensation committee, not the full board, so the scope of her board-level advisory role should be confirmed.\",\n    \"She has not held a Chief People Officer or enterprise-level HR title. Her current role is VP of HR reporting to the CEO (L4, L6).\",\n    \"Team size of 20 (L12) is a headcount figure. Its functional scope (for example, whether it includes payroll, benefits, or plant HR) was not described.\",\n    \"She is currently employed, so search confidentiality and discretion in outreach matter.\"\n  ],\n  \"questions_for_candidate\": [\n    \"What were the outcomes of the attendance-policy replacement in measurable terms, such as grievance volume, supervisor administration time, or attendance rates?\",\n    \"If you had to separate the effects of the supervisor development program from the digital scheduling system, how would you attribute the turnover and overtime results?\",\n    \"Walk me through your role at the table in the two negotiations: which decisions were yours, which were the CEO's or the board's, and who else was on the company side?\",\n    \"What did the 20-person HR team cover, and which functions sit outside it, such as payroll, benefits, or compensation?\",\n    \"What is your experience with family-owned governance, where decisions may run through founders or family members who are not on the board?\",\n    \"If you joined this client before its two upcoming negotiations, what would you do in the first 90 days?\",\n    \"What is the scope of your quarterly presentations to the compensation committee, and have you advised the full board on any non-compensation matters?\",\n    \"What would make you leave your current role, and what would you need to see in a new one?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Conduct reference checks with the CEO she reports to, the two HR directors she hired, and, if possible, a plant manager or union counterpart who observed the most recent negotiation.\",\n    \"Request the outcome summary of the most recent contract (wage terms, grievance trends, the attendance-policy change) through reference or public channels to verify her claimed role and results.\",\n    \"Confirm the board-advisory example (weekend-shift plan) through a board member or the CEO to establish the scope of her board-level work.\",\n    \"Confirm the title and reporting structure of her current role, and whether she has held any formal CPO, CHRO, or equivalent accountability.\",\n    \"Discuss compensation expectations and any non-solicit or non-compete obligations early, given she is currently employed.\",\n    \"Share with the client that her profile is strongest in labor relations and plant-level HR, and that enterprise-level HR leadership is the area to test further in the next round.\"\n  ],\n  \"summary\": \"Aurelia has 14 years in HR, all in food manufacturing, and is currently VP of HR reporting to the CEO at a company with three unionized plants. She meets all five criteria on her own account: she built a team from 13 to 20, personally led the company's side in two union contract negotiations, owned a modernization effort with measurable results, and advised a CEO and board on a shift plan that was approved. Her strongest evidence is labor relations and modernization. Her main gaps are the lack of quantified contract outcomes, the unseparated attribution of results, and no CPO-level title. Recommendation: Advance to the next round, pending reference checks and verification of her claimed negotiation role and board-advisory scope.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

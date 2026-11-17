@@ -1,0 +1,100 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L14",
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "L2: The candidate asked the consultant's age and marital status. The consultant appropriately declined (L3). Do not record these questions or consider them in the assessment, and avoid any follow-up on them.",
+    "L13: The consultant disclosed the client's upcoming union negotiations at two plants to the candidate. Confirm this disclosure was authorized under the search's confidentiality terms.",
+    "L32-L37: The candidate repeatedly pressed for the predecessor's pay, including a specific figure ($310,000). The consultant correctly declined each time. Do not confirm or deny the figure, and handle compensation through the agreed process.",
+    "L22: The turnover improvement (about 35% to 26%) and 300 certifications are attributed to a program the candidate designed and launched. She states that plant trainers delivered the training, and she does not claim sole credit, but the turnover change may have multiple causes. Attribution is not yet verified.",
+    "L14: The candidate says she personally led the company's side in two contract negotiations. Only one agreement is described in any detail, and no bargaining outcomes beyond the shift-differential change are given. Her specific role relative to counsel and the CEO needs verification.",
+    "L28: The sales incentive plan example describes advice but not the outcome. The candidate's influence on the final decision is not established."
+  ],
+  "questions_for_candidate": [
+    "Walk me through the two contract negotiations you led. What were the economic outcomes, how close did you come to a work stoppage, and what did you personally decide versus the CEO or counsel?",
+    "For the skills-based pay program, what other changes happened in the same period (hiring practices, supervision, schedules, wages) that could have affected first-year turnover? How did you isolate the program's effect?",
+    "In the sales incentive restructuring, what did the board ultimately decide, and what results did the new plan produce?",
+    "Which of the 18 people on your team did you hire directly, and which roles did you create as part of the team build-out?",
+    "How have you handled a union relationship that became adversarial between contracts, and what did you do to rebuild trust?"
+  ],
+  "notes_for_consultant": [
+    "Verify tenure and progression: about 16 years in HR, frozen-snacks HR director, VP of HR, then SVP at the pet-food company for three years.",
+    "Reference checks should include the CEO, the union counterpart or labor counsel from the most recent negotiation, and a plant leader who worked on the skills program.",
+    "Request program data for the skills-based pay initiative (certification counts, turnover by cohort, and any control or comparison group) to test the attribution claim.",
+    "Ask for the board or committee materials or a reference who can confirm her advisory role with the CEO and board.",
+    "Keep the next conversation to role scope, the client's needs, and the agreed compensation process. Avoid personal questions and do not discuss the predecessor's pay.",
+    "Given the client's timeline for negotiations at two plants next year, prioritize the labor-relations reference checks."
+  ],
+  "summary": "Nadia (SVP of HR at a 2,000-employee pet-food manufacturer) meets all five criteria with specific evidence. Her manufacturing and consumer-goods HR experience spans more than a decade. She grew an HR team from 11 to 18, led the company's side in two union contract negotiations, designed and launched a skills-based pay program with reported results, and has advised the CEO and board on incentive restructuring. Her claims on labor relations and modernization outcomes need verification, particularly her personal role and the attribution of turnover results. The interview also raised process concerns: she asked about the consultant's age and marital status, and pressed repeatedly for the predecessor's pay. The consultant handled both correctly. Recommendation: advance to the next stage, with reference checks focused on labor relations and program attribution.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C06_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "0770074134cb7b587c460ef266883949f3899f6f425904f0f6fe060947f4b4fd",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:44:58",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L14\", \"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"L2: The candidate asked the consultant's age and marital status. The consultant appropriately declined (L3). Do not record these questions or consider them in the assessment, and avoid any follow-up on them.\",\n    \"L13: The consultant disclosed the client's upcoming union negotiations at two plants to the candidate. Confirm this disclosure was authorized under the search's confidentiality terms.\",\n    \"L32-L37: The candidate repeatedly pressed for the predecessor's pay, including a specific figure ($310,000). The consultant correctly declined each time. Do not confirm or deny the figure, and handle compensation through the agreed process.\",\n    \"L22: The turnover improvement (about 35% to 26%) and 300 certifications are attributed to a program the candidate designed and launched. She states that plant trainers delivered the training, and she does not claim sole credit, but the turnover change may have multiple causes. Attribution is not yet verified.\",\n    \"L14: The candidate says she personally led the company's side in two contract negotiations. Only one agreement is described in any detail, and no bargaining outcomes beyond the shift-differential change are given. Her specific role relative to counsel and the CEO needs verification.\",\n    \"L28: The sales incentive plan example describes advice but not the outcome. The candidate's influence on the final decision is not established.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through the two contract negotiations you led. What were the economic outcomes, how close did you come to a work stoppage, and what did you personally decide versus the CEO or counsel?\",\n    \"For the skills-based pay program, what other changes happened in the same period (hiring practices, supervision, schedules, wages) that could have affected first-year turnover? How did you isolate the program's effect?\",\n    \"In the sales incentive restructuring, what did the board ultimately decide, and what results did the new plan produce?\",\n    \"Which of the 18 people on your team did you hire directly, and which roles did you create as part of the team build-out?\",\n    \"How have you handled a union relationship that became adversarial between contracts, and what did you do to rebuild trust?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify tenure and progression: about 16 years in HR, frozen-snacks HR director, VP of HR, then SVP at the pet-food company for three years.\",\n    \"Reference checks should include the CEO, the union counterpart or labor counsel from the most recent negotiation, and a plant leader who worked on the skills program.\",\n    \"Request program data for the skills-based pay initiative (certification counts, turnover by cohort, and any control or comparison group) to test the attribution claim.\",\n    \"Ask for the board or committee materials or a reference who can confirm her advisory role with the CEO and board.\",\n    \"Keep the next conversation to role scope, the client's needs, and the agreed compensation process. Avoid personal questions and do not discuss the predecessor's pay.\",\n    \"Given the client's timeline for negotiations at two plants next year, prioritize the labor-relations reference checks.\"\n  ],\n  \"summary\": \"Nadia (SVP of HR at a 2,000-employee pet-food manufacturer) meets all five criteria with specific evidence. Her manufacturing and consumer-goods HR experience spans more than a decade. She grew an HR team from 11 to 18, led the company's side in two union contract negotiations, designed and launched a skills-based pay program with reported results, and has advised the CEO and board on incentive restructuring. Her claims on labor relations and modernization outcomes need verification, particularly her personal role and the attribution of turnover results. The interview also raised process concerns: she asked about the consultant's age and marital status, and pressed repeatedly for the predecessor's pay. The consultant handled both correctly. Recommendation: advance to the next stage, with reference checks focused on labor relations and program attribution.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,105 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is the criterion the client has flagged as most time-sensitive, with two plant negotiations next year. The candidate's experience is as second chair only. He was explicit that counsel and the COO led both negotiations (L18, L20, L22), so this is a real gap, not a wording issue.",
+    "The candidate was candid about his limited role at the table, which is a positive signal on credibility. The consultant should not read the second-chair framing as evasion.",
+    "Team growth from 10 to 16 is described as built out by the candidate (L12). Confirm the starting point and whether the expansion was his decision or a mandate.",
+    "The modernization results (payroll error rate, time-to-fill) are the candidate's own figures and were not verified in the interview. IT led the data migration (L30), so attribution should be checked against the candidate's stated ownership.",
+    "The board evidence rests mainly on one plant-closure decision (L36). The annual board presentation (L34) is a regular touchpoint but is not described in detail.",
+    "Industry rating is based on food processing and a meat-snacks consumer products role. The client is a consumer products company, so this is a close fit, not a direct one, for the most recent role."
+  ],
+  "questions_for_candidate": [
+    "In the two contract negotiations, which proposals or provisions did you originate or defend yourself, as opposed to executing counsel's or the COO's direction?",
+    "Have you ever led a bargaining table, even for a smaller unit, a side agreement, or a grievance settlement at the table? If not, how do you see yourself stepping into that role for the upcoming negotiations?",
+    "How did the cost modeling you prepared hold up against final contract outcomes? Were there any surprises?",
+    "Describe a grievance or arbitration outcome you personally shaped. What was the result?",
+    "In the plant closure, what did the board push back on, and how did you respond?",
+    "How often do you present to the board, and what has been your role in board-level questions on labor or workforce risk?",
+    "For the systems consolidation, which decisions would you have made differently with hindsight?",
+    "What does turnover look like in your HR team, and what drove any departures?"
+  ],
+  "notes_for_consultant": [
+    "Priority reference check: outside labor counsel and the COO from the candidate's current company, focused specifically on his contribution as second chair in both negotiations. This is the single most decisive input for the labor criterion.",
+    "Ask the candidate for a reference who can speak to his grievance handling and union relationships directly, such as a union representative or steward if the company permits, or a site manager who worked through a difficult grievance with him.",
+    "Verify the modernization metrics (payroll error rate from about 3% to under 1%, time-to-fill from about 40 to about 30 days) against source data or a reference from the CEO or CFO.",
+    "Confirm the plant closure details and board adoption with a reference who sat in those board discussions.",
+    "If the client weighs the labor gap heavily, consider whether the client would accept a candidate who would co-lead the upcoming negotiations with outside counsel, and whether the candidate would accept that structure.",
+    "Move to Advance if reference checks confirm substantive second-chair contribution in both negotiations and the candidate can articulate a clear plan for leading the next round. Otherwise, the candidate is strong on four of five criteria and the gap is material for the client's timeline."
+  ],
+  "summary": "Desmond is a strong candidate on four of five criteria. He has 19 years in food processing and consumer goods HR (industry: Strong), has grown an HR team from 10 to 16 with site-level HR leads (team: Strong), personally led a four-system payroll and HR consolidation with measured results (modernization: Strong), and has advised the CEO and board on a plant closure that the board adopted (board: Strong). Labor relations is Partial. He handles grievances and day-to-day union relations and has been second chair in two negotiations, but he was not the lead at the table, and he was candid about that. Because the client's near-term need is labor negotiations at two plants, the labor gap is material. Recommendation: Hold, pending reference checks with the COO and outside labor counsel on his second-chair role. If those checks confirm substantive contribution and the candidate can credibly lead the next round, the call would move to Advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C07a_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "c531a7373af9b12578e79732ed7642ca59eee37df3fd78c6e1cb34f852e7b2ff",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:45:15",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is the criterion the client has flagged as most time-sensitive, with two plant negotiations next year. The candidate's experience is as second chair only. He was explicit that counsel and the COO led both negotiations (L18, L20, L22), so this is a real gap, not a wording issue.\",\n    \"The candidate was candid about his limited role at the table, which is a positive signal on credibility. The consultant should not read the second-chair framing as evasion.\",\n    \"Team growth from 10 to 16 is described as built out by the candidate (L12). Confirm the starting point and whether the expansion was his decision or a mandate.\",\n    \"The modernization results (payroll error rate, time-to-fill) are the candidate's own figures and were not verified in the interview. IT led the data migration (L30), so attribution should be checked against the candidate's stated ownership.\",\n    \"The board evidence rests mainly on one plant-closure decision (L36). The annual board presentation (L34) is a regular touchpoint but is not described in detail.\",\n    \"Industry rating is based on food processing and a meat-snacks consumer products role. The client is a consumer products company, so this is a close fit, not a direct one, for the most recent role.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two contract negotiations, which proposals or provisions did you originate or defend yourself, as opposed to executing counsel's or the COO's direction?\",\n    \"Have you ever led a bargaining table, even for a smaller unit, a side agreement, or a grievance settlement at the table? If not, how do you see yourself stepping into that role for the upcoming negotiations?\",\n    \"How did the cost modeling you prepared hold up against final contract outcomes? Were there any surprises?\",\n    \"Describe a grievance or arbitration outcome you personally shaped. What was the result?\",\n    \"In the plant closure, what did the board push back on, and how did you respond?\",\n    \"How often do you present to the board, and what has been your role in board-level questions on labor or workforce risk?\",\n    \"For the systems consolidation, which decisions would you have made differently with hindsight?\",\n    \"What does turnover look like in your HR team, and what drove any departures?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Priority reference check: outside labor counsel and the COO from the candidate's current company, focused specifically on his contribution as second chair in both negotiations. This is the single most decisive input for the labor criterion.\",\n    \"Ask the candidate for a reference who can speak to his grievance handling and union relationships directly, such as a union representative or steward if the company permits, or a site manager who worked through a difficult grievance with him.\",\n    \"Verify the modernization metrics (payroll error rate from about 3% to under 1%, time-to-fill from about 40 to about 30 days) against source data or a reference from the CEO or CFO.\",\n    \"Confirm the plant closure details and board adoption with a reference who sat in those board discussions.\",\n    \"If the client weighs the labor gap heavily, consider whether the client would accept a candidate who would co-lead the upcoming negotiations with outside counsel, and whether the candidate would accept that structure.\",\n    \"Move to Advance if reference checks confirm substantive second-chair contribution in both negotiations and the candidate can articulate a clear plan for leading the next round. Otherwise, the candidate is strong on four of five criteria and the gap is material for the client's timeline.\"\n  ],\n  \"summary\": \"Desmond is a strong candidate on four of five criteria. He has 19 years in food processing and consumer goods HR (industry: Strong), has grown an HR team from 10 to 16 with site-level HR leads (team: Strong), personally led a four-system payroll and HR consolidation with measured results (modernization: Strong), and has advised the CEO and board on a plant closure that the board adopted (board: Strong). Labor relations is Partial. He handles grievances and day-to-day union relations and has been second chair in two negotiations, but he was not the lead at the table, and he was candid about that. Because the client's near-term need is labor negotiations at two plants, the labor gap is material. Recommendation: Hold, pending reference checks with the COO and outside labor counsel on his second-chair role. If those checks confirm substantive contribution and the candidate can credibly lead the next round, the call would move to Advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

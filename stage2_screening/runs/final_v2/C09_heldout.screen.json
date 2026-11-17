@@ -1,0 +1,91 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Partial",
+      "evidence": [
+        "L10",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L30",
+        "L33",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Asked directly how many of their 14-person team they hired and how many have left in the last two years, the candidate did not give numbers (L11\u2013L14). Their claim to have built the team is unsupported.",
+    "Asked directly whether they have personally led or sat at the table for a contract negotiation, the candidate answered with general statements about relationships and did not describe a negotiation (L33\u2013L34)."
+  ],
+  "questions_for_candidate": [
+    "How many people on your current HR team did you hire yourself, and how many have left in the last two years?",
+    "Describe a collective bargaining negotiation at your current company. What was your role: lead spokesperson, member of the management team, or advisor? What were the main issues, and what was the outcome?",
+    "Walk me through the most difficult labor issue you have handled directly with a union, including what you proposed, what the union asked for, and how it was resolved.",
+    "When you present to the board on talent and safety, what decisions have you asked the board to make, and what was the result?"
+  ],
+  "notes_for_consultant": [
+    "Team build-out and labor negotiation are the two gaps. Before advancing, verify the candidate's role in their current company's most recent union contract negotiation, through a reference from the labor relations or legal function or through the candidate's own documentation.",
+    "Confirm the number of direct reports the candidate hired and the team's turnover history with a reference who worked with them on the HR leadership team.",
+    "The candidate's modernization results (payroll corrections down by about half, new-manager first-year turnover from about 30 percent to about 18 percent) are specific and first-person. Consider asking for the business case or a reference who saw the rollout."
+  ],
+  "summary": "Mateo is a strong fit on industry (about 15 years in consumer goods across household products and beverage), on leading a systems and onboarding modernization they personally owned, and on advising a CEO and board on a retention plan that the board funded. Two criteria are unresolved. On team, the candidate leads 14 people but did not say whether they built the team or how it has turned over when asked directly. On labor relations, the candidate did not describe personally leading or sitting at the table for a contract negotiation when asked directly. Recommend Hold pending a follow-up on those two areas.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "5b4046b20bdf661460bfa22c237af2d697b68fc26ab93cdee931aad95be876f7",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T20:00:04",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L10\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L30\", \"L33\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Asked directly how many of their 14-person team they hired and how many have left in the last two years, the candidate did not give numbers (L11\u2013L14). Their claim to have built the team is unsupported.\",\n    \"Asked directly whether they have personally led or sat at the table for a contract negotiation, the candidate answered with general statements about relationships and did not describe a negotiation (L33\u2013L34).\"\n  ],\n  \"questions_for_candidate\": [\n    \"How many people on your current HR team did you hire yourself, and how many have left in the last two years?\",\n    \"Describe a collective bargaining negotiation at your current company. What was your role: lead spokesperson, member of the management team, or advisor? What were the main issues, and what was the outcome?\",\n    \"Walk me through the most difficult labor issue you have handled directly with a union, including what you proposed, what the union asked for, and how it was resolved.\",\n    \"When you present to the board on talent and safety, what decisions have you asked the board to make, and what was the result?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Team build-out and labor negotiation are the two gaps. Before advancing, verify the candidate's role in their current company's most recent union contract negotiation, through a reference from the labor relations or legal function or through the candidate's own documentation.\",\n    \"Confirm the number of direct reports the candidate hired and the team's turnover history with a reference who worked with them on the HR leadership team.\",\n    \"The candidate's modernization results (payroll corrections down by about half, new-manager first-year turnover from about 30 percent to about 18 percent) are specific and first-person. Consider asking for the business case or a reference who saw the rollout.\"\n  ],\n  \"summary\": \"Mateo is a strong fit on industry (about 15 years in consumer goods across household products and beverage), on leading a systems and onboarding modernization they personally owned, and on advising a CEO and board on a retention plan that the board funded. Two criteria are unresolved. On team, the candidate leads 14 people but did not say whether they built the team or how it has turned over when asked directly. On labor relations, the candidate did not describe personally leading or sitting at the table for a contract negotiation when asked directly. Recommend Hold pending a follow-up on those two areas.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

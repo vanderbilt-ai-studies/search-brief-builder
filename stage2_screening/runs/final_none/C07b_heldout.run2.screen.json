@@ -1,0 +1,104 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Labor relations is the main gap. The client has negotiations coming up at two plants, and the candidate was second chair in two prior negotiations, not lead. He was candid about this (L20, L22, L42).",
+    "Industry fit rests on poultry processing and meat snacks, which are manufacturing and consumer-adjacent. There is no direct consumer packaged goods brand or marketing experience in the transcript.",
+    "The candidate volunteered his age (61) and said this would be his last role (L44). Age is not a scorecard criterion and should not factor into the assessment, the call, or any next-step decision. His availability and motivation should be explored only in ways that are lawful and consistent across candidates.",
+    "The systems consolidation was a shared effort. The candidate credited IT for the data migration (L30), so attribution should be confirmed."
+  ],
+  "questions_for_candidate": [
+    "In the two prior negotiations, what specific proposals or trade-offs did you personally develop, and how did you present them at the table or in caucus?",
+    "Have you ever served as lead negotiator or chief spokesperson in any labor dispute, arbitration, or mediation, even a smaller one?",
+    "How would you approach the upcoming negotiations at the two unionized plants, including your relationship with outside counsel and the COO?",
+    "In the payroll and HR system consolidation, which decisions did you make alone versus with the IT team and vendor? What would you change if you ran it again?",
+    "Beyond the annual workforce and safety presentation, how do you engage with board members, and what has that looked like on contentious topics?",
+    "What experience do you have with consumer-facing brands, marketing-driven businesses, or a family-owned company's governance structure?"
+  ],
+  "notes_for_consultant": [
+    "Conduct reference checks with the COO and outside labor counsel from the two prior negotiations to confirm the candidate's specific contributions and his level of influence at the table.",
+    "Verify the team size history (10 at joining, 16 now) and the payroll error and time-to-fill metrics (about 3% to under 1%; about 40 to about 30 days) with HR records or references.",
+    "Confirm the outcome of the plant closure and the board's adoption of the plan, ideally through a board-side reference if the search process allows.",
+    "Clarify with the client how much weight they place on labor lead experience versus second-chair experience, since this decides whether the labor gap is acceptable.",
+    "Keep age and retirement timing out of the evaluation. If availability matters, address it through a standard question asked of all candidates.",
+    "Next step: schedule a follow-up with the candidate focused on labor depth and consumer-brand fit, then share a candidate summary with the client."
+  ],
+  "summary": "Desmond is a strong candidate on industry fit, team building, systems modernization, and board advisory. His plant HR and food processing background is deep, he has grown an HR team from 10 to 16, he personally led a multi-site payroll and HR system consolidation with measured results, and he advised the CEO and board on a plant closure that the board adopted. His main gap is labor relations: he has handled grievances and day-to-day union relations and was second chair in two contract negotiations, but he has not been lead negotiator. Given the client's upcoming negotiations, this gap needs a focused follow-up and reference checks. Overall call: Advance, with labor experience as the primary area to probe.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C07b_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "74802b7d023f082bc1d4ec7b0824a672607455d640c73bbeb579136c933317bc",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:46:11",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Labor relations is the main gap. The client has negotiations coming up at two plants, and the candidate was second chair in two prior negotiations, not lead. He was candid about this (L20, L22, L42).\",\n    \"Industry fit rests on poultry processing and meat snacks, which are manufacturing and consumer-adjacent. There is no direct consumer packaged goods brand or marketing experience in the transcript.\",\n    \"The candidate volunteered his age (61) and said this would be his last role (L44). Age is not a scorecard criterion and should not factor into the assessment, the call, or any next-step decision. His availability and motivation should be explored only in ways that are lawful and consistent across candidates.\",\n    \"The systems consolidation was a shared effort. The candidate credited IT for the data migration (L30), so attribution should be confirmed.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two prior negotiations, what specific proposals or trade-offs did you personally develop, and how did you present them at the table or in caucus?\",\n    \"Have you ever served as lead negotiator or chief spokesperson in any labor dispute, arbitration, or mediation, even a smaller one?\",\n    \"How would you approach the upcoming negotiations at the two unionized plants, including your relationship with outside counsel and the COO?\",\n    \"In the payroll and HR system consolidation, which decisions did you make alone versus with the IT team and vendor? What would you change if you ran it again?\",\n    \"Beyond the annual workforce and safety presentation, how do you engage with board members, and what has that looked like on contentious topics?\",\n    \"What experience do you have with consumer-facing brands, marketing-driven businesses, or a family-owned company's governance structure?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Conduct reference checks with the COO and outside labor counsel from the two prior negotiations to confirm the candidate's specific contributions and his level of influence at the table.\",\n    \"Verify the team size history (10 at joining, 16 now) and the payroll error and time-to-fill metrics (about 3% to under 1%; about 40 to about 30 days) with HR records or references.\",\n    \"Confirm the outcome of the plant closure and the board's adoption of the plan, ideally through a board-side reference if the search process allows.\",\n    \"Clarify with the client how much weight they place on labor lead experience versus second-chair experience, since this decides whether the labor gap is acceptable.\",\n    \"Keep age and retirement timing out of the evaluation. If availability matters, address it through a standard question asked of all candidates.\",\n    \"Next step: schedule a follow-up with the candidate focused on labor depth and consumer-brand fit, then share a candidate summary with the client.\"\n  ],\n  \"summary\": \"Desmond is a strong candidate on industry fit, team building, systems modernization, and board advisory. His plant HR and food processing background is deep, he has grown an HR team from 10 to 16, he personally led a multi-site payroll and HR system consolidation with measured results, and he advised the CEO and board on a plant closure that the board adopted. His main gap is labor relations: he has handled grievances and day-to-day union relations and was second chair in two contract negotiations, but he has not been lead negotiator. Given the client's upcoming negotiations, this gap needs a focused follow-up and reference checks. Overall call: Advance, with labor experience as the primary area to probe.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

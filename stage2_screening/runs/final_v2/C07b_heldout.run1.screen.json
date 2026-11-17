@@ -1,0 +1,97 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "Walk me through how you would approach leading a bargaining round as the lead negotiator, including how you would set priorities with counsel and operations.",
+    "In the two negotiations you supported, what did you see the lead negotiator do that you would do differently or do the same way?",
+    "Can you describe a grievance or dispute you resolved with a union representative that shows how you would manage a tense bargaining period?",
+    "When you prepared costing for wage and benefit proposals, how did you check your assumptions, and what did you do when the numbers showed a proposal was not affordable?",
+    "Tell me about a time you advised a CEO or board on a people decision where the financial case and the workforce case pointed in different directions."
+  ],
+  "notes_for_consultant": [
+    "Labor is the only criterion below Strong. The candidate describes a clear second-chair role in two negotiations and day-to-day grievance handling. If lead-negotiator experience is required, this is a gap to test rather than assume.",
+    "Verification: confirm the candidate's second-chair role and scope with the COO or outside labor counsel, if references are available for those negotiations.",
+    "Verification: confirm the board's adoption of the plant closure workforce plan and the candidate's role in advising on it, through the CEO or another board-facing reference.",
+    "Verification: confirm the payroll error rate and time-to-fill results, and the candidate's ownership of the systems consolidation, with the IT lead or the sites, since the candidate credits IT with the data migration.",
+    "The candidate referred to the outline you sent. This is shared material and not a sign of a leak."
+  ],
+  "summary": "The candidate has strong, specific, first-person evidence in four of five criteria: food-processing HR leadership, building an HR team from 10 to 16, a personally led four-system payroll and HR consolidation with measured results, and advising a CEO and board on a plant closure that the board adopted. Labor relations is rated Partial. The candidate handles day-to-day union relations and grievances and took part in two contract negotiations as second chair, and was clear that counsel and the COO led the table. Because not all criteria are Strong and none are Not met, the recommendation is Hold. The main open question is whether the role needs lead-negotiator experience.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C07b_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "9b4018f4a56e92a917453f7c553024afd1121382c081774c12be70d25b35f798",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:57:59",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through how you would approach leading a bargaining round as the lead negotiator, including how you would set priorities with counsel and operations.\",\n    \"In the two negotiations you supported, what did you see the lead negotiator do that you would do differently or do the same way?\",\n    \"Can you describe a grievance or dispute you resolved with a union representative that shows how you would manage a tense bargaining period?\",\n    \"When you prepared costing for wage and benefit proposals, how did you check your assumptions, and what did you do when the numbers showed a proposal was not affordable?\",\n    \"Tell me about a time you advised a CEO or board on a people decision where the financial case and the workforce case pointed in different directions.\"\n  ],\n  \"notes_for_consultant\": [\n    \"Labor is the only criterion below Strong. The candidate describes a clear second-chair role in two negotiations and day-to-day grievance handling. If lead-negotiator experience is required, this is a gap to test rather than assume.\",\n    \"Verification: confirm the candidate's second-chair role and scope with the COO or outside labor counsel, if references are available for those negotiations.\",\n    \"Verification: confirm the board's adoption of the plant closure workforce plan and the candidate's role in advising on it, through the CEO or another board-facing reference.\",\n    \"Verification: confirm the payroll error rate and time-to-fill results, and the candidate's ownership of the systems consolidation, with the IT lead or the sites, since the candidate credits IT with the data migration.\",\n    \"The candidate referred to the outline you sent. This is shared material and not a sign of a leak.\"\n  ],\n  \"summary\": \"The candidate has strong, specific, first-person evidence in four of five criteria: food-processing HR leadership, building an HR team from 10 to 16, a personally led four-system payroll and HR consolidation with measured results, and advising a CEO and board on a plant closure that the board adopted. Labor relations is rated Partial. The candidate handles day-to-day union relations and grievances and took part in two contract negotiations as second chair, and was clear that counsel and the COO led the table. Because not all criteria are Strong and none are Not met, the recommendation is Hold. The main open question is whether the role needs lead-negotiator experience.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

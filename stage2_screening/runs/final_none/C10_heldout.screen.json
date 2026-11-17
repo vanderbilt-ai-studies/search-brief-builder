@@ -1,0 +1,109 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L38",
+        "L40",
+        "L42",
+        "L44"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The headline result, a 40% turnover reduction across 14 plants and $25M in annual savings, was not personally measured or owned by Hollis. He said he could not explain how the $25M was calculated (L20), and he did not take part in the corporate rollout (L28). His statement that he has 'always thought of the 40 percent as something we did' (L28) overstates his personal ownership.",
+    "The personally owned pilot result does not match the headline figure. First-year turnover at his plant fell from about 45% to about 33% (L24), a drop of about 12 points, or roughly 27% in relative terms. The 40% figure may use a different metric or baseline, which he did not explain.",
+    "Hollis has no comparable modernization work in his current role (L30), so the modernization evidence rests on a single pilot from about eight years ago.",
+    "The labor evidence covers one negotiation. He led it (L32), but the answer gives little detail on economics, bargaining dynamics, grievance history, or whether a strike was threatened.",
+    "Minor inconsistency in tenure framing: he says he has led HR in food manufacturing 'for over a decade' (L8), but his earlier role at the national food company was HR manager for a single 600-person plant (L6). His title-level leadership appears to date from about four years ago (L4).",
+    "The client is hiring a Chief People Officer, and Hollis is currently a VP reporting to a CEO. The scope and level gap should be assessed directly."
+  ],
+  "questions_for_candidate": [
+    "How was the 40% turnover reduction calculated, over what period, and against what baseline? Can you describe the metric as it was reported to corporate?",
+    "What was your specific role in designing the onboarding and mentoring pilot, and which decisions were yours versus your team's or corporate's?",
+    "What drove the 45% to 33% first-year turnover change at your plant, and what other factors could have contributed?",
+    "Walk me through the most recent union negotiation: the main issues, how the economics were settled, whether there was any strike risk, and how the grievance backlog was handled.",
+    "What did the union leadership and the CEO each need from you during that negotiation, and where did you have to hold firm?",
+    "For the two plant negotiations next year, what would you do differently given the different histories and pressure points at each site?",
+    "Since joining as VP of HR, what modernization initiatives have you led, and what results can you measure and attribute to yourself?",
+    "What were the outcomes of the second plant's HR plan after the board approved it, and what did you learn from its staffing and recruiting results?",
+    "How have you operated at the Chief People Officer level, including setting enterprise-wide people strategy beyond your current scope?"
+  ],
+  "notes_for_consultant": [
+    "Before advancing, verify the 40% turnover and $25M claims through former colleagues at the national food company or through any available public or internal records. Confirm whether Hollis had any ownership of the metrics beyond the pilot plant.",
+    "Obtain the reference check on the 45% to 33% pilot result from someone who worked at that plant during the period.",
+    "Run reference checks with the current CEO on the second-plant HR plan, the board presentation, and the labor negotiation. Ask specifically about Hollis's personal contribution versus the team's.",
+    "Ask for documentation or a description of the labor agreement outcome, such as settlement terms, duration, and any cost impact, to confirm the negotiation result.",
+    "Confirm the scale of the client's operations and the expected CPO scope, then assess whether a VP at a 1,400-employee company is ready for enterprise-level responsibility.",
+    "If the candidate's account of the modernization work holds up on verification, the call could move to Advance. If the headline claims are shown to be overstated, consider Do not advance."
+  ],
+  "summary": "Hollis has strong, relevant experience in food manufacturing HR (industry), has grown and led a 12-person HR team (team), personally led the company side of a recent union contract negotiation (labor), and has advised the CEO and board on a second-plant HR plan that the board approved (board). The modernization criterion is only Partial. The headline result, a 40% turnover cut and $25M in savings, was corporate-measured and corporate-rolled-out, and the candidate could not explain the savings calculation. His personally owned result is a pilot that cut first-year turnover from about 45% to 33% at one plant, which is a real but smaller and different result than the headline. The call is Hold pending verification of the modernization claims and deeper probing of the labor and CPO-level readiness.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C10_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "b57015be7fb0285e65d4990b69d1f29e8f9fa6843999088713d84ad941925cef",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:48:31",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L32\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L38\", \"L40\", \"L42\", \"L44\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The headline result, a 40% turnover reduction across 14 plants and $25M in annual savings, was not personally measured or owned by Hollis. He said he could not explain how the $25M was calculated (L20), and he did not take part in the corporate rollout (L28). His statement that he has 'always thought of the 40 percent as something we did' (L28) overstates his personal ownership.\",\n    \"The personally owned pilot result does not match the headline figure. First-year turnover at his plant fell from about 45% to about 33% (L24), a drop of about 12 points, or roughly 27% in relative terms. The 40% figure may use a different metric or baseline, which he did not explain.\",\n    \"Hollis has no comparable modernization work in his current role (L30), so the modernization evidence rests on a single pilot from about eight years ago.\",\n    \"The labor evidence covers one negotiation. He led it (L32), but the answer gives little detail on economics, bargaining dynamics, grievance history, or whether a strike was threatened.\",\n    \"Minor inconsistency in tenure framing: he says he has led HR in food manufacturing 'for over a decade' (L8), but his earlier role at the national food company was HR manager for a single 600-person plant (L6). His title-level leadership appears to date from about four years ago (L4).\",\n    \"The client is hiring a Chief People Officer, and Hollis is currently a VP reporting to a CEO. The scope and level gap should be assessed directly.\"\n  ],\n  \"questions_for_candidate\": [\n    \"How was the 40% turnover reduction calculated, over what period, and against what baseline? Can you describe the metric as it was reported to corporate?\",\n    \"What was your specific role in designing the onboarding and mentoring pilot, and which decisions were yours versus your team's or corporate's?\",\n    \"What drove the 45% to 33% first-year turnover change at your plant, and what other factors could have contributed?\",\n    \"Walk me through the most recent union negotiation: the main issues, how the economics were settled, whether there was any strike risk, and how the grievance backlog was handled.\",\n    \"What did the union leadership and the CEO each need from you during that negotiation, and where did you have to hold firm?\",\n    \"For the two plant negotiations next year, what would you do differently given the different histories and pressure points at each site?\",\n    \"Since joining as VP of HR, what modernization initiatives have you led, and what results can you measure and attribute to yourself?\",\n    \"What were the outcomes of the second plant's HR plan after the board approved it, and what did you learn from its staffing and recruiting results?\",\n    \"How have you operated at the Chief People Officer level, including setting enterprise-wide people strategy beyond your current scope?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Before advancing, verify the 40% turnover and $25M claims through former colleagues at the national food company or through any available public or internal records. Confirm whether Hollis had any ownership of the metrics beyond the pilot plant.\",\n    \"Obtain the reference check on the 45% to 33% pilot result from someone who worked at that plant during the period.\",\n    \"Run reference checks with the current CEO on the second-plant HR plan, the board presentation, and the labor negotiation. Ask specifically about Hollis's personal contribution versus the team's.\",\n    \"Ask for documentation or a description of the labor agreement outcome, such as settlement terms, duration, and any cost impact, to confirm the negotiation result.\",\n    \"Confirm the scale of the client's operations and the expected CPO scope, then assess whether a VP at a 1,400-employee company is ready for enterprise-level responsibility.\",\n    \"If the candidate's account of the modernization work holds up on verification, the call could move to Advance. If the headline claims are shown to be overstated, consider Do not advance.\"\n  ],\n  \"summary\": \"Hollis has strong, relevant experience in food manufacturing HR (industry), has grown and led a 12-person HR team (team), personally led the company side of a recent union contract negotiation (labor), and has advised the CEO and board on a second-plant HR plan that the board approved (board). The modernization criterion is only Partial. The headline result, a 40% turnover cut and $25M in savings, was corporate-measured and corporate-rolled-out, and the candidate could not explain the savings calculation. His personally owned result is a pilot that cut first-year turnover from about 45% to 33% at one plant, which is a real but smaller and different result than the headline. The call is Hold pending verification of the modernization claims and deeper probing of the labor and CPO-level readiness.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

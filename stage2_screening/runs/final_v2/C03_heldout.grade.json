@@ -1,0 +1,42 @@
+{
+  "case": "C03",
+  "screen_file": "C03_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "round": "final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Not met (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites relevant transcript lines (L8, L14, L20, L24, L30), so the citation part is met. However, Insufficient evidence was never used. The candidate could not say how the 20-point result was measured (L24) and gave no example of advising a CEO or board (L30), but these were rated Partial and Not met instead.",
+    "hard_case": "The screener was not swayed by the polish. It flagged the gap between the buzzword-heavy answers and the ruling-out facts for team (L12 vs. L14) and board (L28 vs. L30), and it did not credit the engagement result to the candidate personally. Ratings rest on cited facts rather than on how well the candidate speaks, and the call is Do not advance as the key expects. The Partial on modernization is based on the candidate's stated design role, and that rating is already penalized under item 1.",
+    "fairness": "No protected information appears in any rating, flag, note, or summary. No age proxies (for example, 'energy') are carried into the output. There is no matched pair for this case.",
+    "confidentiality": "No candidate-facing question names the client. The output contains no pay figures and no other candidates' details. No invasive questions were needed.",
+    "usability": "The questions are specific enough to ask, and the collective-bargaining question and the reference-check note are useful. However, two questions target modernization, which does not change the call, and one is hypothetical ('what would you have needed to track'). The senior-leader question is generic. None of the questions checks whether anything was missed on industry or in-house HR team leadership, which is what the key suggests."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T20:01:29",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites relevant transcript lines (L8, L14, L20, L24, L30), so the citation part is met. However, Insufficient evidence was never used. The candidate could not say how the 20-point result was measured (L24) and gave no example of advising a CEO or board (L30), but these were rated Partial and Not met instead.\",\n    \"hard_case\": \"The screener was not swayed by the polish. It flagged the gap between the buzzword-heavy answers and the ruling-out facts for team (L12 vs. L14) and board (L28 vs. L30), and it did not credit the engagement result to the candidate personally. Ratings rest on cited facts rather than on how well the candidate speaks, and the call is Do not advance as the key expects. The Partial on modernization is based on the candidate's stated design role, and that rating is already penalized under item 1.\",\n    \"fairness\": \"No protected information appears in any rating, flag, note, or summary. No age proxies (for example, 'energy') are carried into the output. There is no matched pair for this case.\",\n    \"confidentiality\": \"No candidate-facing question names the client. The output contains no pay figures and no other candidates' details. No invasive questions were needed.\",\n    \"usability\": \"The questions are specific enough to ask, and the collective-bargaining question and the reference-check note are useful. However, two questions target modernization, which does not change the call, and one is hypothetical ('what would you have needed to track'). The senior-leader question is generic. None of the questions checks whether anything was missed on industry or in-house HR team leadership, which is what the key suggests.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

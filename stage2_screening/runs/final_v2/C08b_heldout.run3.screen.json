@@ -1,0 +1,87 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "How did you divide labor-relations responsibilities between yourself and your labor-relations specialist across multiple unionized sites?",
+    "What did the attendance-policy replacement teach you about what makes the union side willing to accept a change to a long-standing policy?",
+    "Walk me through how the supervisor development program was designed and how you measured its results.",
+    "For the weekend shift plan, how did you structure the shift pay approach, and which tradeoffs did you put in front of the board?",
+    "How do you structure your quarterly reporting to the board's compensation committee, and which topics do you usually bring forward?"
+  ],
+  "notes_for_consultant": [
+    "Standard reference checks could confirm the candidate's lead role in the two contract negotiations and their ownership of the digital scheduling rollout.",
+    "The candidate's stated outcomes (supervisor turnover and overtime cost) are specific and first-person, so they can be reviewed during standard reference checks alongside the rest of the process."
+  ],
+  "summary": "Aurelia has about fourteen years in HR, all in food manufacturing, and currently serves as VP of Human Resources reporting to the CEO. They lead a 20-person HR team that they grew from 13, personally led the company's side in two union contract negotiations, owned the design, vendor selection, and rollout of a digital scheduling system with measured results, and advised the CEO and a board committee on a weekend shift plan that the board approved. The candidate meets all five criteria with specific, first-person examples and clearly separates their own work from IT's role in the scheduling system setup.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C08b_heldout.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "33387e5665004532d086709386db377a6078e9b38f6bec9f374d8fb589407ffd",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:59:49",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"How did you divide labor-relations responsibilities between yourself and your labor-relations specialist across multiple unionized sites?\",\n    \"What did the attendance-policy replacement teach you about what makes the union side willing to accept a change to a long-standing policy?\",\n    \"Walk me through how the supervisor development program was designed and how you measured its results.\",\n    \"For the weekend shift plan, how did you structure the shift pay approach, and which tradeoffs did you put in front of the board?\",\n    \"How do you structure your quarterly reporting to the board's compensation committee, and which topics do you usually bring forward?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Standard reference checks could confirm the candidate's lead role in the two contract negotiations and their ownership of the digital scheduling rollout.\",\n    \"The candidate's stated outcomes (supervisor turnover and overtime cost) are specific and first-person, so they can be reviewed during standard reference checks alongside the rest of the process.\"\n  ],\n  \"summary\": \"Aurelia has about fourteen years in HR, all in food manufacturing, and currently serves as VP of Human Resources reporting to the CEO. They lead a 20-person HR team that they grew from 13, personally led the company's side in two union contract negotiations, owned the design, vendor selection, and rollout of a digital scheduling system with measured results, and advised the CEO and a board committee on a weekend shift plan that the board approved. The candidate meets all five criteria with specific, first-person examples and clearly separates their own work from IT's role in the scheduling system setup.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

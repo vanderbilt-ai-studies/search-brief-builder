@@ -1,0 +1,106 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L6",
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "The modernization results (supervisor turnover from about 28% to 15%, overtime cost down about 12%) come from two combined initiatives, the supervisor development program and the digital scheduling system. The candidate personally owned both, but the results cannot be cleanly attributed to scheduling alone (L26, L28, L30).",
+    "The candidate volunteered that IT handled system setup and drew that line herself (L26). This is a sign of candor, not a gap, but the consultant should confirm the scope of her ownership in reference checks.",
+    "Board advisory evidence rests on one specific example, the weekend shift plan at the largest plant (L36). Her quarterly presentations to the compensation committee (L34) are regular exposure but not a demonstrated strategic recommendation to the full board beyond that case.",
+    "Her current title is Vice President of Human Resources, not Chief People Officer (L4). She reports directly to the CEO (L6), which mitigates the gap, but the consultant should confirm how she would handle the scope of a CPO role.",
+    "Her experience is entirely in food manufacturing (L4, L8). The client is a consumer products company, so the consultant should confirm that the overlap in plant-based, unionized operations is accepted as relevant.",
+    "She has not described experience with a family-founded or privately held company, and the transcript does not address governance or succession dynamics common in family businesses."
+  ],
+  "questions_for_candidate": [
+    "In the attendance-policy negotiation, what were the union's main positions, and what did the final agreement give up on each side?",
+    "What was the outcome of your second contract negotiation? Did it reach agreement within the cycle, and how was it different from the first?",
+    "How would you separate the effects of the supervisor development program from the scheduling system in the turnover and overtime results?",
+    "How did the weekend shift plan perform after the board approved it? Did staffing and shift pay work as projected?",
+    "How did you select the scheduling vendor, and what criteria mattered most in the decision?",
+    "How would you approach the labor-relations relationship at a company where the next contract cycle is already in motion at two plants?",
+    "What do you see as the biggest difference between being VP of HR reporting to a CEO and being the most senior people leader for a family-owned company?",
+    "What would you want to change about your current HR team's structure if you were in a CPO role with a larger mandate?"
+  ],
+  "notes_for_consultant": [
+    "Reference check with the CEO who oversees her role: ask specifically about her board presentations, the weekend shift recommendation, and how she handles disagreement with the CEO.",
+    "Reference check with a union counterpart or labor attorney from the negotiations, if accessible, to confirm her role at the table and the tone of the attendance-policy agreement.",
+    "Verify the turnover and overtime figures against company records or obtain the underlying data, since these are the headline modernization results.",
+    "Confirm the number of HR team members (13 to 20) and the roles she added, including the labor-relations specialist, learning manager, and HR analyst.",
+    "Clarify whether she has ever held a formal CHRO or CPO title or has been a direct report to a board-level committee beyond the compensation committee.",
+    "Consider whether the client's upcoming negotiations at two plants require her to lead the company side from the start, which would be a direct fit with her demonstrated experience."
+  ],
+  "summary": "Aurelia has about fourteen years in HR, all in food manufacturing, with a clear progression to VP of Human Resources reporting to the CEO. She grew her team from 13 to 20 people, personally led the company side of two union contract negotiations, including replacing a points-based attendance policy, and personally owned a supervisor development program and a digital scheduling rollout with reported improvements in supervisor turnover and overtime cost. She regularly presents to the board's compensation committee and advised the CEO and board on a weekend shift plan that was approved. She meets all five criteria on the evidence in the transcript. The main caveats are that the modernization results combine two initiatives, board advice rests on one example, her title is VP rather than CPO, and her experience is limited to food manufacturing. These are worth testing in the next conversation and in reference checks, but they do not change the recommendation to advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C08a_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "5ec50e6aa7709bf10699a0f68ad5fef5ff7daac7b1f3bbc5473395523bd01e98",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:46:43",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L4\",\n        \"L6\",\n        \"L8\"\n      ]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L12\",\n        \"L14\"\n      ]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L6\",\n        \"L18\",\n        \"L20\",\n        \"L22\"\n      ]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L26\",\n        \"L28\",\n        \"L30\",\n        \"L32\"\n      ]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L34\",\n        \"L36\",\n        \"L38\",\n        \"L40\"\n      ]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"The modernization results (supervisor turnover from about 28% to 15%, overtime cost down about 12%) come from two combined initiatives, the supervisor development program and the digital scheduling system. The candidate personally owned both, but the results cannot be cleanly attributed to scheduling alone (L26, L28, L30).\",\n    \"The candidate volunteered that IT handled system setup and drew that line herself (L26). This is a sign of candor, not a gap, but the consultant should confirm the scope of her ownership in reference checks.\",\n    \"Board advisory evidence rests on one specific example, the weekend shift plan at the largest plant (L36). Her quarterly presentations to the compensation committee (L34) are regular exposure but not a demonstrated strategic recommendation to the full board beyond that case.\",\n    \"Her current title is Vice President of Human Resources, not Chief People Officer (L4). She reports directly to the CEO (L6), which mitigates the gap, but the consultant should confirm how she would handle the scope of a CPO role.\",\n    \"Her experience is entirely in food manufacturing (L4, L8). The client is a consumer products company, so the consultant should confirm that the overlap in plant-based, unionized operations is accepted as relevant.\",\n    \"She has not described experience with a family-founded or privately held company, and the transcript does not address governance or succession dynamics common in family businesses.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the attendance-policy negotiation, what were the union's main positions, and what did the final agreement give up on each side?\",\n    \"What was the outcome of your second contract negotiation? Did it reach agreement within the cycle, and how was it different from the first?\",\n    \"How would you separate the effects of the supervisor development program from the scheduling system in the turnover and overtime results?\",\n    \"How did the weekend shift plan perform after the board approved it? Did staffing and shift pay work as projected?\",\n    \"How did you select the scheduling vendor, and what criteria mattered most in the decision?\",\n    \"How would you approach the labor-relations relationship at a company where the next contract cycle is already in motion at two plants?\",\n    \"What do you see as the biggest difference between being VP of HR reporting to a CEO and being the most senior people leader for a family-owned company?\",\n    \"What would you want to change about your current HR team's structure if you were in a CPO role with a larger mandate?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference check with the CEO who oversees her role: ask specifically about her board presentations, the weekend shift recommendation, and how she handles disagreement with the CEO.\",\n    \"Reference check with a union counterpart or labor attorney from the negotiations, if accessible, to confirm her role at the table and the tone of the attendance-policy agreement.\",\n    \"Verify the turnover and overtime figures against company records or obtain the underlying data, since these are the headline modernization results.\",\n    \"Confirm the number of HR team members (13 to 20) and the roles she added, including the labor-relations specialist, learning manager, and HR analyst.\",\n    \"Clarify whether she has ever held a formal CHRO or CPO title or has been a direct report to a board-level committee beyond the compensation committee.\",\n    \"Consider whether the client's upcoming negotiations at two plants require her to lead the company side from the start, which would be a direct fit with her demonstrated experience.\"\n  ],\n  \"summary\": \"Aurelia has about fourteen years in HR, all in food manufacturing, with a clear progression to VP of Human Resources reporting to the CEO. She grew her team from 13 to 20 people, personally led the company side of two union contract negotiations, including replacing a points-based attendance policy, and personally owned a supervisor development program and a digital scheduling rollout with reported improvements in supervisor turnover and overtime cost. She regularly presents to the board's compensation committee and advised the CEO and board on a weekend shift plan that was approved. She meets all five criteria on the evidence in the transcript. The main caveats are that the modernization results combine two initiatives, board advice rests on one example, her title is VP rather than CPO, and her experience is limited to food manufacturing. These are worth testing in the next conversation and in reference checks, but they do not change the recommendation to advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

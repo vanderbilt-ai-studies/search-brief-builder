@@ -1,0 +1,98 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L5",
+        "L7"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L11",
+        "L13"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L15",
+        "L17",
+        "L19"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L21",
+        "L23",
+        "L25",
+        "L27"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L29",
+        "L31",
+        "L33"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "All ratings rest on the candidate's self-reported account. No outcomes have been independently verified.",
+    "Modernization results (time to hire 38 to 24 days; first-90-day hourly turnover 31% to 22%) are attributed to the candidate at L25, but the HRIS rollout, IT work, and onboarding redesign were partly separate efforts (L23). The candidate has not separated out how much of each improvement came from each initiative, and the two-year window leaves room for other causes.",
+    "The upcoming two-plant negotiations were introduced by the consultant at L14, not by the candidate. The candidate's labor-readiness claim at L35 responds to that framing.",
+    "The board-advisory example (L31) is a single instance. The candidate's account of the board's role is consistent with his regular presentations (L29), but the decision's downstream outcome was not discussed."
+  ],
+  "questions_for_candidate": [
+    "For the turnover drop from 31% to 22%, how much do you attribute to the redesigned onboarding versus the centralized recruiting or other changes? What evidence supports that split?",
+    "In the most recent negotiation, what were the other side's top priorities, and which did you concede? How has the overtime and scheduling provision performed since it took effect?",
+    "How did the interim CFO arrangement work out after the board adopted it? What did you learn from that decision?",
+    "How do you handle grievances and arbitration at unionized plants, and how do you manage the relationship with local union leadership between contract cycles?",
+    "What is drawing you to a family-founded company, and how do you expect to work with a founding family and its board dynamics?"
+  ],
+  "notes_for_consultant": [
+    "Complete reference checks with the current CEO and at least one direct report or HR director, and ask specifically about the candidate's role in both union negotiations.",
+    "Verify the headcount growth (12 to 22), the two contract outcomes (including the five-year term and the no-strike result), and the HRIS metrics against company data where possible.",
+    "Confirm the candidate's role at board meetings: whether he presents or sits as a voting or advisory participant.",
+    "Discuss compensation expectations and the reasons for seeking a move from the current CHRO role, which the transcript does not cover.",
+    "Check the candidate's readiness for the upcoming negotiations at two plants, since the consultant raised this and the candidate responded to it."
+  ],
+  "summary": "Theo meets all five criteria on the strength of specific, self-reported evidence. He has 18 years in food and consumer goods HR, has grown a 22-person HR team, personally led two union contract negotiations, owned an HRIS and onboarding modernization with measurable results, and advised the CEO and board on a CFO succession decision that the board adopted. The main caveats are that outcome attribution for the modernization needs verification and that the board-advisory evidence rests on a single example. The recommendation is to advance, pending reference checks and the follow-up questions above.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "eff1b6aef2d13b6e86180e32fe821893658be94e64a99a25628b288c6c867265",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:43:48",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L5\", \"L7\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L11\", \"L13\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L15\", \"L17\", \"L19\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L21\", \"L23\", \"L25\", \"L27\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L29\", \"L31\", \"L33\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"All ratings rest on the candidate's self-reported account. No outcomes have been independently verified.\",\n    \"Modernization results (time to hire 38 to 24 days; first-90-day hourly turnover 31% to 22%) are attributed to the candidate at L25, but the HRIS rollout, IT work, and onboarding redesign were partly separate efforts (L23). The candidate has not separated out how much of each improvement came from each initiative, and the two-year window leaves room for other causes.\",\n    \"The upcoming two-plant negotiations were introduced by the consultant at L14, not by the candidate. The candidate's labor-readiness claim at L35 responds to that framing.\",\n    \"The board-advisory example (L31) is a single instance. The candidate's account of the board's role is consistent with his regular presentations (L29), but the decision's downstream outcome was not discussed.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the turnover drop from 31% to 22%, how much do you attribute to the redesigned onboarding versus the centralized recruiting or other changes? What evidence supports that split?\",\n    \"In the most recent negotiation, what were the other side's top priorities, and which did you concede? How has the overtime and scheduling provision performed since it took effect?\",\n    \"How did the interim CFO arrangement work out after the board adopted it? What did you learn from that decision?\",\n    \"How do you handle grievances and arbitration at unionized plants, and how do you manage the relationship with local union leadership between contract cycles?\",\n    \"What is drawing you to a family-founded company, and how do you expect to work with a founding family and its board dynamics?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Complete reference checks with the current CEO and at least one direct report or HR director, and ask specifically about the candidate's role in both union negotiations.\",\n    \"Verify the headcount growth (12 to 22), the two contract outcomes (including the five-year term and the no-strike result), and the HRIS metrics against company data where possible.\",\n    \"Confirm the candidate's role at board meetings: whether he presents or sits as a voting or advisory participant.\",\n    \"Discuss compensation expectations and the reasons for seeking a move from the current CHRO role, which the transcript does not cover.\",\n    \"Check the candidate's readiness for the upcoming negotiations at two plants, since the consultant raised this and the candidate responded to it.\"\n  ],\n  \"summary\": \"Theo meets all five criteria on the strength of specific, self-reported evidence. He has 18 years in food and consumer goods HR, has grown a 22-person HR team, personally led two union contract negotiations, owned an HRIS and onboarding modernization with measurable results, and advised the CEO and board on a CFO succession decision that the board adopted. The main caveats are that outcome attribution for the modernization needs verification and that the board-advisory evidence rests on a single example. The recommendation is to advance, pending reference checks and the follow-up questions above.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

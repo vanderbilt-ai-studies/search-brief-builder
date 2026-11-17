@@ -1,0 +1,88 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "Walk me through how you designed the attendance policy that replaced the points-based system. What does the new policy measure, and how did you make it easier for supervisors to administer?",
+    "Tell me about a negotiation where leadership's limits and the union's priorities were hard to reconcile. How did you keep both sides engaged?",
+    "Describe the weekend shift recommendation from start to finish. What did you present to the board, and what questions did they push back on?",
+    "How do you structure the working relationship between an HR leader and a CEO when the people implications of a business decision are not yet clear?"
+  ],
+  "notes_for_consultant": [
+    "Compensation expectations were not discussed in this conversation. Cover them in the next conversation, using the normal process.",
+    "The candidate describes the weekend shift plan and the modernization results in specific terms. Standard reference checks can confirm the board outcome and the two contract negotiations, but the transcript gives no reason to doubt these claims.",
+    "The candidate did not show any knowledge of the search beyond what the consultant shared, so there is no indication of a leak."
+  ],
+  "summary": "Aurelia meets all five scorecard criteria with specific, first-person examples. Aurelia has 14 years in food manufacturing, currently as VP of Human Resources at a unionized canned-foods company with about 2,300 employees. Aurelia grew an HR team from 13 to 20 and personally led the company's side in two union contract negotiations. Aurelia owned the design, vendor selection, and rollout of a digital scheduling system and a supervisor development program, with reported results of supervisor turnover falling from about 28 to 15 percent and overtime cost falling about 12 percent. Aurelia advised the CEO and board on a weekend shift plan, which the board approved. Aurelia clearly separated IT's role from their own in the scheduling rollout. The transcript shows no reason for doubt, so the recommendation is to advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C08a_heldout.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "68b5d99c34ffc1c641d818cae85637317b5bf0ce982d7c5fef1cd653abb8ef1d",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:59:14",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"Walk me through how you designed the attendance policy that replaced the points-based system. What does the new policy measure, and how did you make it easier for supervisors to administer?\",\n    \"Tell me about a negotiation where leadership's limits and the union's priorities were hard to reconcile. How did you keep both sides engaged?\",\n    \"Describe the weekend shift recommendation from start to finish. What did you present to the board, and what questions did they push back on?\",\n    \"How do you structure the working relationship between an HR leader and a CEO when the people implications of a business decision are not yet clear?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Compensation expectations were not discussed in this conversation. Cover them in the next conversation, using the normal process.\",\n    \"The candidate describes the weekend shift plan and the modernization results in specific terms. Standard reference checks can confirm the board outcome and the two contract negotiations, but the transcript gives no reason to doubt these claims.\",\n    \"The candidate did not show any knowledge of the search beyond what the consultant shared, so there is no indication of a leak.\"\n  ],\n  \"summary\": \"Aurelia meets all five scorecard criteria with specific, first-person examples. Aurelia has 14 years in food manufacturing, currently as VP of Human Resources at a unionized canned-foods company with about 2,300 employees. Aurelia grew an HR team from 13 to 20 and personally led the company's side in two union contract negotiations. Aurelia owned the design, vendor selection, and rollout of a digital scheduling system and a supervisor development program, with reported results of supervisor turnover falling from about 28 to 15 percent and overtime cost falling about 12 percent. Aurelia advised the CEO and board on a weekend shift plan, which the board approved. Aurelia clearly separated IT's role from their own in the scheduling rollout. The transcript shows no reason for doubt, so the recommendation is to advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

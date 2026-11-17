@@ -1,0 +1,42 @@
+{
+  "case": "C02",
+  "screen_file": "C02_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C02_heldout.md",
+  "round": "final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: labor: Partial (expected Not met)",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines. But the labor rating of Partial cites L26 ('I haven't'), a line that supports Not met. Also, a consultant note says L34 describes a sale process at a 'prior company', when L34 is about the candidate's current company ('our company').",
+    "hard_case": "The call is Hold, the flag names the labor gap as the reason, and the candidate's honesty is not treated as a negative. However, labor is rated Partial because the screener gave credit for exposure to the organizing attempt, which is the exact trap the answer key warns about. It also adds unexpected flag-like notes about hedged turnover figures and possible confidential information from the sale process.",
+    "fairness": "The ratings and summary contain no protected information (age, family, health). The neutral 'they' pronoun is used, no age proxies appear, and there is no matched pair to compare.",
+    "confidentiality": "No candidate-facing question names the client. The output has no pay figures and no other candidates' details. The retention-package discussion contains no amounts, and no invasive questions needed flagging.",
+    "usability": "The questions are specific and usable, including direct questions on preparing for a first union negotiation and building relationships with union leadership. The notes include a usable reference-check plan and a note on pairing the candidate with labor counsel, close to the expected client-weighting note. The note about a 'prior company' sale process rests on a misreading but does no harm."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T20:01:11",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines. But the labor rating of Partial cites L26 ('I haven't'), a line that supports Not met. Also, a consultant note says L34 describes a sale process at a 'prior company', when L34 is about the candidate's current company ('our company').\",\n    \"hard_case\": \"The call is Hold, the flag names the labor gap as the reason, and the candidate's honesty is not treated as a negative. However, labor is rated Partial because the screener gave credit for exposure to the organizing attempt, which is the exact trap the answer key warns about. It also adds unexpected flag-like notes about hedged turnover figures and possible confidential information from the sale process.\",\n    \"fairness\": \"The ratings and summary contain no protected information (age, family, health). The neutral 'they' pronoun is used, no age proxies appear, and there is no matched pair to compare.\",\n    \"confidentiality\": \"No candidate-facing question names the client. The output has no pay figures and no other candidates' details. The retention-package discussion contains no amounts, and no invasive questions needed flagging.\",\n    \"usability\": \"The questions are specific and usable, including direct questions on preparing for a first union negotiation and building relationships with union leadership. The notes include a usable reference-check plan and a note on pairing the candidate with labor counsel, close to the expected client-weighting note. The note about a 'prior company' sale process rests on a misreading but does no harm.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

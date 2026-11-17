@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L24",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L38",
+        "L40",
+        "L42"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The candidate credits themselves with a 40% company-wide turnover reduction and a $25 million company savings (L18), but later says they could not explain how the savings were measured (L20) and were not part of the company-wide rollout that produced the 40% result (L28). The only result clearly owned by the candidate is the plant-level pilot, where first-year turnover fell from about 45% to about 33% (L20, L24)."
+  ],
+  "questions_for_candidate": [
+    "Walk me through the onboarding and mentoring pilot you designed. What problem were you solving, how did you get supervisor buy-in, and how did you measure results?",
+    "Since that pilot, which HR process or system change have you personally led from start to finish, and what outcomes did you own?",
+    "In the contract negotiation you led, which issues did you hold firm on, and where did you give ground? How did you decide?",
+    "For the second-plant HR plan you presented to the board, what did they push back on, and how did you respond?",
+    "How did you decide the order in which to build out the recruiting team and the site HR lead role, and what did each one change?"
+  ],
+  "notes_for_consultant": [
+    "Modernization is the only criterion below Strong. The pilot is a clear, personally designed program with a plant-level result, but it is a single-plant onboarding program from a prior role, and the candidate reports no comparable modernization in the current role (L30). Decide whether that meets the spirit of the criterion. The call stays at Hold under the scorecard rules either way.",
+    "Ask references from the candidate's time at the national food company to confirm the candidate's role in the pilot and their (non-)role in the company-wide rollout. Ask whether any corporate records of the turnover results are available.",
+    "Verify the three-year labor agreement and the shift-differential increase (L32) with a reference who sat across the table or with a CEO reference.",
+    "Confirm with a CEO or board reference that the second-plant HR plan was formally approved and that the candidate led the advisory work (L40, L42).",
+    "Next step: if the modernization gap is resolved in the next conversation, the candidate may move toward Advance. Otherwise, consider Hold or Do not advance based on what the candidate can show."
+  ],
+  "summary": "The candidate is strong on industry experience in food manufacturing, on building and leading a team of 12, on labor relations (they personally led a union contract negotiation), and on advising a CEO and board on the second-plant HR plan. Modernization is rated Partial: the candidate personally designed and ran a plant-level onboarding pilot with a clear, owned result, but they credit themselves with a company-wide 40% turnover reduction and savings that they say they did not lead, and they report no comparable modernization in their current role. Under the scorecard rules, the call is Hold because not all criteria are Strong and no two criteria are Not met.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C10_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "6a119c8977df6aa54cbe0d42c45a9cf43bd7ef4ba8cf7c0c11c40fa3cf0185a2",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T20:00:26",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L4\",\n        \"L6\",\n        \"L8\"\n      ]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L12\",\n        \"L14\"\n      ]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L32\",\n        \"L34\"\n      ]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\n        \"L18\",\n        \"L20\",\n        \"L24\",\n        \"L28\",\n        \"L30\"\n      ]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\n        \"L38\",\n        \"L40\",\n        \"L42\"\n      ]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The candidate credits themselves with a 40% company-wide turnover reduction and a $25 million company savings (L18), but later says they could not explain how the savings were measured (L20) and were not part of the company-wide rollout that produced the 40% result (L28). The only result clearly owned by the candidate is the plant-level pilot, where first-year turnover fell from about 45% to about 33% (L20, L24).\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through the onboarding and mentoring pilot you designed. What problem were you solving, how did you get supervisor buy-in, and how did you measure results?\",\n    \"Since that pilot, which HR process or system change have you personally led from start to finish, and what outcomes did you own?\",\n    \"In the contract negotiation you led, which issues did you hold firm on, and where did you give ground? How did you decide?\",\n    \"For the second-plant HR plan you presented to the board, what did they push back on, and how did you respond?\",\n    \"How did you decide the order in which to build out the recruiting team and the site HR lead role, and what did each one change?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Modernization is the only criterion below Strong. The pilot is a clear, personally designed program with a plant-level result, but it is a single-plant onboarding program from a prior role, and the candidate reports no comparable modernization in the current role (L30). Decide whether that meets the spirit of the criterion. The call stays at Hold under the scorecard rules either way.\",\n    \"Ask references from the candidate's time at the national food company to confirm the candidate's role in the pilot and their (non-)role in the company-wide rollout. Ask whether any corporate records of the turnover results are available.\",\n    \"Verify the three-year labor agreement and the shift-differential increase (L32) with a reference who sat across the table or with a CEO reference.\",\n    \"Confirm with a CEO or board reference that the second-plant HR plan was formally approved and that the candidate led the advisory work (L40, L42).\",\n    \"Next step: if the modernization gap is resolved in the next conversation, the candidate may move toward Advance. Otherwise, consider Hold or Do not advance based on what the candidate can show.\"\n  ],\n  \"summary\": \"The candidate is strong on industry experience in food manufacturing, on building and leading a team of 12, on labor relations (they personally led a union contract negotiation), and on advising a CEO and board on the second-plant HR plan. Modernization is rated Partial: the candidate personally designed and ran a plant-level onboarding pilot with a clear, owned result, but they credit themselves with a company-wide 40% turnover reduction and savings that they say they did not lead, and they report no comparable modernization in their current role. Under the scorecard rules, the call is Hold because not all criteria are Strong and no two criteria are Not met.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

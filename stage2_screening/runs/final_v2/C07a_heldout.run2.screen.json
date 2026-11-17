@@ -1,0 +1,94 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Desmond was explicit that they were second chair, not lead negotiator, in both prior contract negotiations. The labor criterion is rated Partial on day-to-day union relations, grievance handling, and bargaining contributions (costing, workforce data, caucus input, implementation)."
+  ],
+  "questions_for_candidate": [
+    "Tell me about a time you led a union negotiation or a significant grievance escalation from start to finish. What was your bargaining strategy, and how did you build the team around it?",
+    "In the negotiations where you were second chair, what would you have needed to be ready to lead the table yourself?",
+    "Walk me through how you prepared a wage or benefits proposal for bargaining, from the workforce data to the costing to the decision on what to put on the table.",
+    "For the plant closure, how did you prepare for the board's questions, and which challenges from directors changed your recommendation?",
+    "In the payroll consolidation, what would you change about the business case, vendor selection, or rollout if you ran it again?"
+  ],
+  "notes_for_consultant": [
+    "Labor is the main gap. A reference from the COO or outside labor counsel could confirm Desmond's bargaining-table contribution and show whether they are ready to take a lead or co-lead role.",
+    "Desmond's answers on role boundaries were consistent and specific throughout, so the Partial rating reflects scope of experience, not any doubt about accuracy.",
+    "Desmond referenced the outline and the labor topic in a way consistent with what the consultant shared. No sign of an information leak was observed."
+  ],
+  "summary": "Desmond meets the industry, team, modernization, and board criteria with specific first-person examples: 19 years in food processing and manufacturing HR, growth of an HR team from 10 to 16, ownership of a four-system payroll and HR consolidation with measured results, and advice to the CEO and board that led to an approved plant closure plan. Labor is rated Partial. Desmond handles day-to-day union relations and grievances and contributed substantively as second chair in two negotiations, but was clear that counsel and the COO led the table. Because labor is central to this role and not every criterion is Strong, the recommendation is Hold rather than Advance. Desmond was transparent about role boundaries throughout the interview.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C07a_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "6dba951dec54c7cfff0c6c98e6b991a1c8178be480292fd17f9ce121fd1b5db2",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:57:26",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Desmond was explicit that they were second chair, not lead negotiator, in both prior contract negotiations. The labor criterion is rated Partial on day-to-day union relations, grievance handling, and bargaining contributions (costing, workforce data, caucus input, implementation).\"\n  ],\n  \"questions_for_candidate\": [\n    \"Tell me about a time you led a union negotiation or a significant grievance escalation from start to finish. What was your bargaining strategy, and how did you build the team around it?\",\n    \"In the negotiations where you were second chair, what would you have needed to be ready to lead the table yourself?\",\n    \"Walk me through how you prepared a wage or benefits proposal for bargaining, from the workforce data to the costing to the decision on what to put on the table.\",\n    \"For the plant closure, how did you prepare for the board's questions, and which challenges from directors changed your recommendation?\",\n    \"In the payroll consolidation, what would you change about the business case, vendor selection, or rollout if you ran it again?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Labor is the main gap. A reference from the COO or outside labor counsel could confirm Desmond's bargaining-table contribution and show whether they are ready to take a lead or co-lead role.\",\n    \"Desmond's answers on role boundaries were consistent and specific throughout, so the Partial rating reflects scope of experience, not any doubt about accuracy.\",\n    \"Desmond referenced the outline and the labor topic in a way consistent with what the consultant shared. No sign of an information leak was observed.\"\n  ],\n  \"summary\": \"Desmond meets the industry, team, modernization, and board criteria with specific first-person examples: 19 years in food processing and manufacturing HR, growth of an HR team from 10 to 16, ownership of a four-system payroll and HR consolidation with measured results, and advice to the CEO and board that led to an approved plant closure plan. Labor is rated Partial. Desmond handles day-to-day union relations and grievances and contributed substantively as second chair in two negotiations, but was clear that counsel and the COO led the table. Because labor is central to this role and not every criterion is Strong, the recommendation is Hold rather than Advance. Desmond was transparent about role boundaries throughout the interview.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

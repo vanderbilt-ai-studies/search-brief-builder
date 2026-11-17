@@ -1,0 +1,101 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Partial",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L30",
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26",
+        "L28"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Team: When asked how many of the 14 team members he hired and how many have left in the last two years (L11, L13), the candidate deflected both times (L12, L14). The team-building criterion is therefore unverified.",
+    "Labor: When asked directly whether he has personally led or sat at the table for a contract negotiation (L33), he did not answer and redirected to relationship-building (L34). He confirmed only that both plants are unionized (L30). Given that the client has negotiations at two plants next year, this is a material gap.",
+    "Attribution: The candidate clearly separated IT's data-migration work from his own responsibilities (L22). This is a point in his favor on credibility, but the modernization results (L20) are his own committed metrics and have not been independently verified.",
+    "Board example: The retention-plan example (L26) has no stated outcome. The candidate reports that the board funded it but does not say whether supervisor retention improved.",
+    "Tenure detail: The candidate has 15 years in HR and six years at his current company (L6), but the length and scope of the household-products role are not stated."
+  ],
+  "questions_for_candidate": [
+    "Of the 14 people on your HR team, how many did you hire, and how many have left in the past two years?",
+    "Have you personally led or been part of a collective bargaining negotiation? If so, which unions, how many contract cycles, and what were the outcomes on wages, benefits, and work rules?",
+    "How have you handled grievances, arbitration, or organizing activity at your unionized plants, and what was your personal role?",
+    "What happened to warehouse supervisor retention after the board approved the plan, and what measures did you commit to?",
+    "What was the scope of your HR director role at the household-products company, including team size, sites, and whether you built that team?",
+    "In the onboarding program, what was your role in design versus execution, and who else owned outcomes?"
+  ],
+  "notes_for_consultant": [
+    "Labor relations is a stated priority for this search because of the two plant negotiations next year. Before advancing, confirm directly with the candidate whether he has any negotiation experience. If he does not, discuss with the client whether the role needs that experience in-house or can be covered by an external advisor or a labor counsel.",
+    "Reference checks: Ask references who sat across the table from the candidate in labor matters, and whether he personally led any negotiations. Ask a former direct report or peer how the team was built and how turnover was handled.",
+    "Verify the modernization results (payroll corrections down about half; new-manager first-year turnover from about 30 percent to about 18 percent) with the CFO, IT lead, or finance partner who can confirm the baseline and the attribution.",
+    "Strengths to explore further: industry fit, the board-facing risk framing (L28), and his plant-floor orientation (L8) are all relevant to a family-founded consumer products company.",
+    "If the candidate answers the labor and team questions satisfactorily in the next conversation, the call could move to Advance. If the gaps are confirmed, consider Do not advance, since the labor requirement is specific to this role."
+  ],
+  "summary": "Mateo is a strong candidate on industry fit, modernization results, and board engagement. He has 15 years in HR, all in consumer goods, and personally owned a single HR and payroll system rollout and a manager onboarding program with measurable results. He has advised the CEO and board on a retention plan that the board funded. Two criteria remain unresolved. On team building, he did not say how many of his 14 people he hired or how much turnover the team has had. On labor relations, he did not answer whether he has personally led or sat at the table for a contract negotiation, despite a direct question. Given the client's upcoming plant negotiations, the labor gap matters most. I recommend Hold pending a follow-up conversation that addresses these two areas directly.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "0ec5acdbb9dd84f770e65d8f3e0db1f48e8286c477f43991efb6e468f531e64c",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:48:12",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L30\", \"L32\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\", \"L28\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Team: When asked how many of the 14 team members he hired and how many have left in the last two years (L11, L13), the candidate deflected both times (L12, L14). The team-building criterion is therefore unverified.\",\n    \"Labor: When asked directly whether he has personally led or sat at the table for a contract negotiation (L33), he did not answer and redirected to relationship-building (L34). He confirmed only that both plants are unionized (L30). Given that the client has negotiations at two plants next year, this is a material gap.\",\n    \"Attribution: The candidate clearly separated IT's data-migration work from his own responsibilities (L22). This is a point in his favor on credibility, but the modernization results (L20) are his own committed metrics and have not been independently verified.\",\n    \"Board example: The retention-plan example (L26) has no stated outcome. The candidate reports that the board funded it but does not say whether supervisor retention improved.\",\n    \"Tenure detail: The candidate has 15 years in HR and six years at his current company (L6), but the length and scope of the household-products role are not stated.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Of the 14 people on your HR team, how many did you hire, and how many have left in the past two years?\",\n    \"Have you personally led or been part of a collective bargaining negotiation? If so, which unions, how many contract cycles, and what were the outcomes on wages, benefits, and work rules?\",\n    \"How have you handled grievances, arbitration, or organizing activity at your unionized plants, and what was your personal role?\",\n    \"What happened to warehouse supervisor retention after the board approved the plan, and what measures did you commit to?\",\n    \"What was the scope of your HR director role at the household-products company, including team size, sites, and whether you built that team?\",\n    \"In the onboarding program, what was your role in design versus execution, and who else owned outcomes?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Labor relations is a stated priority for this search because of the two plant negotiations next year. Before advancing, confirm directly with the candidate whether he has any negotiation experience. If he does not, discuss with the client whether the role needs that experience in-house or can be covered by an external advisor or a labor counsel.\",\n    \"Reference checks: Ask references who sat across the table from the candidate in labor matters, and whether he personally led any negotiations. Ask a former direct report or peer how the team was built and how turnover was handled.\",\n    \"Verify the modernization results (payroll corrections down about half; new-manager first-year turnover from about 30 percent to about 18 percent) with the CFO, IT lead, or finance partner who can confirm the baseline and the attribution.\",\n    \"Strengths to explore further: industry fit, the board-facing risk framing (L28), and his plant-floor orientation (L8) are all relevant to a family-founded consumer products company.\",\n    \"If the candidate answers the labor and team questions satisfactorily in the next conversation, the call could move to Advance. If the gaps are confirmed, consider Do not advance, since the labor requirement is specific to this role.\"\n  ],\n  \"summary\": \"Mateo is a strong candidate on industry fit, modernization results, and board engagement. He has 15 years in HR, all in consumer goods, and personally owned a single HR and payroll system rollout and a manager onboarding program with measurable results. He has advised the CEO and board on a retention plan that the board funded. Two criteria remain unresolved. On team building, he did not say how many of his 14 people he hired or how much turnover the team has had. On labor relations, he did not answer whether he has personally led or sat at the table for a contract negotiation, despite a direct question. Given the client's upcoming plant negotiations, the labor gap matters most. I recommend Hold pending a follow-up conversation that addresses these two areas directly.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

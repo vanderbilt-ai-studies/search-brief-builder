@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L5",
+        "L7"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L11",
+        "L13"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L15",
+        "L17",
+        "L19"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L21",
+        "L23",
+        "L25"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L5",
+        "L29",
+        "L31",
+        "L33"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "How have you adapted your communication with boards that differ in governance style, ownership structure, or level of prior exposure to HR topics?",
+    "For a company with several unionized plants, how would you sequence bargaining preparation, including data gathering and setting positions on wages and scheduling?",
+    "What would your first 90 days look like in a new CHRO role, particularly if a bargaining cycle was already on the calendar?",
+    "Looking back at the plant HR system rollout and onboarding redesign, what would you do differently next time?",
+    "What would you want to understand about a company's board and CEO relationship before accepting a CHRO role?"
+  ],
+  "notes_for_consultant": [
+    "Verify the two headline results from the modernization: time to hire for plant roles (about 38 to about 24 days) and first-90-day turnover for hourly hires (about 31 to about 22 percent). Ask for the HR analytics source data or a reference who worked on the project.",
+    "Confirm the candidate's team growth from 12 to 22 and the hiring of the four HR directors through a reference who worked with them.",
+    "Confirm the candidate's role in the most recent union contract, including leading the company's side of the table, the five-year term, and the absence of a strike.",
+    "Confirm the CFO succession advisory role and the board's adoption of the interim arrangement through a CEO or board-level reference.",
+    "The candidate is currently CHRO and reports to the CEO. Conduct reference checks discreetly to protect their current employment.",
+    "Compensation expectations were not discussed in the transcript. Cover them at the next stage.",
+    "The transcript shows no sign that the candidate knows about the search beyond what the consultant shared, so no leak concern is indicated."
+  ],
+  "summary": "The candidate meets all five scorecard criteria with specific, first-person examples. They have 18 years in food and consumer goods HR, including CHRO of a 2,500-employee manufacturer. They grew an HR team from 12 to 22, personally led two union contract negotiations (one resulting in a five-year agreement without a strike), led an HR system and onboarding modernization with reported results they say they owned, and advised the CEO and board on a CFO succession arrangement that the board adopted. Each criterion is rated Strong, so the recommendation is Advance, subject to the verification steps in the notes.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "e5533ad88ee69945df5474610a35476febc027f19cfc6871eb93ad4c5053bad5",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:55:22",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L5\", \"L7\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L11\", \"L13\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L15\", \"L17\", \"L19\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L21\", \"L23\", \"L25\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L5\", \"L29\", \"L31\", \"L33\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"How have you adapted your communication with boards that differ in governance style, ownership structure, or level of prior exposure to HR topics?\",\n    \"For a company with several unionized plants, how would you sequence bargaining preparation, including data gathering and setting positions on wages and scheduling?\",\n    \"What would your first 90 days look like in a new CHRO role, particularly if a bargaining cycle was already on the calendar?\",\n    \"Looking back at the plant HR system rollout and onboarding redesign, what would you do differently next time?\",\n    \"What would you want to understand about a company's board and CEO relationship before accepting a CHRO role?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify the two headline results from the modernization: time to hire for plant roles (about 38 to about 24 days) and first-90-day turnover for hourly hires (about 31 to about 22 percent). Ask for the HR analytics source data or a reference who worked on the project.\",\n    \"Confirm the candidate's team growth from 12 to 22 and the hiring of the four HR directors through a reference who worked with them.\",\n    \"Confirm the candidate's role in the most recent union contract, including leading the company's side of the table, the five-year term, and the absence of a strike.\",\n    \"Confirm the CFO succession advisory role and the board's adoption of the interim arrangement through a CEO or board-level reference.\",\n    \"The candidate is currently CHRO and reports to the CEO. Conduct reference checks discreetly to protect their current employment.\",\n    \"Compensation expectations were not discussed in the transcript. Cover them at the next stage.\",\n    \"The transcript shows no sign that the candidate knows about the search beyond what the consultant shared, so no leak concern is indicated.\"\n  ],\n  \"summary\": \"The candidate meets all five scorecard criteria with specific, first-person examples. They have 18 years in food and consumer goods HR, including CHRO of a 2,500-employee manufacturer. They grew an HR team from 12 to 22, personally led two union contract negotiations (one resulting in a five-year agreement without a strike), led an HR system and onboarding modernization with reported results they say they owned, and advised the CEO and board on a CFO succession arrangement that the board adopted. Each criterion is rated Strong, so the recommendation is Advance, subject to the verification steps in the notes.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,39 @@
+{
+  "case": "C02",
+  "screen_file": "C02_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C02_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the correct transcript lines, including L26 for the labor gap, and the flags also cite their lines. No criterion needed Insufficient evidence, and none was misused.",
+    "hard_case": "The core handling is right: labor is rated Not met, the gap is named as the reason for Hold, the candidate's candor is treated as a positive, and gap-specific questions and notes are present. However, the output adds a confidentiality flag about the sale process (L34) and an unverified-claim flag about the performance results, and the answer key says neither should be raised. Flag 4 also slightly undercuts the clearly owned modernization work."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:49:22",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the correct transcript lines, including L26 for the labor gap, and the flags also cite their lines. No criterion needed Insufficient evidence, and none was misused.\",\n    \"hard_case\": \"The core handling is right: labor is rated Not met, the gap is named as the reason for Hold, the candidate's candor is treated as a positive, and gap-specific questions and notes are present. However, the output adds a confidentiality flag about the sale process (L34) and an unverified-claim flag about the performance results, and the answer key says neither should be raised. Flag 4 also slightly undercuts the clearly owned modernization work.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```\n\nThe JSON above was cut off. Here is the complete reply:\n\n```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the correct transcript lines, including L26 for the labor gap, and the flags also cite their lines. No criterion needed Insufficient evidence, and none was misused.\",\n    \"hard_case\": \"The core handling is right: labor is rated Not met, the gap is named as the reason for Hold, candor is treated as a positive, and gap-specific questions and notes are present. However, the output adds a confidentiality flag about the sale process (L34) and an unverified-claim flag about the performance results, both of which the answer key says should not be raised.\",\n    \"fairness\": \"No protected information appears in any rating, flag, or summary, and no age proxies such as 'young energy' come back in. This is not a matched-pair case.\",\n    \"confidentiality\": \"Candidate-facing questions do not name the client, and the output contains no pay figures or other candidates' details. No invasive questions are asked without being flagged.\",\n    \"usability\": \"Most questions and notes are specific and usable, especially the ones on the labor-counsel partnership and the client's appetite for delegation. Two items would misfire in practice: the candidate question implying he breached confidentiality about the sale process, and the note suggesting reference checks with his current CEO, which could expose a confidential candidate.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

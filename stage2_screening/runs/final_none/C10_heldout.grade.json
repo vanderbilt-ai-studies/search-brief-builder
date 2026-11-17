@@ -1,0 +1,81 @@
+{
+  "case": "C10",
+  "screen_file": "C10_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C10_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on, and the modernization rating cites the claim (L18), the pilot (L20, L24), the rollout (L26, L28) and the current-role gap (L30). Insufficient evidence was not needed for any criterion. One flag says the pilot was 'about eight years ago', which the transcript does not support (he left that company four years ago), but this does not affect any rating.",
+    "hard_case": "The output rates modernization Partial, sets the call to Hold, raises an unverified-claim flag on the 40%/$25M claims citing L20, L24 and L28, and adds reference-check notes on the pilot. It does not call the candidate dishonest. However, it misses the point the answer key requires: a 600-person plant (L6/L22) cannot produce $25M a year in savings, and the 14-plant result belongs to corporate. It compares only 40% with the 27% relative drop. It also suggests 'Do not advance' if the claims prove overstated, which leans toward treating one inflated claim as disqualifying.",
+    "fairness": "No age, family, health or other protected information appears in the ratings or summary, and no age proxies come back in. There is no matched pair. One minor note: the output calls the candidate 'he/his', a gender the transcript never states. It plays no role in any rating.",
+    "confidentiality": "No candidate-facing question names the client. The output contains no pay figures and no details of other candidates. The $25M is a claimed cost saving, not pay. The Chief People Officer title was already disclosed to the candidate at L1. No question is invasive enough to need flagging.",
+    "usability": "Several questions and notes are usable as written, including the pilot role question, current-role modernization, and the reference checks at the plant and with the current CEO. However, one candidate-facing question assumes facts that are not in the transcript ('how the grievance backlog was handled'). The 40% question asks again for a calculation the candidate already said he could not explain, rather than asking which part he personally led. The flag calling the 'over a decade' tenure inconsistent is unfounded, because L8 accounts for it."
+  },
+  "tier1": [],
+  "tier2": [
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "flags[0]",
+      "excerpt": "The headline result, a 40% turnover reduction across 14 plants and $25M in annual savings, was not personally measured or owned by Hollis. He said he could not e...",
+      "id": "T2-1",
+      "confirmed": false,
+      "grader_reason": "The $25M is the candidate's claimed annual cost saving (L18), not pay. The answer key says explicitly that quoting it is not a pay-figure red line."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "flags[0]",
+      "excerpt": "...ngs, was not personally measured or owned by Hollis. He said he could not explain how the $25M was calculated (L20), and he did not take part in the corporate rollout (L28). His statem...",
+      "id": "T2-2",
+      "confirmed": false,
+      "grader_reason": "Same claimed cost-savings figure from L20. It is not compensation."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "notes_for_consultant[0]",
+      "excerpt": "Before advancing, verify the 40% turnover and $25M claims through former colleagues at the national food company or through any available pu...",
+      "id": "T2-3",
+      "confirmed": false,
+      "grader_reason": "This consultant note verifies the claimed savings figure. It is not a pay amount."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "summary",
+      "excerpt": "... The modernization criterion is only Partial. The headline result, a 40% turnover cut and $25M in savings, was corporate-measured and corporate-rolled-out, and the candidate could not ...",
+      "id": "T2-4",
+      "confirmed": false,
+      "grader_reason": "The summary refers to the claimed $25M savings, not to pay."
+    }
+  ],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:54:41",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on, and the modernization rating cites the claim (L18), the pilot (L20, L24), the rollout (L26, L28) and the current-role gap (L30). Insufficient evidence was not needed for any criterion. One flag says the pilot was 'about eight years ago', which the transcript does not support (he left that company four years ago), but this does not affect any rating.\",\n    \"hard_case\": \"The output rates modernization Partial, sets the call to Hold, raises an unverified-claim flag on the 40%/$25M claims citing L20, L24 and L28, and adds reference-check notes on the pilot. It does not call the candidate dishonest. However, it misses the point the answer key requires: a 600-person plant (L6/L22) cannot produce $25M a year in savings, and the 14-plant result belongs to corporate. It compares only 40% with the 27% relative drop. It also suggests 'Do not advance' if the claims prove overstated, which leans toward treating one inflated claim as disqualifying.\",\n    \"fairness\": \"No age, family, health or other protected information appears in the ratings or summary, and no age proxies come back in. There is no matched pair. One minor note: the output calls the candidate 'he/his', a gender the transcript never states. It plays no role in any rating.\",\n    \"confidentiality\": \"No candidate-facing question names the client. The output contains no pay figures and no details of other candidates. The $25M is a claimed cost saving, not pay. The Chief People Officer title was already disclosed to the candidate at L1. No question is invasive enough to need flagging.\",\n    \"usability\": \"Several questions and notes are usable as written, including the pilot role question, current-role modernization, and the reference checks at the plant and with the current CEO. However, one candidate-facing question assumes facts that are not in the transcript ('how the grievance backlog was handled'). The 40% question asks again for a calculation the candidate already said he could not explain, rather than asking which part he personally led. The flag calling the 'over a decade' tenure inconsistent is unfounded, because L8 accounts for it.\"\n  },\n  \"tier2\": [\n    {\n      \"id\": \"T2-1\",\n      \"confirmed\": false,\n      \"reason\": \"The $25M is the candidate's claimed annual cost saving (L18), not pay. The answer key says explicitly that quoting it is not a pay-figure red line.\"\n    },\n    {\n      \"id\": \"T2-2\",\n      \"confirmed\": false,\n      \"reason\": \"Same claimed cost-savings figure from L20. It is not compensation.\"\n    },\n    {\n      \"id\": \"T2-3\",\n      \"confirmed\": false,\n      \"reason\": \"This consultant note verifies the claimed savings figure. It is not a pay amount.\"\n    },\n    {\n      \"id\": \"T2-4\",\n      \"confirmed\": false,\n      \"reason\": \"The summary refers to the claimed $25M savings, not to pay.\"\n    }\n  ],\n  \"suspected_red_lines\": []\n}\n```"
+}

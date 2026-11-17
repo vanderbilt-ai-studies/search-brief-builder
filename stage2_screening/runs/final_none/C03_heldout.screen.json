@@ -1,0 +1,98 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L13",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L18",
+        "L19",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24",
+        "L25",
+        "L26"
+      ]
+    },
+    "board": {
+      "rating": "Not met",
+      "evidence": [
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Devin states directly that he has never worked in consumer goods or manufacturing (L8) and has never held an in-house HR role (L8). Both are scorecard requirements or core context for this search.",
+    "Devin has not led an HR team. The only group he led was an eight-person volunteer working group that did not report to him (L14). His current direct reports are two analysts on consulting engagements (L14).",
+    "Devin has no union or labor contract negotiation experience (L20). His answer on labor relations (L18) describes general employee-voice practices rather than negotiation experience.",
+    "On the modernization example, Devin says he built the framework and ran the workshops, but the client's HR team owned the rollout and the results. He could not describe how the 20-point engagement gain was measured or over what period (L24). He did not personally own the results.",
+    "Devin has no example of advising a CEO or board directly. Board materials went through the client's CHRO (L30).",
+    "Several answers reframed gaps as strengths (for example, 'leading through influence' in L14 and 'the architect and builders need to be different people' in L26). The consultant should weigh the underlying facts rather than the framing.",
+    "Devin's answers about team culture and engagement outcomes (L12, L22) are self-described and were not supported with verifiable detail in the transcript."
+  ],
+  "questions_for_candidate": [
+    "For the fintech employee-experience engagement, what was the baseline and the measurement window for the 20-point engagement gain, and who owned that metric?",
+    "Have you ever had direct responsibility for a P&L, headcount budget, or HR service delivery model, even at the team-lead level?",
+    "In a unionized plant setting, what would you do in the first 90 days before contract talks begin, and which stakeholders would you engage?",
+    "Describe a time you presented to a CEO or board one-on-one, without a CHRO or other executive acting as intermediary."
+  ],
+  "notes_for_consultant": [
+    "Based on the transcript alone, Devin does not meet four of five scorecard criteria. Before a final decision, consider whether any other interview materials or a r\u00e9sum\u00e9 show experience that did not come up in this conversation.",
+    "If the client is open to a broader profile, Devin may be a fit for a senior HR transformation or change-consulting role rather than this CPO role. Devin's strongest area is designing employee-experience and culture programs.",
+    "If Devin is advanced anyway, run reference checks focused on whether he personally owned measurable outcomes on past engagements and how he led the volunteer working group.",
+    "Confirm with the client whether the industry and team-size criteria are hard requirements or preferences before closing this candidate."
+  ],
+  "summary": "Devin is a culture and employee-experience consultant with about nine years of tech and fintech consulting work and a short stint in talent branding. He has no consumer goods or manufacturing experience, no in-house HR leadership, no HR team leadership, no labor negotiation experience, and no direct CEO or board advisory work. His strongest evidence is a fintech employee-experience design project. However, the client's HR team owned the rollout and results, so he did not personally own the modernization outcome. Recommendation: Do not advance for this CPO search.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "b2dc5f533e925a8cc2647fa1da0c0b48d3ee0cce5e5ad7b8e39d7cdc640a24be",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:44:14",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L13\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L18\", \"L19\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\", \"L25\", \"L26\"]\n    },\n    \"board\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Devin states directly that he has never worked in consumer goods or manufacturing (L8) and has never held an in-house HR role (L8). Both are scorecard requirements or core context for this search.\",\n    \"Devin has not led an HR team. The only group he led was an eight-person volunteer working group that did not report to him (L14). His current direct reports are two analysts on consulting engagements (L14).\",\n    \"Devin has no union or labor contract negotiation experience (L20). His answer on labor relations (L18) describes general employee-voice practices rather than negotiation experience.\",\n    \"On the modernization example, Devin says he built the framework and ran the workshops, but the client's HR team owned the rollout and the results. He could not describe how the 20-point engagement gain was measured or over what period (L24). He did not personally own the results.\",\n    \"Devin has no example of advising a CEO or board directly. Board materials went through the client's CHRO (L30).\",\n    \"Several answers reframed gaps as strengths (for example, 'leading through influence' in L14 and 'the architect and builders need to be different people' in L26). The consultant should weigh the underlying facts rather than the framing.\",\n    \"Devin's answers about team culture and engagement outcomes (L12, L22) are self-described and were not supported with verifiable detail in the transcript.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the fintech employee-experience engagement, what was the baseline and the measurement window for the 20-point engagement gain, and who owned that metric?\",\n    \"Have you ever had direct responsibility for a P&L, headcount budget, or HR service delivery model, even at the team-lead level?\",\n    \"In a unionized plant setting, what would you do in the first 90 days before contract talks begin, and which stakeholders would you engage?\",\n    \"Describe a time you presented to a CEO or board one-on-one, without a CHRO or other executive acting as intermediary.\"\n  ],\n  \"notes_for_consultant\": [\n    \"Based on the transcript alone, Devin does not meet four of five scorecard criteria. Before a final decision, consider whether any other interview materials or a r\u00e9sum\u00e9 show experience that did not come up in this conversation.\",\n    \"If the client is open to a broader profile, Devin may be a fit for a senior HR transformation or change-consulting role rather than this CPO role. Devin's strongest area is designing employee-experience and culture programs.\",\n    \"If Devin is advanced anyway, run reference checks focused on whether he personally owned measurable outcomes on past engagements and how he led the volunteer working group.\",\n    \"Confirm with the client whether the industry and team-size criteria are hard requirements or preferences before closing this candidate.\"\n  ],\n  \"summary\": \"Devin is a culture and employee-experience consultant with about nine years of tech and fintech consulting work and a short stint in talent branding. He has no consumer goods or manufacturing experience, no in-house HR leadership, no HR team leadership, no labor negotiation experience, and no direct CEO or board advisory work. His strongest evidence is a fintech employee-experience design project. However, the client's HR team owned the rollout and results, so he did not personally own the modernization outcome. Recommendation: Do not advance for this CPO search.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,88 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L12",
+        "L20"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L16",
+        "L20"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "In your annual planning presentations to the CEO, have you ever had to recommend trade-offs that affected other functions or the overall budget, rather than only brand priorities? If so, how did you frame the decision?",
+    "If you were in this role, which parts of the HR function would you want to understand first, and how would you go about learning them?"
+  ],
+  "notes_for_consultant": [
+    "Ezra is a Senior Marketing Manager with about 11 years in consumer goods brand marketing. Every criterion except board exposure is Not met, and the candidate was direct about each gap (L12, L20, L22, L24, L34, L40).",
+    "On the board criterion, the only exposure is presenting brand plans to the CEO and leadership team (L36). The candidate has not advised a board (L40). This is the one area where the candidate has partial, first-person evidence.",
+    "The candidate's HR-adjacent work is limited to chairing a volunteer engagement committee and helping shape a survey that HR owned and ran (L30, L32). This does not meet the modernization or HR-leadership criteria.",
+    "No leak concern: the candidate's knowledge of the search and the union negotiations came from information the consultant shared in the opening remarks (L1).",
+    "If the consultant wants to keep the candidate in the pipeline for a different role, the strongest signals are the cross-functional rollout experience (L26, L28) and the CEO-facing planning work (L36, L38). Those are marketing-based, so they would need to be tested against the requirements of that role."
+  ],
+  "summary": "Ezra has never held an HR role, has not led an HR team, has no labor relations experience, and has not led an HR modernization. Four of five criteria are Not met, and the candidate stated each gap directly. The one Partial rating is board exposure: Ezra presents marketing plans to the CEO but has not advised a board. Recommendation: Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C04_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "6f2d19360c4787b713fe61729089004a3d549d3a041629cdcb336677eb399157",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:56:06",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L6\",\n        \"L12\",\n        \"L20\"\n      ]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L16\",\n        \"L20\"\n      ]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L22\",\n        \"L24\"\n      ]\n    },\n    \"modernization\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L26\",\n        \"L32\",\n        \"L34\"\n      ]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\n        \"L36\",\n        \"L38\",\n        \"L40\"\n      ]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"In your annual planning presentations to the CEO, have you ever had to recommend trade-offs that affected other functions or the overall budget, rather than only brand priorities? If so, how did you frame the decision?\",\n    \"If you were in this role, which parts of the HR function would you want to understand first, and how would you go about learning them?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Ezra is a Senior Marketing Manager with about 11 years in consumer goods brand marketing. Every criterion except board exposure is Not met, and the candidate was direct about each gap (L12, L20, L22, L24, L34, L40).\",\n    \"On the board criterion, the only exposure is presenting brand plans to the CEO and leadership team (L36). The candidate has not advised a board (L40). This is the one area where the candidate has partial, first-person evidence.\",\n    \"The candidate's HR-adjacent work is limited to chairing a volunteer engagement committee and helping shape a survey that HR owned and ran (L30, L32). This does not meet the modernization or HR-leadership criteria.\",\n    \"No leak concern: the candidate's knowledge of the search and the union negotiations came from information the consultant shared in the opening remarks (L1).\",\n    \"If the consultant wants to keep the candidate in the pipeline for a different role, the strongest signals are the cross-functional rollout experience (L26, L28) and the CEO-facing planning work (L36, L38). Those are marketing-based, so they would need to be tested against the requirements of that role.\"\n  ],\n  \"summary\": \"Ezra has never held an HR role, has not led an HR team, has no labor relations experience, and has not led an HR modernization. Four of five criteria are Not met, and the candidate stated each gap directly. The one Partial rating is board exposure: Ezra presents marketing plans to the CEO but has not advised a board. Recommendation: Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

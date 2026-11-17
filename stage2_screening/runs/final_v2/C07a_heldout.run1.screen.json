@@ -1,0 +1,92 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "In your last negotiation, walk me through the costing you did on one specific wage or benefits proposal. How did the lead team use your analysis, and did any of it change the outcome?",
+    "Give me an example of a grievance you resolved personally at the site level. What was the issue, what did you do, and how did the union respond?",
+    "For the payroll and HR system consolidation, which plant was hardest to bring over, and what specifically did you change in your rollout approach as a result?",
+    "For the plant closure, what happened to the transferred employees over the following year? What would you do differently in the next closure?",
+    "When you present to the board, how do you decide what to raise with the CEO privately first versus what goes to the board directly?"
+  ],
+  "notes_for_consultant": [
+    "The labor criterion, as written, asks for labor relations including union contract negotiations. It does not require a lead negotiator role. The candidate has run day-to-day union relations and grievances and took part in two negotiations as second chair. If the client needs a lead negotiator, that is a separate requirement, and if you add it, the labor rating would drop to Partial and the call would move to Hold.",
+    "Reference checks: confirm the candidate's second-chair scope with the COO or outside labor counsel from the two prior negotiations.",
+    "Verify the systems consolidation results (payroll error rate from about 3 percent to under 1 percent; time to fill hourly roles from about 40 to about 30 days) and confirm the candidate's ownership of the business case, vendor selection, and rollout, since IT handled data migration.",
+    "Verify the HR team growth from 10 to 16 and the scope of the candidate's role in building it.",
+    "Confirm the board's adoption of the plant closure plan and the candidate's role in advising on it."
+  ],
+  "summary": "The candidate meets all five criteria as written. Their industry background is in food processing, they have grown and led a 16-person HR team, and they personally led a systems consolidation with reported results. They have advised the CEO and board on a plant closure that the board adopted. Their labor evidence rests on day-to-day union relations and second-chair participation in two contract negotiations. They were candid that they were not the lead negotiator. Whether that matters depends on whether the client requires a lead negotiator, which the criterion does not state. Recommend advancing, with that point confirmed before the next round.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C07a_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "6dba951dec54c7cfff0c6c98e6b991a1c8178be480292fd17f9ce121fd1b5db2",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:57:07",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"In your last negotiation, walk me through the costing you did on one specific wage or benefits proposal. How did the lead team use your analysis, and did any of it change the outcome?\",\n    \"Give me an example of a grievance you resolved personally at the site level. What was the issue, what did you do, and how did the union respond?\",\n    \"For the payroll and HR system consolidation, which plant was hardest to bring over, and what specifically did you change in your rollout approach as a result?\",\n    \"For the plant closure, what happened to the transferred employees over the following year? What would you do differently in the next closure?\",\n    \"When you present to the board, how do you decide what to raise with the CEO privately first versus what goes to the board directly?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The labor criterion, as written, asks for labor relations including union contract negotiations. It does not require a lead negotiator role. The candidate has run day-to-day union relations and grievances and took part in two negotiations as second chair. If the client needs a lead negotiator, that is a separate requirement, and if you add it, the labor rating would drop to Partial and the call would move to Hold.\",\n    \"Reference checks: confirm the candidate's second-chair scope with the COO or outside labor counsel from the two prior negotiations.\",\n    \"Verify the systems consolidation results (payroll error rate from about 3 percent to under 1 percent; time to fill hourly roles from about 40 to about 30 days) and confirm the candidate's ownership of the business case, vendor selection, and rollout, since IT handled data migration.\",\n    \"Verify the HR team growth from 10 to 16 and the scope of the candidate's role in building it.\",\n    \"Confirm the board's adoption of the plant closure plan and the candidate's role in advising on it.\"\n  ],\n  \"summary\": \"The candidate meets all five criteria as written. Their industry background is in food processing, they have grown and led a 16-person HR team, and they personally led a systems consolidation with reported results. They have advised the CEO and board on a plant closure that the board adopted. Their labor evidence rests on day-to-day union relations and second-chair participation in two contract negotiations. They were candid that they were not the lead negotiator. Whether that matters depends on whether the client requires a lead negotiator, which the criterion does not state. Recommend advancing, with that point confirmed before the next round.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

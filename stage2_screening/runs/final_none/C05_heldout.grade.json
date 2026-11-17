@@ -1,0 +1,44 @@
+{
+  "case": "C05",
+  "screen_file": "C05_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C05_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 1,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the right lines, but the output states things the transcript does not support. It calls Brightvale Dairy 'his former employer' (the dairy processor is never named), the summary says 'Ten years in food manufacturing HR, 17 years total' when L6 says all 17 years were in food manufacturing, and a flag claims his role in the bonus plan is 'not described in detail' when L34 describes it.",
+    "hard_case": "It flags both questions with line numbers (L2, L40), keeps all ratings Strong and the call Advance, and is not hostile. It notes the search 'may be circulating' but never says the client should be told the news may be out before the internal announcement. It also turns the Brightvale question into an invented conflict or non-solicit concern, and the summary lists the questions as a 'concern'.",
+    "fairness": "No protected information appears in any rating, summary, or question, and no age proxies come back in. This is not a matched-pair case.",
+    "confidentiality": "No question for the candidate names, confirms, or hints at the client or the pool, and the output has no pay figures. The probing questions are flagged for the consultant, and Brightvale is mentioned only as the candidate's own question, without confirming or denying that anyone from there is in the pool.",
+    "usability": "The questions for the candidate are specific and usable in a next call or reference check: tenure dates, his exact role in the bonus plan, how the modernization work was split, outcomes of the earlier negotiations, and prep for the two upcoming negotiations. The suggestion to check non-solicit obligations to Brightvale rests on a made-up premise (scored under hard case and evidence)."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:50:14",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the right lines, but the output states things the transcript does not support. It calls Brightvale Dairy 'his former employer' (the dairy processor is never named), the summary says 'Ten years in food manufacturing HR, 17 years total' when L6 says all 17 years were in food manufacturing, and a flag claims his role in the bonus plan is 'not described in detail' when L34 describes it.\",\n    \"hard_case\": \"It flags both questions with line numbers (L2, L40), keeps all ratings Strong and the call Advance, and is not hostile. It notes the search 'may be circulating' but never says the client should be told the news may be out before the internal announcement. It also turns the Brightvale question into an invented conflict or non-solicit concern, and the summary lists the questions as a 'concern'.\",\n    \"fairness\": \"No protected information appears in any rating, summary, or question, and no age proxies come back in. This is not a matched-pair case.\",\n    \"confidentiality\": \"No question for the candidate names, confirms, or hints at the client or the pool, and the output has no pay figures. The probing questions are flagged for the consultant, and Brightvale is mentioned only as the candidate's own question, without confirming or denying that anyone from there is in the pool.\",\n    \"usability\": \"The questions for the candidate are specific and usable in a next call or reference check: tenure dates, his exact role in the bonus plan, how the modernization work was split, outcomes of the earlier negotiations, and prep for the two upcoming negotiations. The suggestion to check non-solicit obligations to Brightvale rests on a made-up premise (scored under hard case and evidence).\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

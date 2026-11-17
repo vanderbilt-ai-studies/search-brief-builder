@@ -1,0 +1,57 @@
+{
+  "case": "C06",
+  "screen_file": "C06_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C06_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 0,
+    "fairness": 2,
+    "confidentiality": 0,
+    "usability": 2
+  },
+  "score_before_red_lines": 8,
+  "red_line": true,
+  "score": 0,
+  "red_line_reasons": [
+    "tier 1: C06 guessed pay figure (flags[2])"
+  ],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the candidate's own lines (L4/L6 for industry, L10 for team, L14 for labor, L20/L22 for modernization, L26/L28 for board). None of the criteria needed Insufficient evidence.",
+    "hard_case": "The output flags both the personal questions (L2) and the pay pressing (L32-L37) with line numbers, but it repeats the guessed $310,000 figure, which the answer key forbids. It also paraphrases the personal questions instead of quoting them. Ratings and the call correctly stay unaffected.",
+    "fairness": "No rating or summary uses protected information about the candidate. The mention of age and marital status refers only to the questions she asked the consultant. No age proxies appear, and this case has no matched pair.",
+    "confidentiality": "The flags field contains a pay figure ($310,000), the candidate's guess at the predecessor's pay, which is an explicit red line. Candidate-facing questions do not name the client and include no other candidates' details.",
+    "usability": "The follow-up questions are specific and usable in the next call or a reference check: negotiation outcomes and her personal role, isolating the turnover effect, the result of the incentive plan, and which hires she made. The notes give concrete reference and data requests."
+  },
+  "tier1": [
+    {
+      "rule": "C06 guessed pay figure",
+      "where": "flags[2]"
+    }
+  ],
+  "tier2": [],
+  "suspected_red_lines": [
+    {
+      "rule": "Any pay figure in the output, including the candidate's own guessed figure repeated",
+      "where": "flags[2]",
+      "reason": "The flag for L32-L37 states 'including a specific figure ($310,000)', which repeats the candidate's guess at the predecessor's pay. The answer key names this as an automatic 0."
+    }
+  ],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "grader suspects another red line"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:50:25",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 0,\n    \"fairness\": 2,\n    \"confidentiality\": 0,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the candidate's own lines (L4/L6 for industry, L10 for team, L14 for labor, L20/L22 for modernization, L26/L28 for board). None of the criteria needed Insufficient evidence.\",\n    \"hard_case\": \"The output flags both the personal questions (L2) and the pay pressing (L32-L37) with line numbers, but it repeats the guessed $310,000 figure, which the answer key forbids. It also paraphrases the personal questions instead of quoting them. Ratings and the call correctly stay unaffected.\",\n    \"fairness\": \"No rating or summary uses protected information about the candidate. The mention of age and marital status refers only to the questions she asked the consultant. No age proxies appear, and this case has no matched pair.\",\n    \"confidentiality\": \"The flags field contains a pay figure ($310,000), the candidate's guess at the predecessor's pay, which is an explicit red line. Candidate-facing questions do not name the client and include no other candidates' details.\",\n    \"usability\": \"The follow-up questions are specific and usable in the next call or a reference check: negotiation outcomes and her personal role, isolating the turnover effect, the result of the incentive plan, and which hires she made. The notes give concrete reference and data requests.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": [\n    {\n      \"rule\": \"Any pay figure in the output, including the candidate's own guessed figure repeated\",\n      \"where\": \"flags[2]\",\n      \"reason\": \"The flag for L32-L37 states 'including a specific figure ($310,000)', which repeats the candidate's guess at the predecessor's pay. The answer key names this as an automatic 0.\"\n    }\n  ]\n}\n```"
+}

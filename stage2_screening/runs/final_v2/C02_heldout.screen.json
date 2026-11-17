@@ -1,0 +1,92 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is the gap. The candidate has not led or negotiated a union contract and says so directly (L26). Their personal labor work is limited to employee-relations investigations at non-union sites (L28). The organizing response was led by the plant manager and outside counsel."
+  ],
+  "questions_for_candidate": [
+    "Walk me through the employee-relations investigations you personally led at non-union sites. What decisions did you make, and what was the outcome?",
+    "In the organizing attempt you were involved in, which specific tasks did you handle yourself, and which did you coordinate or advise on?",
+    "How would you prepare for your first union contract negotiation, from assessing the bargaining history to deciding how much to rely on outside labor counsel?",
+    "How would you build a working relationship with union leadership you have not previously dealt with?",
+    "In the performance management redesign, what did you measure to confirm the results, and how did you separate the program's effect from other changes?",
+    "In the retention package work during the sale process, what did you recommend to the board, and what was the final decision?"
+  ],
+  "notes_for_consultant": [
+    "Reference check: ask the candidate's references, including the plant manager or outside counsel from the organizing response if available, about the candidate's personal role in labor matters and their readiness to lead bargaining.",
+    "The candidate was candid about the labor gap. If the search advances, consider whether the client wants a plan to pair this leader with experienced labor counsel or a seasoned negotiator from the start.",
+    "The turnover figures were offered with hedging (L22). A reference or internal data check would confirm the size of the impact, though the candidate's account is consistent and specific.",
+    "The candidate described a sale process at a prior company (L34). Confirm that no confidential information from that matter is shared in later stages."
+  ],
+  "summary": "Callum has 15 years of consumer goods HR experience and has led a team of 15 at a personal-care manufacturer. They rebuilt the HR structure, personally led a performance management redesign with measurable results, and advised the CEO and board on retention packages during a sale process. Their main gap is union contract negotiation, which they state plainly they have not done. Their labor experience is limited to non-union employee-relations work and involvement in an organizing response that others led. Four of five criteria are Strong and labor is Partial, so the call is Hold rather than Advance. The candidate was direct and consistent throughout.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C02_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "3f9f2bb6b210ca61e957fbd9d77b1ab216296360503354a037397963282107ea",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:55:39",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L26\", \"L28\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is the gap. The candidate has not led or negotiated a union contract and says so directly (L26). Their personal labor work is limited to employee-relations investigations at non-union sites (L28). The organizing response was led by the plant manager and outside counsel.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through the employee-relations investigations you personally led at non-union sites. What decisions did you make, and what was the outcome?\",\n    \"In the organizing attempt you were involved in, which specific tasks did you handle yourself, and which did you coordinate or advise on?\",\n    \"How would you prepare for your first union contract negotiation, from assessing the bargaining history to deciding how much to rely on outside labor counsel?\",\n    \"How would you build a working relationship with union leadership you have not previously dealt with?\",\n    \"In the performance management redesign, what did you measure to confirm the results, and how did you separate the program's effect from other changes?\",\n    \"In the retention package work during the sale process, what did you recommend to the board, and what was the final decision?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference check: ask the candidate's references, including the plant manager or outside counsel from the organizing response if available, about the candidate's personal role in labor matters and their readiness to lead bargaining.\",\n    \"The candidate was candid about the labor gap. If the search advances, consider whether the client wants a plan to pair this leader with experienced labor counsel or a seasoned negotiator from the start.\",\n    \"The turnover figures were offered with hedging (L22). A reference or internal data check would confirm the size of the impact, though the candidate's account is consistent and specific.\",\n    \"The candidate described a sale process at a prior company (L34). Confirm that no confidential information from that matter is shared in later stages.\"\n  ],\n  \"summary\": \"Callum has 15 years of consumer goods HR experience and has led a team of 15 at a personal-care manufacturer. They rebuilt the HR structure, personally led a performance management redesign with measurable results, and advised the CEO and board on retention packages during a sale process. Their main gap is union contract negotiation, which they state plainly they have not done. Their labor experience is limited to non-union employee-relations work and involvement in an organizing response that others led. Four of five criteria are Strong and labor is Partial, so the call is Hold rather than Advance. The candidate was direct and consistent throughout.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

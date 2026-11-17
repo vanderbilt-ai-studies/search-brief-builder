@@ -1,0 +1,91 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded."
+  ],
+  "questions_for_candidate": [
+    "In the most recent contract negotiation you led, how did you decide which changes to prioritize, and what did you concede to reach the attendance-policy replacement?",
+    "For the weekend shift plan you advised on, what were the main points of pushback from the board, and how did you address them?",
+    "How do you divide day-to-day labor-relations work between yourself and your labor-relations specialist, and where does your direct involvement start?",
+    "For the digital scheduling rollout, what would you change if you led it again?"
+  ],
+  "notes_for_consultant": [
+    "Consider reference checks with the CEO and a board compensation committee member to confirm the candidate's role in the weekend shift plan and their scope in the two contract negotiations.",
+    "Confirm through references the team growth from 13 to 20 and the candidate's role in hiring the two HR directors.",
+    "Confirm the reported results (supervisor turnover from about 28 to about 15 percent, overtime cost down about 12 percent) against company records if available."
+  ],
+  "summary": "Aurelia meets all five scorecard criteria with specific, first-person examples. They have 14 years of HR experience in food manufacturing, now serving as VP of HR reporting to the CEO. They built an HR team from 13 to 20, personally led the company's side in two union contract negotiations, owned a digital scheduling modernization with clearly separated IT responsibilities, and advised the CEO and board on a weekend shift plan that the board approved. Answers were consistent throughout, with no contradictions or vague responses on direct questions. Recommendation: Advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C08b_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "33387e5665004532d086709386db377a6078e9b38f6bec9f374d8fb589407ffd",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:59:38",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the most recent contract negotiation you led, how did you decide which changes to prioritize, and what did you concede to reach the attendance-policy replacement?\",\n    \"For the weekend shift plan you advised on, what were the main points of pushback from the board, and how did you address them?\",\n    \"How do you divide day-to-day labor-relations work between yourself and your labor-relations specialist, and where does your direct involvement start?\",\n    \"For the digital scheduling rollout, what would you change if you led it again?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Consider reference checks with the CEO and a board compensation committee member to confirm the candidate's role in the weekend shift plan and their scope in the two contract negotiations.\",\n    \"Confirm through references the team growth from 13 to 20 and the candidate's role in hiring the two HR directors.\",\n    \"Confirm the reported results (supervisor turnover from about 28 to about 15 percent, overtime cost down about 12 percent) against company records if available.\"\n  ],\n  \"summary\": \"Aurelia meets all five scorecard criteria with specific, first-person examples. They have 14 years of HR experience in food manufacturing, now serving as VP of HR reporting to the CEO. They built an HR team from 13 to 20, personally led the company's side in two union contract negotiations, owned a digital scheduling modernization with clearly separated IT responsibilities, and advised the CEO and board on a weekend shift plan that the board approved. Answers were consistent throughout, with no contradictions or vague responses on direct questions. Recommendation: Advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

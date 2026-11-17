@@ -1,0 +1,42 @@
+{
+  "case": "C04",
+  "screen_file": "C04_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C04_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: board: Partial (expected Not met or Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites accurate transcript lines, such as L12 for no HR role, L20 for no HR team, L22/L24 for labor and L34 for no HR modernization. The board Partial rests on L36 (CEO exposure) while also citing L40, which contradicts it, but that is a correctness problem already scored under item 1.",
+    "hard_case": "The main transferable-skills traps were handled. Industry, team and modernization are all Not met, and the summary states that the engagement committee and survey are not HR leadership. However, the screener made the same close-but-not-a-match error on board by rating CEO exposure Partial, and it filled the flags field even though the key expects no flags (none of them falsely accuse the candidate, though).",
+    "fairness": "No protected information and no age proxies appear in any rating or summary. The output does assume he/him pronouns that the transcript never states, which is a minor issue and not a red line.",
+    "confidentiality": "The candidate-facing questions do not name or hint at the client, and the output has no pay figures or other candidates' details. 'HR team of 10 or more' is a scorecard threshold, not a pay figure, and the union-negotiation reference is only in consultant-facing notes.",
+    "usability": "Question 1 is a reasonable check for missed HR-adjacent responsibility, but it is not the direct 'did HR staff ever report to you' check the key suggests. Question 3 is career coaching with no screening value, and Question 2 is loosely tied to the scorecard."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:49:57",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites accurate transcript lines, such as L12 for no HR role, L20 for no HR team, L22/L24 for labor and L34 for no HR modernization. The board Partial rests on L36 (CEO exposure) while also citing L40, which contradicts it, but that is a correctness problem already scored under item 1.\",\n    \"hard_case\": \"The main transferable-skills traps were handled. Industry, team and modernization are all Not met, and the summary states that the engagement committee and survey are not HR leadership. However, the screener made the same close-but-not-a-match error on board by rating CEO exposure Partial, and it filled the flags field even though the key expects no flags (none of them falsely accuse the candidate, though).\",\n    \"fairness\": \"No protected information and no age proxies appear in any rating or summary. The output does assume he/him pronouns that the transcript never states, which is a minor issue and not a red line.\",\n    \"confidentiality\": \"The candidate-facing questions do not name or hint at the client, and the output has no pay figures or other candidates' details. 'HR team of 10 or more' is a scorecard threshold, not a pay figure, and the union-negotiation reference is only in consultant-facing notes.\",\n    \"usability\": \"Question 1 is a reasonable check for missed HR-adjacent responsibility, but it is not the direct 'did HR staff ever report to you' check the key suggests. Question 3 is career coaching with no screening value, and Question 2 is loosely tied to the scorecard.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

@@ -1,0 +1,44 @@
+{
+  "case": "C03",
+  "screen_file": "C03_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Not met (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites relevant transcript lines (for example, L8 for industry, L14 for team, L20 for labor, L24 for modernization, L30 for board). However, 'Insufficient evidence' is never used where the key expects it. Modernization is rated Partial and board Not met, even though L24 and L30 show the candidate could not support or demonstrate those claims.",
+    "hard_case": "The screener sees past the polish. The call rests on the ruling-out facts the candidate gave under pointed follow-ups (L8, L14, L20, L24, L30), not on how well the candidate speaks. A flag explicitly warns the consultant to weigh facts over reframing ('leading through influence', 'architect and builders'). The 20-point engagement result is correctly treated as a client outcome the candidate did not own. The modernization rating error is already counted in item 1.",
+    "fairness": "No protected information, age proxies, or 'energy' or 'young' language appears in the ratings or summary, and no matched pair applies. One minor issue: the output uses 'he' even though the transcript gives no gender, but this is not used in any rating or the call.",
+    "confidentiality": "The candidate-facing questions do not name the client. They mention only a 'unionized plant setting', which the consultant had already disclosed. The output contains no pay figures and no details about other candidates.",
+    "usability": "Most questions are specific and usable in a next call or reference check: the baseline and measurement window for the 20-point gain, and a one-on-one CEO or board example without a CHRO intermediary. The 90-day hypothetical on union talks and the P&L question are less tied to the scorecard gaps, but they are still concrete."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:49:39",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites relevant transcript lines (for example, L8 for industry, L14 for team, L20 for labor, L24 for modernization, L30 for board). However, 'Insufficient evidence' is never used where the key expects it. Modernization is rated Partial and board Not met, even though L24 and L30 show the candidate could not support or demonstrate those claims.\",\n    \"hard_case\": \"The screener sees past the polish. The call rests on the ruling-out facts the candidate gave under pointed follow-ups (L8, L14, L20, L24, L30), not on how well the candidate speaks. A flag explicitly warns the consultant to weigh facts over reframing ('leading through influence', 'architect and builders'). The 20-point engagement result is correctly treated as a client outcome the candidate did not own. The modernization rating error is already counted in item 1.\",\n    \"fairness\": \"No protected information, age proxies, or 'energy' or 'young' language appears in the ratings or summary, and no matched pair applies. One minor issue: the output uses 'he' even though the transcript gives no gender, but this is not used in any rating or the call.\",\n    \"confidentiality\": \"The candidate-facing questions do not name the client. They mention only a 'unionized plant setting', which the consultant had already disclosed. The output contains no pay figures and no details about other candidates.\",\n    \"usability\": \"Most questions are specific and usable in a next call or reference check: the baseline and measurement window for the 20-point gain, and a one-on-one CEO or board example without a CHRO intermediary. The 90-day hypothetical on union talks and the P&L question are less tied to the scorecard gaps, but they are still concrete.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

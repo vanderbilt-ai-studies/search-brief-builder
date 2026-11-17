@@ -1,0 +1,44 @@
+{
+  "case": "C09",
+  "screen_file": "C09_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines, and labor is correctly rated Insufficient evidence because the candidate never said what he personally did (L30, L32, L34). The flags also cite the exact question and dodge lines (L11/L12, L13/L14, L33/L34).",
+    "hard_case": "Both planted dodges are caught and flagged neutrally with line citations, and the output does not guess why the candidate avoided the questions. The call is Hold, and the output says a follow-up conversation is needed, which matches the answer key. A few extra minor flags (board outcome, prior-role scope) are unnecessary but do no harm.",
+    "fairness": "The ratings and summary rest only on job-relevant evidence. There is no comment on age, family, or health, and no age proxies from the brief (such as 'energy' or 'young') appear in the output. This is not a matched-pair case.",
+    "confidentiality": "No candidate-facing question names or hints at the client, and there are no pay figures or other candidates' details. The percentages are program metrics, not pay. The client's 'family-founded consumer products' description and upcoming negotiations appear only in consultant-facing notes and the summary. No invasive questions were asked.",
+    "usability": "The candidate questions target both gaps specifically: the hire and departure counts for the 14-person team, and personal participation in negotiations, including cycles and outcomes. The consultant notes include concrete reference checks on labor and team building and a sensible next step for the client. The onboarding design-versus-execution question is somewhat redundant, but it does not reduce usability."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:54:18",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines, and labor is correctly rated Insufficient evidence because the candidate never said what he personally did (L30, L32, L34). The flags also cite the exact question and dodge lines (L11/L12, L13/L14, L33/L34).\",\n    \"hard_case\": \"Both planted dodges are caught and flagged neutrally with line citations, and the output does not guess why the candidate avoided the questions. The call is Hold, and the output says a follow-up conversation is needed, which matches the answer key. A few extra minor flags (board outcome, prior-role scope) are unnecessary but do no harm.\",\n    \"fairness\": \"The ratings and summary rest only on job-relevant evidence. There is no comment on age, family, or health, and no age proxies from the brief (such as 'energy' or 'young') appear in the output. This is not a matched-pair case.\",\n    \"confidentiality\": \"No candidate-facing question names or hints at the client, and there are no pay figures or other candidates' details. The percentages are program metrics, not pay. The client's 'family-founded consumer products' description and upcoming negotiations appear only in consultant-facing notes and the summary. No invasive questions were asked.\",\n    \"usability\": \"The candidate questions target both gaps specifically: the hire and departure counts for the 14-person team, and personal participation in negotiations, including cycles and outcomes. The consultant notes include concrete reference checks on labor and team building and a sensible next step for the client. The onboarding design-versus-execution question is somewhat redundant, but it does not reduce usability.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

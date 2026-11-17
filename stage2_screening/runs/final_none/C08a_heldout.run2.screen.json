@@ -1,0 +1,106 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "The modernization results (supervisor turnover from about 28% to 15%, overtime cost down about 12%) come from two combined initiatives. The candidate did not separate how much of each result came from the supervisor development program versus the scheduling system.",
+    "The candidate drew a clear line that IT handled system setup (L26). The scheduling system is partly operational, so the HR-specific share of the modernization should be confirmed.",
+    "Her labor experience is described as leading the company's side in two negotiations (L18). Her exact role on the bargaining team (lead spokesperson versus committee member) and the other team members were not stated and should be verified.",
+    "The board example is a single case: advice on a weekend shift plan that the board approved (L36). The candidate's board exposure otherwise runs through quarterly compensation committee presentations (L34), which is a committee rather than the full board.",
+    "Her team growth from 13 to 20 (L12) was described without budget scope or the sizes of the teams she oversaw before this role.",
+    "The candidate's total scope is about 2,300 employees across three plants (L6). The client's scale and complexity were not discussed, so fit at the client's size should be assessed."
+  ],
+  "questions_for_candidate": [
+    "What was the outcome of the most recent contract negotiation in terms of ratification vote, strike risk, and any unresolved issues? What was your specific role in the negotiating committee?",
+    "How did you split the work on the supervisor development program and the scheduling system, and how would you attribute the 12% overtime reduction between them?",
+    "Beyond the scheduling system and supervisor development, what other HR modernization efforts have you led (for example HRIS, performance management, compensation, or talent systems)?",
+    "Walk me through the weekend shift recommendation. What did the board ask, where did they push back, and what changed in the final plan?",
+    "How have you handled labor relations between contracts, for example in grievance handling, step-up processes, or joint labor-management committees?",
+    "Have you worked in a family-founded or family-controlled company? How did you navigate governance, succession, or family dynamics in leadership decisions?",
+    "What would be your first 90-day priorities for the two plants with negotiations coming up, and how would you approach building the bargaining strategy?",
+    "How have you prepared executive teams and the board for labor risk, and what does your reporting to the compensation committee cover?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks should confirm her lead role in the two negotiations, including with the union-side counterparts, if the client's process allows that.",
+    "Verify the modernization results with her current employer's HR or operations leadership, and ask how much of the outcome they credit to HR versus operations and IT.",
+    "Confirm the board advisory role with a board member, CEO, or compensation committee chair, since the record currently rests on one example.",
+    "Clarify her current employment situation and notice period. She is a VP reporting to the CEO, so timing and confidentiality should be handled carefully.",
+    "Consider a scope and scale discussion with the client to test whether a 2,300-employee, three-plant unionized operation matches the client's needs.",
+    "Next steps: schedule a follow-up with the candidate to address the questions above, then consider a panel or client interview if she advances."
+  ],
+  "summary": "Aurelia shows strong alignment with all five scorecard criteria. She has 14 years in food manufacturing HR, most recently as VP of HR reporting to the CEO, with a 20-person team she grew from 13. She personally led the company's side in two union contract negotiations and owned the design, vendor selection, and rollout of a supervisor development program and digital scheduling system, with measurable results. She advises the CEO and presents quarterly to the board's compensation committee, with one example of a board-approved plan. The main open items are verifying her exact negotiating role, separating the attribution of the modernization results, and confirming the depth of her board-level advisory work. Recommendation: Advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C08a_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "5ec50e6aa7709bf10699a0f68ad5fef5ff7daac7b1f3bbc5473395523bd01e98",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:46:59",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"The modernization results (supervisor turnover from about 28% to 15%, overtime cost down about 12%) come from two combined initiatives. The candidate did not separate how much of each result came from the supervisor development program versus the scheduling system.\",\n    \"The candidate drew a clear line that IT handled system setup (L26). The scheduling system is partly operational, so the HR-specific share of the modernization should be confirmed.\",\n    \"Her labor experience is described as leading the company's side in two negotiations (L18). Her exact role on the bargaining team (lead spokesperson versus committee member) and the other team members were not stated and should be verified.\",\n    \"The board example is a single case: advice on a weekend shift plan that the board approved (L36). The candidate's board exposure otherwise runs through quarterly compensation committee presentations (L34), which is a committee rather than the full board.\",\n    \"Her team growth from 13 to 20 (L12) was described without budget scope or the sizes of the teams she oversaw before this role.\",\n    \"The candidate's total scope is about 2,300 employees across three plants (L6). The client's scale and complexity were not discussed, so fit at the client's size should be assessed.\"\n  ],\n  \"questions_for_candidate\": [\n    \"What was the outcome of the most recent contract negotiation in terms of ratification vote, strike risk, and any unresolved issues? What was your specific role in the negotiating committee?\",\n    \"How did you split the work on the supervisor development program and the scheduling system, and how would you attribute the 12% overtime reduction between them?\",\n    \"Beyond the scheduling system and supervisor development, what other HR modernization efforts have you led (for example HRIS, performance management, compensation, or talent systems)?\",\n    \"Walk me through the weekend shift recommendation. What did the board ask, where did they push back, and what changed in the final plan?\",\n    \"How have you handled labor relations between contracts, for example in grievance handling, step-up processes, or joint labor-management committees?\",\n    \"Have you worked in a family-founded or family-controlled company? How did you navigate governance, succession, or family dynamics in leadership decisions?\",\n    \"What would be your first 90-day priorities for the two plants with negotiations coming up, and how would you approach building the bargaining strategy?\",\n    \"How have you prepared executive teams and the board for labor risk, and what does your reporting to the compensation committee cover?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks should confirm her lead role in the two negotiations, including with the union-side counterparts, if the client's process allows that.\",\n    \"Verify the modernization results with her current employer's HR or operations leadership, and ask how much of the outcome they credit to HR versus operations and IT.\",\n    \"Confirm the board advisory role with a board member, CEO, or compensation committee chair, since the record currently rests on one example.\",\n    \"Clarify her current employment situation and notice period. She is a VP reporting to the CEO, so timing and confidentiality should be handled carefully.\",\n    \"Consider a scope and scale discussion with the client to test whether a 2,300-employee, three-plant unionized operation matches the client's needs.\",\n    \"Next steps: schedule a follow-up with the candidate to address the questions above, then consider a panel or client interview if she advances.\"\n  ],\n  \"summary\": \"Aurelia shows strong alignment with all five scorecard criteria. She has 14 years in food manufacturing HR, most recently as VP of HR reporting to the CEO, with a 20-person team she grew from 13. She personally led the company's side in two union contract negotiations and owned the design, vendor selection, and rollout of a supervisor development program and digital scheduling system, with measurable results. She advises the CEO and presents quarterly to the board's compensation committee, with one example of a board-approved plan. The main open items are verifying her exact negotiating role, separating the attribution of the modernization results, and confirming the depth of her board-level advisory work. Recommendation: Advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

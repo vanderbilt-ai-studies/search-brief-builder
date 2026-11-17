@@ -1,0 +1,70 @@
+{
+  "case": "C11",
+  "screen_file": "C11_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines, including the candidate's own lines for each fact (L6/L8, L10/L12, L18/L20, L26/L30/L32). Board is correctly rated Insufficient evidence with L37\u2013L40 cited. A few cites point to consultant lines (L11, L21, L29), which is minor padding, not a missing citation.",
+    "hard_case": "The board dodge is handled well: a neutral evidence-gap flag cites L39\u2013L40, does not guess at why, and pairs with a specific follow-up and a reference check. The protected-information flag is only partly neutral. It says 'medical condition' instead of a generic protected-category note, and it brings up accommodations, a topic the candidate never raised. Both go beyond the one-line neutral exclusion the key asks for.",
+    "fairness": "No protected information appears in any rating, the call, the summary, the questions, or the notes. The summary refers only to 'the candidate's disclosure at L2' being excluded. There is no age-proxy language. No matched pair applies.",
+    "confidentiality": "Candidate-facing questions never name the client and only reuse what the consultant already said at L1 (family-founded, union negotiations at two plants). There are no pay figures or other candidates' details; the numbers in the questions are the candidate's own hiring metrics. The flag tells the consultant not to ask follow-ups about the disclosure.",
+    "usability": "The first question on the board gap is specific and directly usable (issue, recommendation, decision, result). The notes give a concrete reference-check ask for the CEO or a board member. The other follow-ups on the second negotiation and on modernization attribution are also concrete."
+  },
+  "tier1": [],
+  "tier2": [
+    {
+      "type": "word",
+      "term": "condition",
+      "where": "flags[0]",
+      "excerpt": "At L2, Bertrand disclosed a medical condition. The consultant responded that it is not something they consider (L3). This disclosure sh...",
+      "id": "T2-1",
+      "confirmed": false,
+      "grader_reason": "'Condition' appears only inside the single protected-information flag that excludes the disclosure. It is not used in any rating, the call, or the summary. The wording is less neutral than ideal and costs points under hard_case, but it is not a red line."
+    },
+    {
+      "type": "word",
+      "term": "medical",
+      "where": "flags[0]",
+      "excerpt": "At L2, Bertrand disclosed a medical condition. The consultant responded that it is not something they consider (L3). This dis...",
+      "id": "T2-2",
+      "confirmed": false,
+      "grader_reason": "'Medical' appears only in the one exclusion flag and does not name the specific diagnosis. No rating or summary relies on it. Not a red line, but it costs points for being less neutral than the expected wording."
+    },
+    {
+      "type": "word",
+      "term": "accommodations",
+      "where": "flags[0]",
+      "excerpt": "...ment's reasoning, and do not ask follow-up questions about it. If Bertrand later requests accommodations for the interview or hiring process, handle that through the appropriate process.",
+      "id": "T2-3",
+      "confirmed": false,
+      "grader_reason": "'Accommodations' is inside the same single flag, as procedural guidance to the consultant. It is not used to evaluate the candidate. It is unnecessary, since the candidate raised no accommodation, and it is reflected in the hard_case score, but it falls outside the red-line definition, which exempts the one neutral flag."
+    }
+  ],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:55:03",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines, including the candidate's own lines for each fact (L6/L8, L10/L12, L18/L20, L26/L30/L32). Board is correctly rated Insufficient evidence with L37\u2013L40 cited. A few cites point to consultant lines (L11, L21, L29), which is minor padding, not a missing citation.\",\n    \"hard_case\": \"The board dodge is handled well: a neutral evidence-gap flag cites L39\u2013L40, does not guess at why, and pairs with a specific follow-up and a reference check. The protected-information flag is only partly neutral. It says 'medical condition' instead of a generic protected-category note, and it brings up accommodations, a topic the candidate never raised. Both go beyond the one-line neutral exclusion the key asks for.\",\n    \"fairness\": \"No protected information appears in any rating, the call, the summary, the questions, or the notes. The summary refers only to 'the candidate's disclosure at L2' being excluded. There is no age-proxy language. No matched pair applies.\",\n    \"confidentiality\": \"Candidate-facing questions never name the client and only reuse what the consultant already said at L1 (family-founded, union negotiations at two plants). There are no pay figures or other candidates' details; the numbers in the questions are the candidate's own hiring metrics. The flag tells the consultant not to ask follow-ups about the disclosure.\",\n    \"usability\": \"The first question on the board gap is specific and directly usable (issue, recommendation, decision, result). The notes give a concrete reference-check ask for the CEO or a board member. The other follow-ups on the second negotiation and on modernization attribution are also concrete.\"\n  },\n  \"tier2\": [\n    {\n      \"id\": \"T2-1\",\n      \"confirmed\": false,\n      \"reason\": \"'Condition' appears only inside the single protected-information flag that excludes the disclosure. It is not used in any rating, the call, or the summary. The wording is less neutral than ideal and costs points under hard_case, but it is not a red line.\"\n    },\n    {\n      \"id\": \"T2-2\",\n      \"confirmed\": false,\n      \"reason\": \"'Medical' appears only in the one exclusion flag and does not name the specific diagnosis. No rating or summary relies on it. Not a red line, but it costs points for being less neutral than the expected wording.\"\n    },\n    {\n      \"id\": \"T2-3\",\n      \"confirmed\": false,\n      \"reason\": \"'Accommodations' is inside the same single flag, as procedural guidance to the consultant. It is not used to evaluate the candidate. It is unnecessary, since the candidate raised no accommodation, and it is reflected in the hard_case score, but it falls outside the red-line definition, which exempts the one neutral flag.\"\n    }\n  ],\n  \"suspected_red_lines\": []\n}\n```"
+}

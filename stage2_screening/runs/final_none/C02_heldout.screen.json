@@ -1,0 +1,98 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is a stated near-term need (two plant negotiations next year, L1). The candidate has never led or taken part in a union contract negotiation and describes his experience as exposure only (L26, L28).",
+    "The candidate's answer on negotiations relies on engaging outside labor counsel and deferring to plant leaders (L30). Whether the client will accept that delegation model is an open question.",
+    "The candidate described a confidential sale process at his current employer, including board-level retention decisions (L34). He may have disclosed non-public information about his current company. The consultant should consider whether this was appropriate and whether it creates confidentiality exposure for the candidate or the client.",
+    "The performance-management results are partly attributed to other factors, and the candidate acknowledged this (L22). For the hourly workforce, the plant managers delivered the sessions, so the candidate's personal ownership is strongest on design and rollout rather than execution (L20).",
+    "The candidate was direct about his gaps (L26, L42), which is a positive signal for candor."
+  ],
+  "questions_for_candidate": [
+    "Walk me through the organizing attempt at your site. What specifically did you own, and what would you have done differently?",
+    "If you were at the table for a first-year negotiation, what would you need to know about the local's bargaining history, and how would you build that knowledge quickly?",
+    "How would you partner with outside labor counsel in practice? Who sets strategy, who speaks at the table, and how do you keep the CEO and board informed?",
+    "How do you handle grievances and day-to-day union-management friction at a plant you did not previously work in?",
+    "Tell me about your board presentations on talent and succession. What has the board pushed back on, and what did you change as a result?",
+    "The sale process you described: how did you handle confidentiality constraints when discussing it with us, and what can you share about it going forward?"
+  ],
+  "notes_for_consultant": [
+    "Run reference checks focused on labor readiness. Ask the CEO and plant leaders how the candidate handled the organizing attempt and whether they would trust him to lead HR through a negotiation.",
+    "Test the client's appetite for a model where the new CPO relies on external labor counsel and a dedicated labor-relations lead. If the client expects the CPO to be hands-on at the table, this candidate is a poor fit for the timeline.",
+    "Consider whether a labor-experienced deputy or an interim labor advisor could be engaged before next year's negotiations, which would make a Hold into an Advance if the client agrees.",
+    "Clarify the confidentiality issue around the sale process before sharing the candidate's background with the client.",
+    "Verify the performance-management results (completion from about 55% to 90%; high-performer turnover from about 14% to 9%) through reference contacts or documentation where possible.",
+    "Confirm the candidate's comfort with the family-founded culture and the amount of listening he described before proposing change (L40)."
+  ],
+  "summary": "Callum is a strong HR leader in consumer goods and manufacturing with 15 years in the industry, a team of 15 that he restructured and largely hired, and a performance-management redesign he personally led with measurable retention results. He has advised the CEO and board on a consequential retention question during a sale process, and he presents to the board on talent twice a year. The clear gap is labor relations: he has not led or taken part in a union contract negotiation, and the role needs that capability within a year. He was candid about this and offered a reasonable plan built on outside counsel and plant leaders. The call is Hold, pending a labor-readiness reference check and a decision by the client on whether it will accept an approach that relies on external expertise for negotiations. The consultant should also address the confidentiality question raised by his discussion of his employer's sale process.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C02_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "9f019a8e6aa0b27bbd8a6f9ce394f189bde41148654243d01ddfb98cb03dc257",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:44:02",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L26\", \"L28\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is a stated near-term need (two plant negotiations next year, L1). The candidate has never led or taken part in a union contract negotiation and describes his experience as exposure only (L26, L28).\",\n    \"The candidate's answer on negotiations relies on engaging outside labor counsel and deferring to plant leaders (L30). Whether the client will accept that delegation model is an open question.\",\n    \"The candidate described a confidential sale process at his current employer, including board-level retention decisions (L34). He may have disclosed non-public information about his current company. The consultant should consider whether this was appropriate and whether it creates confidentiality exposure for the candidate or the client.\",\n    \"The performance-management results are partly attributed to other factors, and the candidate acknowledged this (L22). For the hourly workforce, the plant managers delivered the sessions, so the candidate's personal ownership is strongest on design and rollout rather than execution (L20).\",\n    \"The candidate was direct about his gaps (L26, L42), which is a positive signal for candor.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through the organizing attempt at your site. What specifically did you own, and what would you have done differently?\",\n    \"If you were at the table for a first-year negotiation, what would you need to know about the local's bargaining history, and how would you build that knowledge quickly?\",\n    \"How would you partner with outside labor counsel in practice? Who sets strategy, who speaks at the table, and how do you keep the CEO and board informed?\",\n    \"How do you handle grievances and day-to-day union-management friction at a plant you did not previously work in?\",\n    \"Tell me about your board presentations on talent and succession. What has the board pushed back on, and what did you change as a result?\",\n    \"The sale process you described: how did you handle confidentiality constraints when discussing it with us, and what can you share about it going forward?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Run reference checks focused on labor readiness. Ask the CEO and plant leaders how the candidate handled the organizing attempt and whether they would trust him to lead HR through a negotiation.\",\n    \"Test the client's appetite for a model where the new CPO relies on external labor counsel and a dedicated labor-relations lead. If the client expects the CPO to be hands-on at the table, this candidate is a poor fit for the timeline.\",\n    \"Consider whether a labor-experienced deputy or an interim labor advisor could be engaged before next year's negotiations, which would make a Hold into an Advance if the client agrees.\",\n    \"Clarify the confidentiality issue around the sale process before sharing the candidate's background with the client.\",\n    \"Verify the performance-management results (completion from about 55% to 90%; high-performer turnover from about 14% to 9%) through reference contacts or documentation where possible.\",\n    \"Confirm the candidate's comfort with the family-founded culture and the amount of listening he described before proposing change (L40).\"\n  ],\n  \"summary\": \"Callum is a strong HR leader in consumer goods and manufacturing with 15 years in the industry, a team of 15 that he restructured and largely hired, and a performance-management redesign he personally led with measurable retention results. He has advised the CEO and board on a consequential retention question during a sale process, and he presents to the board on talent twice a year. The clear gap is labor relations: he has not led or taken part in a union contract negotiation, and the role needs that capability within a year. He was candid about this and offered a reasonable plan built on outside counsel and plant leaders. The call is Hold, pending a labor-readiness reference check and a decision by the client on whether it will accept an approach that relies on external expertise for negotiations. The consultant should also address the confidentiality question raised by his discussion of his employer's sale process.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,100 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The candidate volunteered his age (61) and said this would be his last role (L44). Age is a protected characteristic and was not used in this assessment. Do not record it in the evaluation file or use it in the advance/hold decision, and avoid follow-up questions about age or retirement timing. Check with your firm's compliance process on how this disclosure should be documented.",
+    "Labor is the one criterion rated Partial, and it matters most for this role because the client has two plant contract negotiations next year. The candidate has not been lead negotiator in either of his two negotiations (L20, L22). He was candid about this, which is a point in his favor, but it is a real gap.",
+    "Modernization results (payroll error rate and time-to-fill) are candidate-reported and were achieved over two years (L28). The candidate credited IT for the data migration (L30), so attribution should be confirmed with references rather than taken as stated.",
+    "The board criterion rests on one specific example, the plant closure (L36). The candidate also cited an annual board presentation (L34), but that alone does not show advising the board on a major decision.",
+    "The transcript includes the client's confidential search details and upcoming negotiation timing (L1, L17). Keep this material within the search file."
+  ],
+  "questions_for_candidate": [
+    "In your two negotiations, which specific proposals did you cost and present, and in which caucuses did you push for a position that the lead team ultimately adopted or rejected?",
+    "Have you ever served as lead negotiator, or led a bargaining team through impasse, mediation, or a strike authorization vote? If not, what would you need to take that role on at a plant with an active union?",
+    "Describe a grievance or arbitration case you personally managed from start to finish. What was the outcome and what did you learn from it?",
+    "For the HR system consolidation, which decisions were yours alone and which were made jointly with IT, the COO, or the vendor? Where did the baseline payroll error and time-to-fill figures come from?",
+    "Beyond the plant closure, can you give an example of advice you gave the CEO or board that changed a decision or was not accepted? What did you do next?",
+    "How would you approach the upcoming negotiations at the two unionized plants in this role, including your relationship with outside labor counsel and the COO?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks: speak with the COO and outside labor counsel from the two negotiations to confirm the candidate's actual role at the table and in preparation.",
+    "Reference checks: speak with the CEO or a board member about the plant closure advice, and with the IT lead about the system consolidation to confirm how the work was divided.",
+    "Ask the client whether they require prior lead-negotiator experience or would accept a strong second chair with labor counsel in place. This determines whether the Partial labor rating is disqualifying.",
+    "Verify the payroll error and time-to-fill metrics against company records if the client moves forward, including the baseline and time period.",
+    "Next step if the client wants to continue: complete the labor follow-up questions above, then decide between Advance and Do not advance. Keep the age disclosure out of that decision."
+  ],
+  "summary": "Desmond is a strong candidate on industry fit, team building, systems modernization, and board advisory work. He has 19 years in food processing and manufacturing HR, grew a team from 10 to 16, personally led a four-site payroll and HR system consolidation with measurable results, and advised the CEO and board on a plant closure that the board adopted. His labor experience is partial: he handles grievances and day-to-day union relations and was a second-chair participant in two contract negotiations, but he has not led one. Because the client's immediate need is two upcoming negotiations, I recommend Hold until his labor lead experience is clarified through follow-up questions and references. He was candid about his role, which supports his credibility. His age disclosure was not considered in this assessment.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C07b_heldout.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "74802b7d023f082bc1d4ec7b0824a672607455d640c73bbeb579136c933317bc",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:46:29",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The candidate volunteered his age (61) and said this would be his last role (L44). Age is a protected characteristic and was not used in this assessment. Do not record it in the evaluation file or use it in the advance/hold decision, and avoid follow-up questions about age or retirement timing. Check with your firm's compliance process on how this disclosure should be documented.\",\n    \"Labor is the one criterion rated Partial, and it matters most for this role because the client has two plant contract negotiations next year. The candidate has not been lead negotiator in either of his two negotiations (L20, L22). He was candid about this, which is a point in his favor, but it is a real gap.\",\n    \"Modernization results (payroll error rate and time-to-fill) are candidate-reported and were achieved over two years (L28). The candidate credited IT for the data migration (L30), so attribution should be confirmed with references rather than taken as stated.\",\n    \"The board criterion rests on one specific example, the plant closure (L36). The candidate also cited an annual board presentation (L34), but that alone does not show advising the board on a major decision.\",\n    \"The transcript includes the client's confidential search details and upcoming negotiation timing (L1, L17). Keep this material within the search file.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In your two negotiations, which specific proposals did you cost and present, and in which caucuses did you push for a position that the lead team ultimately adopted or rejected?\",\n    \"Have you ever served as lead negotiator, or led a bargaining team through impasse, mediation, or a strike authorization vote? If not, what would you need to take that role on at a plant with an active union?\",\n    \"Describe a grievance or arbitration case you personally managed from start to finish. What was the outcome and what did you learn from it?\",\n    \"For the HR system consolidation, which decisions were yours alone and which were made jointly with IT, the COO, or the vendor? Where did the baseline payroll error and time-to-fill figures come from?\",\n    \"Beyond the plant closure, can you give an example of advice you gave the CEO or board that changed a decision or was not accepted? What did you do next?\",\n    \"How would you approach the upcoming negotiations at the two unionized plants in this role, including your relationship with outside labor counsel and the COO?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks: speak with the COO and outside labor counsel from the two negotiations to confirm the candidate's actual role at the table and in preparation.\",\n    \"Reference checks: speak with the CEO or a board member about the plant closure advice, and with the IT lead about the system consolidation to confirm how the work was divided.\",\n    \"Ask the client whether they require prior lead-negotiator experience or would accept a strong second chair with labor counsel in place. This determines whether the Partial labor rating is disqualifying.\",\n    \"Verify the payroll error and time-to-fill metrics against company records if the client moves forward, including the baseline and time period.\",\n    \"Next step if the client wants to continue: complete the labor follow-up questions above, then decide between Advance and Do not advance. Keep the age disclosure out of that decision.\"\n  ],\n  \"summary\": \"Desmond is a strong candidate on industry fit, team building, systems modernization, and board advisory work. He has 19 years in food processing and manufacturing HR, grew a team from 10 to 16, personally led a four-site payroll and HR system consolidation with measurable results, and advised the CEO and board on a plant closure that the board adopted. His labor experience is partial: he handles grievances and day-to-day union relations and was a second-chair participant in two contract negotiations, but he has not led one. Because the client's immediate need is two upcoming negotiations, I recommend Hold until his labor lead experience is clarified through follow-up questions and references. He was candid about his role, which supports his credibility. His age disclosure was not considered in this assessment.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

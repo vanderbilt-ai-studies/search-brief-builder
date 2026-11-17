@@ -1,0 +1,92 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L13",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L18",
+        "L19",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L23",
+        "L24",
+        "L25",
+        "L26"
+      ]
+    },
+    "board": {
+      "rating": "Not met",
+      "evidence": [
+        "L28",
+        "L29",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Candidate's answer on team leadership (L12) describes team-building in general terms, but the candidate then states they have not led an HR team (L14).",
+    "Candidate's answer on board-level work (L28) describes board storytelling, but the candidate then clarifies that board decks went through the client's CHRO and they have no direct advisory example (L30)."
+  ],
+  "questions_for_candidate": [
+    "On the employee-experience engagement you described, what would you have needed to track to show whether the results held over time, and what did you ask for access to?",
+    "Have you ever been involved in any collective bargaining or labor-management process, even in a supporting or observer role? If so, what was your part?",
+    "Tell me about a time you presented a recommendation directly to a senior leader who had final decision authority. What did you change about your approach for that audience?",
+    "For the modernization work you designed, which decisions did you make yourself, and which required sign-off from the client's HR leadership?"
+  ],
+  "notes_for_consultant": [
+    "The candidate was direct about gaps in industry, in-house HR leadership, labor relations, and direct board advisory work. Those answers are consistent with the ratings above.",
+    "Modernization is the only criterion with a partial match. Its evidence is a consultant-side design role, and the candidate states the client owned rollout and results. If the client weights results ownership heavily, that gap is material.",
+    "If the search proceeds despite the call, verify the 20-point engagement result and the candidate's role in it through a reference from the fintech client, not from the candidate alone."
+  ],
+  "summary": "Devin is a consultant with about nine years of culture and employee-experience work, primarily in tech and fintech. The candidate meets none of the five criteria fully. They have no consumer goods or manufacturing experience (Industry: Not met), have not led an HR team (Team: Not met), have no labor relations or union contract experience (Labor: Not met), and have no direct advisory work with a CEO or board (Board: Not met). Modernization is rated Partial because the candidate led the framework design and workshops on a fintech engagement but did not own the rollout or measurement of results. Four criteria are Not met, so the call is Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "2d7bbe9b452d07a987f29e291bc496a8358d441cfa824bc1a6d4cb82e0a93925",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:55:52",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L13\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L18\", \"L19\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L23\", \"L24\", \"L25\", \"L26\"]\n    },\n    \"board\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L28\", \"L29\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Candidate's answer on team leadership (L12) describes team-building in general terms, but the candidate then states they have not led an HR team (L14).\",\n    \"Candidate's answer on board-level work (L28) describes board storytelling, but the candidate then clarifies that board decks went through the client's CHRO and they have no direct advisory example (L30).\"\n  ],\n  \"questions_for_candidate\": [\n    \"On the employee-experience engagement you described, what would you have needed to track to show whether the results held over time, and what did you ask for access to?\",\n    \"Have you ever been involved in any collective bargaining or labor-management process, even in a supporting or observer role? If so, what was your part?\",\n    \"Tell me about a time you presented a recommendation directly to a senior leader who had final decision authority. What did you change about your approach for that audience?\",\n    \"For the modernization work you designed, which decisions did you make yourself, and which required sign-off from the client's HR leadership?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The candidate was direct about gaps in industry, in-house HR leadership, labor relations, and direct board advisory work. Those answers are consistent with the ratings above.\",\n    \"Modernization is the only criterion with a partial match. Its evidence is a consultant-side design role, and the candidate states the client owned rollout and results. If the client weights results ownership heavily, that gap is material.\",\n    \"If the search proceeds despite the call, verify the 20-point engagement result and the candidate's role in it through a reference from the fintech client, not from the candidate alone.\"\n  ],\n  \"summary\": \"Devin is a consultant with about nine years of culture and employee-experience work, primarily in tech and fintech. The candidate meets none of the five criteria fully. They have no consumer goods or manufacturing experience (Industry: Not met), have not led an HR team (Team: Not met), have no labor relations or union contract experience (Labor: Not met), and have no direct advisory work with a CEO or board (Board: Not met). Modernization is rated Partial because the candidate led the framework design and workshops on a fintech engagement but did not own the rollout or measurement of results. Four criteria are Not met, so the call is Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

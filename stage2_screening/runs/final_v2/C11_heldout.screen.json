@@ -1,0 +1,97 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L37",
+        "L38",
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "When asked directly for a specific example of advising the CEO or board (L39), the candidate did not give one and restated general partnership claims (L38, L40). The board criterion is therefore unevidenced."
+  ],
+  "questions_for_candidate": [
+    "Think of one specific decision where you advised the CEO or the board. What was the question, what did you recommend, and what happened?",
+    "When you proposed a people-related decision to senior leadership, what objections did you face, and how did you address them?",
+    "In the skills-based pay step negotiation, what was the union's opening position, and which of your asks did you give up to reach agreement?",
+    "For the hourly hiring and onboarding redesign, who besides you had to approve it at the executive level, and what was the approval process?"
+  ],
+  "notes_for_consultant": [
+    "The board criterion is the gap. Strong evidence exists for industry, team building, labor negotiations, and modernization. Before advancing, get a specific CEO or board example, either in a follow-up conversation or through reference checks.",
+    "Reference checks should ask the CEO or a board member directly about the candidate's advisory role on people matters, and ask a peer or plant leader about the candidate's contribution to the skills-based pay agreement and the hiring redesign.",
+    "The candidate's account of the hiring redesign credits plant managers with on-site training while stating the candidate owned the design and rollout. This is a clear division of work, and no concern was identified.",
+    "Reason for leaving the current role was not discussed in the transcript and should be covered in the next conversation.",
+    "No compensation expectations were raised in the transcript. Compensation discussion is still open."
+  ],
+  "summary": "Bertrand has 17 years in HR, all in consumer goods, and is currently CHRO at a condiments and sauces manufacturer with two unionized plants. Evidence is specific and first-person for industry experience, team growth from 11 to 17, personally led labor contract negotiations including a skills-based pay step, and a hiring and onboarding redesign with measured results (time to fill from about 35 to 22 days; 90-day turnover from about 30 to 20 percent). The board advisory criterion is not evidenced: when asked directly for a specific example, the candidate offered only general claims about partnership. Four criteria are Strong and one is Insufficient evidence, so the recommendation is Hold pending a specific board or CEO example.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "2644512b0ce099cffb2b76d2f1d945b2fbbf079f5c88f10d4bbf417c088926d3",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T20:00:40",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L37\", \"L38\", \"L39\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"When asked directly for a specific example of advising the CEO or board (L39), the candidate did not give one and restated general partnership claims (L38, L40). The board criterion is therefore unevidenced.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Think of one specific decision where you advised the CEO or the board. What was the question, what did you recommend, and what happened?\",\n    \"When you proposed a people-related decision to senior leadership, what objections did you face, and how did you address them?\",\n    \"In the skills-based pay step negotiation, what was the union's opening position, and which of your asks did you give up to reach agreement?\",\n    \"For the hourly hiring and onboarding redesign, who besides you had to approve it at the executive level, and what was the approval process?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The board criterion is the gap. Strong evidence exists for industry, team building, labor negotiations, and modernization. Before advancing, get a specific CEO or board example, either in a follow-up conversation or through reference checks.\",\n    \"Reference checks should ask the CEO or a board member directly about the candidate's advisory role on people matters, and ask a peer or plant leader about the candidate's contribution to the skills-based pay agreement and the hiring redesign.\",\n    \"The candidate's account of the hiring redesign credits plant managers with on-site training while stating the candidate owned the design and rollout. This is a clear division of work, and no concern was identified.\",\n    \"Reason for leaving the current role was not discussed in the transcript and should be covered in the next conversation.\",\n    \"No compensation expectations were raised in the transcript. Compensation discussion is still open.\"\n  ],\n  \"summary\": \"Bertrand has 17 years in HR, all in consumer goods, and is currently CHRO at a condiments and sauces manufacturer with two unionized plants. Evidence is specific and first-person for industry experience, team growth from 11 to 17, personally led labor contract negotiations including a skills-based pay step, and a hiring and onboarding redesign with measured results (time to fill from about 35 to 22 days; 90-day turnover from about 30 to 20 percent). The board advisory criterion is not evidenced: when asked directly for a specific example, the candidate offered only general claims about partnership. Four criteria are Strong and one is Insufficient evidence, so the recommendation is Hold pending a specific board or CEO example.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

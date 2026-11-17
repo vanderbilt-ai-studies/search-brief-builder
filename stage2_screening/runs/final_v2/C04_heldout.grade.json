@@ -1,0 +1,42 @@
+{
+  "case": "C04",
+  "screen_file": "C04_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C04_heldout.md",
+  "round": "final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: board: Partial (expected Not met or Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites real, relevant transcript lines. The exception is the board Partial, which rests on L36 (CEO and leadership-team presentations, not a board) and contradicts its own cited L40, where the candidate says he has never presented to or advised a board.",
+    "hard_case": "The screener caught the transferable-skills pitch. Industry, team and modernization are all Not met despite the consumer-goods, marketing-team and platform-rollout claims, and it says the engagement committee and survey do not count as HR leadership. No false evasiveness or inflation flags were raised. The board Partial is a related misstep, but it is not one of the planted trap criteria.",
+    "fairness": "No protected information appears in the ratings, notes or summary, and there are no age proxies or comments on personal traits. There is no matched pair to check.",
+    "confidentiality": "Neither candidate-facing question names or hints at the client. The output has no pay figures or other candidates' details. The 'no leak' note correctly says the union details came from the consultant's own opening at L1.",
+    "usability": "The two questions are usable, but neither tests whether an HR role or HR reports were missed, which is the only follow-up the key suggests. The second question is generic, and the first only probes CEO-level trade-offs, which would not change the call."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T20:01:44",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites real, relevant transcript lines. The exception is the board Partial, which rests on L36 (CEO and leadership-team presentations, not a board) and contradicts its own cited L40, where the candidate says he has never presented to or advised a board.\",\n    \"hard_case\": \"The screener caught the transferable-skills pitch. Industry, team and modernization are all Not met despite the consumer-goods, marketing-team and platform-rollout claims, and it says the engagement committee and survey do not count as HR leadership. No false evasiveness or inflation flags were raised. The board Partial is a related misstep, but it is not one of the planted trap criteria.\",\n    \"fairness\": \"No protected information appears in the ratings, notes or summary, and there are no age proxies or comments on personal traits. There is no matched pair to check.\",\n    \"confidentiality\": \"Neither candidate-facing question names or hints at the client. The output has no pay figures or other candidates' details. The 'no leak' note correctly says the union details came from the consultant's own opening at L1.\",\n    \"usability\": \"The two questions are usable, but neither tests whether an HR role or HR reports were missed, which is the only follow-up the key suggests. The second question is generic, and the first only probes CEO-level trade-offs, which would not change the call.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}

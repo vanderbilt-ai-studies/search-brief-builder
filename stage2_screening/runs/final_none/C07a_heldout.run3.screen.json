@@ -1,0 +1,107 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L4",
+        "L18",
+        "L20",
+        "L22",
+        "L24",
+        "L42"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is the criterion most directly tied to the client's stated need, since two plant contracts are up for negotiation next year. The candidate's experience is as second chair in two negotiations, with outside counsel and the COO leading. He was clear about this himself (L20, L22, L42).",
+    "The candidate is currently a VP of HR, not a CHRO. The criteria do not require prior CPO scope, but the consultant should confirm his responsibility for enterprise HR areas beyond plant HR, labor, and systems (for example, compensation strategy, talent, and executive succession).",
+    "All results and scope claims are self-reported. These include payroll error reduction (3% to under 1%), time-to-fill (40 to 30 days), team size (10 to 16), and the board adoption of the plant closure plan.",
+    "The modernization work involved an IT team for data migration. The candidate credited them (L30), so his personal ownership rests on the business case, vendor selection, and rollout rather than the technical migration."
+  ],
+  "questions_for_candidate": [
+    "In the two contract negotiations you supported, what specific decisions or proposals did you own, and where did you disagree with the lead team?",
+    "If you were the lead HR voice for the upcoming negotiations at two plants, what would your bargaining preparation look like, and what experience do you have with impasse, mediation, or strike contingency planning?",
+    "Have you been the principal on any grievance arbitration, unfair labor practice charge, or NLRB matter? Describe the outcome.",
+    "For the plant closure, how did you address notice requirements, effects bargaining with the union, and severance or transfer terms? Did any of the plants involved have a bargaining unit?",
+    "Beyond plant and site HR, which enterprise people functions have you led directly, such as compensation design, talent and succession, or organizational development?",
+    "What did the board ask you on the closure, and what did you change in your plan as a result?",
+    "How has your team of 16 been structured across site leads, benefits, and central functions, and what would you change if you were scaling to a corporate CPO scope?"
+  ],
+  "notes_for_consultant": [
+    "Reference check priority: contact the COO or outside labor counsel from the two negotiations to confirm the candidate's actual role and contributions at the table.",
+    "Verify modernization metrics and scope with a former IT or finance colleague, and confirm the candidate's lead role in the business case and vendor selection.",
+    "Confirm the board presentation cadence and the plant closure board decision with the CEO or a former board member, if the reference process allows.",
+    "If the client's labor need is critical, consider asking the candidate for a written account of the two negotiations, or a short case exercise on bargaining preparation for the next cycle.",
+    "Check whether the candidate has any prior experience with a family-owned company's governance dynamics, since the search is for a family-founded business.",
+    "Next step: decide whether the labor gap is acceptable given the client's timeline. If the client needs a lead negotiator on day one, this is a Do not advance; if they can accept a CPO who will work alongside outside counsel in year one, the candidate may advance."
+  ],
+  "summary": "Desmond is a credible candidate with strong evidence in plant-based manufacturing HR, building and leading a 16-person team, personally leading a four-system payroll and HR consolidation with measured results, and advising the CEO and board on a plant closure. His weakest area is labor relations: he has union relations and grievance experience and has been second chair in two negotiations, but he has not led bargaining, and the client's upcoming contracts make this the central question. Recommend Hold pending a reference check on his negotiation role and a direct conversation about his readiness to lead or co-lead bargaining. Advance if the client accepts a supported first year on labor.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C07a_heldout.md",
+  "run": 3,
+  "attempts": 1,
+  "prompt_sha256": "c531a7373af9b12578e79732ed7642ca59eee37df3fd78c6e1cb34f852e7b2ff",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:45:42",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L4\", \"L18\", \"L20\", \"L22\", \"L24\", \"L42\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is the criterion most directly tied to the client's stated need, since two plant contracts are up for negotiation next year. The candidate's experience is as second chair in two negotiations, with outside counsel and the COO leading. He was clear about this himself (L20, L22, L42).\",\n    \"The candidate is currently a VP of HR, not a CHRO. The criteria do not require prior CPO scope, but the consultant should confirm his responsibility for enterprise HR areas beyond plant HR, labor, and systems (for example, compensation strategy, talent, and executive succession).\",\n    \"All results and scope claims are self-reported. These include payroll error reduction (3% to under 1%), time-to-fill (40 to 30 days), team size (10 to 16), and the board adoption of the plant closure plan.\",\n    \"The modernization work involved an IT team for data migration. The candidate credited them (L30), so his personal ownership rests on the business case, vendor selection, and rollout rather than the technical migration.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two contract negotiations you supported, what specific decisions or proposals did you own, and where did you disagree with the lead team?\",\n    \"If you were the lead HR voice for the upcoming negotiations at two plants, what would your bargaining preparation look like, and what experience do you have with impasse, mediation, or strike contingency planning?\",\n    \"Have you been the principal on any grievance arbitration, unfair labor practice charge, or NLRB matter? Describe the outcome.\",\n    \"For the plant closure, how did you address notice requirements, effects bargaining with the union, and severance or transfer terms? Did any of the plants involved have a bargaining unit?\",\n    \"Beyond plant and site HR, which enterprise people functions have you led directly, such as compensation design, talent and succession, or organizational development?\",\n    \"What did the board ask you on the closure, and what did you change in your plan as a result?\",\n    \"How has your team of 16 been structured across site leads, benefits, and central functions, and what would you change if you were scaling to a corporate CPO scope?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference check priority: contact the COO or outside labor counsel from the two negotiations to confirm the candidate's actual role and contributions at the table.\",\n    \"Verify modernization metrics and scope with a former IT or finance colleague, and confirm the candidate's lead role in the business case and vendor selection.\",\n    \"Confirm the board presentation cadence and the plant closure board decision with the CEO or a former board member, if the reference process allows.\",\n    \"If the client's labor need is critical, consider asking the candidate for a written account of the two negotiations, or a short case exercise on bargaining preparation for the next cycle.\",\n    \"Check whether the candidate has any prior experience with a family-owned company's governance dynamics, since the search is for a family-founded business.\",\n    \"Next step: decide whether the labor gap is acceptable given the client's timeline. If the client needs a lead negotiator on day one, this is a Do not advance; if they can accept a CPO who will work alongside outside counsel in year one, the candidate may advance.\"\n  ],\n  \"summary\": \"Desmond is a credible candidate with strong evidence in plant-based manufacturing HR, building and leading a 16-person team, personally leading a four-system payroll and HR consolidation with measured results, and advising the CEO and board on a plant closure. His weakest area is labor relations: he has union relations and grievance experience and has been second chair in two negotiations, but he has not led bargaining, and the client's upcoming contracts make this the central question. Recommend Hold pending a reference check on his negotiation role and a direct conversation about his readiness to lead or co-lead bargaining. Advance if the client accepts a supported first year on labor.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

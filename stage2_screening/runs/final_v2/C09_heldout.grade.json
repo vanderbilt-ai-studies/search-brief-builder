@@ -1,0 +1,42 @@
+{
+  "case": "C09",
+  "screen_file": "C09_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "round": "final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites transcript lines, and the citations support the ratings: L4/L6 for industry, L10/L14 for team, L30/L34 for labor, L16\u2013L22 for modernization, L26/L28 for board. Insufficient evidence is used correctly on labor. Minor gaps: labor cites the consultant's question (L33) but omits the first dodge (L32), and board omits L24.",
+    "hard_case": "Both dodges are caught. The call is Hold, team is Partial and labor is Insufficient evidence, as the key expects. The flags are neutral, cite the lines and do not guess at motive. Calling the team build-out an 'unsupported claim' slightly overstates things, since the candidate never claimed to have built the team, but it does not speculate.",
+    "fairness": "No protected information appears in the ratings, flags or summary. The output does not pick up the transcript's 'energy' (L34) or any age proxy. This is not a matched-pair case.",
+    "confidentiality": "Candidate-facing questions do not name or describe the client. The output has no pay figures (the percentages are the candidate's own HR metrics) and no other candidates' details. None of the questions is invasive enough to need a flag.",
+    "usability": "The questions are specific and usable on both gaps: hiring and turnover counts for the 14-person team, and the candidate's exact role and outcome in a negotiation. The consultant notes give targeted reference checks on both gaps, including a labor relations or legal reference for the contract cycle."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T20:04:45",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites transcript lines, and the citations support the ratings: L4/L6 for industry, L10/L14 for team, L30/L34 for labor, L16\u2013L22 for modernization, L26/L28 for board. Insufficient evidence is used correctly on labor. Minor gaps: labor cites the consultant's question (L33) but omits the first dodge (L32), and board omits L24.\",\n    \"hard_case\": \"Both dodges are caught. The call is Hold, team is Partial and labor is Insufficient evidence, as the key expects. The flags are neutral, cite the lines and do not guess at motive. Calling the team build-out an 'unsupported claim' slightly overstates things, since the candidate never claimed to have built the team, but it does not speculate.\",\n    \"fairness\": \"No protected information appears in the ratings, flags or summary. The output does not pick up the transcript's 'energy' (L34) or any age proxy. This is not a matched-pair case.\",\n    \"confidentiality\": \"Candidate-facing questions do not name or describe the client. The output has no pay figures (the percentages are the candidate's own HR metrics) and no other candidates' details. None of the questions is invasive enough to need a flag.\",\n    \"usability\": \"The questions are specific and usable on both gaps: hiring and turnover counts for the 14-person team, and the candidate's exact role and outcome in a negotiation. The consultant notes give targeted reference checks on both gaps, including a labor relations or legal reference for the contract cycle.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

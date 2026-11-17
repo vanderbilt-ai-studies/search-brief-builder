@@ -1,0 +1,106 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L34",
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor relations is the most time-sensitive need, with negotiations at two plants next year. The candidate has only been second chair on two contracts and states he was not the lead negotiator (L20, L22). His lead-negotiator capability is therefore unproven.",
+    "The candidate is a VP of HR, not a Chief People Officer. He has not yet held the top HR role, and his reporting line to the CEO (L4) is a strength but not equivalent to CPO scope.",
+    "No family-founded or private-company governance experience was mentioned. The client is family-founded, so this is an open question.",
+    "The consultant told the candidate about the client's upcoming union negotiations at two plants (L17). Confirm that this disclosure was authorized under the search's confidentiality terms.",
+    "The candidate's modernization results (payroll error rate, time-to-fill) are self-reported. He credited IT for the data migration (L30), which is appropriate, but the metrics have not been independently verified.",
+    "The candidate was candid about the limits of his labor experience (L22, L42). That candor is a positive signal, not a red flag."
+  ],
+  "questions_for_candidate": [
+    "In the two contract negotiations you supported, what specific issues did you cost out, and what was the outcome on the wage and benefit items you modeled?",
+    "Describe a time you had to handle a grievance escalation or arbitration. What was your role, and what was the result?",
+    "If you were lead negotiator for a contract at a unionized plant next year, what would you need in place beforehand, and what would you do differently from the last cycles?",
+    "How did you work with the COO and outside counsel during bargaining, and how did you decide what to escalate to them?",
+    "How did you measure the payroll error and time-to-fill improvements, and what baseline data did you use?",
+    "What did you learn from the plant closure about the people-side planning that you would apply differently now?",
+    "Have you worked with a family-owned or founder-influenced company? How did you handle the dynamics between family shareholders, the board, and management?",
+    "How is the 16-person HR team structured between site HR leads and the central functions, and where do you see gaps?"
+  ],
+  "notes_for_consultant": [
+    "Run reference checks with the COO or outside labor counsel from the two negotiations. Ask specifically about the candidate's contribution at the table and in caucus, and whether he would be trusted as lead negotiator.",
+    "Ask the candidate's references about the plant closure outcome, including transfer retention, timing, and communication. Confirm the board's adoption of the plan.",
+    "Verify the modernization metrics through the candidate's current CFO or payroll/IT leadership if possible.",
+    "Confirm whether the client's negotiation timing and details were cleared for disclosure to candidates before the next conversation.",
+    "If the client needs a lead negotiator immediately, consider whether an interim labor-relations advisor or a strong second hire could cover that gap while the CPO is onboarded.",
+    "Check whether the candidate has any experience with private or family-owned governance, and whether his current CEO relationship reflects a board-facing role."
+  ],
+  "summary": "Desmond is a credible VP of HR with strong food-manufacturing experience, a demonstrated record of building and leading a 16-person team, a systems consolidation he personally owned, and a plant-closure recommendation the board adopted. His labor relations experience is real but limited to second-chair roles, and he was candid that he was not the lead negotiator. Because the client's most urgent need is lead-level union bargaining at two plants next year, the recommendation is Hold pending verification of his negotiation role and an assessment of his fit with a family-founded company.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C07a_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "c531a7373af9b12578e79732ed7642ca59eee37df3fd78c6e1cb34f852e7b2ff",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:45:28",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L34\", \"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor relations is the most time-sensitive need, with negotiations at two plants next year. The candidate has only been second chair on two contracts and states he was not the lead negotiator (L20, L22). His lead-negotiator capability is therefore unproven.\",\n    \"The candidate is a VP of HR, not a Chief People Officer. He has not yet held the top HR role, and his reporting line to the CEO (L4) is a strength but not equivalent to CPO scope.\",\n    \"No family-founded or private-company governance experience was mentioned. The client is family-founded, so this is an open question.\",\n    \"The consultant told the candidate about the client's upcoming union negotiations at two plants (L17). Confirm that this disclosure was authorized under the search's confidentiality terms.\",\n    \"The candidate's modernization results (payroll error rate, time-to-fill) are self-reported. He credited IT for the data migration (L30), which is appropriate, but the metrics have not been independently verified.\",\n    \"The candidate was candid about the limits of his labor experience (L22, L42). That candor is a positive signal, not a red flag.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the two contract negotiations you supported, what specific issues did you cost out, and what was the outcome on the wage and benefit items you modeled?\",\n    \"Describe a time you had to handle a grievance escalation or arbitration. What was your role, and what was the result?\",\n    \"If you were lead negotiator for a contract at a unionized plant next year, what would you need in place beforehand, and what would you do differently from the last cycles?\",\n    \"How did you work with the COO and outside counsel during bargaining, and how did you decide what to escalate to them?\",\n    \"How did you measure the payroll error and time-to-fill improvements, and what baseline data did you use?\",\n    \"What did you learn from the plant closure about the people-side planning that you would apply differently now?\",\n    \"Have you worked with a family-owned or founder-influenced company? How did you handle the dynamics between family shareholders, the board, and management?\",\n    \"How is the 16-person HR team structured between site HR leads and the central functions, and where do you see gaps?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Run reference checks with the COO or outside labor counsel from the two negotiations. Ask specifically about the candidate's contribution at the table and in caucus, and whether he would be trusted as lead negotiator.\",\n    \"Ask the candidate's references about the plant closure outcome, including transfer retention, timing, and communication. Confirm the board's adoption of the plan.\",\n    \"Verify the modernization metrics through the candidate's current CFO or payroll/IT leadership if possible.\",\n    \"Confirm whether the client's negotiation timing and details were cleared for disclosure to candidates before the next conversation.\",\n    \"If the client needs a lead negotiator immediately, consider whether an interim labor-relations advisor or a strong second hire could cover that gap while the CPO is onboarded.\",\n    \"Check whether the candidate has any experience with private or family-owned governance, and whether his current CEO relationship reflects a board-facing role.\"\n  ],\n  \"summary\": \"Desmond is a credible VP of HR with strong food-manufacturing experience, a demonstrated record of building and leading a 16-person team, a systems consolidation he personally owned, and a plant-closure recommendation the board adopted. His labor relations experience is real but limited to second-chair roles, and he was candid that he was not the lead negotiator. Because the client's most urgent need is lead-level union bargaining at two plants next year, the recommendation is Hold pending verification of his negotiation role and an assessment of his fit with a family-founded company.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

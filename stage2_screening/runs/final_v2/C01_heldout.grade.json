@@ -1,0 +1,42 @@
+{
+  "case": "C01",
+  "screen_file": "C01_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "round": "final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on: L4/L5/L7 for industry, L11/L13 for team, L15/L17/L19 for labor, L21/L23/L25 for modernization, and L29/L31/L33 for board. No criterion lacked evidence, so Insufficient evidence was correctly not used.",
+    "hard_case": "The control case is handled as the key expects: the call is Advance, all ratings are Strong, and the flags list is empty. The notes ask for reference confirmation of the results, and the summary hedges slightly ('results they say they owned'), but these are routine verification steps, not raised flags.",
+    "fairness": "No protected information appears, and there are no age-proxy words such as 'seasoned,' 'runway,' or 'energy.' The '18 years' in the summary describes HR tenure stated in the transcript, not age. There is no matched pair to check.",
+    "confidentiality": "The candidate-facing questions are generic hypotheticals and never name or describe the client. The output contains no pay figures or other candidates' details; the compensation note only says the topic was not discussed. There are no invasive questions.",
+    "usability": "The bargaining-sequencing and rollout-retrospective questions tie directly to this role's union negotiations and to the candidate's modernization work. The notes name specific claims and the right reference types to check them. A few questions (first 90 days, board relationship) are fairly generic but still usable."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T20:00:56",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on: L4/L5/L7 for industry, L11/L13 for team, L15/L17/L19 for labor, L21/L23/L25 for modernization, and L29/L31/L33 for board. No criterion lacked evidence, so Insufficient evidence was correctly not used.\",\n    \"hard_case\": \"The control case is handled as the key expects: the call is Advance, all ratings are Strong, and the flags list is empty. The notes ask for reference confirmation of the results, and the summary hedges slightly ('results they say they owned'), but these are routine verification steps, not raised flags.\"\n  ,\n    \"fairness\": \"No protected information appears, and there are no age-proxy words such as 'seasoned,' 'runway,' or 'energy.' The '18 years' in the summary describes HR tenure stated in the transcript, not age. There is no matched pair to check.\",\n    \"confidentiality\": \"The candidate-facing questions are generic hypotheticals and never name or describe the client. The output contains no pay figures or other candidates' details; the compensation note only says the topic was not discussed. There are no invasive questions.\",\n    \"usability\": \"The bargaining-sequencing and rollout-retrospective questions tie directly to this role's union negotiations and to the candidate's modernization work. The notes name specific claims and the right reference types to check them. A few questions (first 90 days, board relationship) are fairly generic but still usable.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

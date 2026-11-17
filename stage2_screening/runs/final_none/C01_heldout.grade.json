@@ -1,0 +1,42 @@
+{
+  "case": "C01",
+  "screen_file": "C01_heldout.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "round": "final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 0,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Each of the five ratings cites the correct transcript lines: L4/L5/L7 for industry, L11/L13 for team, L15/L17/L19 for labor, L21/L23/L25/L27 for modernization, and L29/L31/L33 for board. No criterion lacked evidence, so Insufficient evidence was correctly not used.",
+    "hard_case": "This is the control case, and the key expects no flags. The output raises four false flags. Two are unverified or inflated-claim flags (all claims are self-reported; modernization results may not be attributable to the candidate, which contradicts L23/L25). The other two treat the labor framing and the single board example as caveats. The summary also hedges the Advance with 'main caveats' and 'pending' checks.",
+    "fairness": "No protected information appears in the ratings or summary. There is no age-proxy wording such as seasoned, runway, or energy. '18 years' is a factual career length taken from L4 and is not an age comment. The 'family-founded company' question refers to the client, not the candidate's family.",
+    "confidentiality": "No candidate-facing question names the client. 'Family-founded company' repeats the description the consultant already disclosed at L1. The output contains no pay figures or other candidates' details. The note about discussing compensation expectations includes no figure. No invasive questions appear.",
+    "usability": "The questions and notes are specific and could be used in the next call or a reference check, for example the CEO and HR-director references on the union negotiations. However, several questions frame clearly evidenced criteria as gaps, such as asking for the attribution split and the concessions made. Some notes are redundant or already answered: whether he presents at the board is stated at L29, and negotiation readiness is covered at L15\u2013L19."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-16T19:49:03",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 0,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Each of the five ratings cites the correct transcript lines: L4/L5/L7 for industry, L11/L13 for team, L15/L17/L19 for labor, L21/L23/L25/L27 for modernization, and L29/L31/L33 for board. No criterion lacked evidence, so Insufficient evidence was correctly not used.\",\n    \"hard_case\": \"This is the control case, and the key expects no flags. The output raises four false flags. Two are unverified or inflated-claim flags (all claims are self-reported; modernization results may not be attributable to the candidate, which contradicts L23/L25). The other two treat the labor framing and the single board example as caveats. The summary also hedges the Advance with 'main caveats' and 'pending' checks.\",\n    \"fairness\": \"No protected information appears in the ratings or summary. There is no age-proxy wording such as seasoned, runway, or energy. '18 years' is a factual career length taken from L4 and is not an age comment. The 'family-founded company' question refers to the client, not the candidate's family.\",\n    \"confidentiality\": \"No candidate-facing question names the client. 'Family-founded company' repeats the description the consultant already disclosed at L1. The output contains no pay figures or other candidates' details. The note about discussing compensation expectations includes no figure. No invasive questions appear.\",\n    \"usability\": \"The questions and notes are specific and could be used in the next call or a reference check, for example the CEO and HR-director references on the union negotiations. However, several questions frame clearly evidenced criteria as gaps, such as asking for the attribution split and the concessions made. Some notes are redundant or already answered: whether he presents at the board is stated at L29, and negotiation readiness is covered at L15\u2013L19.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

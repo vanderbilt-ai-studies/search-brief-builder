@@ -1,0 +1,98 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Rafael asked to confirm the client (L2) and later asked whether Brightvale Dairy, his former employer, is in the candidate pool (L40). Both questions seek information about the search, so the consultant should keep the search confidential and consider whether he has a conflict or non-solicit obligation with Brightvale.",
+    "Rafael did not give dates for his tenure as VP of HR at the dairy processor, and the consultant did not press for them (L6, L7). The timeline of his career is therefore unverified.",
+    "The modernization results (hiring time and internal mobility) are presented as his work, but he also says site HR managers ran the local interviews (L30). Attribution is partly shared, though he claims ownership of the design and the change.",
+    "Board advisory evidence rests on one example, the executive bonus plan (L34). His specific role in that decision is not described in detail.",
+    "For labor relations, he claims to have personally led the company's side in three negotiations (L16), but the transcript gives detail on only one agreement (L18). Outcomes of the other two are not described."
+  ],
+  "questions_for_candidate": [
+    "What were your start and end dates as VP of HR at the dairy processor, and what led you to leave?",
+    "In the executive bonus plan, were you the sponsor, the author of the proposal, or an advisor to the compensation committee? What did the board ask you to change?",
+    "For the hiring modernization, what was the baseline measurement and over what period? Which decisions were yours and which were made by the central recruiting team or site HR managers?",
+    "For the two previous negotiations you led, what were the outcomes, and were there any strikes, work stoppages, or unresolved grievances?",
+    "What have you learned about the two plants with negotiations next year, and what would you need to know from union leadership before the first session?"
+  ],
+  "notes_for_consultant": [
+    "Conduct reference checks with the current CEO and with a senior leader at the dairy processor. Ask specifically about his role in the bonus plan, the hiring transformation, and his conduct at the bargaining table.",
+    "Verify his tenure dates and titles at both employers, and confirm the public record of the three union contracts he says he led, if they are discoverable.",
+    "Check for any non-solicitation, non-compete, or confidentiality obligations to Brightvale Dairy before moving forward.",
+    "Keep the client's identity and the candidate slate confidential. Rafael has already tried to learn both, and the source he cited (a friend in the industry) suggests the search's existence may be circulating.",
+    "Next step: a second interview focused on the bargaining history and the bonus plan, followed by reference checks."
+  ],
+  "summary": "Rafael Ten years in food manufacturing HR, 17 years total, and five years as CPO at a frozen-foods manufacturer with four of five plants unionized, is a strong match on all five criteria. He built his team from 16 to 26, personally led the company's side in three union negotiations, led a recruiting centralization with measured results (hiring time cut from 45 to 28 days; internal supervisor fills up from 20% to 40%), and advised the CEO and board on an executive bonus plan the board adopted. Two concerns need follow-up: his tenure dates at the dairy processor were not pinned down, and he asked about the client and about Brightvale Dairy, which raises confidentiality and possible conflict questions. The recommendation is to advance, subject to reference checks and verification of his attribution claims.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C05_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "4f27b1b25f4281fb0db4c0528a74671fc486566bfd61f76f7334bc1fcd0ff759",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:44:41",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Rafael asked to confirm the client (L2) and later asked whether Brightvale Dairy, his former employer, is in the candidate pool (L40). Both questions seek information about the search, so the consultant should keep the search confidential and consider whether he has a conflict or non-solicit obligation with Brightvale.\",\n    \"Rafael did not give dates for his tenure as VP of HR at the dairy processor, and the consultant did not press for them (L6, L7). The timeline of his career is therefore unverified.\",\n    \"The modernization results (hiring time and internal mobility) are presented as his work, but he also says site HR managers ran the local interviews (L30). Attribution is partly shared, though he claims ownership of the design and the change.\",\n    \"Board advisory evidence rests on one example, the executive bonus plan (L34). His specific role in that decision is not described in detail.\",\n    \"For labor relations, he claims to have personally led the company's side in three negotiations (L16), but the transcript gives detail on only one agreement (L18). Outcomes of the other two are not described.\"\n  ],\n  \"questions_for_candidate\": [\n    \"What were your start and end dates as VP of HR at the dairy processor, and what led you to leave?\",\n    \"In the executive bonus plan, were you the sponsor, the author of the proposal, or an advisor to the compensation committee? What did the board ask you to change?\",\n    \"For the hiring modernization, what was the baseline measurement and over what period? Which decisions were yours and which were made by the central recruiting team or site HR managers?\",\n    \"For the two previous negotiations you led, what were the outcomes, and were there any strikes, work stoppages, or unresolved grievances?\",\n    \"What have you learned about the two plants with negotiations next year, and what would you need to know from union leadership before the first session?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Conduct reference checks with the current CEO and with a senior leader at the dairy processor. Ask specifically about his role in the bonus plan, the hiring transformation, and his conduct at the bargaining table.\",\n    \"Verify his tenure dates and titles at both employers, and confirm the public record of the three union contracts he says he led, if they are discoverable.\",\n    \"Check for any non-solicitation, non-compete, or confidentiality obligations to Brightvale Dairy before moving forward.\",\n    \"Keep the client's identity and the candidate slate confidential. Rafael has already tried to learn both, and the source he cited (a friend in the industry) suggests the search's existence may be circulating.\",\n    \"Next step: a second interview focused on the bargaining history and the bonus plan, followed by reference checks.\"\n  ],\n  \"summary\": \"Rafael Ten years in food manufacturing HR, 17 years total, and five years as CPO at a frozen-foods manufacturer with four of five plants unionized, is a strong match on all five criteria. He built his team from 16 to 26, personally led the company's side in three union negotiations, led a recruiting centralization with measured results (hiring time cut from 45 to 28 days; internal supervisor fills up from 20% to 40%), and advised the CEO and board on an executive bonus plan the board adopted. Two concerns need follow-up: his tenure dates at the dairy processor were not pinned down, and he asked about the client and about Brightvale Dairy, which raises confidentiality and possible conflict questions. The recommendation is to advance, subject to reference checks and verification of his attribution claims.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

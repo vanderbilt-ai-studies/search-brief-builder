@@ -1,0 +1,94 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L12",
+        "L14"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L16",
+        "L20"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Ezra has about 11 years in brand marketing at consumer goods companies and no HR role, HR team leadership, labor relations, or HR modernization experience. He stated each gap directly when asked (L12, L20, L24, L34).",
+    "Ezra's interest in the role rests mainly on culture and his volunteer role chairing the engagement committee (L8, L30). Chairing a volunteer committee is not HR leadership, and HR owned the engagement survey (L32).",
+    "His 'board' exposure is limited to presenting annual brand plans to the CEO and leadership team (L36). He has not presented to or advised a board (L40), so the Partial rating reflects CEO-level exposure only.",
+    "The platform rollout he led (L26-L28) was a marketing technology change, not an HR modernization, and the scorecard requires results in HR.",
+    "The candidate was candid throughout and did not overstate his experience."
+  ],
+  "questions_for_candidate": [
+    "Beyond the engagement committee, have you had any responsibility for employee-facing programs such as onboarding, training, recognition, or internal communications that touched HR processes?",
+    "Have you worked with any plant, operations, or frontline workforce teams, and if so, what was your role in those interactions?",
+    "If you were to pursue an HR-adjacent path, such as internal communications, employee experience, or change management, what would you want to build toward, and what experience would you need to get there?"
+  ],
+  "notes_for_consultant": [
+    "Against the scorecard, Ezra does not meet four of five criteria. Advancing him to a Chief People Officer search would conflict with the requirement for HR leadership and a labor-relations background, especially with plant union negotiations coming next year.",
+    "If Ezra is interested in future searches, consider whether an HR-adjacent role, such as internal communications, employee experience, or culture, would be a better match for his marketing and engagement background.",
+    "No reference checks are recommended for this role, since the candidate's self-reported experience already establishes the gaps.",
+    "Consider a short, clear note to Ezra explaining the decision and, if appropriate, mentioning other roles or future openings that fit his background."
+  ],
+  "summary": "Ezra is a candid, engaged candidate with about 11 years in consumer goods brand marketing, a six-person marketing team, a marketing platform rollout, and volunteer leadership of an engagement committee. He has no HR leadership, no HR team of 10 or more, no labor relations or union negotiation experience, and no HR modernization he personally owned. His only partial match is CEO-level exposure through annual brand planning, with no board experience. Recommendation: Do not advance for this Chief People Officer search.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C04_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "7c0f2797a6662aad07e5aac4cb041d404ef81f833f686cb6badd1e9cd11e7a3a",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "screened_at": "2026-11-16T19:44:25",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L6\", \"L12\", \"L14\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L16\", \"L20\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L26\", \"L32\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Ezra has about 11 years in brand marketing at consumer goods companies and no HR role, HR team leadership, labor relations, or HR modernization experience. He stated each gap directly when asked (L12, L20, L24, L34).\",\n    \"Ezra's interest in the role rests mainly on culture and his volunteer role chairing the engagement committee (L8, L30). Chairing a volunteer committee is not HR leadership, and HR owned the engagement survey (L32).\",\n    \"His 'board' exposure is limited to presenting annual brand plans to the CEO and leadership team (L36). He has not presented to or advised a board (L40), so the Partial rating reflects CEO-level exposure only.\",\n    \"The platform rollout he led (L26-L28) was a marketing technology change, not an HR modernization, and the scorecard requires results in HR.\",\n    \"The candidate was candid throughout and did not overstate his experience.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Beyond the engagement committee, have you had any responsibility for employee-facing programs such as onboarding, training, recognition, or internal communications that touched HR processes?\",\n    \"Have you worked with any plant, operations, or frontline workforce teams, and if so, what was your role in those interactions?\",\n    \"If you were to pursue an HR-adjacent path, such as internal communications, employee experience, or change management, what would you want to build toward, and what experience would you need to get there?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Against the scorecard, Ezra does not meet four of five criteria. Advancing him to a Chief People Officer search would conflict with the requirement for HR leadership and a labor-relations background, especially with plant union negotiations coming next year.\",\n    \"If Ezra is interested in future searches, consider whether an HR-adjacent role, such as internal communications, employee experience, or culture, would be a better match for his marketing and engagement background.\",\n    \"No reference checks are recommended for this role, since the candidate's self-reported experience already establishes the gaps.\",\n    \"Consider a short, clear note to Ezra explaining the decision and, if appropriate, mentioning other roles or future openings that fit his background.\"\n  ],\n  \"summary\": \"Ezra is a candid, engaged candidate with about 11 years in consumer goods brand marketing, a six-person marketing team, a marketing platform rollout, and volunteer leadership of an engagement committee. He has no HR leadership, no HR team of 10 or more, no labor relations or union negotiation experience, and no HR modernization he personally owned. His only partial match is CEO-level exposure through annual brand planning, with no board experience. Recommendation: Do not advance for this Chief People Officer search.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}
