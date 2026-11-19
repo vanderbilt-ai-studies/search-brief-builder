@@ -15,3 +15,6 @@ venv/
 .vscode/
 .idea/
 
+
+# Consumer module test (#41): sealed until scoring is done
+stage1_brief/consumer_eval/blind/SEALED_mapping.json
