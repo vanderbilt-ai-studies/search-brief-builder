@@ -22,7 +22,7 @@ The full results, failure analysis and limitations are in [results/RESULTS.md](.
 
 **What my friend said:** She loved the Skill. Her point was that executive search consultants work within one industry practice, so the Skill should support that. (#38)
 
-**What I added:** a Consumer practice module, `skill/practices/consumer.md`, plus one instruction in `SKILL.md`: if the consultant names a practice, read that practice's file and use it alongside the core rules. The module covers what counts as consumer experience (CPG, food and beverage, beauty, luxury, retail, hospitality, restaurants), consumer-specific criteria (brand, channel and retail relationships, DTC, plant and union labor), typical sourcing pools, and consumer-specific bias and confidentiality risks. It is tagged separately (`v2-consumer`, then `v2-consumer.1`). Tag `final` and all recorded results are unchanged. (#39)
+**What I added:** a Consumer practice module, `skill/practices/consumer.md`, plus one instruction in `SKILL.md`: if the consultant names a practice, read that practice's file and use it alongside the core rules. The module covers what counts as consumer experience (CPG, food and beverage, beauty, luxury, retail, hospitality, restaurants), consumer-specific criteria (brand, channel and retail relationships, DTC, plant and union labor), typical sourcing pools, and consumer-specific bias and confidentiality risks. I then edited the module from my own experience: luxury category specialization (for example, fine jewelry vs. leather goods), service culture as a key hospitality criterion, and keeping luxury and hospitality separate. It is tagged separately (`v2-consumer`, `v2-consumer.1`, then `v2-consumer.2` with my edits). Tag `final` and all recorded results are unchanged. (#39)
 
 **It is not yet formally tested.** I only ran a demo on note 01, once with and once without the module ([demos/consumer_note01](../demos/consumer_note01/README.md)). Note 01 was used to build the Skill, and the module names patterns planted in it, so this is a demo, not an evaluation. The demo turned up one problem, which I fixed: the module's sourcing-pool names led the brief to state companies' ownership. After the fix, the rerun missed note 01's main contradiction and mentioned the CHRO's retirement in the spec. With one run, I can't tell if the module caused that. A real test needs new consumer intake notes with answer keys written before any run.
 
@@ -38,7 +38,7 @@ I built this project with Claude Code. Claude drafted most of the text and all o
 - The fix for each round and the Skill text for it, and first drafts of the answer keys, the failure issues, and the results write-up. I reviewed, approved, and edited where needed (for example, the v3 wording).
 - The comparison of Skill v2 and v3 before the final check.
 - The grader's draft scores for every output (`claude-opus-5-5`).
-- The Consumer practice module (`skill/practices/consumer.md`) and its note 01 demo.
+- The Consumer practice module (`skill/practices/consumer.md`), which I then edited from my own experience, and its note 01 demo.
 
 **What I decided:**
 - **The answer keys.** I wrote or approved every truth sheet and intake-note key before any run, and changed them where they were wrong (for example, making note 04 the timeline control). I checked and froze the transcripts and the notes before using them.

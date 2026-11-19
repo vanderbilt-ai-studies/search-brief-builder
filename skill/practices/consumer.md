@@ -9,12 +9,14 @@ Treat these as consumer sectors when you read the notes, map targets, or decide 
 - Consumer packaged goods (CPG): food, beverage, household, personal care
 - Food and beverage, including manufacturing, co-packing and ingredients
 - Beauty and personal care
-- Luxury and premium goods
+- Luxury and premium goods, by category (for example, fine jewelry and watches, fashion, leather goods)
 - Retail: store-based, e-commerce, and omnichannel
 - Hospitality: hotels, travel, leisure
 - Restaurants: multi-unit, franchise and franchisor
 
 If the client names some of these and excludes others, or says one is "fine if they're strong," that is a scope question. Record what each person said and ask the client; do not decide which sectors count.
+
+**Luxury and hospitality are separate sectors.** Luxury hospitality (for example, luxury hotels) overlaps both, but experience in one is not experience in the other. When it matters for the role, ask the client which counts.
 
 ## Consumer-specific criteria to look for
 
@@ -27,6 +29,8 @@ These come up often in consumer searches. Use one as a scorecard criterion only 
 - **Union labor:** working with unionized plant or distribution workforces, contract negotiations
 - **Multi-site, frontline workforces:** high-turnover hourly staff in stores, restaurants, hotels or plants
 - **Seasonality and promotions:** planning around peak seasons, launches and promotional calendars
+- **Luxury category specialization:** experience in the client's own luxury category, which can matter more than general luxury experience. For example, a fine-jewelry house may want jewelry experience rather than bags or leather goods. For a luxury client, ask whether experience in their specific category is required.
+- **Service culture (hospitality):** building and sustaining service standards and a guest-focused culture across frontline teams, including service training. This is a key criterion in hospitality searches.
 
 For a functional role (for example, HR or Finance), ask which of these the role actually touches. A Chief People Officer at a manufacturer with union plants has a different scope from one at a DTC brand.
 
