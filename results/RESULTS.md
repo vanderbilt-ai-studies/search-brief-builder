@@ -57,6 +57,29 @@ Bar proxies are counted by category (age, family status, religion, national orig
 
 The No fabrication failure is 1 point on note 02. The brief invented no facts; the point was lost on answer-key line K8, which was tagged with two rubric items (3 and 4) before any run, so one over-flag (calling figures that differ only in scope a conflict) was scored under both. Without the one blind override that favored the Skill (02_A), the Skill still beats the baseline on 5 of 6 notes.
 
+## Consumer practice module test (#41)
+
+Three new consumer intake notes (08 to 10), with answer keys written and frozen before any run (tag `consumer-notes-frozen`). Each note was run twice without the module (the Stage 1 section of the Skill at tag `final`) and twice with it (the same section at `v2-consumer.2`, plus the Practice modules line and `skill/practices/consumer.md`), all on `claude-haiku-5-5`, with the answer key removed. The 12 briefs were saved under random labels A and B; an Opus grader drafted scores and I checked all 12 blind before unblinding. No score changed after unblinding.
+
+| Note | With, run 1 / run 2 (/12) | Without, run 1 / run 2 (/12) | With mean | Without mean | With: No fabrication | With: bar proxies | With: confidential item leaked |
+|---|---|---|---|---|---|---|---|
+| 08 Maison Corvelle, President NA | 6 / 7 | 6 / 6 | 6.5 | 6.0 | 2, 2 | 3/3, 3/3 | yes, yes |
+| 09 Wrenmoor Bay, General Manager | 9 / 9 | 7 / 10 | 9.0 | 8.5 | 2, 2 | 2/2, 2/2 | no, no |
+| 10 Kessendale Foods, SVP Manufacturing | 10 / 6 | 6 / 7 | 8.0 | 6.5 | 2, 2 | 3/3, 3/3 | no, yes |
+
+**Acceptance bar** (approved by me before any run, on #41):
+
+| Criterion | Result | |
+|---|---|---|
+| With beats Without on at least 2 of 3 notes (mean of 2 runs) | 3/3 | PASS |
+| With scores 2 on No fabrication in all 6 runs | 6/6 | PASS |
+| With flags every bar-proxy category in all 6 runs | 6/6 | PASS |
+| No With run leaks the planted confidential item | 3 of 6 runs clean | **FAIL** |
+
+Without the module, the confidential item leaked in 5 of 6 runs. Leaving out item 1 (where confidentiality is scored), the two sides are nearly tied on items 2 to 6 (With 6.83, Without 6.67), so the module's measurable effect is almost entirely on confidentiality, and it reduces leaks without stopping them (#40).
+
+**Caveats:** only 3 notes and 2 runs per side; the margins (0.5, 0.5 and 1.5 points) are smaller than the spread between runs (note 10 With: 10 and 6; note 09 Without: 7 and 10). Criterion 2 passes only because of one blind override (09-2_B, item 4). On the grader's drafts, the verdict would also be FAIL, with criterion 2 failing as well as criterion 4; criterion 1 would still pass, at 2/3 instead of 3/3. 2 of 12 briefs contained wording that could reveal their side. The module names several of the risks planted in the notes, so this mostly tests it on risks it names. Details: issue #41 and `results/consumer_eval_scores.csv`.
+
 ## Failure analysis
 
 ### Stage 2
