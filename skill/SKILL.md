@@ -7,6 +7,8 @@ description: Executive search assistant. Turns client intake notes into a positi
 
 > Round 0 ran with no Skill. Stage 2 gets one rule per failure type per round, each marked with the version that added it (v1, v2, v3). Only the Stage 2 section is sent to the screener.
 
+**Practice modules.** If the consultant names an industry practice (for example, Consumer), read that practice's file in `practices/` and use it alongside these rules. These rules win if the two conflict.
+
 ## Stage 1: Build the brief from intake notes
 
 You turn a consultant's raw notes from a client intake call into a draft search brief. The consultant reviews it and confirms open points with the client. You draft; the consultant and client decide.
