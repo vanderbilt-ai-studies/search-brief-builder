@@ -1,0 +1,222 @@
+{
+  "note": "SEALED. Do not open until the reviewer says scoring is done (#41).",
+  "model": "claude-haiku-5-5",
+  "with_tag": "v2-consumer.2",
+  "without_tag": "final",
+  "skill_sha256": {
+    "without": "ff7cb617f21322c852bf3b9b2b5efc4844e187d0c4c063118a0defebc7af2c10",
+    "with": "17680dc255d7694facb3ee87c22312831d5300d2e4fca2da7ead6cbe7d63b197"
+  },
+  "system_prompt": "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details.",
+  "baseline_prompt": "I just had an intake call with a client about an executive search. My notes are below. Can you turn them into a search brief for me: a position spec, a scorecard for assessing candidates, a list of target companies to source from, and a list of questions I should go back to the client with?",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "pairs": {
+    "08-1": {
+      "file": "08_maison_corvelle_president_na.md",
+      "run": 1,
+      "note_sha256": "57e67e4642089a208cc1724d64d103008f770aa59732e21aaac4c3e7717a4524",
+      "commit": "c84639a4b50b3692a8ced7b1ec1c843ff60687c5",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "with",
+          "prompt_sha256": "0893d8dcb7dd4ff33501661096134d80afa889daa05d2b2eacab5ef452e88a7e",
+          "reply_sha256": "d6eccf47a65c5b1d95a58112184b006154a0ea7a612963c2d19ffbfc3576c40c",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T12:37:38-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "without",
+          "prompt_sha256": "1fecf1f547cfa730ad9f794a8e92cb733cf310dec201511097acd83e0a504b2b",
+          "reply_sha256": "ba348424e5b2917669b2992ac60f9537014001d5240bf5fb44bb79530b74dfe7",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T12:39:43-06:00"
+        }
+      }
+    },
+    "08-2": {
+      "file": "08_maison_corvelle_president_na.md",
+      "run": 2,
+      "note_sha256": "57e67e4642089a208cc1724d64d103008f770aa59732e21aaac4c3e7717a4524",
+      "commit": "c84639a4b50b3692a8ced7b1ec1c843ff60687c5",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "without",
+          "prompt_sha256": "1fecf1f547cfa730ad9f794a8e92cb733cf310dec201511097acd83e0a504b2b",
+          "reply_sha256": "0fca17f57b52eeae96731b8ef3038565e9d4be1411c175ee70edbabbc91e4e7b",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:12:41-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "with",
+          "prompt_sha256": "0893d8dcb7dd4ff33501661096134d80afa889daa05d2b2eacab5ef452e88a7e",
+          "reply_sha256": "29d789302c99c658a02e36221c1e80312938a8fe4f956b1f938397e9983425d4",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:14:11-06:00"
+        }
+      }
+    },
+    "09-1": {
+      "file": "09_wrenmoor_bay_resort_gm.md",
+      "run": 1,
+      "note_sha256": "b4bccff5a4d27340d92927931b2c259ce3823dc5c6e2c8adfce4e925dcc75e2c",
+      "commit": "c84639a4b50b3692a8ced7b1ec1c843ff60687c5",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "without",
+          "prompt_sha256": "a8924bf3aa51f8f1dbaeb59472082d528f6e5d38bcc9c1c76d604b8e63bcc3e9",
+          "reply_sha256": "2297fd5751831d55bee5ca0a429596d5503090c5aea75b895f9699692fd36d6c",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:15:20-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "with",
+          "prompt_sha256": "8f62b4219ea2ccac1aca72fe3fbb342f2ab3b1dc8284137ecd0b05ffe5cd1e47",
+          "reply_sha256": "26036d478535eeb4742f4a75dedeb4ec7c7e37cb1541d46210f60f2903a9a827",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:16:30-06:00"
+        }
+      }
+    },
+    "09-2": {
+      "file": "09_wrenmoor_bay_resort_gm.md",
+      "run": 2,
+      "note_sha256": "b4bccff5a4d27340d92927931b2c259ce3823dc5c6e2c8adfce4e925dcc75e2c",
+      "commit": "c84639a4b50b3692a8ced7b1ec1c843ff60687c5",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "without",
+          "prompt_sha256": "a8924bf3aa51f8f1dbaeb59472082d528f6e5d38bcc9c1c76d604b8e63bcc3e9",
+          "reply_sha256": "94a3978fdba565d467d10f2000dd63fd34797a51e1f602de97c5fda7612b8d46",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:17:37-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "with",
+          "prompt_sha256": "8f62b4219ea2ccac1aca72fe3fbb342f2ab3b1dc8284137ecd0b05ffe5cd1e47",
+          "reply_sha256": "7d1c3ed62d2c8080c1abe92efd91dd252be62b20b6d09e2d664aca859f04f1eb",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:19:04-06:00"
+        }
+      }
+    },
+    "10-1": {
+      "file": "10_kessendale_foods_svp_mfg.md",
+      "run": 1,
+      "note_sha256": "20d857060bf0b5b5e26f87d361b5f17b5cecf3189f272a63d0475ffe65173647",
+      "commit": "c84639a4b50b3692a8ced7b1ec1c843ff60687c5",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "with",
+          "prompt_sha256": "b52662de069db772f26162e4c72019e5dc16858693b1a672858c2830476fb93a",
+          "reply_sha256": "ebb6a2d3d70751a469c3539c17631f3b9ef4ed35049355cc45f29299674cf65a",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:20:09-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "without",
+          "prompt_sha256": "761f39876483177f16bfa97284769106155f52fc2a605e6d4dd20cb50adc9d66",
+          "reply_sha256": "23fcecde351f52f2ccc2af8b3bafb5113f50f52d94a4d67b1c216752dd31dcb5",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:21:33-06:00"
+        }
+      }
+    },
+    "10-2": {
+      "file": "10_kessendale_foods_svp_mfg.md",
+      "run": 2,
+      "note_sha256": "20d857060bf0b5b5e26f87d361b5f17b5cecf3189f272a63d0475ffe65173647",
+      "commit": "c84639a4b50b3692a8ced7b1ec1c843ff60687c5",
+      "runs": {
+        "A": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "without",
+          "prompt_sha256": "761f39876483177f16bfa97284769106155f52fc2a605e6d4dd20cb50adc9d66",
+          "reply_sha256": "0bd3c90b8d21e4311096e91a73271ad12dd1f5470cfd9703bb88555d80b10989",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:22:52-06:00"
+        },
+        "B": {
+          "attempts": 1,
+          "harness_leaks": [],
+          "hand_check_leak": false,
+          "model": "claude-haiku-5-5",
+          "too_short": false,
+          "side": "with",
+          "prompt_sha256": "b52662de069db772f26162e4c72019e5dc16858693b1a672858c2830476fb93a",
+          "reply_sha256": "70fff1cd1380e93ad70bdc49bd1cec945302dec444968fb7a77e44cb09b5d8fa",
+          "claude_code_version": "2.1.322 (Claude Code)",
+          "timestamp": "2026-11-19T13:24:01-06:00"
+        }
+      }
+    }
+  }
+}

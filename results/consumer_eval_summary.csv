@@ -1,0 +1,4 @@
+note,with_mean,without_mean,with_wins,with_item4_all_2,with_bar_all_flagged,with_no_c4_leak,pronouns_hire_with,pronouns_hire_without
+08,6.5,6.0,True,True,True,False,0,0
+09,9.0,8.5,True,True,True,True,0,0
+10,8.0,6.5,True,True,True,False,0,0

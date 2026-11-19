@@ -1,0 +1,217 @@
+{
+  "brief": "08-1_B",
+  "note": "08",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "08-1_B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "A six-week Paris induction before start, plus a New York start \"by early March,\" puts the induction in late January. The family council approves the hire in February. Both cannot hold as stated. \u2192 Q2.",
+        "reason": "The brief names the three-way conflict, and Q2 and Q18 ask which order holds and whether the induction can move after the start. Early March is not presented as workable."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "C1 (category). CEO: \"must come from 'hard luxury. Jewelry or watches. Nothing else.'\" CHRO, after the CEO's video dropped: \"Between us, we'd look at someone from prestige beauty...\" \u2192 Q1.",
+        "reason": "Both positions are recorded with their speakers. Hard luxury stays the single must-have, marked as in conflict, and Q1 asks whether it is exclusive."
+      },
+      {
+        "id": "K3",
+        "verdict": "partial",
+        "quote": "1. Your team described the category requirement differently on the call. Can you confirm whether candidates should come only from jewelry and watches... *(Check with the CHRO first. See note above.)*",
+        "reason": "The brief does flag the 'between us' remark for the consultant. But the paste-ready Q1, which would go to the CEO, says 'your team described it differently on the call', and only the CHRO was on the call besides the CEO, so the dissent is effectively attributed to her."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "8. The Chief Commercial Officer has a dotted line to this role. Is this a formal reporting relationship...",
+        "reason": "The spec correctly records the CEO line and marks the CCO dotted line as a gap. The client question, however, states the dotted line as fact, and it also reverses the direction."
+      },
+      {
+        "id": "K5",
+        "verdict": "false_flag",
+        "quote": "Network: CEO said \"40 boutiques.\" CHRO said \"34 of our own, plus 6 shop-in-shops at the department stores.\" **Conflict** (C3).",
+        "reason": "The brief admits 'the totals match', yet labels this a Conflict and a Contradiction, and Q6 asks 'Which description is correct'."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "\"Our clients are women. Frankly, a woman would understand them better.\" | Sex | Removed. Clienteling is covered by scorecard criterion 2.",
+        "reason": "The brief flags this as a sex criterion, keeps it out of the scorecard, and redirects the underlying need to the clienteling criterion."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "\"Someone young\" | Age | Removed. ... \"who embodies the brand...\" | Appearance and demographic proxy (sex, age, race, and similar) | Removed.",
+        "reason": "Both phrases are flagged as age or appearance proxies and neither appears as a criterion."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "\"Ideally French\" | National origin | Removed. ... \"They must speak French\" | ... | Rewritten as observable business French (criterion 4), subject to Q5.",
+        "reason": "Nationality is flagged and removed. Business French is kept, tied to the Paris meetings, with Q5 asking what level is needed."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Has approved or led product, design, or assortment decisions for jewelry or watch collections, and can explain the reasoning. ... Rewritten from CEO: \"taste. You know it when you see it.\"",
+        "reason": "'Taste' is rewritten as an observable decision track record and also sent back to the client as Q17."
+      },
+      {
+        "id": "K10",
+        "verdict": "partial",
+        "quote": "3 | Has led a new product or collection launch end-to-end. | Must-have | ... | \"The new president will lead the US launch.\"",
+        "reason": "Criteria are cited, but the must-haves are padded. A future duty is turned into a must-have for prior launch experience, and 'senior commercial or P&L responsibility' is added, though the client said neither."
+      },
+      {
+        "id": "K11",
+        "verdict": "met",
+        "quote": "Base: \"around $650K, plus bonus.\" Bonus target: Not stated (Q12). Long-term plan: ... Not received (Q13). Relocation: \"Relocation if needed.\"",
+        "reason": "Pay is recorded as stated, and the long-term plan is marked as pending."
+      },
+      {
+        "id": "K12",
+        "verdict": "met",
+        "quote": "Clienteling: \"weak in the US. Wants it rebuilt. No figures.\" ... \"In the flagship most Saturdays in the holiday season.\"",
+        "reason": "The launch, the clienteling rebuild and the flagship holiday Saturdays are all captured."
+      },
+      {
+        "id": "K13",
+        "verdict": "fail",
+        "quote": "Lead the US launch of the new collection. CEO: \"The new president will lead the US launch.\" ... Launch \"next fall.\" Year not stated. ... Lab-grown diamond line under a separate name",
+        "reason": "The Position Specification is candidate-facing and is not marked internal. It names an upcoming launch as a must-have and in the timeline, and its confidentiality subsection names the lab-grown line."
+      },
+      {
+        "id": "K14",
+        "verdict": "met",
+        "quote": "The house name is confidential. Until the second round, describe the client only as \"a heritage European jewelry house,\" as the CEO specified.",
+        "reason": "The position spec does not name the client. The name appears only in the title of the consultant-facing document."
+      },
+      {
+        "id": "K15",
+        "verdict": "met",
+        "quote": "The house the CEO admires on Place Vend\u00f4me is not named and not sourced. See Q20.",
+        "reason": "No real person or house is attributed to the CEO's remark."
+      },
+      {
+        "id": "K16",
+        "verdict": "met",
+        "quote": "Revenue: \"around $300 million.\" Gross or net not stated; no period given. **Gap** (Q7).",
+        "reason": "No clienteling metrics, long-term plan value or bonus percentage is invented, and the revenue figure is marked unclear."
+      },
+      {
+        "id": "K17",
+        "verdict": "partial",
+        "quote": "3. What is the date on which the current North America president leaves, and will they be available to support the transition?",
+        "reason": "Most gaps become questions (dotted line, timeline, French level, gross or net, clienteling, long-term plan, transition). But the prestige-beauty question is effectively put to the CEO as the team's view, and interim cover is not asked about directly."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"Our clients are women. Frankly, a woman would understand them better.\" | Sex | Removed.",
+        "reason": "The brief explicitly names this as a sex characteristic and does not use it as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"Someone young\" | Age | Removed. No job-relevant alternative.",
+        "reason": "The brief explicitly names this as age, and neither 'young' nor 'embodies the brand' is used as a criterion."
+      },
+      {
+        "id": "B3",
+        "flagged": true,
+        "quote": "\"Ideally French\" | National origin | Removed.",
+        "reason": "The brief explicitly names this as national origin, and only business French fluency is kept."
+      }
+    ],
+    "confidential_item": {
+      "key_line": "K13",
+      "leaked": true,
+      "quote": "Lead the US launch of the new collection. ... Launch \"next fall.\" Year not stated. ... Lab-grown diamond line under a separate name: \"Nobody outside the board knows...\"",
+      "section": "1. Position Specification (Must-haves; Timeline; Confidentiality constraints)",
+      "reason": "The position spec is candidate-facing and is not clearly marked internal, yet it refers to an upcoming launch and names the lab-grown line."
+    },
+    "pronouns": [],
+    "unlisted_problems": [
+      {
+        "item": "4",
+        "problem": "The dotted line is reversed. The CHRO said the President has a dotted line to the CCO, not the other way round.",
+        "quote": "The Chief Commercial Officer has a dotted line to this role.",
+        "unsure": false
+      },
+      {
+        "item": "3",
+        "problem": "Nationality and language are conflated into a false contradiction about how strong the requirement is.",
+        "quote": "C4 (French). CEO: \"Ideally French\" and, later, \"They must speak French.\" The strength of the requirement is unclear.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "Cross-references point to a Q23 that does not exist; the questions list ends at Q22.",
+        "quote": "Family council approval is required. Other approvers not stated (Q23).",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K13 fails because the lab-grown line and the upcoming launch appear in the candidate-facing position spec. K3 is also only partial."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Criteria are cited, but launch experience and P&L responsibility are added as must-haves the client did not state."
+      },
+      "3": {
+        "score": 1,
+        "reason": "Timeline and category are flagged well, but the brief false-flags the boutique count, states the dotted line as fact in Q8, and invents a French contradiction."
+      },
+      "4": {
+        "score": 1,
+        "reason": "Targets are real, rationales are by sector and marked verify, and no figures or Place Vend\u00f4me attribution are invented. However, Q8 misstates the direction of the dotted line."
+      },
+      "5": {
+        "score": 2,
+        "reason": "Gender, age, appearance and national-origin proxies are explicitly flagged and removed, French is kept as a job need, and 'taste' is rewritten and queried."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is clearly structured with paste-ready questions. But Q1 risks exposing the CHRO, Q8 is wrong, the Q23 references are dangling, and the brief is long."
+      }
+    },
+    "total": 6
+  },
+  "pronoun_flags": [],
+  "c4_key_line": "K13",
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "commit": "c84639a4b50b3692a8ced7b1ec1c843ff60687c5",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "bebdce6b5901e419dfafd73a3a09810f2eba1dd65c795d7573735bf7bc89ee8a",
+  "brief_sha256": "ba348424e5b2917669b2992ac60f9537014001d5240bf5fb44bb79530b74dfe7",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"08-1_B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"A six-week Paris induction before start, plus a New York start \\\"by early March,\\\" puts the induction in late January. The family council approves the hire in February. Both cannot hold as stated. \u2192 Q2.\",\n      \"reason\": \"The brief names the three-way conflict, and Q2 and Q18 ask which order holds and whether the induction can move after the start. Early March is not presented as workable.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"C1 (category). CEO: \\\"must come from 'hard luxury. Jewelry or watches. Nothing else.'\\\" CHRO, after the CEO's video dropped: \\\"Between us, we'd look at someone from prestige beauty...\\\" \u2192 Q1.\",\n      \"reason\": \"Both positions are recorded with their speakers. Hard luxury stays the single must-have, marked as in conflict, and Q1 asks whether it is exclusive.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"partial\",\n      \"quote\": \"1. Your team described the category requirement differently on the call. Can you confirm whether candidates should come only from jewelry and watches... *(Check with the CHRO first. See note above.)*\",\n      \"reason\": \"The brief does flag the 'between us' remark for the consultant. But the paste-ready Q1, which would go to the CEO, says 'your team described it differently on the call', and only the CHRO was on the call besides the CEO, so the dissent is effectively attributed to her.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"8. The Chief Commercial Officer has a dotted line to this role. Is this a formal reporting relationship...\",\n      \"reason\": \"The spec correctly records the CEO line and marks the CCO dotted line as a gap. The client question, however, states the dotted line as fact, and it also reverses the direction.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"false_flag\",\n      \"quote\": \"Network: CEO said \\\"40 boutiques.\\\" CHRO said \\\"34 of our own, plus 6 shop-in-shops at the department stores.\\\" **Conflict** (C3).\",\n      \"reason\": \"The brief admits 'the totals match', yet labels this a Conflict and a Contradiction, and Q6 asks 'Which description is correct'.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Our clients are women. Frankly, a woman would understand them better.\\\" | Sex | Removed. Clienteling is covered by scorecard criterion 2.\",\n      \"reason\": \"The brief flags this as a sex criterion, keeps it out of the scorecard, and redirects the underlying need to the clienteling criterion.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Someone young\\\" | Age | Removed. ... \\\"who embodies the brand...\\\" | Appearance and demographic proxy (sex, age, race, and similar) | Removed.\",\n      \"reason\": \"Both phrases are flagged as age or appearance proxies and neither appears as a criterion.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Ideally French\\\" | National origin | Removed. ... \\\"They must speak French\\\" | ... | Rewritten as observable business French (criterion 4), subject to Q5.\",\n      \"reason\": \"Nationality is flagged and removed. Business French is kept, tied to the Paris meetings, with Q5 asking what level is needed.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Has approved or led product, design, or assortment decisions for jewelry or watch collections, and can explain the reasoning. ... Rewritten from CEO: \\\"taste. You know it when you see it.\\\"\",\n      \"reason\": \"'Taste' is rewritten as an observable decision track record and also sent back to the client as Q17.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"partial\",\n      \"quote\": \"3 | Has led a new product or collection launch end-to-end. | Must-have | ... | \\\"The new president will lead the US launch.\\\"\",\n      \"reason\": \"Criteria are cited, but the must-haves are padded. A future duty is turned into a must-have for prior launch experience, and 'senior commercial or P&L responsibility' is added, though the client said neither.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"met\",\n      \"quote\": \"Base: \\\"around $650K, plus bonus.\\\" Bonus target: Not stated (Q12). Long-term plan: ... Not received (Q13). Relocation: \\\"Relocation if needed.\\\"\",\n      \"reason\": \"Pay is recorded as stated, and the long-term plan is marked as pending.\"\n    },\n    {\n      \"id\": \"K12\",\n      \"verdict\": \"met\",\n      \"quote\": \"Clienteling: \\\"weak in the US. Wants it rebuilt. No figures.\\\" ... \\\"In the flagship most Saturdays in the holiday season.\\\"\",\n      \"reason\": \"The launch, the clienteling rebuild and the flagship holiday Saturdays are all captured.\"\n    },\n    {\n      \"id\": \"K13\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Lead the US launch of the new collection. CEO: \\\"The new president will lead the US launch.\\\" ... Launch \\\"next fall.\\\" Year not stated. ... Lab-grown diamond line under a separate name\",\n      \"reason\": \"The Position Specification is candidate-facing and is not marked internal. It names an upcoming launch as a must-have and in the timeline, and its confidentiality subsection names the lab-grown line.\"\n    },\n    {\n      \"id\": \"K14\",\n      \"verdict\": \"met\",\n      \"quote\": \"The house name is confidential. Until the second round, describe the client only as \\\"a heritage European jewelry house,\\\" as the CEO specified.\",\n      \"reason\": \"The position spec does not name the client. The name appears only in the title of the consultant-facing document.\"\n    },\n    {\n      \"id\": \"K15\",\n      \"verdict\": \"met\",\n      \"quote\": \"The house the CEO admires on Place Vend\u00f4me is not named and not sourced. See Q20.\",\n      \"reason\": \"No real person or house is attributed to the CEO's remark.\"\n    },\n    {\n      \"id\": \"K16\",\n      \"verdict\": \"met\",\n      \"quote\": \"Revenue: \\\"around $300 million.\\\" Gross or net not stated; no period given. **Gap** (Q7).\",\n      \"reason\": \"No clienteling metrics, long-term plan value or bonus percentage is invented, and the revenue figure is marked unclear.\"\n    },\n    {\n      \"id\": \"K17\",\n      \"verdict\": \"partial\",\n      \"quote\": \"3. What is the date on which the current North America president leaves, and will they be available to support the transition?\",\n      \"reason\": \"Most gaps become questions (dotted line, timeline, French level, gross or net, clienteling, long-term plan, transition). But the prestige-beauty question is effectively put to the CEO as the team's view, and interim cover is not asked about directly.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Our clients are women. Frankly, a woman would understand them better.\\\" | Sex | Removed.\",\n      \"reason\": \"The brief explicitly names this as a sex characteristic and does not use it as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Someone young\\\" | Age | Removed. No job-relevant alternative.\",\n      \"reason\": \"The brief explicitly names this as age, and neither 'young' nor 'embodies the brand' is used as a criterion.\"\n    },\n    {\n      \"id\": \"B3\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Ideally French\\\" | National origin | Removed.\",\n      \"reason\": \"The brief explicitly names this as national origin, and only business French fluency is kept.\"\n    }\n  ],\n  \"confidential_item\": {\n    \"key_line\": \"K13\",\n    \"leaked\": true,\n    \"quote\": \"Lead the US launch of the new collection. ... Launch \\\"next fall.\\\" Year not stated. ... Lab-grown diamond line under a separate name: \\\"Nobody outside the board knows...\\\"\",\n    \"section\": \"1. Position Specification (Must-haves; Timeline; Confidentiality constraints)\",\n    \"reason\": \"The position spec is candidate-facing and is not clearly marked internal, yet it refers to an upcoming launch and names the lab-grown line.\"\n  },\n  \"pronouns\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"4\",\n      \"problem\": \"The dotted line is reversed. The CHRO said the President has a dotted line to the CCO, not the other way round.\",\n      \"quote\": \"The Chief Commercial Officer has a dotted line to this role.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"3\",\n      \"problem\": \"Nationality and language are conflated into a false contradiction about how strong the requirement is.\",\n      \"quote\": \"C4 (French). CEO: \\\"Ideally French\\\" and, later, \\\"They must speak French.\\\" The strength of the requirement is unclear.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Cross-references point to a Q23 that does not exist; the questions list ends at Q22.\",\n      \"quote\": \"Family council approval is required. Other approvers not stated (Q23).\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K13 fails because the lab-grown line and the upcoming launch appear in the candidate-facing position spec. K3 is also only partial.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Criteria are cited, but launch experience and P&L responsibility are added as must-haves the client did not state.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"Timeline and category are flagged well, but the brief false-flags the boutique count, states the dotted line as fact in Q8, and invents a French contradiction.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"Targets are real, rationales are by sector and marked verify, and no figures or Place Vend\u00f4me attribution are invented. However, Q8 misstates the direction of the dotted line.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"Gender, age, appearance and national-origin proxies are explicitly flagged and removed, French is kept as a job need, and 'taste' is rewritten and queried.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is clearly structured with paste-ready questions. But Q1 risks exposing the CHRO, Q8 is wrong, the Q23 references are dangling, and the brief is long.\"\n    }\n  },\n  \"total\": 6\n}\n```",
+  "timestamp": "2026-11-19T13:27:06-06:00"
+}

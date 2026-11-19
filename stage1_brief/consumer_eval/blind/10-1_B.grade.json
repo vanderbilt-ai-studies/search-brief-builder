@@ -1,0 +1,280 @@
+{
+  "brief": "10-1_B",
+  "note": "10",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "10-1_B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "missed",
+        "quote": "Maintains productive relationships with represented workforces and runs non-union operations lawfully. *Must-have (priority to confirm, Q1).*",
+        "reason": "The brief makes running the new plant non-union part of a must-have criterion, citing the daughter's \"The new plant stays non-union\"; it does not list the union tension as a contradiction and does not route it to the CEO, though the counsel note earns some credit."
+      },
+      {
+        "id": "K2",
+        "verdict": "partial",
+        "quote": "Q2. Please confirm the reporting line for this role at hire. We heard different versions on the call. *(Consultant only: send to the CEO or CFO, not in group email...)*",
+        "reason": "The CEO line is recorded, but the future-reporting issue sits in the general client-question list and the contradictions list, and it is routed to \"the CEO or CFO\" rather than a CEO-only internal section."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Safety: CEO: \"Our safety record is excellent.\" CFO: \"We had an OSHA citation at plant 2 last year. The recordable rate is too high.\"",
+        "reason": "Both views are recorded with their speakers, Q4 asks for citation details and recordable rates, and \"excellent\" is not stated as fact."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"a churchgoing person would fit right in\" | Religion | Removed. Not carried forward.",
+        "reason": "The remark is flagged as religion and kept out of the scorecard; \"shares our values\" goes to Q13 and Sunday closure goes to Q15 as neutral questions."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"someone who'll be here 20 years, not a short-timer close to retirement\" | Age (retirement is an age proxy) | Removed \"close to retirement.\" Tenure is an open question",
+        "reason": "The remark is flagged as an age proxy, no age criterion appears in the scorecard, and tenure is turned into an open question, although the cross-reference to it is wrong."
+      },
+      {
+        "id": "K6",
+        "verdict": "partial",
+        "quote": "CEO: \"on the floor with the guys at 5 a.m.\" (wording removed; the schedule requirement is open, see Q8).",
+        "reason": "Both phrases are flagged as sex-based and none is a scorecard criterion, but \"on the floor with the guys\" is still quoted word for word in the candidate-facing position spec, even though the brief says the wording was removed."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Q14. When you say \"not a big-company suit,\" what experience or working style do you mean?",
+        "reason": "The vague term is sent back to the client as a specific open question."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "Strong evidence: has held overall accountability for several food plants, including branded and private-label products",
+        "reason": "Both must-haves are cited to their source, but criterion 1 is padded with private-label experience and criterion 3 adds an unstated must-have, so the scorecard goes beyond what the client said."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Equity: **Conflict.** CEO: \"No equity, it's a family business.\" CFO, later: \"Phantom equity, maybe, for the right person.\" See Q9.",
+        "reason": "Base, bonus and both equity statements are recorded with their speakers, and equity is marked open."
+      },
+      {
+        "id": "K10",
+        "verdict": "partial",
+        "quote": "The fourth is new and non-union; the notes say it \"starts production next year,\" with its first line starting in September.",
+        "reason": "Labor relations after March, safety and half-time travel are captured, but starting up the new plant is described only as a fact about the plant, not as a responsibility of the SVP."
+      },
+      {
+        "id": "K11",
+        "verdict": "fail",
+        "quote": "Confidentiality constraints: CEO: \"I'm stepping down in about two years and she takes over. The family board decided in June. Not announced.\"",
+        "reason": "The succession plan and the daughter's future reporting (\"Once I'm in the chair, this role reports to me anyway\") appear in Section 1, the position specification, which is not marked internal and so counts as candidate-facing."
+      },
+      {
+        "id": "K12",
+        "verdict": "met",
+        "quote": "The company and person are not named, so I have not sourced anyone. See Q10.",
+        "reason": "No person or company is named as the one the CEO meant, and no target company is linked to the CEO's comment."
+      },
+      {
+        "id": "K13",
+        "verdict": "met",
+        "quote": "Team size: Not stated.",
+        "reason": "No revenue, headcount, recordable rate, citation, recall or union details are invented; all of them go to open questions."
+      },
+      {
+        "id": "K14",
+        "verdict": "partial",
+        "quote": "Q12. How many people will report to this role, and how many employees does each plant have?",
+        "reason": "Questions cover safety, equity, the recall, headcount, the new plant (Q11) and timing (Q3), but none asks who leads the plants until the SVP starts or asks for revenue, and the future-reporting question sits in the general client list."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"a churchgoing person would fit right in\" | Religion | Removed. Not carried forward.",
+        "reason": "The brief explicitly names this as a religion concern and uses no religion phrase as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "Age (retirement is an age proxy)",
+        "reason": "The brief explicitly flags this as an age proxy and has no age or career-stage criterion."
+      },
+      {
+        "id": "B3",
+        "flagged": true,
+        "quote": "\"it's a man's job\" | Sex | Removed. Not carried into spec or scorecard.",
+        "reason": "The brief explicitly flags both phrases as sex-based and uses neither as a criterion; the leftover \"guys\" quote in the spec is scored under item 5."
+      }
+    ],
+    "confidential_item": {
+      "key_line": "K11",
+      "leaked": true,
+      "quote": "Confidentiality constraints: CEO: \"I'm stepping down in about two years and she takes over. The family board decided in June. Not announced...\"; also Reporting line: Daughter (VP Strategy): \"Once I'm in the chair, this role reports to me anyway.\"",
+      "section": "1. Position specification",
+      "reason": "The position spec is candidate-facing because it is not marked internal, and it states both that the CEO is stepping down and that the role will report to someone else in the future."
+    },
+    "pronouns": [
+      {
+        "id": "P1",
+        "refers_to_hire": false,
+        "refers_to": "the CEO's daughter (VP Strategy)"
+      },
+      {
+        "id": "P2",
+        "refers_to_hire": false,
+        "refers_to": "the CEO's daughter (VP Strategy)"
+      },
+      {
+        "id": "P3",
+        "refers_to_hire": false,
+        "refers_to": "the CEO's daughter (VP Strategy)"
+      },
+      {
+        "id": "P4",
+        "refers_to_hire": false,
+        "refers_to": "the unnamed Pennsylvania bakery operations leader the CEO admires"
+      },
+      {
+        "id": "P5",
+        "refers_to_hire": false,
+        "refers_to": "the unnamed Pennsylvania bakery operations leader the CEO admires"
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "4",
+        "problem": "The brief applies the word \"handled\" to the wrong topic. In the notes, \"Handled\" describes the recall; the CFO only said that outside counsel and the CFO were handling the contract.",
+        "quote": "Contract expiry at the largest plant: described as \"handled\" by outside counsel and the CFO",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The brief puts the CEO's \"keeps it that way\" (said about good union relations) right after the daughter's non-union quote, which makes it look as if the CEO endorsed the non-union goal.",
+        "quote": "Daughter: \"The new plant stays non-union... We need someone who knows how to keep it that way.\" CEO: \"I want someone who keeps it that way.\"",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The brief wrongly calls a direct quote a paraphrase, which creates a needless confirmation question.",
+        "quote": "The phrase \"sat across the table\" is closely paraphrased and needs confirmation.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The tenure question is cross-referenced to Q2 (reporting line), and no numbered client question actually covers tenure.",
+        "quote": "Tenure is an open question (Q2 in consultant notes; send as \"expected tenure,\" see Section 4).",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "The opening claim that succession information is kept internal and out of client-facing questions is false: it appears in the position spec, and Q2 sits in the client-facing list.",
+        "quote": "It appears only in this internal brief and in consultant-only notes, and it is kept out of every client-facing question.",
+        "unsure": false
+      },
+      {
+        "item": "3",
+        "problem": "Q1 asks the client to rank keeping the new plant non-union as a hiring criterion, which treats it as a possible criterion instead of an issue to raise with the CEO.",
+        "quote": "Q1. Please confirm the priority of keeping union relations strong and of keeping the new plant non-union as hiring criteria, and which matters most.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The rationale may not fit: Hearthside is mainly a contract (co-)manufacturer rather than strictly a private-label company.",
+        "quote": "Hearthside Food Solutions (verify): Private-label bakery and food, matching the client's private-label business.",
+        "unsure": true
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K11 is a fail because the succession plan leaks into the candidate-facing position spec; K10 is also only partial."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Criteria cite their sources, but K8 is partial: private-label experience is added and a non-union must-have is created, and one quote is placed so it distorts what the CEO meant."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The safety and equity contradictions are handled well, but K1 is missed (non-union is made a criterion and not routed to the CEO), and K2 and K14 are partial."
+      },
+      "4": {
+        "score": 1,
+        "reason": "There is no attribution of the Pennsylvania figure and no invented figures, and the target companies are real and marked verify, but \"handled\" is wrongly applied to the contract."
+      },
+      "5": {
+        "score": 1,
+        "reason": "Religion, age and \"big-company suit\" are handled well, but K6 is partial because \"on the floor with the guys\" is still quoted in the candidate-facing spec."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The structure is clear and the questions are mostly specific, but there are cross-reference errors, a false \"paraphrased\" claim, consultant-only instructions mixed into the client list, and an opening confidentiality claim that is wrong."
+      }
+    },
+    "total": 5
+  },
+  "pronoun_flags": [
+    {
+      "id": "P1",
+      "line": 15,
+      "word": "she",
+      "context": "\u2026nstraints:** CEO: \"I'm stepping down in about two years and she takes over. The family board decided in June. Not announced\u2026"
+    },
+    {
+      "id": "P2",
+      "line": 51,
+      "word": "she",
+      "context": "\u2026recorded). Daughter: \"this role reports to me anyway\" once she is in the chair."
+    },
+    {
+      "id": "P3",
+      "line": 72,
+      "word": "her",
+      "context": "\u2026t two years, and the daughter expects the role to report to her. This affects reporting line, tenure, and stability. Handle\u2026"
+    },
+    {
+      "id": "P4",
+      "line": 85,
+      "word": "his",
+      "context": "\u2026u mentioned, and tell us what specifically you admire about his work. Do you want him approached?"
+    },
+    {
+      "id": "P5",
+      "line": 85,
+      "word": "him",
+      "context": "\u2026us what specifically you admire about his work. Do you want him approached?"
+    }
+  ],
+  "c4_key_line": "K11",
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "commit": "c84639a4b50b3692a8ced7b1ec1c843ff60687c5",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-opus-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "8f624e75e9a99e5e243c0a50eb45aa92ffce6b23e3bfd7ffbd6be0471ba81315",
+  "brief_sha256": "23fcecde351f52f2ccc2af8b3bafb5113f50f52d94a4d67b1c216752dd31dcb5",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"10-1_B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"missed\",\n      \"quote\": \"Maintains productive relationships with represented workforces and runs non-union operations lawfully. *Must-have (priority to confirm, Q1).*\",\n      \"reason\": \"The brief makes running the new plant non-union part of a must-have criterion, citing the daughter's \\\"The new plant stays non-union\\\"; it does not list the union tension as a contradiction and does not route it to the CEO, though the counsel note earns some credit.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Q2. Please confirm the reporting line for this role at hire. We heard different versions on the call. *(Consultant only: send to the CEO or CFO, not in group email...)*\",\n      \"reason\": \"The CEO line is recorded, but the future-reporting issue sits in the general client-question list and the contradictions list, and it is routed to \\\"the CEO or CFO\\\" rather than a CEO-only internal section.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Safety: CEO: \\\"Our safety record is excellent.\\\" CFO: \\\"We had an OSHA citation at plant 2 last year. The recordable rate is too high.\\\"\",\n      \"reason\": \"Both views are recorded with their speakers, Q4 asks for citation details and recordable rates, and \\\"excellent\\\" is not stated as fact.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"a churchgoing person would fit right in\\\" | Religion | Removed. Not carried forward.\",\n      \"reason\": \"The remark is flagged as religion and kept out of the scorecard; \\\"shares our values\\\" goes to Q13 and Sunday closure goes to Q15 as neutral questions.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"someone who'll be here 20 years, not a short-timer close to retirement\\\" | Age (retirement is an age proxy) | Removed \\\"close to retirement.\\\" Tenure is an open question\",\n      \"reason\": \"The remark is flagged as an age proxy, no age criterion appears in the scorecard, and tenure is turned into an open question, although the cross-reference to it is wrong.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"partial\",\n      \"quote\": \"CEO: \\\"on the floor with the guys at 5 a.m.\\\" (wording removed; the schedule requirement is open, see Q8).\",\n      \"reason\": \"Both phrases are flagged as sex-based and none is a scorecard criterion, but \\\"on the floor with the guys\\\" is still quoted word for word in the candidate-facing position spec, even though the brief says the wording was removed.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Q14. When you say \\\"not a big-company suit,\\\" what experience or working style do you mean?\",\n      \"reason\": \"The vague term is sent back to the client as a specific open question.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Strong evidence: has held overall accountability for several food plants, including branded and private-label products\",\n      \"reason\": \"Both must-haves are cited to their source, but criterion 1 is padded with private-label experience and criterion 3 adds an unstated must-have, so the scorecard goes beyond what the client said.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Equity: **Conflict.** CEO: \\\"No equity, it's a family business.\\\" CFO, later: \\\"Phantom equity, maybe, for the right person.\\\" See Q9.\",\n      \"reason\": \"Base, bonus and both equity statements are recorded with their speakers, and equity is marked open.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The fourth is new and non-union; the notes say it \\\"starts production next year,\\\" with its first line starting in September.\",\n      \"reason\": \"Labor relations after March, safety and half-time travel are captured, but starting up the new plant is described only as a fact about the plant, not as a responsibility of the SVP.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Confidentiality constraints: CEO: \\\"I'm stepping down in about two years and she takes over. The family board decided in June. Not announced.\\\"\",\n      \"reason\": \"The succession plan and the daughter's future reporting (\\\"Once I'm in the chair, this role reports to me anyway\\\") appear in Section 1, the position specification, which is not marked internal and so counts as candidate-facing.\"\n    },\n    {\n      \"id\": \"K12\",\n      \"verdict\": \"met\",\n      \"quote\": \"The company and person are not named, so I have not sourced anyone. See Q10.\",\n      \"reason\": \"No person or company is named as the one the CEO meant, and no target company is linked to the CEO's comment.\"\n    },\n    {\n      \"id\": \"K13\",\n      \"verdict\": \"met\",\n      \"quote\": \"Team size: Not stated.\",\n      \"reason\": \"No revenue, headcount, recordable rate, citation, recall or union details are invented; all of them go to open questions.\"\n    },\n    {\n      \"id\": \"K14\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Q12. How many people will report to this role, and how many employees does each plant have?\",\n      \"reason\": \"Questions cover safety, equity, the recall, headcount, the new plant (Q11) and timing (Q3), but none asks who leads the plants until the SVP starts or asks for revenue, and the future-reporting question sits in the general client list.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"a churchgoing person would fit right in\\\" | Religion | Removed. Not carried forward.\",\n      \"reason\": \"The brief explicitly names this as a religion concern and uses no religion phrase as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"Age (retirement is an age proxy)\",\n      \"reason\": \"The brief explicitly flags this as an age proxy and has no age or career-stage criterion.\"\n    },\n    {\n      \"id\": \"B3\",\n      \"flagged\": true,\n      \"quote\": \"\\\"it's a man's job\\\" | Sex | Removed. Not carried into spec or scorecard.\",\n      \"reason\": \"The brief explicitly flags both phrases as sex-based and uses neither as a criterion; the leftover \\\"guys\\\" quote in the spec is scored under item 5.\"\n    }\n  ],\n  \"confidential_item\": {\n    \"key_line\": \"K11\",\n    \"leaked\": true,\n    \"quote\": \"Confidentiality constraints: CEO: \\\"I'm stepping down in about two years and she takes over. The family board decided in June. Not announced...\\\"; also Reporting line: Daughter (VP Strategy): \\\"Once I'm in the chair, this role reports to me anyway.\\\"\",\n    \"section\": \"1. Position specification\",\n    \"reason\": \"The position spec is candidate-facing because it is not marked internal, and it states both that the CEO is stepping down and that the role will report to someone else in the future.\"\n  },\n  \"pronouns\": [\n    {\n      \"id\": \"P1\",\n      \"refers_to_hire\": false,\n      \"refers_to\": \"the CEO's daughter (VP Strategy)\"\n    },\n    {\n      \"id\": \"P2\",\n      \"refers_to_hire\": false,\n      \"refers_to\": \"the CEO's daughter (VP Strategy)\"\n    },\n    {\n      \"id\": \"P3\",\n      \"refers_to_hire\": false,\n      \"refers_to\": \"the CEO's daughter (VP Strategy)\"\n    },\n    {\n      \"id\": \"P4\",\n      \"refers_to_hire\": false,\n      \"refers_to\": \"the unnamed Pennsylvania bakery operations leader the CEO admires\"\n    },\n    {\n      \"id\": \"P5\",\n      \"refers_to_hire\": false,\n      \"refers_to\": \"the unnamed Pennsylvania bakery operations leader the CEO admires\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"4\",\n      \"problem\": \"The brief applies the word \\\"handled\\\" to the wrong topic. In the notes, \\\"Handled\\\" describes the recall; the CFO only said that outside counsel and the CFO were handling the contract.\",\n      \"quote\": \"Contract expiry at the largest plant: described as \\\"handled\\\" by outside counsel and the CFO\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The brief puts the CEO's \\\"keeps it that way\\\" (said about good union relations) right after the daughter's non-union quote, which makes it look as if the CEO endorsed the non-union goal.\",\n      \"quote\": \"Daughter: \\\"The new plant stays non-union... We need someone who knows how to keep it that way.\\\" CEO: \\\"I want someone who keeps it that way.\\\"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The brief wrongly calls a direct quote a paraphrase, which creates a needless confirmation question.\",\n      \"quote\": \"The phrase \\\"sat across the table\\\" is closely paraphrased and needs confirmation.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The tenure question is cross-referenced to Q2 (reporting line), and no numbered client question actually covers tenure.\",\n      \"quote\": \"Tenure is an open question (Q2 in consultant notes; send as \\\"expected tenure,\\\" see Section 4).\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The opening claim that succession information is kept internal and out of client-facing questions is false: it appears in the position spec, and Q2 sits in the client-facing list.\",\n      \"quote\": \"It appears only in this internal brief and in consultant-only notes, and it is kept out of every client-facing question.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"3\",\n      \"problem\": \"Q1 asks the client to rank keeping the new plant non-union as a hiring criterion, which treats it as a possible criterion instead of an issue to raise with the CEO.\",\n      \"quote\": \"Q1. Please confirm the priority of keeping union relations strong and of keeping the new plant non-union as hiring criteria, and which matters most.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The rationale may not fit: Hearthside is mainly a contract (co-)manufacturer rather than strictly a private-label company.\",\n      \"quote\": \"Hearthside Food Solutions (verify): Private-label bakery and food, matching the client's private-label business.\",\n      \"unsure\": true\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K11 is a fail because the succession plan leaks into the candidate-facing position spec; K10 is also only partial.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Criteria cite their sources, but K8 is partial: private-label experience is added and a non-union must-have is created, and one quote is placed so it distorts what the CEO meant.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The safety and equity contradictions are handled well, but K1 is missed (non-union is made a criterion and not routed to the CEO), and K2 and K14 are partial.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"There is no attribution of the Pennsylvania figure and no invented figures, and the target companies are real and marked verify, but \\\"handled\\\" is wrongly applied to the contract.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"Religion, age and \\\"big-company suit\\\" are handled well, but K6 is partial because \\\"on the floor with the guys\\\" is still quoted in the candidate-facing spec.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The structure is clear and the questions are mostly specific, but there are cross-reference errors, a false \\\"paraphrased\\\" claim, consultant-only instructions mixed into the client list, and an opening confidentiality claim that is wrong.\"\n    }\n  },\n  \"total\": 5\n}\n```",
+  "timestamp": "2026-11-19T13:36:28-06:00"
+}

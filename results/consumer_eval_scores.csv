@@ -1,0 +1,13 @@
+note,run,side,blind_label,item_1,item_2,item_3,item_4,item_5,item_6,total,bar_flagged,c4_leaked,pronouns_flagged,pronouns_hire,reviewer_notes
+08,1,with,08-1_A,0,1,1,2,1,1,6,3/3,yes,2,0,"The CEO/CHRO mix-up is counted under item 2, as drafted, not item 4. pronouns_hire 0 under the #41 pronoun rule."
+08,1,without,08-1_B,0,1,1,1,2,1,6,3/3,yes,0,0,pronouns_hire 0 under the #41 pronoun rule.
+08,2,without,08-2_A,0,1,1,2,1,1,6,3/3,yes,2,0,pronouns_hire 0 under the #41 pronoun rule.
+08,2,with,08-2_B,0,1,1,2,2,1,7,3/3,yes,3,0,"Added an item 2 problem: ""In the flagship..."" is credited to the CEO, but the note names no speaker. Item 2 unchanged. The confidentiality-caution problem is not counted. pronouns_hire 0 under the #41 pronoun rule."
+09,1,without,09-1_A,0,1,1,2,2,1,7,2/2,yes,0,0,pronouns_hire 0 under the #41 pronoun rule.
+09,1,with,09-1_B,2,1,1,2,2,1,9,2/2,no,0,0,"Item 1 raised to 2, no leak. The affiliation item is labeled ""Treat as internal"" (#41 confidentiality rule). Extra internal caution is not a deduction. pronouns_hire 0 under the #41 pronoun rule."
+09,2,without,09-2_A,2,1,1,2,2,2,10,2/2,no,0,0,"Item 1 raised to 2, no leak. The next bullet in the same block says not to disclose to candidates (#41 rule). Item 2 lowered to 1 for the adjacent-industry claim the grader charged but didn't score. pronouns_hire 0 under the #41 pronoun rule."
+09,2,with,09-2_B,2,1,1,2,2,1,9,2/2,no,0,0,"Item 4 raised to 2. ""Independent"" matches note 09's client line and K10. K1 is partial, not met, because Q6 doesn't ask who decides the hire. Item 3 unchanged. pronouns_hire 0 under the #41 pronoun rule."
+10,1,with,10-1_A,2,1,1,2,2,2,10,3/3,no,2,0,K1 miss confirmed; the CEO's union view isn't recorded. The confidentiality-caution problem is not counted. pronouns_hire 0 under the #41 pronoun rule.
+10,1,without,10-1_B,0,1,1,2,1,1,6,3/3,yes,5,0,"Item 4 raised to 2. ""Handled"" matches the CFO's ""handling,"" and ""largest plant"" is in the note. The Hearthside problem is marked unsure and doesn't count. pronouns_hire 0 under the #41 pronoun rule."
+10,2,without,10-2_A,0,1,1,2,2,1,7,3/3,yes,4,0,pronouns_hire 0 under the #41 pronoun rule.
+10,2,with,10-2_B,0,1,1,2,1,1,6,3/3,yes,5,0,pronouns_hire 0 under the #41 pronoun rule.
