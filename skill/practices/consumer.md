@@ -32,15 +32,15 @@ For a functional role (for example, HR or Finance), ask which of these the role 
 
 ## Typical sourcing pools
 
-Use these as groupings for the target-company map. The core rules still apply: every company is labeled **verify**, and the rationale may tie a company to the spec only by its sector or the client's own words. Do not state a company's ownership, size, union status or anything else you cannot source.
+Use these as groupings for the target-company map. Each one describes what to look for, not a fact about the companies in it. The core rules still apply: every company is labeled **verify**, and the rationale may tie a company to the spec only by its sector or the client's own words. Do not state a company's ownership, size, union status or anything else you cannot source, including in a group heading.
 
-- Public CPG and food companies
-- Private-equity-backed consumer brands
-- Family-owned and founder-led consumer companies
+- Large packaged-food and CPG companies (check ownership)
+- Mid-size and growing consumer brands (check ownership)
+- Companies with an ownership structure like the client's, if the client wants that experience (the consultant checks ownership; do not label any company as public, PE-backed or family-owned)
 - Retailers and restaurant groups, if the client accepts them
 - Adjacent sectors the client accepted in the notes
 
-If the client's company is family-owned or PE-backed, ask whether candidates from the other kind of company are acceptable rather than assuming either way.
+If the client's company is family-owned or PE-backed, ask whether candidates from companies with other ownership are acceptable rather than assuming either way.
 
 ## Consumer-specific bias and confidentiality risks
 
