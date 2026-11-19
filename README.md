@@ -30,6 +30,13 @@ On the dev set, the average rose from 7.59 with no Skill (Round 0) to 11.38 with
 
 Limitations: synthetic data, one model under test (`claude-haiku-5-5`), one run per side in Stage 1, and Stage 2 hand checks that were not blind.
 
+## Practice modules
+Peer feedback pointed out that search consultants work within one industry practice, so the Skill now supports practice modules: if the consultant names a practice, the Skill reads that practice's file alongside its core rules.
+- **Added:** Consumer ([skill/practices/consumer.md](skill/practices/consumer.md)). Not yet formally tested.
+- **Planned:** Healthcare and Life Sciences, Technology, Financial Services, Industrial, and Nonprofit and Education. New practice files start from [skill/practices/_TEMPLATE.md](skill/practices/_TEMPLATE.md).
+
+More in [Feedback and what I changed](docs/WRITEUP.md#feedback-and-what-i-changed).
+
 ## Questions from my proposal, answered
 **Is an AI grader plus my spot checks credible enough?** Grader agreement on my hand checks ranged from 33% to 71%, so the grader alone wasn't enough. That's why I hand-checked a sample every Stage 2 round and scored all 14 Stage 1 outputs blind.
 
