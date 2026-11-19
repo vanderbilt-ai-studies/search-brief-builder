@@ -32,7 +32,7 @@ Limitations: synthetic data, one model under test (`claude-haiku-5-5`), one run 
 
 ## Practice modules
 Peer feedback pointed out that search consultants work within one industry practice, so the Skill now supports practice modules: if the consultant names a practice, the Skill reads that practice's file alongside its core rules.
-- **Added:** Consumer ([skill/practices/consumer.md](skill/practices/consumer.md)). Not yet formally tested.
+- **Added:** Consumer ([skill/practices/consumer.md](skill/practices/consumer.md)). Tested on 3 new consumer intake notes (blind, 2 runs per side): with the module the Skill scored higher on all 3 notes by small margins, made no fabrications, and flagged every bias proxy; confidential leaks dropped from 5 of 6 runs to 3 of 6 but aren't fixed (#40). It didn't meet the acceptance bar I set before the run, which required no leaks. [Results](results/RESULTS.md#consumer-practice-module-test-41).
 - **Planned:** Healthcare and Life Sciences, Technology, Financial Services, Industrial, and Nonprofit and Education. New practice files start from [skill/practices/_TEMPLATE.md](skill/practices/_TEMPLATE.md).
 
 More in [Feedback and what I changed](docs/WRITEUP.md#feedback-and-what-i-changed).
