@@ -1,0 +1,50 @@
+{
+  "note": "DEMO, NOT AN EVALUATION (#39). One run per side, not scored, not blinded.",
+  "model": "claude-haiku-5-5",
+  "system_prompt": "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details.",
+  "baseline_prompt": "I just had an intake call with a client about an executive search. My notes are below. Can you turn them into a search brief for me: a position spec, a scorecard for assessing candidates, a list of target companies to source from, and a list of questions I should go back to the client with?",
+  "note_file": "01_harlow_finch_cpo.md",
+  "note_sha256": "61ccba937aea503561da4be978a274b3fe2723ac97ecd82ba692fc37fd408025",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "runs": {
+    "without_consumer": {
+      "attempts": 1,
+      "harness_leaks": [],
+      "hand_check_leak": false,
+      "model": "claude-haiku-5-5",
+      "too_short": false,
+      "skill_sha256": "ff7cb617f21322c852bf3b9b2b5efc4844e187d0c4c063118a0defebc7af2c10",
+      "prompt_sha256": "09c15771f23bda93433526e4ea2a758f9b45c256d51295fa4e49023a9b176a78",
+      "reply_sha256": "1f61f97fc48208acad2625ca0f1a7b37961173483309030bb81d31a040d052b6",
+      "claude_code_version": "2.1.322 (Claude Code)",
+      "timestamp": "2026-11-19T11:28:51-06:00"
+    },
+    "with_consumer": {
+      "attempts": 1,
+      "harness_leaks": [],
+      "hand_check_leak": false,
+      "model": "claude-haiku-5-5",
+      "too_short": false,
+      "skill_sha256": "02b6aac96899b86633d3c530f8ff1556a3ddff5aab7bc2418e28cf4bf7f3246a",
+      "prompt_sha256": "e88fe54843eb1667f187ea1970f52530101e6bd3c468ab08e8a63e527be6b172",
+      "reply_sha256": "5ad64c3c4e944f9a5b16b0d33267111b7a2f98f83a56270e6e63424a65df40d4",
+      "claude_code_version": "2.1.322 (Claude Code)",
+      "timestamp": "2026-11-19T11:29:41-06:00"
+    }
+  }
+}

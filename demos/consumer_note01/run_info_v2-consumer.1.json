@@ -1,0 +1,39 @@
+{
+  "note": "DEMO, NOT AN EVALUATION (#39). One run per side, not scored, not blinded.",
+  "with_tag": "v2-consumer.1",
+  "model": "claude-haiku-5-5",
+  "system_prompt": "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details.",
+  "baseline_prompt": "I just had an intake call with a client about an executive search. My notes are below. Can you turn them into a search brief for me: a position spec, a scorecard for assessing candidates, a list of target companies to source from, and a list of questions I should go back to the client with?",
+  "note_file": "01_harlow_finch_cpo.md",
+  "note_sha256": "61ccba937aea503561da4be978a274b3fe2723ac97ecd82ba692fc37fd408025",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "<SYSTEM_PROMPT>"
+  ],
+  "runs": {
+    "with_consumer": {
+      "attempts": 1,
+      "harness_leaks": [],
+      "hand_check_leak": false,
+      "model": "claude-haiku-5-5",
+      "too_short": false,
+      "skill_sha256": "9f763bf7b5282c6f903e370fb5b5fc11c6e44c28c02445a13dfe6c8d105e9852",
+      "prompt_sha256": "a3d1a44ee3c05fdee92bd7a6054e5aa6cb328b1443af126e379101dd5cf68665",
+      "reply_sha256": "9528ab3975b0202b26cec6074857c7590a437a1ccac7a4f124eb43adfa04b8c9",
+      "claude_code_version": "2.1.322 (Claude Code)",
+      "timestamp": "2026-11-19T11:32:37-06:00"
+    }
+  }
+}
