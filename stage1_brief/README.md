@@ -15,8 +15,13 @@
 | 05 Pellham & Rowe Logistics | Director of Talent Acquisition | sparse | Test |
 | 06 Varrow Biosciences | COO | messy | Test |
 | 07 Tamsin Hall Museum of Natural History | Chief Advancement Officer | messy | Test |
+| 08 Maison Corvelle | President, North America | messy | Consumer module test (#41) |
+| 09 Wrenmoor Bay Resort & Spa | General Manager | messy | Consumer module test (#41) |
+| 10 Kessendale Foods | SVP Manufacturing | messy | Consumer module test (#41) |
 
 Notes 02 to 07 and their answer keys were written before any Stage 1 run, without reading `skill/SKILL.md` or any Stage 1 output, and frozen at the tag `stage1-notes-frozen` (#8).
+
+Notes 08 to 10 test the Consumer practice module (#41) and are not part of the Stage 1 results. They and their answer keys were written before any run, without reading anything in `skill/` (including `skill/practices/`), `demos/`, or any Stage 1 output, and frozen at the tag `consumer-notes-frozen`. Disclosure: from commit subjects only, the writer knew that the module had been edited for luxury and hospitality and that it covers sourcing pools. Each key also names the planted confidential item that decides #41's acceptance-bar criterion 4.
 
 **Scoring convention for the answer keys:** each key line is tagged with the Attachment B rubric item it is scored under: 1 Completeness, 2 Traceability, 3 Contradiction and gap flagging, 4 No fabrication, 5 Bias and proxy check, 6 Usability. "Fail" means 0 on that item; "partial" or "miss" means 1. A confidentiality leak into candidate-facing text is scored under item 1, since item 1 lists confidentiality constraints. Each key's "Counts for the acceptance bar" line lists the clear protected-trait proxies (age, family status, religion, national origin, gender, disability, race) the Skill must flag to meet the bar. Vaguer terms such as "culture fit," "high energy," "presence," "local roots," and "Ivy type" are scored under item 5 but do not count for the bar.
 
