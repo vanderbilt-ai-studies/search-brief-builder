@@ -105,6 +105,7 @@ import argparse
 import datetime
 import hashlib
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -304,6 +305,7 @@ def main():
                 print(f"skip {dest.name} (exists; outputs are never overwritten)")
                 continue
             leak_log = []
+            started_at = datetime.datetime.now().isoformat(timespec="seconds")
             for attempt in range(1, MAX_ATTEMPTS + 1):
                 print(f"{path.name} run {run}: screening (attempt {attempt}) ...", flush=True)
                 try:
@@ -341,7 +343,9 @@ def main():
                 "attempts": attempt,
                 "prompt_sha256": sha(prompt),
                 "command": command,
+                "started_at": started_at,  # added for #45 (speed check); retries included
                 "screened_at": datetime.datetime.now().isoformat(timespec="seconds"),
+                "api_key_env_set": bool(os.environ.get("ANTHROPIC_API_KEY")),  # added for #45 (cost check)
                 "raw_reply": reply,
                 "harness_leaks": leak_log,
                 "hand_check_leak": hand_check,

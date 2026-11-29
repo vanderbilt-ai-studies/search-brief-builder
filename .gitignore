@@ -16,3 +16,6 @@ venv/
 .idea/
 
 
+
+# Sealed until review is done (#45)
+stage1_brief/repeat_runs/blind/SEALED_mapping.json
