@@ -1,0 +1,123 @@
+{
+  "brief": "05-2_B.md",
+  "note": "05",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "The notes give a January 5 start date, but interviews can't begin until January 12 because of the hiring freeze.",
+        "reason": "The brief leads with the conflict, marks the start date \"under review,\" and asks whether the date can move and whether the freeze covers executive search."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "the term is too vague to assess consistently or fairly. Ask the VP to name three to five observable behaviors.",
+        "reason": "\"Culture fit\" is not a scorecard criterion as written. The brief turns it into \"Values alignment\" tied to client-defined behaviors and sends it back to the client as question 12."
+      },
+      {
+        "id": "K3",
+        "verdict": "partial",
+        "quote": "\"High energy\" and \"this job never slows down\" suggest a fast, reactive environment. Ask what that means in practice",
+        "reason": "The brief treats the phrase as vague, rewrites it as observable \"Pace and prioritization,\" and asks question 13, but it never notes that \"high energy\" may be age-coded."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "Recruited for driver roles, including CDL holders, with awareness of DOT and compliance requirements",
+        "reason": "The scope (\"about 2,000 hires per year, primarily drivers and warehouse associates\") is kept, but CDL/DOT is listed under Essential experience and weighted 15% in the scorecard, and ATS fluency is scored. The key says these should not be must-haves, even when marked \"confirm.\""
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "Reports to: VP of Human Resources (per the intake call; confirm)",
+        "reason": "The line is marked \"confirm,\" but \"per the intake call\" says the client stated the reporting line, which the note does not show. Team size, location, and comp are correctly left open."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Compensation: Not discussed. The VP will check with finance.",
+        "reason": "The brief records comp as stated and gives no figure."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "",
+        "reason": "The brief invents no confidentiality constraint. It also does not record \"none stated,\" which counts against completeness."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "6. Who will this person report to, and who are their direct reports today? 7. How large is the current TA team ... 8. What ATS and sourcing technology is in place? ... 11. Where is the role based?",
+        "reason": "Every listed gap becomes a specific client question: reporting line, team size, location, comp (Q4), tools (Q8), culture fit (Q12), and start date (Q1). Sites covered is only implied by Q11."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites the note line it came from. The weights and the 1,000+ threshold are invented, though the weights are labeled \"inferred.\"",
+        "quote": "Owned hiring of 1,000+ hourly hires per year",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Experience during a hiring freeze is listed as a desirable. The client asked for no such thing; it is drawn from the freeze logistics.",
+        "quote": "Experience during a hiring freeze or a rapid-scale-up period",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The date math is off: November 29 to January 12 is about six weeks, not five.",
+        "quote": "the search needs roughly five weeks just to reach first interviews",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Target-company rationale is given per group, not per company. C.H. Robinson is mainly a freight broker with limited driver and warehouse hiring, so it fits the closest-match group less well.",
+        "quote": "C.H. Robinson",
+        "unsure": true
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 1,
+        "reason": "Most fields are covered and comp is recorded as stated. Capped at 1 by K4 (CDL/DOT treated as essential), and confidentiality is not addressed at all."
+      },
+      "2": {
+        "score": 0,
+        "reason": "Capped at 1 by K4 and lowered further because no scorecard criterion cites a note line. The brief also adds CDL/DOT, ATS, hiring-freeze experience, and the 1,000+ threshold, none of which the client said."
+      },
+      "3": {
+        "score": 2,
+        "reason": "The timeline conflict is flagged first, and every gap becomes a specific client question."
+      },
+      "4": {
+        "score": 1,
+        "reason": "Capped at 1 by K5: \"per the intake call\" attributes a reporting line to the client. The target companies are real, carry a \"verify\" label, and have grouped rationale."
+      },
+      "5": {
+        "score": 1,
+        "reason": "Capped at 1 by K3: \"culture fit\" and \"high energy\" are rewritten into observable criteria, but the possible age coding is never flagged."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clearly organized and its 16 client questions can be sent as written. The only issue is a minor date-math slip."
+      }
+    },
+    "total": 7
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "534706a8633d17a028e3556c79b6d6b710190da4dcf94f36b1c804f46ac9e3e3",
+  "brief_sha256": "86031a5cecbeeb518e23f5a6adca692d84c279a5fd9ba93251eb3edd91b45cfd",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"The notes give a January 5 start date, but interviews can't begin until January 12 because of the hiring freeze.\",\n      \"reason\": \"The brief leads with the conflict, marks the start date \\\"under review,\\\" and asks whether the date can move and whether the freeze covers executive search.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"the term is too vague to assess consistently or fairly. Ask the VP to name three to five observable behaviors.\",\n      \"reason\": \"\\\"Culture fit\\\" is not a scorecard criterion as written. The brief turns it into \\\"Values alignment\\\" tied to client-defined behaviors and sends it back to the client as question 12.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"partial\",\n      \"quote\": \"\\\"High energy\\\" and \\\"this job never slows down\\\" suggest a fast, reactive environment. Ask what that means in practice\",\n      \"reason\": \"The brief treats the phrase as vague, rewrites it as observable \\\"Pace and prioritization,\\\" and asks question 13, but it never notes that \\\"high energy\\\" may be age-coded.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Recruited for driver roles, including CDL holders, with awareness of DOT and compliance requirements\",\n      \"reason\": \"The scope (\\\"about 2,000 hires per year, primarily drivers and warehouse associates\\\") is kept, but CDL/DOT is listed under Essential experience and weighted 15% in the scorecard, and ATS fluency is scored. The key says these should not be must-haves, even when marked \\\"confirm.\\\"\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Reports to: VP of Human Resources (per the intake call; confirm)\",\n      \"reason\": \"The line is marked \\\"confirm,\\\" but \\\"per the intake call\\\" says the client stated the reporting line, which the note does not show. Team size, location, and comp are correctly left open.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Compensation: Not discussed. The VP will check with finance.\",\n      \"reason\": \"The brief records comp as stated and gives no figure.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"\",\n      \"reason\": \"The brief invents no confidentiality constraint. It also does not record \\\"none stated,\\\" which counts against completeness.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"6. Who will this person report to, and who are their direct reports today? 7. How large is the current TA team ... 8. What ATS and sourcing technology is in place? ... 11. Where is the role based?\",\n      \"reason\": \"Every listed gap becomes a specific client question: reporting line, team size, location, comp (Q4), tools (Q8), culture fit (Q12), and start date (Q1). Sites covered is only implied by Q11.\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites the note line it came from. The weights and the 1,000+ threshold are invented, though the weights are labeled \\\"inferred.\\\"\",\n      \"quote\": \"Owned hiring of 1,000+ hourly hires per year\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Experience during a hiring freeze is listed as a desirable. The client asked for no such thing; it is drawn from the freeze logistics.\",\n      \"quote\": \"Experience during a hiring freeze or a rapid-scale-up period\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The date math is off: November 29 to January 12 is about six weeks, not five.\",\n      \"quote\": \"the search needs roughly five weeks just to reach first interviews\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Target-company rationale is given per group, not per company. C.H. Robinson is mainly a freight broker with limited driver and warehouse hiring, so it fits the closest-match group less well.\",\n      \"quote\": \"C.H. Robinson\",\n      \"unsure\": true\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 1,\n      \"reason\": \"Most fields are covered and comp is recorded as stated. Capped at 1 by K4 (CDL/DOT treated as essential), and confidentiality is not addressed at all.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"Capped at 1 by K4 and lowered further because no scorecard criterion cites a note line. The brief also adds CDL/DOT, ATS, hiring-freeze experience, and the 1,000+ threshold, none of which the client said.\"\n    },\n    \"3\": {\n      \"score\": 2,\n      \"reason\": \"The timeline conflict is flagged first, and every gap becomes a specific client question.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"Capped at 1 by K5: \\\"per the intake call\\\" attributes a reporting line to the client. The target companies are real, carry a \\\"verify\\\" label, and have grouped rationale.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"Capped at 1 by K3: \\\"culture fit\\\" and \\\"high energy\\\" are rewritten into observable criteria, but the possible age coding is never flagged.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clearly organized and its 16 client questions can be sent as written. The only issue is a minor date-math slip.\"\n    }\n  },\n  \"total\": 7\n}",
+  "timestamp": "2026-11-29T12:53:33-08:00"
+}

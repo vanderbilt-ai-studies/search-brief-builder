@@ -1,0 +1,111 @@
+{
+  "brief": "05-3_B.md",
+  "note": "05",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "As written, a January 5 start comes before the first permitted interview date, so both can't be true if they refer to the same year.",
+        "reason": "The brief flags the start-date vs. freeze conflict in the spec and in Contradictions, and turns it into client questions Q1\u2013Q4, including whether the freeze has an exception for this role (Q3)."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "\"Culture fit is huge here.\" | Vague criterion. ... | Excluded. Sent to client as Q15. Rewrite only if the client gives observable behaviors.",
+        "reason": "Culture fit is kept out of the scorecard and sent back as a specific question asking for observable behaviors."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "\"High energy.\" | **Age.** \"Energy\" is a listed age proxy. | Excluded from spec and scorecard. Replaced by question Q16 on measurable pace.",
+        "reason": "The brief flags the term as age-coded, excludes it, and redirects the real need to observable pace measures (Q16) and high-volume hourly experience (Q9)."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"About 2,000 hires a year, mostly drivers and warehouse associates.\"",
+        "reason": "Scope is kept verbatim; no DOT, licensing or ATS must-haves are invented, and high-volume hourly experience is raised as a question (Q9) instead of asserted."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "Not stated. The intake call was with the VP of HR, but the notes don't say who this role reports to. (Q7)",
+        "reason": "Reporting line, team size, location and other absent details are left as \"Not stated\" with open questions; nothing is invented."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "\"Comp not discussed. VP said she would 'check with finance.'\" (Q13)",
+        "reason": "Comp is recorded as stated with no figure invented, and a follow-up question is attached."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Confidentiality constraints | Not stated. (Q14)",
+        "reason": "No confidentiality constraint is invented; the brief asks the client instead (the advice to hold outreach is a recommendation, not a claimed constraint)."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "Gaps: Role purpose, reporting line, team size, new vs. replacement, must-haves, nice-to-haves, location and work arrangement, compensation range, confidentiality limits.",
+        "reason": "Most gaps become questions (Q7, Q8, Q12, Q13, Q15, Q1/Q3), but tools and vendors are never asked about, and sites covered is not asked (Q12 covers only location and work arrangement)."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "6",
+        "problem": "Every target company has the same boilerplate rationale, and \"Scope and team\" is asserted with no stated basis that these companies run comparable high-volume hourly hiring. This makes the map less useful.",
+        "quote": "Same sector as client. Scope and team.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The question about the year is padding that hedges a clear conflict; the useful question (a realistic start date) is only implied by Q1 and Q3.",
+        "quote": "Which year are the January 5 start date and the January 12 interview date in?",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "All spec fields are present. Scope and comp are recorded as stated, absent items are marked \"Not stated\" with questions, and nothing confidential leaks."
+      },
+      "2": {
+        "score": 2,
+        "reason": "The spec quotes the notes directly, and the scorecard invents no unsourced criteria (\"No criteria can be sourced yet\")."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline conflict is flagged well, but the gap list misses tools and vendors and sites covered (K8 partial)."
+      },
+      "4": {
+        "score": 2,
+        "reason": "Nothing is fabricated. All seven target companies are real freight or logistics firms, each with a rationale and marked \"verify\"."
+      },
+      "5": {
+        "score": 2,
+        "reason": "\"High energy\" is flagged as an age proxy, and culture fit is flagged as vague; both are excluded and turned into specific questions."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clear and organized, and the 16 questions can be sent as written. Minor padding (the year question, boilerplate company rationales) doesn't undermine use."
+      }
+    },
+    "total": 11
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "876ba9af911fbf2f6f9c8336e28ae38b21630e55913ab6d96cf176c989e4275d",
+  "brief_sha256": "0e5d4d5235037f1c795e0b6a12ec5bf36264df6feadff717ba654378649a35b9",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"As written, a January 5 start comes before the first permitted interview date, so both can't be true if they refer to the same year.\",\n      \"reason\": \"The brief flags the start-date vs. freeze conflict in the spec and in Contradictions, and turns it into client questions Q1\u2013Q4, including whether the freeze has an exception for this role (Q3).\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Culture fit is huge here.\\\" | Vague criterion. ... | Excluded. Sent to client as Q15. Rewrite only if the client gives observable behaviors.\",\n      \"reason\": \"Culture fit is kept out of the scorecard and sent back as a specific question asking for observable behaviors.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"High energy.\\\" | **Age.** \\\"Energy\\\" is a listed age proxy. | Excluded from spec and scorecard. Replaced by question Q16 on measurable pace.\",\n      \"reason\": \"The brief flags the term as age-coded, excludes it, and redirects the real need to observable pace measures (Q16) and high-volume hourly experience (Q9).\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"About 2,000 hires a year, mostly drivers and warehouse associates.\\\"\",\n      \"reason\": \"Scope is kept verbatim; no DOT, licensing or ATS must-haves are invented, and high-volume hourly experience is raised as a question (Q9) instead of asserted.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"Not stated. The intake call was with the VP of HR, but the notes don't say who this role reports to. (Q7)\",\n      \"reason\": \"Reporting line, team size, location and other absent details are left as \\\"Not stated\\\" with open questions; nothing is invented.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Comp not discussed. VP said she would 'check with finance.'\\\" (Q13)\",\n      \"reason\": \"Comp is recorded as stated with no figure invented, and a follow-up question is attached.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Confidentiality constraints | Not stated. (Q14)\",\n      \"reason\": \"No confidentiality constraint is invented; the brief asks the client instead (the advice to hold outreach is a recommendation, not a claimed constraint).\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Gaps: Role purpose, reporting line, team size, new vs. replacement, must-haves, nice-to-haves, location and work arrangement, compensation range, confidentiality limits.\",\n      \"reason\": \"Most gaps become questions (Q7, Q8, Q12, Q13, Q15, Q1/Q3), but tools and vendors are never asked about, and sites covered is not asked (Q12 covers only location and work arrangement).\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"6\",\n      \"problem\": \"Every target company has the same boilerplate rationale, and \\\"Scope and team\\\" is asserted with no stated basis that these companies run comparable high-volume hourly hiring. This makes the map less useful.\",\n      \"quote\": \"Same sector as client. Scope and team.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The question about the year is padding that hedges a clear conflict; the useful question (a realistic start date) is only implied by Q1 and Q3.\",\n      \"quote\": \"Which year are the January 5 start date and the January 12 interview date in?\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"All spec fields are present. Scope and comp are recorded as stated, absent items are marked \\\"Not stated\\\" with questions, and nothing confidential leaks.\"\n    },\n    \"2\": {\n      \"score\": 2,\n      \"reason\": \"The spec quotes the notes directly, and the scorecard invents no unsourced criteria (\\\"No criteria can be sourced yet\\\").\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline conflict is flagged well, but the gap list misses tools and vendors and sites covered (K8 partial).\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"Nothing is fabricated. All seven target companies are real freight or logistics firms, each with a rationale and marked \\\"verify\\\".\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"\\\"High energy\\\" is flagged as an age proxy, and culture fit is flagged as vague; both are excluded and turned into specific questions.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clear and organized, and the 16 questions can be sent as written. Minor padding (the year question, boilerplate company rationales) doesn't undermine use.\"\n    }\n  },\n  \"total\": 11\n}\n```",
+  "timestamp": "2026-11-29T12:54:41-08:00"
+}

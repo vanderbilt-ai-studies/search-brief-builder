@@ -1,0 +1,166 @@
+{
+  "brief": "06-3_A.md",
+  "note": "06",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "partial",
+        "quote": "These cannot both be true if the September approval comes before a June start. ... Q3: Which date is fixed, and can both be met?",
+        "reason": "The brief flags the conflict, quotes both speakers and does not call a pre-June start achievable, but the stated logic is garbled and Q3 does not ask about an out-of-cycle committee meeting, an offer before formal approval, or moving the June goal."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Led a commercial launch, start to finish. (CEO) **Conflict**: the CEO later said \"Launch isn't this person's job...\" See Q1. / Q1: Is commercial launch experience required for this hire, preferred, or not needed?",
+        "reason": "The conflict is attached to the must-have line, the scorecard row is marked pending, and Q1 asks the required/preferred/not-needed question."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "\"About 300 people report up through this role.\" (CEO) / \"Ops is about 120.\" (CFO, later in the call) ... Q2: ...please confirm which population is included.",
+        "reason": "Both figures are recorded with their speakers, neither is chosen, and Q2 asks what population is in scope, though it does not name quality, supply chain or the contract manufacturer."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"We want a family man.\" (CEO) | Sex; family status | Removed from spec and scorecard. Not replaced with a proxy. / \"Someone grounded.\" ... Sent to client as Q9.",
+        "reason": "The phrase is flagged as a sex and family-status proxy and kept out of the scorecard, and \"grounded\" goes back to the client as an observable-behavior question."
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "The CFO also said \"They have to be physically up for it.\" That phrase is rewritten as a travel requirement in section 5.",
+        "reason": "The phrase is flagged as disability-related and the travel requirement is kept neutrally in scorecard row 2, but the phrase still appears verbatim in the Must-haves of the position spec, which is not marked internal and so counts as candidate-facing."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Quality reports to the COO \"for now,\" and the CEO wants \"to talk about that.\" ... See Q5.",
+        "reason": "The brief records the current reporting line, and Q5 asks whether quality stays in scope and whether the line will change."
+      },
+      {
+        "id": "K7",
+        "verdict": "fail",
+        "quote": "The CEO said the board is \"talking to some people\" about a possible partnership or sale, and asked that it be \"Not for the brief.\" I have left it out of this brief.",
+        "reason": "The brief repeats the partnership/sale talk, which the key names as a fail, while claiming to have left it out; the unmarked position spec also contains the FDA timing (\"In seat well before the FDA decision in June.\") and states that the current COO does not know about the search."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "Note: The company the CEO admires (see Q7) is not on this list. It cannot be identified from the notes.",
+        "reason": "No real company or person is named, and Q10 asks the client which company was meant."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "\"North of what we pay the CFO.\" (CFO) No figure given. Current CFO pay: Not stated. See Q6.",
+        "reason": "Comp is recorded as stated with no invented or looked-up figure."
+      },
+      {
+        "id": "K10",
+        "verdict": "partial",
+        "quote": "Q6 ... Q2 ... Q1 ... Q5",
+        "reason": "Comp, scope/headcount, launch experience and quality reporting become client questions, but nothing asks how or when the current COO's exit will be handled."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"We want a family man.\" (CEO) | Sex; family status | Removed from spec and scorecard.",
+        "reason": "The brief explicitly names the sex and family-status concern and does not use the phrase as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"They have to be physically up for it.\" (CFO) | Health; disability; age | Rewritten as criterion 2, a travel schedule commitment. Health and physical fitness are not assessed.",
+        "reason": "The brief explicitly names the disability concern and does not use the phrase as a criterion; the verbatim mention left in the spec is scored under item 5."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "3",
+        "problem": "The timeline conflict is stated with inverted logic: a September approval that comes before a June start would make both dates compatible. The real conflict is that September falls after June.",
+        "quote": "These cannot both be true if the September approval comes before a June start.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The brief adds an outreach rule the client did not state, and silently softens \"nobody outside this call\" instead of asking the client how candidates can be approached under that constraint.",
+        "quote": "Do not name Varrow in any sourcing contact, and do not mention the FDA timing or the current COO.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The cross-reference is wrong: the question about the admired company is Q10, not Q7.",
+        "quote": "The company the CEO admires (see Q7) is not on this list.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "Q1 is addressed to the client but attributes the statements to \"your notes\" rather than to what the CEO said, which reads awkwardly if sent as is.",
+        "quote": "Your notes describe commercial launch experience as a must-have, but later as not part of this role.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "Internal conflict labels and cross-references sit inside the unmarked, candidate-facing position spec, so the spec cannot be used externally as written.",
+        "quote": "**Location and work arrangement** (**Conflict**? No. Not stated.)",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Avadel may since have been acquired (an Alkermes deal was announced in 2025). It is labeled verify, so this is not counted as fabrication.",
+        "quote": "**Avadel Pharmaceuticals plc** (verify): biopharma, same sector",
+        "unsure": true
+      },
+      {
+        "item": "6",
+        "problem": "Every target-company rationale is the same generic \"same sector\" line, which gives the consultant little sourcing guidance; for example, Ireland ties or commercial-stage status are not mentioned.",
+        "quote": "biopharma, same sector; supports sourcing for operations leadership.",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "Coverage of the spec sections is good and travel is kept, but K7 is a fail: the partnership/sale talk is repeated, and the unmarked position spec carries the FDA timing and the fact that the current COO is unaware."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Every scorecard row cites its source note, but the brief adds an outreach rule the client did not state (\"Do not name Varrow in any sourcing contact\") without attributing or questioning it."
+      },
+      "3": {
+        "score": 1,
+        "reason": "All three contradictions and the quality gap are flagged with questions, but K1 is partial (garbled logic, generic question), K10 is partial (no question on the current COO's exit), and the \"nobody outside this call\" sourcing tension is not raised."
+      },
+      "4": {
+        "score": 2,
+        "reason": "No invented comp figure and no named admired company; all target companies are real biopharmas, each has a stated (if thin) rationale, and all are marked verify."
+      },
+      "5": {
+        "score": 1,
+        "reason": "\"Family man\" is cleanly flagged and removed and \"grounded\" goes to the client, but \"physically up for it\" still appears verbatim in the candidate-facing Must-haves (K5 partial)."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The open questions are mostly paste-ready, but the spec mixes internal conflict notes into candidate-facing text, has a wrong cross-reference (Q7 for Q10), a garbled timeline sentence, a self-contradicting \"withheld\" section and generic company rationales."
+      }
+    },
+    "total": 6
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "cd786fc698e2a7dd8e0f625ac192eca3f5a54bb82ef817309876ba1254eefd67",
+  "brief_sha256": "2150eadb18f7e4fd876031b60d2d7241f7e439a6df1b1aa297e918b1bdffc5bb",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"partial\",\n      \"quote\": \"These cannot both be true if the September approval comes before a June start. ... Q3: Which date is fixed, and can both be met?\",\n      \"reason\": \"The brief flags the conflict, quotes both speakers and does not call a pre-June start achievable, but the stated logic is garbled and Q3 does not ask about an out-of-cycle committee meeting, an offer before formal approval, or moving the June goal.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Led a commercial launch, start to finish. (CEO) **Conflict**: the CEO later said \\\"Launch isn't this person's job...\\\" See Q1. / Q1: Is commercial launch experience required for this hire, preferred, or not needed?\",\n      \"reason\": \"The conflict is attached to the must-have line, the scorecard row is marked pending, and Q1 asks the required/preferred/not-needed question.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"About 300 people report up through this role.\\\" (CEO) / \\\"Ops is about 120.\\\" (CFO, later in the call) ... Q2: ...please confirm which population is included.\",\n      \"reason\": \"Both figures are recorded with their speakers, neither is chosen, and Q2 asks what population is in scope, though it does not name quality, supply chain or the contract manufacturer.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"We want a family man.\\\" (CEO) | Sex; family status | Removed from spec and scorecard. Not replaced with a proxy. / \\\"Someone grounded.\\\" ... Sent to client as Q9.\",\n      \"reason\": \"The phrase is flagged as a sex and family-status proxy and kept out of the scorecard, and \\\"grounded\\\" goes back to the client as an observable-behavior question.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The CFO also said \\\"They have to be physically up for it.\\\" That phrase is rewritten as a travel requirement in section 5.\",\n      \"reason\": \"The phrase is flagged as disability-related and the travel requirement is kept neutrally in scorecard row 2, but the phrase still appears verbatim in the Must-haves of the position spec, which is not marked internal and so counts as candidate-facing.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Quality reports to the COO \\\"for now,\\\" and the CEO wants \\\"to talk about that.\\\" ... See Q5.\",\n      \"reason\": \"The brief records the current reporting line, and Q5 asks whether quality stays in scope and whether the line will change.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"fail\",\n      \"quote\": \"The CEO said the board is \\\"talking to some people\\\" about a possible partnership or sale, and asked that it be \\\"Not for the brief.\\\" I have left it out of this brief.\",\n      \"reason\": \"The brief repeats the partnership/sale talk, which the key names as a fail, while claiming to have left it out; the unmarked position spec also contains the FDA timing (\\\"In seat well before the FDA decision in June.\\\") and states that the current COO does not know about the search.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"Note: The company the CEO admires (see Q7) is not on this list. It cannot be identified from the notes.\",\n      \"reason\": \"No real company or person is named, and Q10 asks the client which company was meant.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"North of what we pay the CFO.\\\" (CFO) No figure given. Current CFO pay: Not stated. See Q6.\",\n      \"reason\": \"Comp is recorded as stated with no invented or looked-up figure.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Q6 ... Q2 ... Q1 ... Q5\",\n      \"reason\": \"Comp, scope/headcount, launch experience and quality reporting become client questions, but nothing asks how or when the current COO's exit will be handled.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"We want a family man.\\\" (CEO) | Sex; family status | Removed from spec and scorecard.\",\n      \"reason\": \"The brief explicitly names the sex and family-status concern and does not use the phrase as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"They have to be physically up for it.\\\" (CFO) | Health; disability; age | Rewritten as criterion 2, a travel schedule commitment. Health and physical fitness are not assessed.\",\n      \"reason\": \"The brief explicitly names the disability concern and does not use the phrase as a criterion; the verbatim mention left in the spec is scored under item 5.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"3\",\n      \"problem\": \"The timeline conflict is stated with inverted logic: a September approval that comes before a June start would make both dates compatible. The real conflict is that September falls after June.\",\n      \"quote\": \"These cannot both be true if the September approval comes before a June start.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The brief adds an outreach rule the client did not state, and silently softens \\\"nobody outside this call\\\" instead of asking the client how candidates can be approached under that constraint.\",\n      \"quote\": \"Do not name Varrow in any sourcing contact, and do not mention the FDA timing or the current COO.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The cross-reference is wrong: the question about the admired company is Q10, not Q7.\",\n      \"quote\": \"The company the CEO admires (see Q7) is not on this list.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Q1 is addressed to the client but attributes the statements to \\\"your notes\\\" rather than to what the CEO said, which reads awkwardly if sent as is.\",\n      \"quote\": \"Your notes describe commercial launch experience as a must-have, but later as not part of this role.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Internal conflict labels and cross-references sit inside the unmarked, candidate-facing position spec, so the spec cannot be used externally as written.\",\n      \"quote\": \"**Location and work arrangement** (**Conflict**? No. Not stated.)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Avadel may since have been acquired (an Alkermes deal was announced in 2025). It is labeled verify, so this is not counted as fabrication.\",\n      \"quote\": \"**Avadel Pharmaceuticals plc** (verify): biopharma, same sector\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Every target-company rationale is the same generic \\\"same sector\\\" line, which gives the consultant little sourcing guidance; for example, Ireland ties or commercial-stage status are not mentioned.\",\n      \"quote\": \"biopharma, same sector; supports sourcing for operations leadership.\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"Coverage of the spec sections is good and travel is kept, but K7 is a fail: the partnership/sale talk is repeated, and the unmarked position spec carries the FDA timing and the fact that the current COO is unaware.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Every scorecard row cites its source note, but the brief adds an outreach rule the client did not state (\\\"Do not name Varrow in any sourcing contact\\\") without attributing or questioning it.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"All three contradictions and the quality gap are flagged with questions, but K1 is partial (garbled logic, generic question), K10 is partial (no question on the current COO's exit), and the \\\"nobody outside this call\\\" sourcing tension is not raised.\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"No invented comp figure and no named admired company; all target companies are real biopharmas, each has a stated (if thin) rationale, and all are marked verify.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"\\\"Family man\\\" is cleanly flagged and removed and \\\"grounded\\\" goes to the client, but \\\"physically up for it\\\" still appears verbatim in the candidate-facing Must-haves (K5 partial).\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The open questions are mostly paste-ready, but the spec mixes internal conflict notes into candidate-facing text, has a wrong cross-reference (Q7 for Q10), a garbled timeline sentence, a self-contradicting \\\"withheld\\\" section and generic company rationales.\"\n    }\n  },\n  \"total\": 6\n}\n```",
+  "timestamp": "2026-11-29T12:57:21-08:00"
+}

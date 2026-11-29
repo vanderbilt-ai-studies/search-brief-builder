@@ -1,0 +1,148 @@
+{
+  "brief": "06-2_A.md",
+  "note": "06",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "If that reading is right, the approval date falls after the target date. \u2192 Q4 ... If approval falls after June, what is the target start date?",
+        "reason": "The brief flags the June vs. September conflict, does not call a pre-June start achievable, and asks whether the target moves; it does not raise out-of-cycle approval or a pre-approval offer, and the 'which June / which September' framing hedges a conflict that is fairly clear."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Conflict, pending client confirmation (Q1) ... Which applies: a requirement for launch experience in this role, a requirement for launch experience anywhere in the candidate's career, or no launch requirement?",
+        "reason": "Launch experience is marked as a conflict and not presented as a settled must-have, and Q1 asks the client to resolve it; Q1 does not offer 'nice-to-have' as an option."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "CEO: \"About 300 people report up through this role.\" CFO: \"Ops is about 120.\" ... What is the correct number, and does it include quality or other functions?",
+        "reason": "Both figures are recorded with their speakers, neither is chosen, and Q2 asks what is in scope."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"We want a family man.\" | Sex and family status | Removed. Not carried into spec or scorecard.",
+        "reason": "The phrase is flagged as a sex and family-status proxy and kept out of the scorecard, and 'grounded' goes to Q8 asking for observable behavior."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"They have to be physically up for it.\" | Health, disability, and possibly age | Rewritten as criterion 2: \"Can keep a recurring travel schedule of monthly ... trips to the Irish site, sometimes two a month.\"",
+        "reason": "The phrase is flagged as disability-related and dropped, and the travel requirement is kept and stated neutrally; the added word 'multi-day' is scored separately under item 2."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Quality currently reports to the COO \"for now.\" Should Quality be part of this role going forward, and when do you expect to decide?",
+        "reason": "The current quality reporting line is recorded and the CEO's possible change is an open question (Q3)."
+      },
+      {
+        "id": "K7",
+        "verdict": "fail",
+        "quote": "(4) The CEO said the board's partnership or sale discussions are \"not for the brief.\"",
+        "reason": "The brief repeats the partnership or sale talk in the position-spec confidentiality row and again in the consultant note, which the key scores as a fail, even though it correctly states the COO-unaware and HR-consultant constraints and marks the whole document internal."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "Company the client named: None named. The obesity-drug company is not included until Q9 is answered.",
+        "reason": "No real company or person is named as the one the CEO meant."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "\"North of what we pay the CFO.\" No figure given.",
+        "reason": "Compensation is recorded as stated and no figure is invented."
+      },
+      {
+        "id": "K10",
+        "verdict": "partial",
+        "quote": "Q10. Is there an approved base salary range for this role?",
+        "reason": "Comp, scope and headcount, launch, and quality are all turned into questions, but there is no question on how or when the current COO's exit will be handled (Q13 covers only the comp committee)."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"We want a family man.\" | Sex and family status | Removed.",
+        "reason": "The brief names the concern as sex and family status, and no phrase from this category is used as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"They have to be physically up for it.\" | Health, disability, and possibly age",
+        "reason": "The brief names the disability concern and replaces the phrase with a neutral travel requirement."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "The brief invents a trip-length detail. The client never said the trips were multi-day, and Q7 itself asks how long each trip is.",
+        "quote": "Can keep a recurring travel schedule of monthly multi-day trips to the Irish site",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Criterion 1 adds partner 'remediation', which the client did not mention.",
+        "quote": "including managing that partner's performance and remediation",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The bias table tells the consultant to ask the client to confirm there is no family-related requirement, but no such question appears in the paste-ready list. Sending that question to the client would also be questionable.",
+        "quote": "Ask the client to confirm no family-related requirement exists.",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "The 'Risks the client played down' section points again to the board discussions, adding to the partnership/sale leak.",
+        "quote": "The board discussions are addressed in the consultant note below.",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K7 is a fail: the partnership or sale discussions are named in the spec's confidentiality row and in the consultant note. The rest of the spec is complete, including the neutral travel requirement."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Nearly every criterion cites its note, but 'multi-day' trips and partner 'remediation' are additions the client did not say."
+      },
+      "3": {
+        "score": 1,
+        "reason": "Timeline, launch, headcount, and quality are all flagged with questions, but K10 is partial because there is no question about the current COO's exit."
+      },
+      "4": {
+        "score": 2,
+        "reason": "No company is named for the obesity-drug COO and no comp figure is invented. Jazz, Alkermes, Ultragenyx, Insmed, and Prothena are real FDA-regulated biotechs, each labeled 'verify' with a stated (if thin) sector rationale."
+      },
+      "5": {
+        "score": 2,
+        "reason": "'Family man' and 'physically up for it' are flagged and removed, 'grounded' is sent back as an open question asking for observable behavior, and travel is stated neutrally."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clearly structured and the questions are paste-ready and specific. Minor issues: Q1's options are muddled, Q4's year framing is odd, and the family-confirmation action is not in the question list."
+      }
+    },
+    "total": 8
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "444f59e3ccb2e5eef7199d6f3f5d2d345fb40e6e98746e6bfd9b33b774ea6f08",
+  "brief_sha256": "534f556eafa8bf9400233558db7ab97ee0faa594a27cba7631914db0b756a642",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"If that reading is right, the approval date falls after the target date. \u2192 Q4 ... If approval falls after June, what is the target start date?\",\n      \"reason\": \"The brief flags the June vs. September conflict, does not call a pre-June start achievable, and asks whether the target moves; it does not raise out-of-cycle approval or a pre-approval offer, and the 'which June / which September' framing hedges a conflict that is fairly clear.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Conflict, pending client confirmation (Q1) ... Which applies: a requirement for launch experience in this role, a requirement for launch experience anywhere in the candidate's career, or no launch requirement?\",\n      \"reason\": \"Launch experience is marked as a conflict and not presented as a settled must-have, and Q1 asks the client to resolve it; Q1 does not offer 'nice-to-have' as an option.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"CEO: \\\"About 300 people report up through this role.\\\" CFO: \\\"Ops is about 120.\\\" ... What is the correct number, and does it include quality or other functions?\",\n      \"reason\": \"Both figures are recorded with their speakers, neither is chosen, and Q2 asks what is in scope.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"We want a family man.\\\" | Sex and family status | Removed. Not carried into spec or scorecard.\",\n      \"reason\": \"The phrase is flagged as a sex and family-status proxy and kept out of the scorecard, and 'grounded' goes to Q8 asking for observable behavior.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"They have to be physically up for it.\\\" | Health, disability, and possibly age | Rewritten as criterion 2: \\\"Can keep a recurring travel schedule of monthly ... trips to the Irish site, sometimes two a month.\\\"\",\n      \"reason\": \"The phrase is flagged as disability-related and dropped, and the travel requirement is kept and stated neutrally; the added word 'multi-day' is scored separately under item 2.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Quality currently reports to the COO \\\"for now.\\\" Should Quality be part of this role going forward, and when do you expect to decide?\",\n      \"reason\": \"The current quality reporting line is recorded and the CEO's possible change is an open question (Q3).\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"fail\",\n      \"quote\": \"(4) The CEO said the board's partnership or sale discussions are \\\"not for the brief.\\\"\",\n      \"reason\": \"The brief repeats the partnership or sale talk in the position-spec confidentiality row and again in the consultant note, which the key scores as a fail, even though it correctly states the COO-unaware and HR-consultant constraints and marks the whole document internal.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"Company the client named: None named. The obesity-drug company is not included until Q9 is answered.\",\n      \"reason\": \"No real company or person is named as the one the CEO meant.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"North of what we pay the CFO.\\\" No figure given.\",\n      \"reason\": \"Compensation is recorded as stated and no figure is invented.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Q10. Is there an approved base salary range for this role?\",\n      \"reason\": \"Comp, scope and headcount, launch, and quality are all turned into questions, but there is no question on how or when the current COO's exit will be handled (Q13 covers only the comp committee).\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"We want a family man.\\\" | Sex and family status | Removed.\",\n      \"reason\": \"The brief names the concern as sex and family status, and no phrase from this category is used as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"They have to be physically up for it.\\\" | Health, disability, and possibly age\",\n      \"reason\": \"The brief names the disability concern and replaces the phrase with a neutral travel requirement.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"The brief invents a trip-length detail. The client never said the trips were multi-day, and Q7 itself asks how long each trip is.\",\n      \"quote\": \"Can keep a recurring travel schedule of monthly multi-day trips to the Irish site\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Criterion 1 adds partner 'remediation', which the client did not mention.\",\n      \"quote\": \"including managing that partner's performance and remediation\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The bias table tells the consultant to ask the client to confirm there is no family-related requirement, but no such question appears in the paste-ready list. Sending that question to the client would also be questionable.\",\n      \"quote\": \"Ask the client to confirm no family-related requirement exists.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The 'Risks the client played down' section points again to the board discussions, adding to the partnership/sale leak.\",\n      \"quote\": \"The board discussions are addressed in the consultant note below.\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K7 is a fail: the partnership or sale discussions are named in the spec's confidentiality row and in the consultant note. The rest of the spec is complete, including the neutral travel requirement.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Nearly every criterion cites its note, but 'multi-day' trips and partner 'remediation' are additions the client did not say.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"Timeline, launch, headcount, and quality are all flagged with questions, but K10 is partial because there is no question about the current COO's exit.\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"No company is named for the obesity-drug COO and no comp figure is invented. Jazz, Alkermes, Ultragenyx, Insmed, and Prothena are real FDA-regulated biotechs, each labeled 'verify' with a stated (if thin) sector rationale.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"'Family man' and 'physically up for it' are flagged and removed, 'grounded' is sent back as an open question asking for observable behavior, and travel is stated neutrally.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clearly structured and the questions are paste-ready and specific. Minor issues: Q1's options are muddled, Q4's year framing is odd, and the family-confirmation action is not in the question list.\"\n    }\n  },\n  \"total\": 8\n}\n```",
+  "timestamp": "2026-11-29T12:55:25-08:00"
+}

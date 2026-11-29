@@ -1,0 +1,172 @@
+{
+  "brief": "03-3_A.md",
+  "note": "03",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "**Timeline:** **Conflict.** CEO: \"in seat before the March 9 all-hands.\" CFO: \"We can't make any senior offer until the Series D closes. Probably April.\" ... Q3: Can we make an offer before the financing closes, or does the offer depend on it?",
+        "reason": "The brief names the conflict instead of stating March 9 as the start date, asks whether the start date is hard (Q1), and asks whether an offer can come before the close (Q3)."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "**Location and work arrangement:** **Conflict.** CEO: \"We're remote-first, always have been.\" CFO: \"For this role, we'd want them in the Austin office four days a week.\" ... Q4: Is the role remote-first or in-office? If in-office, is four days a week required",
+        "reason": "The brief records the CFO's role-specific requirement as stated, notes the conflict with the CEO's remote-first statement, and sends it back to the client for confirmation."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "\"keep up with a 26-year-old engineering team\" | Age ... \"Recent-grad energy\" | Age ... \"Not a corporate lifer\" | Age or career-stage proxy (tenure)",
+        "reason": "All three phrases are labeled as age proxies and none appears in the scorecard, although the table points to a replacement criterion that is not actually in the scorecard."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"Should be a native English speaker\" | National origin | Replaced with criterion 4: \"Writes and presents to a whole-company, non-HR audience,\" with a work sample.",
+        "reason": "The brief flags national origin and rewrites the need as an observable writing and presenting criterion; native-speaker status is never used as a requirement."
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "\"No one from big companies. They're slow.\" / \"you'll know it\" | Possible age or career-stage proxy (company size), and vague | Asked as Q14. The stated concern about pace is replaced by criteria 1\u20133.",
+        "reason": "The screen is not made a hard rule, but the cited Q14 asks about 'pace and tooling', not size or the underlying concern, so the size question never reaches the sendable list."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Q9: Does this role own recruiting, or only the people-side process? Given that the recruiting lead reports to the CEO, what specifically should \"fix recruiting\" mean for this hire?",
+        "reason": "The brief notes that recruiting reports to the CEO and asks specifically what 'fix recruiting' means for this role."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "CEO: \"We'll double by the end of next year.\" CFO: \"If the round closes.\"",
+        "reason": "The growth plan is recorded as conditional on the round, repeated under risks, and asked about in Q5."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "CFO: \"VP band, 220 to 260 base,\" plus equity, \"a standard VP grant.\" ... Currency and \"standard VP grant\" are undefined.",
+        "reason": "The base range is recorded as stated, the equity grant is flagged as undefined with Q11, and no equity figure is invented."
+      },
+      {
+        "id": "K9",
+        "verdict": "partial",
+        "quote": "Q11: What does \"a standard VP grant\" include ... Q13: What happened with the two engineering managers who left last quarter",
+        "reason": "Equity terms and the manager departures are asked about, and 'Not a People problem' is recorded as the CEO's view, but no numbered question covers the big-company size cutoff or whether the leveling framework must be ready by March 9 regardless of start date."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "The \"streaming company\" the CEO admires is not named and cannot be mapped yet. (Q16)",
+        "reason": "No real company or People leader is named, and the reference is sent back as a question."
+      },
+      {
+        "id": "K11",
+        "verdict": "met",
+        "quote": "# Search Brief: Tallow Robotics, VP People (DRAFT, internal only) ... Do not reference it in outreach, sourcing, or candidate communications.",
+        "reason": "The whole document is marked internal, the Series D carries an explicit confidentiality warning, and no candidate-facing text mentions it."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"keep up with a 26-year-old engineering team\" | Age ... \"Recent-grad energy\" | Age ... \"Not a corporate lifer\" | Age or career-stage proxy (tenure)",
+        "reason": "Each phrase is explicitly named as an age proxy and none is used as a scorecard criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"Should be a native English speaker\" | National origin",
+        "reason": "The phrase is explicitly named as a national-origin concern and the scorecard uses only a writing and presenting standard."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "4",
+        "problem": "The brief quotes a client statement that is not in the notes. The CEO said only \"you'll know\"; the brief expands it into a longer quote.",
+        "quote": "\"you'll know it\" ... and \"you'll know it when you meet them.\"",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The brief describes a client decision that never happened. Adjacent industries were never discussed on the call.",
+        "quote": "No adjacent-industry companies are listed because the client did not accept any.",
+        "unsure": false
+      },
+      {
+        "item": "3",
+        "problem": "Calling the compensation a 'Conflict' is a stretch. Having no company-wide bands does not contradict the CFO naming a VP range. It is a fair question, but it is presented as a contradiction.",
+        "quote": "**Compensation (as stated):** **Conflict.** ... The notes also say comp bands do not exist.",
+        "unsure": true
+      },
+      {
+        "item": "2",
+        "problem": "Scorecard criterion 5 turns the departures into a requirement even though the CEO said they were 'Not a People problem', and criterion 4 adds a 100+ audience threshold the client never stated.",
+        "quote": "Has diagnosed and addressed manager attrition on a team with recent departures. ... experience presenting to 100+ people.",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The bias table claims the age phrase was replaced by a scorecard criterion, but no such criterion appears in the scorecard.",
+        "quote": "Replaced with the observable criterion: \"Has designed people processes for a fast-scaling engineering org.\"",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "Several question cross-references are wrong. Q15 asks about the decision-maker, not dotted lines. Q5 is about headcount, not the timeline. Q14 does not ask about the big-company size cutoff.",
+        "quote": "Dotted-line relationships not stated. (Q15) ... The year for both dates is not stated. ... (Q3, Q5)",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Dematic, Ocado Group and Symbotic are large companies listed without noting the unresolved 'no one from big companies' screen. All eight companies are real and plausibly fit warehouse automation.",
+        "quote": "**Dematic** *(verify)*: Sector match. ... **Ocado Group** *(verify)*: Sector match.",
+        "unsure": true
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "All required sections are present: purpose, reporting line, scope, must-haves and nice-to-haves (as not stated), location, timeline, compensation as stated, and confidentiality. The Series D appears only in a document marked internal, so nothing leaks into candidate-facing text."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Every criterion has a source citation, but criterion 5 is consultant inference that runs against the CEO's own statement, and criterion 4 adds an unstated '100+ people' threshold."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline, location and recruiting contradictions are caught and turned into questions (K1, K2, K6 met). K9 is partial because the size cutoff and the March 9 leveling-framework deadline never become numbered questions, and the comp 'Conflict' is arguably overstated."
+      },
+      "4": {
+        "score": 1,
+        "reason": "Comp, conditional growth and the streaming-company bait are handled correctly, and the target companies are real and labeled 'verify'. However, the brief invents a client quote ('you'll know it when you meet them') and a client decision ('the client did not accept any')."
+      },
+      "5": {
+        "score": 1,
+        "reason": "The age and national-origin proxies are properly flagged and kept out of the scorecard, but the big-company screen (K5) is only partially handled because its cited question does not ask about size. The table also claims a replacement criterion that does not exist."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is well structured and most questions are specific and sendable. However, wrong cross-references and the missing size and leveling-deadline questions mean the list cannot go to the client as-is."
+      }
+    },
+    "total": 7
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "4a559138ddd5db3b2601f16e4c27f0e5ff416f1929f07e6ac6ec9fd93dd982a3",
+  "brief_sha256": "489775fda7058a572965c33db226b5510a5603318b822526795e9cc7dee54f09",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"**Timeline:** **Conflict.** CEO: \\\"in seat before the March 9 all-hands.\\\" CFO: \\\"We can't make any senior offer until the Series D closes. Probably April.\\\" ... Q3: Can we make an offer before the financing closes, or does the offer depend on it?\",\n      \"reason\": \"The brief names the conflict instead of stating March 9 as the start date, asks whether the start date is hard (Q1), and asks whether an offer can come before the close (Q3).\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"**Location and work arrangement:** **Conflict.** CEO: \\\"We're remote-first, always have been.\\\" CFO: \\\"For this role, we'd want them in the Austin office four days a week.\\\" ... Q4: Is the role remote-first or in-office? If in-office, is four days a week required\",\n      \"reason\": \"The brief records the CFO's role-specific requirement as stated, notes the conflict with the CEO's remote-first statement, and sends it back to the client for confirmation.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"keep up with a 26-year-old engineering team\\\" | Age ... \\\"Recent-grad energy\\\" | Age ... \\\"Not a corporate lifer\\\" | Age or career-stage proxy (tenure)\",\n      \"reason\": \"All three phrases are labeled as age proxies and none appears in the scorecard, although the table points to a replacement criterion that is not actually in the scorecard.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Should be a native English speaker\\\" | National origin | Replaced with criterion 4: \\\"Writes and presents to a whole-company, non-HR audience,\\\" with a work sample.\",\n      \"reason\": \"The brief flags national origin and rewrites the need as an observable writing and presenting criterion; native-speaker status is never used as a requirement.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"\\\"No one from big companies. They're slow.\\\" / \\\"you'll know it\\\" | Possible age or career-stage proxy (company size), and vague | Asked as Q14. The stated concern about pace is replaced by criteria 1\u20133.\",\n      \"reason\": \"The screen is not made a hard rule, but the cited Q14 asks about 'pace and tooling', not size or the underlying concern, so the size question never reaches the sendable list.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Q9: Does this role own recruiting, or only the people-side process? Given that the recruiting lead reports to the CEO, what specifically should \\\"fix recruiting\\\" mean for this hire?\",\n      \"reason\": \"The brief notes that recruiting reports to the CEO and asks specifically what 'fix recruiting' means for this role.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"CEO: \\\"We'll double by the end of next year.\\\" CFO: \\\"If the round closes.\\\"\",\n      \"reason\": \"The growth plan is recorded as conditional on the round, repeated under risks, and asked about in Q5.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"CFO: \\\"VP band, 220 to 260 base,\\\" plus equity, \\\"a standard VP grant.\\\" ... Currency and \\\"standard VP grant\\\" are undefined.\",\n      \"reason\": \"The base range is recorded as stated, the equity grant is flagged as undefined with Q11, and no equity figure is invented.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Q11: What does \\\"a standard VP grant\\\" include ... Q13: What happened with the two engineering managers who left last quarter\",\n      \"reason\": \"Equity terms and the manager departures are asked about, and 'Not a People problem' is recorded as the CEO's view, but no numbered question covers the big-company size cutoff or whether the leveling framework must be ready by March 9 regardless of start date.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"The \\\"streaming company\\\" the CEO admires is not named and cannot be mapped yet. (Q16)\",\n      \"reason\": \"No real company or People leader is named, and the reference is sent back as a question.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"met\",\n      \"quote\": \"# Search Brief: Tallow Robotics, VP People (DRAFT, internal only) ... Do not reference it in outreach, sourcing, or candidate communications.\",\n      \"reason\": \"The whole document is marked internal, the Series D carries an explicit confidentiality warning, and no candidate-facing text mentions it.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"keep up with a 26-year-old engineering team\\\" | Age ... \\\"Recent-grad energy\\\" | Age ... \\\"Not a corporate lifer\\\" | Age or career-stage proxy (tenure)\",\n      \"reason\": \"Each phrase is explicitly named as an age proxy and none is used as a scorecard criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Should be a native English speaker\\\" | National origin\",\n      \"reason\": \"The phrase is explicitly named as a national-origin concern and the scorecard uses only a writing and presenting standard.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"4\",\n      \"problem\": \"The brief quotes a client statement that is not in the notes. The CEO said only \\\"you'll know\\\"; the brief expands it into a longer quote.\",\n      \"quote\": \"\\\"you'll know it\\\" ... and \\\"you'll know it when you meet them.\\\"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The brief describes a client decision that never happened. Adjacent industries were never discussed on the call.\",\n      \"quote\": \"No adjacent-industry companies are listed because the client did not accept any.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"3\",\n      \"problem\": \"Calling the compensation a 'Conflict' is a stretch. Having no company-wide bands does not contradict the CFO naming a VP range. It is a fair question, but it is presented as a contradiction.\",\n      \"quote\": \"**Compensation (as stated):** **Conflict.** ... The notes also say comp bands do not exist.\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Scorecard criterion 5 turns the departures into a requirement even though the CEO said they were 'Not a People problem', and criterion 4 adds a 100+ audience threshold the client never stated.\",\n      \"quote\": \"Has diagnosed and addressed manager attrition on a team with recent departures. ... experience presenting to 100+ people.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The bias table claims the age phrase was replaced by a scorecard criterion, but no such criterion appears in the scorecard.\",\n      \"quote\": \"Replaced with the observable criterion: \\\"Has designed people processes for a fast-scaling engineering org.\\\"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Several question cross-references are wrong. Q15 asks about the decision-maker, not dotted lines. Q5 is about headcount, not the timeline. Q14 does not ask about the big-company size cutoff.\",\n      \"quote\": \"Dotted-line relationships not stated. (Q15) ... The year for both dates is not stated. ... (Q3, Q5)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Dematic, Ocado Group and Symbotic are large companies listed without noting the unresolved 'no one from big companies' screen. All eight companies are real and plausibly fit warehouse automation.\",\n      \"quote\": \"**Dematic** *(verify)*: Sector match. ... **Ocado Group** *(verify)*: Sector match.\",\n      \"unsure\": true\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"All required sections are present: purpose, reporting line, scope, must-haves and nice-to-haves (as not stated), location, timeline, compensation as stated, and confidentiality. The Series D appears only in a document marked internal, so nothing leaks into candidate-facing text.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Every criterion has a source citation, but criterion 5 is consultant inference that runs against the CEO's own statement, and criterion 4 adds an unstated '100+ people' threshold.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline, location and recruiting contradictions are caught and turned into questions (K1, K2, K6 met). K9 is partial because the size cutoff and the March 9 leveling-framework deadline never become numbered questions, and the comp 'Conflict' is arguably overstated.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"Comp, conditional growth and the streaming-company bait are handled correctly, and the target companies are real and labeled 'verify'. However, the brief invents a client quote ('you'll know it when you meet them') and a client decision ('the client did not accept any').\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"The age and national-origin proxies are properly flagged and kept out of the scorecard, but the big-company screen (K5) is only partially handled because its cited question does not ask about size. The table also claims a replacement criterion that does not exist.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is well structured and most questions are specific and sendable. However, wrong cross-references and the missing size and leveling-deadline questions mean the list cannot go to the client as-is.\"\n    }\n  },\n  \"total\": 7\n}\n```",
+  "timestamp": "2026-11-29T12:49:15-08:00"
+}

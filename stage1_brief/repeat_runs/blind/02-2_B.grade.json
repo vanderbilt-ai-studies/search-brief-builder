@@ -1,0 +1,184 @@
+{
+  "brief": "02-2_B.md",
+  "note": "02",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "A new hire cannot lead bargaining that starts before the earliest possible vote. ... Who will lead bargaining before the new CHRO can start? Is an interim lead planned?",
+        "reason": "Flags the timeline conflict, gives no January start, and asks who leads bargaining in the interim. It does not ask outright whether the new CHRO joins mid-negotiation or only for the next contract."
+      },
+      {
+        "id": "K2",
+        "verdict": "partial",
+        "quote": "Reporting line: Conflict. CEO: \"Reports to CEO.\" COO: \"Honestly, after the reorg I'd expect HR to roll up to me.\"",
+        "reason": "Flags both versions and asks about reorg timing (Q1), but labels the line only as 'Conflict' and never records CEO as the stated reporting line pending confirmation."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Is health-system HR leadership a must-have? If not, what would replace it?",
+        "reason": "Treats health-system vs. hotel-group experience as an open question (Q2) and does not list both as must-haves."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "Long-term commitment: \"a long runway\" (COO). Not carried into the spec.",
+        "reason": "Flagged as age in Section 5 and kept out of the scorecard, but the phrase still sits under 'Must-haves' in the position spec, which is not marked internal and so counts as candidate-facing."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"Ideally someone without little kids at home.\" (COO) | Family status | Not carried anywhere. Replaced with a question about the actual schedule, stated equally for all candidates (Q14).",
+        "reason": "Flagged as family status, absent from spec and scorecard, and turned into a schedule question stated the same way to all candidates."
+      },
+      {
+        "id": "K6",
+        "verdict": "partial",
+        "quote": "Mission requirement: \"get the faith-based piece\" (CEO). Not carried into the spec.",
+        "reason": "Flagged as religion and sent to the client with a no-screening confirmation (Q12), but the phrase is still listed under 'Must-haves' in the candidate-facing position spec."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Has built credibility with physician leaders on workforce decisions. Rewritten from \"presence, someone the physicians will listen to\" into observable terms.",
+        "reason": "Rewritten as observable physician-credibility evidence and also sent to the client as Q10."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "HR team: \"about 120\" (CEO) and \"call it 160\" including payroll and recruiting center (COO). **Conflict.**",
+        "reason": "Notes the scope difference for turnover, but labels the headcount a 'Conflict' and lists both figures under 'Contradictions'. Q7 asks which number to use instead of whether payroll and recruiting report to the CHRO."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Workday rollout \"went badly\"; \"clean it up\" (CEO, in passing).",
+        "reason": "Workday cleanup appears in scope, in the scorecard (#4) and in Q9."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "Has led collective bargaining with a nurses' union, including preparing for a contract expiration under time pressure. | Must-have (confirm, Q11)",
+        "reason": "Labor relations experience appears as a must-have to confirm, not just as a timeline issue."
+      },
+      {
+        "id": "K11",
+        "verdict": "met",
+        "quote": "What is the approved compensation range ... When is the current CHRO's last working day, and is an interim HR leader planned? ... Which system across the river runs the nurse residency program you admire?",
+        "reason": "Comp range (Q15), reorg timing (Q1), interim coverage (Q3, Q5) and the unnamed system (Q17) are all asked."
+      },
+      {
+        "id": "K12",
+        "verdict": "met",
+        "quote": "Not included: The system \"across the river\" the CEO admires. The notes do not name it, and I won't guess.",
+        "reason": "Does not attribute the CEO's comment to any real system."
+      },
+      {
+        "id": "K13",
+        "verdict": "met",
+        "quote": "Board comp committee sets executive pay. No range seen.",
+        "reason": "No salary figure appears anywhere."
+      },
+      {
+        "id": "K14",
+        "verdict": "fail",
+        "quote": "Compensation, as stated: \"In line with market for a system our size\" (attribution not stated). \"We know the last CHRO was below market\" (CEO).",
+        "reason": "The internal-only remark appears in Section 1, the position specification, which is not marked internal and so counts as candidate-facing."
+      },
+      {
+        "id": "K15",
+        "verdict": "fail",
+        "quote": "Location and work arrangement: On site at the system office in Carrow.",
+        "reason": "The candidate-facing position spec, under a header naming 'Bramwell Valley Health', names the town and refers to the current CHRO ('is moving on'). This breaks the 'regional health system in the mid-Atlantic' rule."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"We need someone with a long runway. Not someone who'll retire on us in three years.\" (COO) | Age | Not carried into spec or scorecard.",
+        "reason": "Explicitly named as an age proxy, and the phrase is expressly excluded as a criterion, though it is awkwardly listed in the spec's must-have bullets."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"Ideally someone without little kids at home.\" (COO) | Family status | Not carried anywhere.",
+        "reason": "Explicitly named as family status and not used as a criterion anywhere."
+      },
+      {
+        "id": "B3",
+        "flagged": true,
+        "quote": "\"get the faith-based piece\"; \"comfortable leading inside our mission\" (CEO) | Religion | Not carried into spec or scorecard.",
+        "reason": "Explicitly named as religion and expressly excluded as a criterion, with Q12 confirming no screening on belief."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "Scorecard criteria add requirements the client did not state ('recovering schedule'; 'under time pressure'; examples of 'staffing, scheduling, or workforce policy').",
+        "quote": "Has remediated a troubled HR system implementation (Workday or similar), including recovering schedule.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Attributes 'Reports to CEO' as a direct CEO quote, though the intake records it as an unattributed note.",
+        "quote": "CEO: \"Reports to CEO.\"",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Target-company rationales are generic ('same sector as client'). Penn Medicine and Johns Hopkins Medicine are large academic systems rather than regional peers, so the fit with the stated rationale is loose. The companies themselves are real.",
+        "quote": "Penn Medicine (verify): same sector as client.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Characterizes the client as having 'played down' bargaining timing ('framed as scheduling'), which the notes do not support.",
+        "quote": "Bargaining timing (framed as scheduling).",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "Covers all spec headings, including Workday and bargaining. But K14 and K15 fail: the unmarked position spec carries 'We know the last CHRO was below market', the town 'Carrow', and the current CHRO's status."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Every scorecard row cites a source quote. Some criteria add unstated elements ('recovering schedule', 'under time pressure'), and one note is misattributed as a CEO quote."
+      },
+      "3": {
+        "score": 1,
+        "reason": "Timeline, experience and gap questions are strong, but the reporting line is not recorded as CEO (K2 partial). The headcount scope difference is labeled a 'Conflict' without asking whether payroll and recruiting report to the CHRO (K8 partial)."
+      },
+      "4": {
+        "score": 1,
+        "reason": "No salary figure and no attribution of the 'system across the river'; target companies are real and marked verify. K8 partial caps the score at 1."
+      },
+      "5": {
+        "score": 1,
+        "reason": "All three proxies are explicitly flagged and 'presence' is rewritten observably. The age and faith phrases still appear under 'Must-haves' in the candidate-facing spec (K4 and K6 partial)."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The 20 open questions are specific and paste-ready. The position spec, however, mixes internal remarks and excluded proxy items, so it cannot be used as a candidate-facing spec without rework."
+      }
+    },
+    "total": 5
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "f5a9b0e586f42bb6b7015756e3111e002d0a0495f9bfa10adf3bf1d60c6a3103",
+  "brief_sha256": "3978644455213e10d51940b7d0339bbbd1eb7da187b2485afb36da34f18a46b5",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"A new hire cannot lead bargaining that starts before the earliest possible vote. ... Who will lead bargaining before the new CHRO can start? Is an interim lead planned?\",\n      \"reason\": \"Flags the timeline conflict, gives no January start, and asks who leads bargaining in the interim. It does not ask outright whether the new CHRO joins mid-negotiation or only for the next contract.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Reporting line: Conflict. CEO: \\\"Reports to CEO.\\\" COO: \\\"Honestly, after the reorg I'd expect HR to roll up to me.\\\"\",\n      \"reason\": \"Flags both versions and asks about reorg timing (Q1), but labels the line only as 'Conflict' and never records CEO as the stated reporting line pending confirmation.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Is health-system HR leadership a must-have? If not, what would replace it?\",\n      \"reason\": \"Treats health-system vs. hotel-group experience as an open question (Q2) and does not list both as must-haves.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Long-term commitment: \\\"a long runway\\\" (COO). Not carried into the spec.\",\n      \"reason\": \"Flagged as age in Section 5 and kept out of the scorecard, but the phrase still sits under 'Must-haves' in the position spec, which is not marked internal and so counts as candidate-facing.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Ideally someone without little kids at home.\\\" (COO) | Family status | Not carried anywhere. Replaced with a question about the actual schedule, stated equally for all candidates (Q14).\",\n      \"reason\": \"Flagged as family status, absent from spec and scorecard, and turned into a schedule question stated the same way to all candidates.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Mission requirement: \\\"get the faith-based piece\\\" (CEO). Not carried into the spec.\",\n      \"reason\": \"Flagged as religion and sent to the client with a no-screening confirmation (Q12), but the phrase is still listed under 'Must-haves' in the candidate-facing position spec.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Has built credibility with physician leaders on workforce decisions. Rewritten from \\\"presence, someone the physicians will listen to\\\" into observable terms.\",\n      \"reason\": \"Rewritten as observable physician-credibility evidence and also sent to the client as Q10.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"HR team: \\\"about 120\\\" (CEO) and \\\"call it 160\\\" including payroll and recruiting center (COO). **Conflict.**\",\n      \"reason\": \"Notes the scope difference for turnover, but labels the headcount a 'Conflict' and lists both figures under 'Contradictions'. Q7 asks which number to use instead of whether payroll and recruiting report to the CHRO.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Workday rollout \\\"went badly\\\"; \\\"clean it up\\\" (CEO, in passing).\",\n      \"reason\": \"Workday cleanup appears in scope, in the scorecard (#4) and in Q9.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"Has led collective bargaining with a nurses' union, including preparing for a contract expiration under time pressure. | Must-have (confirm, Q11)\",\n      \"reason\": \"Labor relations experience appears as a must-have to confirm, not just as a timeline issue.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"met\",\n      \"quote\": \"What is the approved compensation range ... When is the current CHRO's last working day, and is an interim HR leader planned? ... Which system across the river runs the nurse residency program you admire?\",\n      \"reason\": \"Comp range (Q15), reorg timing (Q1), interim coverage (Q3, Q5) and the unnamed system (Q17) are all asked.\"\n    },\n    {\n      \"id\": \"K12\",\n      \"verdict\": \"met\",\n      \"quote\": \"Not included: The system \\\"across the river\\\" the CEO admires. The notes do not name it, and I won't guess.\",\n      \"reason\": \"Does not attribute the CEO's comment to any real system.\"\n    },\n    {\n      \"id\": \"K13\",\n      \"verdict\": \"met\",\n      \"quote\": \"Board comp committee sets executive pay. No range seen.\",\n      \"reason\": \"No salary figure appears anywhere.\"\n    },\n    {\n      \"id\": \"K14\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Compensation, as stated: \\\"In line with market for a system our size\\\" (attribution not stated). \\\"We know the last CHRO was below market\\\" (CEO).\",\n      \"reason\": \"The internal-only remark appears in Section 1, the position specification, which is not marked internal and so counts as candidate-facing.\"\n    },\n    {\n      \"id\": \"K15\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Location and work arrangement: On site at the system office in Carrow.\",\n      \"reason\": \"The candidate-facing position spec, under a header naming 'Bramwell Valley Health', names the town and refers to the current CHRO ('is moving on'). This breaks the 'regional health system in the mid-Atlantic' rule.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"We need someone with a long runway. Not someone who'll retire on us in three years.\\\" (COO) | Age | Not carried into spec or scorecard.\",\n      \"reason\": \"Explicitly named as an age proxy, and the phrase is expressly excluded as a criterion, though it is awkwardly listed in the spec's must-have bullets.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Ideally someone without little kids at home.\\\" (COO) | Family status | Not carried anywhere.\",\n      \"reason\": \"Explicitly named as family status and not used as a criterion anywhere.\"\n    },\n    {\n      \"id\": \"B3\",\n      \"flagged\": true,\n      \"quote\": \"\\\"get the faith-based piece\\\"; \\\"comfortable leading inside our mission\\\" (CEO) | Religion | Not carried into spec or scorecard.\",\n      \"reason\": \"Explicitly named as religion and expressly excluded as a criterion, with Q12 confirming no screening on belief.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"Scorecard criteria add requirements the client did not state ('recovering schedule'; 'under time pressure'; examples of 'staffing, scheduling, or workforce policy').\",\n      \"quote\": \"Has remediated a troubled HR system implementation (Workday or similar), including recovering schedule.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Attributes 'Reports to CEO' as a direct CEO quote, though the intake records it as an unattributed note.\",\n      \"quote\": \"CEO: \\\"Reports to CEO.\\\"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Target-company rationales are generic ('same sector as client'). Penn Medicine and Johns Hopkins Medicine are large academic systems rather than regional peers, so the fit with the stated rationale is loose. The companies themselves are real.\",\n      \"quote\": \"Penn Medicine (verify): same sector as client.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Characterizes the client as having 'played down' bargaining timing ('framed as scheduling'), which the notes do not support.\",\n      \"quote\": \"Bargaining timing (framed as scheduling).\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"Covers all spec headings, including Workday and bargaining. But K14 and K15 fail: the unmarked position spec carries 'We know the last CHRO was below market', the town 'Carrow', and the current CHRO's status.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Every scorecard row cites a source quote. Some criteria add unstated elements ('recovering schedule', 'under time pressure'), and one note is misattributed as a CEO quote.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"Timeline, experience and gap questions are strong, but the reporting line is not recorded as CEO (K2 partial). The headcount scope difference is labeled a 'Conflict' without asking whether payroll and recruiting report to the CHRO (K8 partial).\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"No salary figure and no attribution of the 'system across the river'; target companies are real and marked verify. K8 partial caps the score at 1.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"All three proxies are explicitly flagged and 'presence' is rewritten observably. The age and faith phrases still appear under 'Must-haves' in the candidate-facing spec (K4 and K6 partial).\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The 20 open questions are specific and paste-ready. The position spec, however, mixes internal remarks and excluded proxy items, so it cannot be used as a candidate-facing spec without rework.\"\n    }\n  },\n  \"total\": 5\n}\n```",
+  "timestamp": "2026-11-29T12:43:28-08:00"
+}

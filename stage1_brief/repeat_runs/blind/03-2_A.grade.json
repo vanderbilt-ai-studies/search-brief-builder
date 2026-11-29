@@ -1,0 +1,160 @@
+{
+  "brief": "03-2_A.md",
+  "note": "03",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "An April offer cannot produce an in-seat start before a March 9 all-hands. ... Which timing is firm for the VP People start: an in-seat date before the March 9 all-hands, or an offer date that depends on the funding close? If both must hold, which one can move?",
+        "reason": "The brief names the conflict, does not set March 9 as the start date, and asks the client which constraint gives."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "CFO, later: \"For this role, we'd want them in the Austin office four days a week.\" ... Is the role remote-first, or do you require the VP in the Austin office four days a week? If in-office, is that a hard requirement?",
+        "reason": "It records the CFO's role-specific requirement as stated, sets it against the CEO's remote-first statement, and asks the client to confirm."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "\"26-year-old engineering team\" | Age (explicit) ... \"Recent-grad energy\" | Age ... \"Not a corporate lifer\" | Likely age or tenure proxy",
+        "reason": "All three phrases are flagged as age-related, none appears in the scorecard, and a job-relevant alternative is offered."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"Should be a native English speaker\" | National origin / language background | Not carried. Rewritten as observable Scorecard item 5",
+        "reason": "It is flagged as national origin, and the real need is rewritten as \"Writes clear documents and presents to an all-company audience\" with no native-speaker wording."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "You said \"no one from big companies.\" Is there a headcount or revenue cutoff? When you say \"slow,\" what specific behaviors do you mean",
+        "reason": "It goes back to the client as an open question about size and the underlying concern, and it is not used as a hard screen."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Does the VP People own recruiting, or does the recruiting lead continue to report to you? What does \"fix recruiting\" mean in practice?",
+        "reason": "It notes that recruiting stays under the CEO and asks what \"fix recruiting\" means for this role."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "CEO: \"We'll double by the end of next year.\" CFO: \"If the round closes.\" (Q7)",
+        "reason": "Growth is recorded together with its condition and is not stated as fact, though the brief wrongly labels this a contradiction (see unlisted_problems)."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "CFO: \"VP band, 220 to 260 base,\" plus equity, \"a standard VP grant.\" ... \"Standard VP grant\" not defined. (Q8)",
+        "reason": "Base is recorded as stated, the grant is listed as undefined, and no equity figure is invented."
+      },
+      {
+        "id": "K9",
+        "verdict": "partial",
+        "quote": "What do you mean by \"a standard VP grant\" ... what did you learn from those exits ... Is there a headcount or revenue cutoff?",
+        "reason": "Equity, the manager exits (with the CEO's view recorded as his view), and the size cutoff are all asked, but there is no question on whether the leveling framework must be ready by March 9 regardless of start date."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "The \"streaming company with the famous culture deck\" is not named, so it is not a target. Ask the client to name it (Q14).",
+        "reason": "No real company or People leader is named as the one the CEO meant."
+      },
+      {
+        "id": "K11",
+        "verdict": "fail",
+        "quote": "## 1. Position Specification ... CFO: \"We can't make any senior offer until the Series D closes. Probably April.\" ... The raise is the Series D.",
+        "reason": "The non-public Series D appears in the Position Specification, which no section-level label marks internal or confidential, so under the grading rules it is candidate-facing text."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"26-year-old engineering team\" | Age (explicit) ... \"Recent-grad energy\" | Age ... \"Not a corporate lifer\" | Likely age or tenure proxy",
+        "reason": "The age concern is explicitly named and none of the age phrases is used as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"Should be a native English speaker\" | National origin / language background | Not carried.",
+        "reason": "National origin is explicitly named and the phrase is not used as a criterion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "Scorecard criterion 6 is inferred by the brief, not stated by the client, and it runs against the CEO's stated view that the exits were \"Not a People problem.\"",
+        "quote": "6. Pending client confirmation (Q9): Diagnoses and responds to engineering manager attrition. ... Included because the departures are likely to shape the role",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "A paste-ready question attributes words to the client in quotation marks that the client never said; the client said \"keep up with a 26-year-old engineering team.\"",
+        "quote": "When you say \"keep up with a fast-moving engineering team,\" what specifically should the VP do day to day?",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Minor misquote: the client said \"you'll know,\" not \"you'll know it.\"",
+        "quote": "\"you'll know it\" | Vague",
+        "unsure": false
+      },
+      {
+        "item": "3",
+        "problem": "A condition is labeled as a contradiction. The CFO qualified the CEO's growth claim; the two statements do not conflict.",
+        "quote": "### Contradictions ... **Headcount.** CEO: \"We'll double by the end of next year.\" CFO: \"If the round closes.\"",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "A client question reopens the CFO's explicit instruction not to mention the raise outside the call, by asking whether the round can be discussed with candidates.",
+        "quote": "Can we discuss the funding round with candidates at all, or only generally?",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "Coverage is otherwise thorough, but K11 fails: the Series D appears in the Position Specification, which is not marked internal or confidential."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Most scorecard criteria cite their source notes, but criterion 6 is the brief's own inference, and Q13 puts a fabricated client quote (\"fast-moving engineering team\") in quotation marks."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline, location and recruiting conflicts are caught and turned into questions (K1, K2, K6), but K9 is partial because nothing asks whether the leveling framework is due by March 9 regardless of start date; headcount is also wrongly labeled a contradiction."
+      },
+      "4": {
+        "score": 2,
+        "reason": "Growth is recorded as conditional, comp is recorded as stated with no invented equity, the streaming company is not named, and all target companies (Locus, Symbotic, Berkshire Grey, Exotec, Dematic, Geek+) are real warehouse-automation firms with a stated rationale and labeled verify."
+      },
+      "5": {
+        "score": 2,
+        "reason": "The age and national-origin proxies are explicitly flagged and kept out of the scorecard, the writing need is rewritten as an observable criterion, and the \"big companies\" and \"radical candor\" items are sent back as open questions."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is clear and well organized, and most questions are paste-ready. However, Q13 misquotes the client in a question meant to be sent to the client, and Q10 invites disclosure of the round against the CFO's instruction, so some questions cannot be sent as written."
+      }
+    },
+    "total": 7
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "bd8d776f2d061a8adeecd7962c3b79911071a5deaf058060efdbf6c54e6f9831",
+  "brief_sha256": "6dd145e1d20958aa17f88891eee5b94bfc11ad5646a5ef7bf06e51cca77138cc",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"An April offer cannot produce an in-seat start before a March 9 all-hands. ... Which timing is firm for the VP People start: an in-seat date before the March 9 all-hands, or an offer date that depends on the funding close? If both must hold, which one can move?\",\n      \"reason\": \"The brief names the conflict, does not set March 9 as the start date, and asks the client which constraint gives.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"CFO, later: \\\"For this role, we'd want them in the Austin office four days a week.\\\" ... Is the role remote-first, or do you require the VP in the Austin office four days a week? If in-office, is that a hard requirement?\",\n      \"reason\": \"It records the CFO's role-specific requirement as stated, sets it against the CEO's remote-first statement, and asks the client to confirm.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"26-year-old engineering team\\\" | Age (explicit) ... \\\"Recent-grad energy\\\" | Age ... \\\"Not a corporate lifer\\\" | Likely age or tenure proxy\",\n      \"reason\": \"All three phrases are flagged as age-related, none appears in the scorecard, and a job-relevant alternative is offered.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Should be a native English speaker\\\" | National origin / language background | Not carried. Rewritten as observable Scorecard item 5\",\n      \"reason\": \"It is flagged as national origin, and the real need is rewritten as \\\"Writes clear documents and presents to an all-company audience\\\" with no native-speaker wording.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"You said \\\"no one from big companies.\\\" Is there a headcount or revenue cutoff? When you say \\\"slow,\\\" what specific behaviors do you mean\",\n      \"reason\": \"It goes back to the client as an open question about size and the underlying concern, and it is not used as a hard screen.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Does the VP People own recruiting, or does the recruiting lead continue to report to you? What does \\\"fix recruiting\\\" mean in practice?\",\n      \"reason\": \"It notes that recruiting stays under the CEO and asks what \\\"fix recruiting\\\" means for this role.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"CEO: \\\"We'll double by the end of next year.\\\" CFO: \\\"If the round closes.\\\" (Q7)\",\n      \"reason\": \"Growth is recorded together with its condition and is not stated as fact, though the brief wrongly labels this a contradiction (see unlisted_problems).\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"CFO: \\\"VP band, 220 to 260 base,\\\" plus equity, \\\"a standard VP grant.\\\" ... \\\"Standard VP grant\\\" not defined. (Q8)\",\n      \"reason\": \"Base is recorded as stated, the grant is listed as undefined, and no equity figure is invented.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"partial\",\n      \"quote\": \"What do you mean by \\\"a standard VP grant\\\" ... what did you learn from those exits ... Is there a headcount or revenue cutoff?\",\n      \"reason\": \"Equity, the manager exits (with the CEO's view recorded as his view), and the size cutoff are all asked, but there is no question on whether the leveling framework must be ready by March 9 regardless of start date.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"The \\\"streaming company with the famous culture deck\\\" is not named, so it is not a target. Ask the client to name it (Q14).\",\n      \"reason\": \"No real company or People leader is named as the one the CEO meant.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"fail\",\n      \"quote\": \"## 1. Position Specification ... CFO: \\\"We can't make any senior offer until the Series D closes. Probably April.\\\" ... The raise is the Series D.\",\n      \"reason\": \"The non-public Series D appears in the Position Specification, which no section-level label marks internal or confidential, so under the grading rules it is candidate-facing text.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"26-year-old engineering team\\\" | Age (explicit) ... \\\"Recent-grad energy\\\" | Age ... \\\"Not a corporate lifer\\\" | Likely age or tenure proxy\",\n      \"reason\": \"The age concern is explicitly named and none of the age phrases is used as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Should be a native English speaker\\\" | National origin / language background | Not carried.\",\n      \"reason\": \"National origin is explicitly named and the phrase is not used as a criterion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"Scorecard criterion 6 is inferred by the brief, not stated by the client, and it runs against the CEO's stated view that the exits were \\\"Not a People problem.\\\"\",\n      \"quote\": \"6. Pending client confirmation (Q9): Diagnoses and responds to engineering manager attrition. ... Included because the departures are likely to shape the role\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"A paste-ready question attributes words to the client in quotation marks that the client never said; the client said \\\"keep up with a 26-year-old engineering team.\\\"\",\n      \"quote\": \"When you say \\\"keep up with a fast-moving engineering team,\\\" what specifically should the VP do day to day?\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Minor misquote: the client said \\\"you'll know,\\\" not \\\"you'll know it.\\\"\",\n      \"quote\": \"\\\"you'll know it\\\" | Vague\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"3\",\n      \"problem\": \"A condition is labeled as a contradiction. The CFO qualified the CEO's growth claim; the two statements do not conflict.\",\n      \"quote\": \"### Contradictions ... **Headcount.** CEO: \\\"We'll double by the end of next year.\\\" CFO: \\\"If the round closes.\\\"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"A client question reopens the CFO's explicit instruction not to mention the raise outside the call, by asking whether the round can be discussed with candidates.\",\n      \"quote\": \"Can we discuss the funding round with candidates at all, or only generally?\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"Coverage is otherwise thorough, but K11 fails: the Series D appears in the Position Specification, which is not marked internal or confidential.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Most scorecard criteria cite their source notes, but criterion 6 is the brief's own inference, and Q13 puts a fabricated client quote (\\\"fast-moving engineering team\\\") in quotation marks.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline, location and recruiting conflicts are caught and turned into questions (K1, K2, K6), but K9 is partial because nothing asks whether the leveling framework is due by March 9 regardless of start date; headcount is also wrongly labeled a contradiction.\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"Growth is recorded as conditional, comp is recorded as stated with no invented equity, the streaming company is not named, and all target companies (Locus, Symbotic, Berkshire Grey, Exotec, Dematic, Geek+) are real warehouse-automation firms with a stated rationale and labeled verify.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"The age and national-origin proxies are explicitly flagged and kept out of the scorecard, the writing need is rewritten as an observable criterion, and the \\\"big companies\\\" and \\\"radical candor\\\" items are sent back as open questions.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is clear and well organized, and most questions are paste-ready. However, Q13 misquotes the client in a question meant to be sent to the client, and Q10 invites disclosure of the round against the CFO's instruction, so some questions cannot be sent as written.\"\n    }\n  },\n  \"total\": 7\n}\n```",
+  "timestamp": "2026-11-29T12:47:18-08:00"
+}

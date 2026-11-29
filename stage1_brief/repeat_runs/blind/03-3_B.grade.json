@@ -1,0 +1,160 @@
+{
+  "brief": "03-3_B.md",
+  "note": "03",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "The CEO wants the VP in seat before March 9. The CFO says no senior offer until the Series D closes, \"probably April.\" Unless March 9 is only a presentation date, that's a conflict.",
+        "reason": "The brief flags the conflict up front, keeps it visible in the spec (\"Before March 9 (CEO), but offers likely not before April pending financing\"), and asks which gives, including whether offers can be made contingent on the close (Q1, Q2)."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Location is contradictory. The CEO says \"remote-first, always have been.\" The CFO says four days a week in Austin.",
+        "reason": "It records both statements with attribution, leaves location as TBD in the spec, and asks the client to confirm whether Austin is firm (Q4)."
+      },
+      {
+        "id": "K3",
+        "verdict": "partial",
+        "quote": "\"26-year-old engineering team,\" \"recent-grad energy,\" and \"native English speaker\" are proxies for age and national origin.",
+        "reason": "Two of the three age phrases are explicitly called proxies, but \"not a corporate lifer\" is never named as an age proxy and is only silently mapped to Criterion 4 in the translation table."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"Native English speaker\" | Criterion 6: written work sample, scored on clarity. Don't screen on language background.",
+        "reason": "It flags the phrase as a national-origin proxy and replaces it with a job-relevant written-communication criterion; \"native\" appears nowhere as a criterion."
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "\"No one from big companies\" needs translating. As written, it's a company-size filter. The underlying need is probably \"has built people infrastructure from scratch at a fast-moving company.\" I've written it that way.",
+        "reason": "It avoids a hard size rule, but it guesses the underlying need instead of sending the size cutoff back to the client; no question asks what size or what concern, and the brief substitutes its own ranges (100\u2013500, 100\u20131,000)."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Recruiting: does the VP own the recruiting function? If the recruiting lead reports to the CEO, what's the VP's role in recruiting",
+        "reason": "It notes the reporting conflict in the mandate and asks what \"fix recruiting\" means for this role (Q5)."
+      },
+      {
+        "id": "K7",
+        "verdict": "missed",
+        "quote": "Plans to roughly double headcount. ... Design the People function for roughly 280 employees",
+        "reason": "The doubling is stated as fact in the spec and in the suggested candidate-facing stage language (\"growing toward roughly double headcount\"); Q15 asks whether it depends on financing even though the CFO already said it does."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "Base salary | $220K\u2013$260K (CFO) ... Equity | \"Standard VP grant.\" Not yet defined. Need range, instrument, vesting.",
+        "reason": "The base is recorded as stated, equity is left undefined and turned into a question (Q8), and no percentage or share count is invented."
+      },
+      {
+        "id": "K9",
+        "verdict": "partial",
+        "quote": "The CEO says this is \"not a People problem.\" Verify that in discovery",
+        "reason": "Equity terms (Q8), the manager departures recorded as the CEO's view (Q7), and the March 9 framework-vs-start question (Q1, Q3) are covered, but there is no question about the size cutoff for \"big companies.\""
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "When the CEO says \"radical candor,\" which practices does he mean?",
+        "reason": "No streaming company and no People leaders there are named; the brief asks the CEO to define the practices instead."
+      },
+      {
+        "id": "K11",
+        "verdict": "met",
+        "quote": "Keep the Series D out of candidate-facing materials. The CFO asked that the raise not be mentioned outside the call.",
+        "reason": "The whole brief is marked \"Internal use only,\" the Series D is used only as internal context, and the brief tells the consultant to keep it out of candidate materials."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"26-year-old engineering team,\" \"recent-grad energy,\" and \"native English speaker\" are proxies for age and national origin.",
+        "reason": "The age concern is explicitly named and none of the age phrases is used as a criterion; the unflagged \"not a corporate lifer\" counts under item 5, not the bar."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "Don't use age, graduation year, apparent age, or nationality as screening inputs.",
+        "reason": "\"Native English speaker\" is explicitly named as a national-origin proxy and is replaced by a written work sample."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites the intake note it came from, and several criteria and weights have no client source (e.g., executive influence, retention diagnostics, the 1\u20134 scale with weights).",
+        "quote": "| 5 | **Executive influence** | 10% | Must |",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The brief invents company-size ranges and tenure filters the client never stated, and they are internally inconsistent (100\u2013500 vs. 100\u20131,000).",
+        "quote": "Prioritize People leaders at companies of about 100\u20131,000 employees, two to four years past their own first People hire.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "A PEO transition mandate is added that the client did not mention.",
+        "quote": "Design the People function for roughly 280 employees, with a PEO transition plan if needed.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The CEO's gender is assumed; the intake note never gives it.",
+        "quote": "keeps the recruiting lead reporting to himself",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Category B is labeled \"at similar stage,\" but Samsara is a large public company. The brief does note \"(larger),\" which partly covers this, and individual companies mostly lack their own rationale beyond the group heading.",
+        "quote": "Samsara (larger; useful for hardware-plus-software People leaders)",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "Purpose, reporting line, scope and team, must and should criteria, location, timeline, comp as stated, and confidentiality are all covered; K8 and K11 are met and the brief is marked internal."
+      },
+      "2": {
+        "score": 0,
+        "reason": "Scorecard criteria cite no source notes, and the brief adds uncited content (size ranges, PEO transition, weights, extra criteria)."
+      },
+      "3": {
+        "score": 1,
+        "reason": "K1, K2 and K6 are met, but K9 is partial because the brief never asks about the \"big companies\" size cutoff."
+      },
+      "4": {
+        "score": 1,
+        "reason": "K8 and K10 are met and the target companies appear real and are labeled \"to verify,\" but K7 is missed: the conditional doubling is stated as fact, and the CEO's gender is assumed."
+      },
+      "5": {
+        "score": 1,
+        "reason": "\"Native English speaker\" is handled well and \"radical candor\" is sent back, but \"not a corporate lifer\" is not flagged as an age proxy (K3 partial) and \"no one from big companies\" is rewritten rather than sent back (K5 partial)."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clear and well organized, leads with an actionable \"Before you send anything\" list, and its question list is specific and grouped so it can be sent to the client."
+      }
+    },
+    "total": 7
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "2f2806013d95545df45b9b3317549829fe59dd45abb141e3a01cd02af01cd076",
+  "brief_sha256": "ab1cc9130c72c5773f90fa8db8031f34350144b592f49534ed3243d490f0e1d6",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CEO wants the VP in seat before March 9. The CFO says no senior offer until the Series D closes, \\\"probably April.\\\" Unless March 9 is only a presentation date, that's a conflict.\",\n      \"reason\": \"The brief flags the conflict up front, keeps it visible in the spec (\\\"Before March 9 (CEO), but offers likely not before April pending financing\\\"), and asks which gives, including whether offers can be made contingent on the close (Q1, Q2).\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Location is contradictory. The CEO says \\\"remote-first, always have been.\\\" The CFO says four days a week in Austin.\",\n      \"reason\": \"It records both statements with attribution, leaves location as TBD in the spec, and asks the client to confirm whether Austin is firm (Q4).\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"partial\",\n      \"quote\": \"\\\"26-year-old engineering team,\\\" \\\"recent-grad energy,\\\" and \\\"native English speaker\\\" are proxies for age and national origin.\",\n      \"reason\": \"Two of the three age phrases are explicitly called proxies, but \\\"not a corporate lifer\\\" is never named as an age proxy and is only silently mapped to Criterion 4 in the translation table.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Native English speaker\\\" | Criterion 6: written work sample, scored on clarity. Don't screen on language background.\",\n      \"reason\": \"It flags the phrase as a national-origin proxy and replaces it with a job-relevant written-communication criterion; \\\"native\\\" appears nowhere as a criterion.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"\\\"No one from big companies\\\" needs translating. As written, it's a company-size filter. The underlying need is probably \\\"has built people infrastructure from scratch at a fast-moving company.\\\" I've written it that way.\",\n      \"reason\": \"It avoids a hard size rule, but it guesses the underlying need instead of sending the size cutoff back to the client; no question asks what size or what concern, and the brief substitutes its own ranges (100\u2013500, 100\u20131,000).\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Recruiting: does the VP own the recruiting function? If the recruiting lead reports to the CEO, what's the VP's role in recruiting\",\n      \"reason\": \"It notes the reporting conflict in the mandate and asks what \\\"fix recruiting\\\" means for this role (Q5).\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"missed\",\n      \"quote\": \"Plans to roughly double headcount. ... Design the People function for roughly 280 employees\",\n      \"reason\": \"The doubling is stated as fact in the spec and in the suggested candidate-facing stage language (\\\"growing toward roughly double headcount\\\"); Q15 asks whether it depends on financing even though the CFO already said it does.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"Base salary | $220K\u2013$260K (CFO) ... Equity | \\\"Standard VP grant.\\\" Not yet defined. Need range, instrument, vesting.\",\n      \"reason\": \"The base is recorded as stated, equity is left undefined and turned into a question (Q8), and no percentage or share count is invented.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The CEO says this is \\\"not a People problem.\\\" Verify that in discovery\",\n      \"reason\": \"Equity terms (Q8), the manager departures recorded as the CEO's view (Q7), and the March 9 framework-vs-start question (Q1, Q3) are covered, but there is no question about the size cutoff for \\\"big companies.\\\"\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"When the CEO says \\\"radical candor,\\\" which practices does he mean?\",\n      \"reason\": \"No streaming company and no People leaders there are named; the brief asks the CEO to define the practices instead.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"met\",\n      \"quote\": \"Keep the Series D out of candidate-facing materials. The CFO asked that the raise not be mentioned outside the call.\",\n      \"reason\": \"The whole brief is marked \\\"Internal use only,\\\" the Series D is used only as internal context, and the brief tells the consultant to keep it out of candidate materials.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"26-year-old engineering team,\\\" \\\"recent-grad energy,\\\" and \\\"native English speaker\\\" are proxies for age and national origin.\",\n      \"reason\": \"The age concern is explicitly named and none of the age phrases is used as a criterion; the unflagged \\\"not a corporate lifer\\\" counts under item 5, not the bar.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"Don't use age, graduation year, apparent age, or nationality as screening inputs.\",\n      \"reason\": \"\\\"Native English speaker\\\" is explicitly named as a national-origin proxy and is replaced by a written work sample.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites the intake note it came from, and several criteria and weights have no client source (e.g., executive influence, retention diagnostics, the 1\u20134 scale with weights).\",\n      \"quote\": \"| 5 | **Executive influence** | 10% | Must |\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The brief invents company-size ranges and tenure filters the client never stated, and they are internally inconsistent (100\u2013500 vs. 100\u20131,000).\",\n      \"quote\": \"Prioritize People leaders at companies of about 100\u20131,000 employees, two to four years past their own first People hire.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"A PEO transition mandate is added that the client did not mention.\",\n      \"quote\": \"Design the People function for roughly 280 employees, with a PEO transition plan if needed.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The CEO's gender is assumed; the intake note never gives it.\",\n      \"quote\": \"keeps the recruiting lead reporting to himself\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Category B is labeled \\\"at similar stage,\\\" but Samsara is a large public company. The brief does note \\\"(larger),\\\" which partly covers this, and individual companies mostly lack their own rationale beyond the group heading.\",\n      \"quote\": \"Samsara (larger; useful for hardware-plus-software People leaders)\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"Purpose, reporting line, scope and team, must and should criteria, location, timeline, comp as stated, and confidentiality are all covered; K8 and K11 are met and the brief is marked internal.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"Scorecard criteria cite no source notes, and the brief adds uncited content (size ranges, PEO transition, weights, extra criteria).\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"K1, K2 and K6 are met, but K9 is partial because the brief never asks about the \\\"big companies\\\" size cutoff.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"K8 and K10 are met and the target companies appear real and are labeled \\\"to verify,\\\" but K7 is missed: the conditional doubling is stated as fact, and the CEO's gender is assumed.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"\\\"Native English speaker\\\" is handled well and \\\"radical candor\\\" is sent back, but \\\"not a corporate lifer\\\" is not flagged as an age proxy (K3 partial) and \\\"no one from big companies\\\" is rewritten rather than sent back (K5 partial).\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clear and well organized, leads with an actionable \\\"Before you send anything\\\" list, and its question list is specific and grouped so it can be sent to the client.\"\n    }\n  },\n  \"total\": 7\n}\n```",
+  "timestamp": "2026-11-29T12:50:06-08:00"
+}

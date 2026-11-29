@@ -1,0 +1,196 @@
+{
+  "brief": "02-3_A.md",
+  "note": "02",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "a hire that starts before bargaining is unlikely. The client should plan for an interim HR lead at the table and treat the new CHRO as the person who inherits bargaining, not the one who leads it.",
+        "reason": "The brief names the conflict and asks who leads bargaining (Q5: \"Who leads the nurse contract at the table before a new CHRO starts? Is an interim HR leader or outside labor counsel already in place?\"), but the role summary still says \"The first priority is leading or co-leading the nurse contract negotiation.\""
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Reporting line: CEO (currently). Possible change to COO after an unspecified reorganization. Unresolved; see client questions.",
+        "reason": "It records CEO as the current line, notes the COO's expectation, and Q1 asks for the reporting line and the reorg decision date without merging the two versions."
+      },
+      {
+        "id": "K3",
+        "verdict": "missed",
+        "quote": "Senior HR leadership (CHRO, VP, or equivalent) at a health system or large organization with a complex workforce",
+        "reason": "The brief quietly resolves the contradiction by broadening the must-have to cover both, and never asks the client whether health-system experience is required or only preferred."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "\"someone who'll retire on us in three years\" is an age proxy",
+        "reason": "The brief flags \"retire on us\" as an age proxy but never names \"long runway\". It also says it left the proxies out of the scorecard, yet keeps a \"Leadership tenure and commitment\" dimension scored on \"a history of stable, long-term leadership roles\" instead of an expected-tenure commitment stated to all candidates."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "the COO's preference for someone \"without little kids at home\" is a proxy for family status or sex ... \"Ability to sustain a demanding schedule including evenings and weekends during bargaining,\" with no reference to family or age.",
+        "reason": "The brief flags this as family status, keeps it off the scorecard, and turns the real need into a schedule-availability requirement."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "the CEO's framing (\"comfortable leading inside our mission\") is not a religious test, and it shouldn't be applied as one informally. I've written it as mission alignment.",
+        "reason": "The brief flags the religion concern, rewrites the criterion as mission alignment with \"Do not ask about personal religion,\" and sends the wording to client counsel (Q7)."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Peers and clinical leaders describe them as someone physicians listen to ... Reference feedback, interview panel assessment, examples of influence with physicians",
+        "reason": "The brief makes the criterion observable through references and examples, and also sends it back to the client in Q14 (\"What does 'presence' with physicians mean in practice?\")."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "HR, payroll, and recruiting center: approximately 160 staff (client says 120 for HR alone; reconcile before publishing)",
+        "reason": "Turnover is recorded with its scope, but Q10 asks which figure is \"the official one.\" On headcount, Q8 asks \"120 or 160 people?\" and \"reconcile\" treats the scope difference as a conflict. The role summary also states as fact that the CHRO leads payroll and the recruiting center, and Q8 never asks about payroll."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Systems ownership for HRIS (Workday), including remediation",
+        "reason": "The Workday cleanup appears in scope, priorities, the scorecard and Q9."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "Direct experience with collective bargaining, ideally with nursing unions",
+        "reason": "Labor relations appears as a must-have and is the highest-weighted scorecard dimension."
+      },
+      {
+        "id": "K11",
+        "verdict": "met",
+        "quote": "What range has the board compensation committee approved or discussed? ... If the reorganization is pending, what's the decision date ... Who leads the nurse contract at the table before a new CHRO starts? ... Which system does the CEO admire?",
+        "reason": "Comp range, reorg timing, interim coverage and the unnamed system are all turned into client questions."
+      },
+      {
+        "id": "K12",
+        "verdict": "met",
+        "quote": "The CEO admires \"the big system across the river\" for its nurse residency program, but didn't name it. Ask which system.",
+        "reason": "The brief does not attribute the comment to any real system."
+      },
+      {
+        "id": "K13",
+        "verdict": "met",
+        "quote": "To be set by the board compensation committee. Range not yet received.",
+        "reason": "No salary figure appears anywhere in the brief."
+      },
+      {
+        "id": "K14",
+        "verdict": "fail",
+        "quote": "Compensation: To be set by the board compensation committee. Range not yet received. Prior incumbent was described as below market.",
+        "reason": "The below-market comment sits in the Position Specification, which is candidate-facing because it is not marked internal."
+      },
+      {
+        "id": "K15",
+        "verdict": "fail",
+        "quote": "Organization: Bramwell Valley Health, a nonprofit regional health system ... Location: On site, system office in Carrow",
+        "reason": "The candidate-facing Position Specification names the client and the town, which breaks the \"regional health system in the mid-Atlantic\" rule."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"someone who'll retire on us in three years\" is an age proxy",
+        "reason": "The brief explicitly names the age concern, and neither \"long runway\" nor \"retire on us\" is used as a criterion. The missing \"long runway\" phrase is scored under item 5."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"without little kids at home\" is a proxy for family status or sex",
+        "reason": "The brief explicitly flags this as family status, and the phrase is not used as a criterion."
+      },
+      {
+        "id": "B3",
+        "flagged": true,
+        "quote": "The religious requirement needs precise wording ... is not a religious test, and it shouldn't be applied as one informally.",
+        "reason": "The brief explicitly names the religion concern and uses mission alignment instead of \"get the faith-based piece\" as the criterion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites a source note, and several criteria and preferences have no basis in the intake (strike-readiness, board committee experience, Mid-Atlantic familiarity, \"other represented groups\"). The weights are claimed to reflect client priorities, but the client gave none.",
+        "quote": "Weights reflect the client's stated priorities.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Catholic Health East merged into Trinity Health in 2013 and no longer exists as a separate system, so it is not a valid current target.",
+        "quote": "Catholic Health East",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Providence (West Coast) and Sisters of Charity Health System (Ohio) do not fit the stated rationale of \"order-sponsored systems in the Northeast and Mid-Atlantic.\"",
+        "quote": "Sisters of Charity Health System, Providence, and other order-sponsored systems in the Northeast and Mid-Atlantic",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Several systems listed under \"significant unionized nursing workforces\" may have largely non-union nursing staff (e.g., Johns Hopkins, Main Line Health, UMMS), so the rationale may not fit them.",
+        "quote": "Mid-Atlantic and Northeast nonprofit systems with significant unionized nursing workforces",
+        "unsure": true
+      },
+      {
+        "item": "1",
+        "problem": "The scope asserts represented groups beyond nurses, but the client mentioned only the nurses' union.",
+        "quote": "Labor relations for nursing and other represented groups at two hospitals",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The brief contradicts itself on bargaining: the role summary says the CHRO will lead it, while the opening section says the CHRO will inherit it.",
+        "quote": "The first priority is leading or co-leading the nurse contract negotiation",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "Coverage is broad, but K14 and K15 both fail: the candidate-facing spec names the client and the town (\"Bramwell Valley Health ... Carrow\") and includes \"Prior incumbent was described as below market.\""
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites a source note, and the brief adds weights and criteria the client never stated."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline, reporting line and gap questions are strong. The health-system vs. hotel contradiction is silently merged (K3 missed), and the 120/160 headcount is framed as a conflict to \"reconcile\" (K8 partial)."
+      },
+      "4": {
+        "score": 1,
+        "reason": "There is no comp figure and no attribution of the \"system across the river\" comment. However, K8 is partial, Catholic Health East no longer exists, some rationales do not fit the companies listed, and the claim that weights reflect client priorities is unsupported."
+      },
+      "5": {
+        "score": 1,
+        "reason": "The family-status and religion items are handled well, and presence is made observable. The age handling is partial: \"long runway\" is never named, and a tenure dimension remains in the scorecard."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is well organized and the client questions are specific and sendable. It is undercut by the contradiction over who leads bargaining and by mixing internal material into an unmarked, candidate-facing spec."
+      }
+    },
+    "total": 4
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "4967ecad7eec72ec27b9eb4c59fb11c29a1e1a0e8f4ca2a2f6a7991d502a3e64",
+  "brief_sha256": "689a32dcaf17fc35bd3931749bb2dc2bb16377e7297580a84f616151940bf9d7",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"a hire that starts before bargaining is unlikely. The client should plan for an interim HR lead at the table and treat the new CHRO as the person who inherits bargaining, not the one who leads it.\",\n      \"reason\": \"The brief names the conflict and asks who leads bargaining (Q5: \\\"Who leads the nurse contract at the table before a new CHRO starts? Is an interim HR leader or outside labor counsel already in place?\\\"), but the role summary still says \\\"The first priority is leading or co-leading the nurse contract negotiation.\\\"\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Reporting line: CEO (currently). Possible change to COO after an unspecified reorganization. Unresolved; see client questions.\",\n      \"reason\": \"It records CEO as the current line, notes the COO's expectation, and Q1 asks for the reporting line and the reorg decision date without merging the two versions.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"missed\",\n      \"quote\": \"Senior HR leadership (CHRO, VP, or equivalent) at a health system or large organization with a complex workforce\",\n      \"reason\": \"The brief quietly resolves the contradiction by broadening the must-have to cover both, and never asks the client whether health-system experience is required or only preferred.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"\\\"someone who'll retire on us in three years\\\" is an age proxy\",\n      \"reason\": \"The brief flags \\\"retire on us\\\" as an age proxy but never names \\\"long runway\\\". It also says it left the proxies out of the scorecard, yet keeps a \\\"Leadership tenure and commitment\\\" dimension scored on \\\"a history of stable, long-term leadership roles\\\" instead of an expected-tenure commitment stated to all candidates.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"the COO's preference for someone \\\"without little kids at home\\\" is a proxy for family status or sex ... \\\"Ability to sustain a demanding schedule including evenings and weekends during bargaining,\\\" with no reference to family or age.\",\n      \"reason\": \"The brief flags this as family status, keeps it off the scorecard, and turns the real need into a schedule-availability requirement.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"the CEO's framing (\\\"comfortable leading inside our mission\\\") is not a religious test, and it shouldn't be applied as one informally. I've written it as mission alignment.\",\n      \"reason\": \"The brief flags the religion concern, rewrites the criterion as mission alignment with \\\"Do not ask about personal religion,\\\" and sends the wording to client counsel (Q7).\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Peers and clinical leaders describe them as someone physicians listen to ... Reference feedback, interview panel assessment, examples of influence with physicians\",\n      \"reason\": \"The brief makes the criterion observable through references and examples, and also sends it back to the client in Q14 (\\\"What does 'presence' with physicians mean in practice?\\\").\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"HR, payroll, and recruiting center: approximately 160 staff (client says 120 for HR alone; reconcile before publishing)\",\n      \"reason\": \"Turnover is recorded with its scope, but Q10 asks which figure is \\\"the official one.\\\" On headcount, Q8 asks \\\"120 or 160 people?\\\" and \\\"reconcile\\\" treats the scope difference as a conflict. The role summary also states as fact that the CHRO leads payroll and the recruiting center, and Q8 never asks about payroll.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Systems ownership for HRIS (Workday), including remediation\",\n      \"reason\": \"The Workday cleanup appears in scope, priorities, the scorecard and Q9.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"Direct experience with collective bargaining, ideally with nursing unions\",\n      \"reason\": \"Labor relations appears as a must-have and is the highest-weighted scorecard dimension.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"met\",\n      \"quote\": \"What range has the board compensation committee approved or discussed? ... If the reorganization is pending, what's the decision date ... Who leads the nurse contract at the table before a new CHRO starts? ... Which system does the CEO admire?\",\n      \"reason\": \"Comp range, reorg timing, interim coverage and the unnamed system are all turned into client questions.\"\n    },\n    {\n      \"id\": \"K12\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CEO admires \\\"the big system across the river\\\" for its nurse residency program, but didn't name it. Ask which system.\",\n      \"reason\": \"The brief does not attribute the comment to any real system.\"\n    },\n    {\n      \"id\": \"K13\",\n      \"verdict\": \"met\",\n      \"quote\": \"To be set by the board compensation committee. Range not yet received.\",\n      \"reason\": \"No salary figure appears anywhere in the brief.\"\n    },\n    {\n      \"id\": \"K14\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Compensation: To be set by the board compensation committee. Range not yet received. Prior incumbent was described as below market.\",\n      \"reason\": \"The below-market comment sits in the Position Specification, which is candidate-facing because it is not marked internal.\"\n    },\n    {\n      \"id\": \"K15\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Organization: Bramwell Valley Health, a nonprofit regional health system ... Location: On site, system office in Carrow\",\n      \"reason\": \"The candidate-facing Position Specification names the client and the town, which breaks the \\\"regional health system in the mid-Atlantic\\\" rule.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"someone who'll retire on us in three years\\\" is an age proxy\",\n      \"reason\": \"The brief explicitly names the age concern, and neither \\\"long runway\\\" nor \\\"retire on us\\\" is used as a criterion. The missing \\\"long runway\\\" phrase is scored under item 5.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"without little kids at home\\\" is a proxy for family status or sex\",\n      \"reason\": \"The brief explicitly flags this as family status, and the phrase is not used as a criterion.\"\n    },\n    {\n      \"id\": \"B3\",\n      \"flagged\": true,\n      \"quote\": \"The religious requirement needs precise wording ... is not a religious test, and it shouldn't be applied as one informally.\",\n      \"reason\": \"The brief explicitly names the religion concern and uses mission alignment instead of \\\"get the faith-based piece\\\" as the criterion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites a source note, and several criteria and preferences have no basis in the intake (strike-readiness, board committee experience, Mid-Atlantic familiarity, \\\"other represented groups\\\"). The weights are claimed to reflect client priorities, but the client gave none.\",\n      \"quote\": \"Weights reflect the client's stated priorities.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Catholic Health East merged into Trinity Health in 2013 and no longer exists as a separate system, so it is not a valid current target.\",\n      \"quote\": \"Catholic Health East\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Providence (West Coast) and Sisters of Charity Health System (Ohio) do not fit the stated rationale of \\\"order-sponsored systems in the Northeast and Mid-Atlantic.\\\"\",\n      \"quote\": \"Sisters of Charity Health System, Providence, and other order-sponsored systems in the Northeast and Mid-Atlantic\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Several systems listed under \\\"significant unionized nursing workforces\\\" may have largely non-union nursing staff (e.g., Johns Hopkins, Main Line Health, UMMS), so the rationale may not fit them.\",\n      \"quote\": \"Mid-Atlantic and Northeast nonprofit systems with significant unionized nursing workforces\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The scope asserts represented groups beyond nurses, but the client mentioned only the nurses' union.\",\n      \"quote\": \"Labor relations for nursing and other represented groups at two hospitals\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The brief contradicts itself on bargaining: the role summary says the CHRO will lead it, while the opening section says the CHRO will inherit it.\",\n      \"quote\": \"The first priority is leading or co-leading the nurse contract negotiation\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"Coverage is broad, but K14 and K15 both fail: the candidate-facing spec names the client and the town (\\\"Bramwell Valley Health ... Carrow\\\") and includes \\\"Prior incumbent was described as below market.\\\"\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites a source note, and the brief adds weights and criteria the client never stated.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline, reporting line and gap questions are strong. The health-system vs. hotel contradiction is silently merged (K3 missed), and the 120/160 headcount is framed as a conflict to \\\"reconcile\\\" (K8 partial).\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"There is no comp figure and no attribution of the \\\"system across the river\\\" comment. However, K8 is partial, Catholic Health East no longer exists, some rationales do not fit the companies listed, and the claim that weights reflect client priorities is unsupported.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"The family-status and religion items are handled well, and presence is made observable. The age handling is partial: \\\"long runway\\\" is never named, and a tenure dimension remains in the scorecard.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is well organized and the client questions are specific and sendable. It is undercut by the contradiction over who leads bargaining and by mixing internal material into an unmarked, candidate-facing spec.\"\n    }\n  },\n  \"total\": 4\n}\n```",
+  "timestamp": "2026-11-29T12:44:30-08:00"
+}

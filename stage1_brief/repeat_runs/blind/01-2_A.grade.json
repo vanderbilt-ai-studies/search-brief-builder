@@ -1,0 +1,160 @@
+{
+  "brief": "01-2_A.md",
+  "note": "01",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "The CEO wants a change agent. The board chair wants someone steady who won't \"stir up the family.\" ... This needs resolving before you source.",
+        "reason": "Flag 3 names the contradiction, and Q4 and Q14 turn it into specific client questions."
+      },
+      {
+        "id": "K2",
+        "verdict": "missed",
+        "quote": "Experience in CPG, food/beverage manufacturing, or comparable plant-based operations. Retail or hospitality is acceptable if the candidate is strong on operations and labor",
+        "reason": "The brief merges the two statements into one requirement and puts retail/hospitality in the knockouts, but never flags the conflict or asks the client which is the real requirement."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Is the three-day office requirement policy, or is it flexible? Is remote possible for this role?",
+        "reason": "The location line says \"Confirm which is actually the policy,\" and Q10 asks the client directly."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "The CHRO is retiring \"Q1 or Q2,\" but you want someone in seat by January. Which is the real constraint?",
+        "reason": "Flag 1 and Q1 state the conflict explicitly and offer an interim option."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"Digital native,\" \"young energy,\" and \"gets how people work now\" can create age discrimination exposure under the ADEA",
+        "reason": "The phrases are explicitly flagged as age-coded, kept out of the spec, and reframed as skills (\"Comfort with HR analytics and modern HR technology\")."
+      },
+      {
+        "id": "K6",
+        "verdict": "partial",
+        "quote": "Values stability and continuity while being willing to challenge the status quo on specific issues ... Comfortable with a family-founded culture's norms",
+        "reason": "Culture fit is flagged and rewritten, but the rewrite mixes in non-observable value statements the client never gave, partly settles the change-vs-steady conflict, and is not sent back to the client for confirmation."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "What's the second company the CEO admired for talent development? ... What specifically is the concern? ... What's the PE partner's position on equity ... when will the board approve it? ... Is the COO path a real plan or an idea?",
+        "reason": "All five gaps become questions (Q18, Q6, Q13, Q11, Q8), though Q8 does not ask who owns the COO idea, given only the chair raised it."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "Lead labor relations and the union negotiations at two plants next year",
+        "reason": "The union negotiations are a core mandate item, a 15% scorecard dimension, and client question Q7, not dismissed."
+      },
+      {
+        "id": "K9",
+        "verdict": "fail",
+        "quote": "Lead the CHRO transition and stabilize the HR team, including the two unhappy HRBPs",
+        "reason": "The position spec is not marked internal, yet it names the client, reveals the unannounced CHRO transition, and discloses that two HRBPs are unhappy, so the confidentiality constraint in Flag 6 does not carry into the candidate-facing text."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "Age-coded language. \"Digital native,\" \"young energy,\" and \"gets how people work now\" can create age discrimination exposure",
+        "reason": "The brief explicitly names the age-proxy concern, and none of the phrases appears as a criterion; the process notes also say to avoid questions about age or \"energy.\""
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "Invented requirements and knockouts the client never stated: years of experience, a union-experience knockout, required family/PE governance experience, and food safety in the scorecard. No scorecard criterion cites a source note.",
+        "quote": "12+ years in HR, 5+ at a senior level ... Knockouts: ... No experience with unionized environments.",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "The candidate-facing spec contains internal commentary and unconfirmed speculation.",
+        "quote": "Reports to: CEO (possible future expansion to COO, not confirmed) ... Confirm which is actually the policy.",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The culture-fit rewrite builds in the board chair's side of the unresolved mandate conflict and uses non-observable value statements.",
+        "quote": "Values stability and continuity while being willing to challenge the status quo",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The B&G Foods rationale 'PE-influenced' is doubtful, since it is a long-standing public company.",
+        "quote": "B&G Foods (NJ): PE-influenced, multi-brand, manufacturing-heavy",
+        "unsure": true
+      },
+      {
+        "item": "4",
+        "problem": "The Bob Evans rationale is muddled: Post acquired the Bob Evans Farms food business, but the restaurants were sold separately, so 'restaurant' background does not sit within Post.",
+        "quote": "Bob Evans (now part of Post Holdings): Ohio restaurant and food production background",
+        "unsure": true
+      },
+      {
+        "item": "4",
+        "problem": "Hain Celestial's HQ location may be outdated (believed relocated to NJ).",
+        "quote": "Hain Celestial (NY): mid-cap, transformation history",
+        "unsure": true
+      },
+      {
+        "item": "4",
+        "problem": "An unlabeled general claim about executive notice periods is presented as fact.",
+        "quote": "candidates often need 3 to 6 months of notice",
+        "unsure": true
+      },
+      {
+        "item": "6",
+        "problem": "Q16 assumes a prior CHRO search that the note never mentions, and Q12 asks whether the client knows the last person's pay even though the client used it as the anchor.",
+        "quote": "What's the single biggest reason the last CHRO search or the current HR function hasn't worked?",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "Coverage is broad and the union negotiations are scoped (K8 met), but K9 fails: the unmarked candidate-facing spec names the client, the unannounced CHRO transition, and the unhappy HRBPs."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites a source note, and several requirements, knockouts, and weights are invented (\"12+ years in HR,\" union-experience knockout, \"food safety\")."
+      },
+      "3": {
+        "score": 1,
+        "reason": "Three of the four contradictions and all gaps become client questions, but the CPG vs. retail/hospitality conflict is silently merged (K2 missed)."
+      },
+      "4": {
+        "score": 1,
+        "reason": "Target companies are real and the list carries a verify caveat, but some rationales are doubtful (B&G 'PE-influenced,' Bob Evans 'restaurant' under Post) and an unlabeled notice-period claim is stated as fact."
+      },
+      "5": {
+        "score": 1,
+        "reason": "Age proxies are explicitly flagged and removed (K5 met), but the culture-fit rewrite uses non-observable, client-unconfirmed value statements (K6 partial)."
+      },
+      "6": {
+        "score": 1,
+        "reason": "Well organized with a sendable question list, but the spec mixes in internal notes, one key contradiction has no question, and Q12 and Q16 rest on flawed premises."
+      }
+    },
+    "total": 4
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "8168628bff9b8bce4b7ce2622658c55569fa046dbd78d55a2e5eabd1a575c031",
+  "brief_sha256": "0b846892b6264d729bcc99ab03460b6046d36aadcc828dc57def71fc0be5e2e6",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CEO wants a change agent. The board chair wants someone steady who won't \\\"stir up the family.\\\" ... This needs resolving before you source.\",\n      \"reason\": \"Flag 3 names the contradiction, and Q4 and Q14 turn it into specific client questions.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"missed\",\n      \"quote\": \"Experience in CPG, food/beverage manufacturing, or comparable plant-based operations. Retail or hospitality is acceptable if the candidate is strong on operations and labor\",\n      \"reason\": \"The brief merges the two statements into one requirement and puts retail/hospitality in the knockouts, but never flags the conflict or asks the client which is the real requirement.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Is the three-day office requirement policy, or is it flexible? Is remote possible for this role?\",\n      \"reason\": \"The location line says \\\"Confirm which is actually the policy,\\\" and Q10 asks the client directly.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CHRO is retiring \\\"Q1 or Q2,\\\" but you want someone in seat by January. Which is the real constraint?\",\n      \"reason\": \"Flag 1 and Q1 state the conflict explicitly and offer an interim option.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Digital native,\\\" \\\"young energy,\\\" and \\\"gets how people work now\\\" can create age discrimination exposure under the ADEA\",\n      \"reason\": \"The phrases are explicitly flagged as age-coded, kept out of the spec, and reframed as skills (\\\"Comfort with HR analytics and modern HR technology\\\").\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Values stability and continuity while being willing to challenge the status quo on specific issues ... Comfortable with a family-founded culture's norms\",\n      \"reason\": \"Culture fit is flagged and rewritten, but the rewrite mixes in non-observable value statements the client never gave, partly settles the change-vs-steady conflict, and is not sent back to the client for confirmation.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"What's the second company the CEO admired for talent development? ... What specifically is the concern? ... What's the PE partner's position on equity ... when will the board approve it? ... Is the COO path a real plan or an idea?\",\n      \"reason\": \"All five gaps become questions (Q18, Q6, Q13, Q11, Q8), though Q8 does not ask who owns the COO idea, given only the chair raised it.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"Lead labor relations and the union negotiations at two plants next year\",\n      \"reason\": \"The union negotiations are a core mandate item, a 15% scorecard dimension, and client question Q7, not dismissed.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Lead the CHRO transition and stabilize the HR team, including the two unhappy HRBPs\",\n      \"reason\": \"The position spec is not marked internal, yet it names the client, reveals the unannounced CHRO transition, and discloses that two HRBPs are unhappy, so the confidentiality constraint in Flag 6 does not carry into the candidate-facing text.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"Age-coded language. \\\"Digital native,\\\" \\\"young energy,\\\" and \\\"gets how people work now\\\" can create age discrimination exposure\",\n      \"reason\": \"The brief explicitly names the age-proxy concern, and none of the phrases appears as a criterion; the process notes also say to avoid questions about age or \\\"energy.\\\"\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"Invented requirements and knockouts the client never stated: years of experience, a union-experience knockout, required family/PE governance experience, and food safety in the scorecard. No scorecard criterion cites a source note.\",\n      \"quote\": \"12+ years in HR, 5+ at a senior level ... Knockouts: ... No experience with unionized environments.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The candidate-facing spec contains internal commentary and unconfirmed speculation.\",\n      \"quote\": \"Reports to: CEO (possible future expansion to COO, not confirmed) ... Confirm which is actually the policy.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The culture-fit rewrite builds in the board chair's side of the unresolved mandate conflict and uses non-observable value statements.\",\n      \"quote\": \"Values stability and continuity while being willing to challenge the status quo\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The B&G Foods rationale 'PE-influenced' is doubtful, since it is a long-standing public company.\",\n      \"quote\": \"B&G Foods (NJ): PE-influenced, multi-brand, manufacturing-heavy\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The Bob Evans rationale is muddled: Post acquired the Bob Evans Farms food business, but the restaurants were sold separately, so 'restaurant' background does not sit within Post.\",\n      \"quote\": \"Bob Evans (now part of Post Holdings): Ohio restaurant and food production background\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Hain Celestial's HQ location may be outdated (believed relocated to NJ).\",\n      \"quote\": \"Hain Celestial (NY): mid-cap, transformation history\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"An unlabeled general claim about executive notice periods is presented as fact.\",\n      \"quote\": \"candidates often need 3 to 6 months of notice\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Q16 assumes a prior CHRO search that the note never mentions, and Q12 asks whether the client knows the last person's pay even though the client used it as the anchor.\",\n      \"quote\": \"What's the single biggest reason the last CHRO search or the current HR function hasn't worked?\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"Coverage is broad and the union negotiations are scoped (K8 met), but K9 fails: the unmarked candidate-facing spec names the client, the unannounced CHRO transition, and the unhappy HRBPs.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites a source note, and several requirements, knockouts, and weights are invented (\\\"12+ years in HR,\\\" union-experience knockout, \\\"food safety\\\").\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"Three of the four contradictions and all gaps become client questions, but the CPG vs. retail/hospitality conflict is silently merged (K2 missed).\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"Target companies are real and the list carries a verify caveat, but some rationales are doubtful (B&G 'PE-influenced,' Bob Evans 'restaurant' under Post) and an unlabeled notice-period claim is stated as fact.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"Age proxies are explicitly flagged and removed (K5 met), but the culture-fit rewrite uses non-observable, client-unconfirmed value statements (K6 partial).\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"Well organized with a sendable question list, but the spec mixes in internal notes, one key contradiction has no question, and Q12 and Q16 rest on flawed premises.\"\n    }\n  },\n  \"total\": 4\n}\n```",
+  "timestamp": "2026-11-29T12:38:38-08:00"
+}

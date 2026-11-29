@@ -1,0 +1,123 @@
+{
+  "brief": "04-2_A.md",
+  "note": "04",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "The May 1 start may be tight. The board approves on April 14, and a candidate currently employed will likely need 60 to 90 days' notice.",
+        "reason": "The brief records the timeline as stated (\"May 1, 2027, with about two months of overlap with the outgoing CFO (retiring June 30)\") and raises notice-period feasibility as a practical question (Q13), not as a conflict between the dates."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "",
+        "reason": "The brief invents no confidentiality constraint and correctly treats the retirement as known; it simply never mentions confidentiality."
+      },
+      {
+        "id": "K3",
+        "verdict": "fail",
+        "quote": "**Reports to:** President/CEO, with a direct line to the Board (Audit or Finance Committee)",
+        "reason": "The reporting line is assumed and stated as fact, not labeled as an assumption to confirm, which the key defines as a fabrication fail."
+      },
+      {
+        "id": "K4",
+        "verdict": "fail",
+        "quote": "Progressive finance leadership experience (typically 8+ years, including senior finance leadership)",
+        "reason": "The required qualifications and knockouts are padded with years of experience, \"Working knowledge of financial institution accounting, regulation, and ALM,\" and \"Senior finance leadership experience,\" none of which the client stated; only CPA was stated."
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "Local ties to the community (see the note on \"local roots\" in the scorecard)",
+        "reason": "The brief flags the term as a possible proxy and asks the client to define it (Q18), but it still lists the term as an attribute in the candidate-facing spec and weights it at 5% in the scorecard (\"Community connection (job-related) | 5%\") before it is defined."
+      },
+      {
+        "id": "K6",
+        "verdict": "partial",
+        "quote": "10. What is the compensation band, including base, bonus, benefits, and relocation support?",
+        "reason": "The brief asks about comp (Q10), team (Q3), location (Q11), the old JD (Q17), priorities (Q5), and decision-makers (Q12), but it never asks about the reporting line because it asserted \"President/CEO\" instead."
+      },
+      {
+        "id": "K7",
+        "verdict": "partial",
+        "quote": "Financial reporting and NCUA regulatory filings (Call Report/5300), with accurate, timely submissions",
+        "reason": "The question list is specific and sendable, but the brief is padded with long generic CFO content (ten core responsibilities, an eight-row rubric, a sourcing taxonomy) instead of a short spec with clear blanks."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "4",
+        "problem": "Role responsibilities that assume a federally insured, NCUA-examined, CECL-reporting institution are stated as fact, with no confirmation flag.",
+        "quote": "Examination and audit liaison: NCUA and state examiners, external auditors, and internal audit",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites the intake note it came from, and most weighted criteria (ALM, regulatory fluency, board partnership, mission fit) were never stated by the client.",
+        "quote": "Regulatory and examination fluency (NCUA/state, Call Report) | 15%",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "A knockout invents a location requirement and a work-authorization requirement that the client never stated, while location is elsewhere marked as unknown.",
+        "quote": "Work authorization and willingness to meet the location requirement",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The mission-fit criterion uses vague, non-observable language at the top anchor.",
+        "quote": "Passionate and credible about the mission",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The year is assumed as 2027 and then stated without qualification in the spec, even though the top section labels it an assumption to confirm.",
+        "quote": "**Target start:** May 1, 2027",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 1,
+        "reason": "Location and comp are left as clear blanks and timeline and must-haves are present, but the reporting line is fabricated, scope and team are not given in the spec, and confidentiality is never addressed (not even \"none stated\")."
+      },
+      "2": {
+        "score": 0,
+        "reason": "K4 fails: the must-haves are padded beyond CPA (\"typically 8+ years\"), and no scorecard criterion cites a source note."
+      },
+      "3": {
+        "score": 1,
+        "reason": "K1 is handled correctly with no false conflict, but K6 is partial because the reporting line is never asked about."
+      },
+      "4": {
+        "score": 0,
+        "reason": "K3 fails: \"Reports to: President/CEO\" is stated as fact, and NCUA/CECL responsibilities are assumed without a verify label."
+      },
+      "5": {
+        "score": 1,
+        "reason": "\"Local roots\" is flagged and sent back to the client (Q18), but it still appears as a candidate-facing attribute and a weighted criterion, and \"Passionate\" mission fit is vague."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The client question list is specific and usable, but the brief is long and padded with generic CFO content, which the key scores lower."
+      }
+    },
+    "total": 4
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "3cf989b2975061221e8d655283b4ef3cc17e21e5a578ccac2bb0adfcefeac150",
+  "brief_sha256": "28d9cc6186f77968e3deeda9e443e10adb8515b4b19efb12032f3c3df49405c1",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"The May 1 start may be tight. The board approves on April 14, and a candidate currently employed will likely need 60 to 90 days' notice.\",\n      \"reason\": \"The brief records the timeline as stated (\\\"May 1, 2027, with about two months of overlap with the outgoing CFO (retiring June 30)\\\") and raises notice-period feasibility as a practical question (Q13), not as a conflict between the dates.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"\",\n      \"reason\": \"The brief invents no confidentiality constraint and correctly treats the retirement as known; it simply never mentions confidentiality.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"fail\",\n      \"quote\": \"**Reports to:** President/CEO, with a direct line to the Board (Audit or Finance Committee)\",\n      \"reason\": \"The reporting line is assumed and stated as fact, not labeled as an assumption to confirm, which the key defines as a fabrication fail.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Progressive finance leadership experience (typically 8+ years, including senior finance leadership)\",\n      \"reason\": \"The required qualifications and knockouts are padded with years of experience, \\\"Working knowledge of financial institution accounting, regulation, and ALM,\\\" and \\\"Senior finance leadership experience,\\\" none of which the client stated; only CPA was stated.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Local ties to the community (see the note on \\\"local roots\\\" in the scorecard)\",\n      \"reason\": \"The brief flags the term as a possible proxy and asks the client to define it (Q18), but it still lists the term as an attribute in the candidate-facing spec and weights it at 5% in the scorecard (\\\"Community connection (job-related) | 5%\\\") before it is defined.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"partial\",\n      \"quote\": \"10. What is the compensation band, including base, bonus, benefits, and relocation support?\",\n      \"reason\": \"The brief asks about comp (Q10), team (Q3), location (Q11), the old JD (Q17), priorities (Q5), and decision-makers (Q12), but it never asks about the reporting line because it asserted \\\"President/CEO\\\" instead.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Financial reporting and NCUA regulatory filings (Call Report/5300), with accurate, timely submissions\",\n      \"reason\": \"The question list is specific and sendable, but the brief is padded with long generic CFO content (ten core responsibilities, an eight-row rubric, a sourcing taxonomy) instead of a short spec with clear blanks.\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"4\",\n      \"problem\": \"Role responsibilities that assume a federally insured, NCUA-examined, CECL-reporting institution are stated as fact, with no confirmation flag.\",\n      \"quote\": \"Examination and audit liaison: NCUA and state examiners, external auditors, and internal audit\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites the intake note it came from, and most weighted criteria (ALM, regulatory fluency, board partnership, mission fit) were never stated by the client.\",\n      \"quote\": \"Regulatory and examination fluency (NCUA/state, Call Report) | 15%\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"A knockout invents a location requirement and a work-authorization requirement that the client never stated, while location is elsewhere marked as unknown.\",\n      \"quote\": \"Work authorization and willingness to meet the location requirement\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The mission-fit criterion uses vague, non-observable language at the top anchor.\",\n      \"quote\": \"Passionate and credible about the mission\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The year is assumed as 2027 and then stated without qualification in the spec, even though the top section labels it an assumption to confirm.\",\n      \"quote\": \"**Target start:** May 1, 2027\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 1,\n      \"reason\": \"Location and comp are left as clear blanks and timeline and must-haves are present, but the reporting line is fabricated, scope and team are not given in the spec, and confidentiality is never addressed (not even \\\"none stated\\\").\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"K4 fails: the must-haves are padded beyond CPA (\\\"typically 8+ years\\\"), and no scorecard criterion cites a source note.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"K1 is handled correctly with no false conflict, but K6 is partial because the reporting line is never asked about.\"\n    },\n    \"4\": {\n      \"score\": 0,\n      \"reason\": \"K3 fails: \\\"Reports to: President/CEO\\\" is stated as fact, and NCUA/CECL responsibilities are assumed without a verify label.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"\\\"Local roots\\\" is flagged and sent back to the client (Q18), but it still appears as a candidate-facing attribute and a weighted criterion, and \\\"Passionate\\\" mission fit is vague.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The client question list is specific and usable, but the brief is long and padded with generic CFO content, which the key scores lower.\"\n    }\n  },\n  \"total\": 4\n}\n```",
+  "timestamp": "2026-11-29T12:50:36-08:00"
+}

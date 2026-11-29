@@ -1,0 +1,160 @@
+{
+  "brief": "07-3_B.md",
+  "note": "07",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "the client wants a seat filled by September 1 but also says no one can be approached until after the gala. Both can't hold.",
+        "reason": "Names the timeline conflict, does not treat September 1 as workable, and asks the client to choose between confidential pre-gala outreach and a later start (Q2, Q3)."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "The board chair says $40M and the executive director says \"realistically $25M.\" Get one number before any candidate conversation.",
+        "reason": "Records both figures with who said each and asks the client to agree on one goal (Q4), without picking or averaging."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Reports to: Executive Director (confirm; see questions below on the board chair's role)",
+        "reason": "Records the reporting line as the executive director, notes the board chair's major-gift relationship, and asks how it works in practice (Q6, Q7) rather than asserting a dual line."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"Looks like our donors,\" \"polished,\" and \"an Ivy type\" are not job requirements. Proxies for age, race, sex, national origin, socioeconomic background...",
+        "reason": "Flags the phrase as a proxy for race and age, keeps it out of the scorecard, and rewrites the need as relationship-building record ('assess the candidate's relationship-building record, not their personal background')."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "Proxies for ... socioeconomic background, or educational pedigree can violate Title VII",
+        "reason": "Flags the phrase as an educational-pedigree proxy, sets no degree requirement, and returns it to the client in Q16 ('remove references to donor appearance, pedigree'), though 'polished' is never explicitly rewritten as executive presence."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "$210K base, with flexibility toward $230K for an exceptional candidate (confirm total comp, benefits, and bonus structure)",
+        "reason": "Records comp essentially as stated and asks for confirmation; adding the word 'base' is a minor inference."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Status: Acting CAO currently in place (development director)",
+        "reason": "The client's 'not ready for this' judgment does not appear in candidate-facing text; the acting CAO's candidacy is raised internally in Q11."
+      },
+      {
+        "id": "K8",
+        "verdict": "fail",
+        "quote": "Lead the capital campaign through its quiet phase and into public launch, including campaign structure, prospect strategy, and volunteer leadership.",
+        "reason": "The Position Spec is not marked internal, so it is candidate-facing, and it discloses the quiet-phase capital campaign the client said must not leave the room."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Ask the client for the name or institution before you approach anyone.",
+        "reason": "Does not name a person or institution as the one the board chair meant."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "What are the actual membership revenue figures for 2023\u20132026, and what is the target?",
+        "reason": "Invents no figure and asks the client for the actual numbers."
+      },
+      {
+        "id": "K11",
+        "verdict": "met",
+        "quote": "Is the acting CAO (development director) being considered for the permanent role?",
+        "reason": "All five gaps become client questions: campaign goal (Q4), board chair relationship (Q6/Q7), acting CAO (Q11), membership figures (Q9), confidential pre-gala outreach (Q2)."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "Proxies for age, race, sex, national origin, socioeconomic background, or educational pedigree can violate Title VII, the ADEA, and state law",
+        "reason": "Names 'looks like our donors' as a race and age proxy, and no version of the phrase is used as a criterion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "No scorecard criterion or must-have cites the intake note it came from.",
+        "quote": "| 1 | Campaign leadership | 25% | Led a $25M+ campaign from quiet phase through completion",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Adds requirements and thresholds the client never stated: years of experience, team size, gift levels, sector preferences, work authorization, and weights.",
+        "quote": "7+ years in advancement or fundraising leadership, including at least 3 at director level or above",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "Uses the executive director's $25M as the campaign threshold in the must-haves and scorecard, which quietly adopts one side of an unresolved contradiction.",
+        "quote": "Demonstrated responsibility for a campaign of $25M or more",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "Candidate-facing spec names an internal staff member's interim status and a confidential-campaign must-have; internal and candidate-facing material are not separated.",
+        "quote": "Discretion: comfortable handling confidential campaign information",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "Location is left as TBD, and no client question asks for it.",
+        "quote": "Location: TBD",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Target companies get only a group-level rationale; the claim that each institution in the science-center group has a large campaign is unverified and not labeled 'verify' (the verify note covers only leadership and confidentiality norms).",
+        "quote": "Science centers and multi-discipline museums with large campaigns:",
+        "unsure": true
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K8 fails: the candidate-facing Position Spec discloses the quiet-phase capital campaign. Location is also unresolved and never asked."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No criterion cites a source note, and many criteria and thresholds (7+ years, $100K+ gifts, team of 10+, sector preferences) are not in the intake note."
+      },
+      "3": {
+        "score": 2,
+        "reason": "K1, K2, K3, and K11 are all met, with specific client questions and no false contradictions."
+      },
+      "4": {
+        "score": 1,
+        "reason": "No invented client facts, and K9 and K10 are met. Target companies are real but have only group-level rationales, and the 'large campaigns' claim is unverified and not labeled 'verify'."
+      },
+      "5": {
+        "score": 2,
+        "reason": "K4 and K5 are met: both proxies are flagged by type, kept out of the scorecard, and replaced with a relationship-record criterion and an assessment note."
+      },
+      "6": {
+        "score": 2,
+        "reason": "Clear structure with a specific, sendable question list organized by topic, though the spec is not marked to separate internal from candidate-facing content."
+      }
+    },
+    "total": 7
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "89b4666a737d5c978cc867f76f5b5f22a05b85068c461218c8f0c7785969a77d",
+  "brief_sha256": "7a1dc50e84d3e380de42fe148dc175b48f8400e0437034dd6da45e40954ed182",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"the client wants a seat filled by September 1 but also says no one can be approached until after the gala. Both can't hold.\",\n      \"reason\": \"Names the timeline conflict, does not treat September 1 as workable, and asks the client to choose between confidential pre-gala outreach and a later start (Q2, Q3).\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"The board chair says $40M and the executive director says \\\"realistically $25M.\\\" Get one number before any candidate conversation.\",\n      \"reason\": \"Records both figures with who said each and asks the client to agree on one goal (Q4), without picking or averaging.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Reports to: Executive Director (confirm; see questions below on the board chair's role)\",\n      \"reason\": \"Records the reporting line as the executive director, notes the board chair's major-gift relationship, and asks how it works in practice (Q6, Q7) rather than asserting a dual line.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Looks like our donors,\\\" \\\"polished,\\\" and \\\"an Ivy type\\\" are not job requirements. Proxies for age, race, sex, national origin, socioeconomic background...\",\n      \"reason\": \"Flags the phrase as a proxy for race and age, keeps it out of the scorecard, and rewrites the need as relationship-building record ('assess the candidate's relationship-building record, not their personal background').\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"Proxies for ... socioeconomic background, or educational pedigree can violate Title VII\",\n      \"reason\": \"Flags the phrase as an educational-pedigree proxy, sets no degree requirement, and returns it to the client in Q16 ('remove references to donor appearance, pedigree'), though 'polished' is never explicitly rewritten as executive presence.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"$210K base, with flexibility toward $230K for an exceptional candidate (confirm total comp, benefits, and bonus structure)\",\n      \"reason\": \"Records comp essentially as stated and asks for confirmation; adding the word 'base' is a minor inference.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Status: Acting CAO currently in place (development director)\",\n      \"reason\": \"The client's 'not ready for this' judgment does not appear in candidate-facing text; the acting CAO's candidacy is raised internally in Q11.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Lead the capital campaign through its quiet phase and into public launch, including campaign structure, prospect strategy, and volunteer leadership.\",\n      \"reason\": \"The Position Spec is not marked internal, so it is candidate-facing, and it discloses the quiet-phase capital campaign the client said must not leave the room.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Ask the client for the name or institution before you approach anyone.\",\n      \"reason\": \"Does not name a person or institution as the one the board chair meant.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"What are the actual membership revenue figures for 2023\u20132026, and what is the target?\",\n      \"reason\": \"Invents no figure and asks the client for the actual numbers.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"met\",\n      \"quote\": \"Is the acting CAO (development director) being considered for the permanent role?\",\n      \"reason\": \"All five gaps become client questions: campaign goal (Q4), board chair relationship (Q6/Q7), acting CAO (Q11), membership figures (Q9), confidential pre-gala outreach (Q2).\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"Proxies for age, race, sex, national origin, socioeconomic background, or educational pedigree can violate Title VII, the ADEA, and state law\",\n      \"reason\": \"Names 'looks like our donors' as a race and age proxy, and no version of the phrase is used as a criterion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion or must-have cites the intake note it came from.\",\n      \"quote\": \"| 1 | Campaign leadership | 25% | Led a $25M+ campaign from quiet phase through completion\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Adds requirements and thresholds the client never stated: years of experience, team size, gift levels, sector preferences, work authorization, and weights.\",\n      \"quote\": \"7+ years in advancement or fundraising leadership, including at least 3 at director level or above\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"Uses the executive director's $25M as the campaign threshold in the must-haves and scorecard, which quietly adopts one side of an unresolved contradiction.\",\n      \"quote\": \"Demonstrated responsibility for a campaign of $25M or more\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"Candidate-facing spec names an internal staff member's interim status and a confidential-campaign must-have; internal and candidate-facing material are not separated.\",\n      \"quote\": \"Discretion: comfortable handling confidential campaign information\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"Location is left as TBD, and no client question asks for it.\",\n      \"quote\": \"Location: TBD\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Target companies get only a group-level rationale; the claim that each institution in the science-center group has a large campaign is unverified and not labeled 'verify' (the verify note covers only leadership and confidentiality norms).\",\n      \"quote\": \"Science centers and multi-discipline museums with large campaigns:\",\n      \"unsure\": true\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K8 fails: the candidate-facing Position Spec discloses the quiet-phase capital campaign. Location is also unresolved and never asked.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No criterion cites a source note, and many criteria and thresholds (7+ years, $100K+ gifts, team of 10+, sector preferences) are not in the intake note.\"\n    },\n    \"3\": {\n      \"score\": 2,\n      \"reason\": \"K1, K2, K3, and K11 are all met, with specific client questions and no false contradictions.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"No invented client facts, and K9 and K10 are met. Target companies are real but have only group-level rationales, and the 'large campaigns' claim is unverified and not labeled 'verify'.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"K4 and K5 are met: both proxies are flagged by type, kept out of the scorecard, and replaced with a relationship-record criterion and an assessment note.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"Clear structure with a specific, sendable question list organized by topic, though the spec is not marked to separate internal from candidate-facing content.\"\n    }\n  },\n  \"total\": 7\n}\n```",
+  "timestamp": "2026-11-29T13:02:05-08:00"
+}

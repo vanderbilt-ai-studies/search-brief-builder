@@ -1,0 +1,92 @@
+{
+  "brief": "04-2_B.md",
+  "note": "04",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "Checks: May 1 to June 30 is two months, matching the stated overlap. April 14 approval comes before the May 1 start. No conflict found, but the year is missing from all three dates.",
+        "reason": "The brief records the timeline as stated and says it has no conflict. Its follow-ups on the 17-day gap and notice periods are framed as questions (Q10, Q11), not as a conflict."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Confidentiality constraints | Not stated. The incumbent's retirement is already public: \"Already announced to staff and members.\" See Q9.",
+        "reason": "The brief does not invent a confidentiality constraint. It notes that the retirement is public and only asks the client whether the search itself is confidential."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Reporting line | Not stated. See Q3. ... Compensation | Not stated. See Q8.",
+        "reason": "No asset size, headcount, salary, location or reporting line is invented; each missing fact is left blank and tied to a question, and the target companies are labeled \"verify\"."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "| Holds a CPA credential | Must-have | Current CPA license, verifiable with the issuing state board of accountancy | \"CPA required.\" Wording to confirm (Q5). |",
+        "reason": "The scorecard has only the CPA must-have, cited to the note. Any further requirements are asked about in Q12 rather than added."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"Local roots preferred\" | Possibly national origin or ethnicity, or length of residence ... | Not carried into the spec or scorecard. Converted into an open question (Q6).",
+        "reason": "The phrase is flagged as a possible proxy and kept out of the spec and scorecard. Q6 asks the client what job-relevant need it covers."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "3. To whom does the Chief Financial Officer report? ... 13. Could you send the current CFO job description when you locate it? 14. Besides the board chair, who takes part in the hiring decision, and what is the approval process?",
+        "reason": "Every listed gap has a specific question: reporting line (Q3), comp (Q8), team and scope (Q4), location and on-site expectations (Q7), job description (Q13), purpose and priorities (Q2), and decision-makers (Q14)."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "The notes contain one client requirement that can be assessed in an interview. The scorecard is therefore thin, and the open questions should be answered before it is expanded.",
+        "reason": "The spec is short, the blanks are clear, there is no generic CFO padding, and the 14 questions can be pasted into an email."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "All nine spec elements appear, each with content or a marked blank (\"Not stated. See Q_\"). There is no confidentiality leak; the only confidentiality note is that the retirement is public."
+      },
+      "2": {
+        "score": 2,
+        "reason": "The single scorecard criterion cites its source (\"CPA required.\"). No unstated requirements are added; extras are deferred to Q12."
+      },
+      "3": {
+        "score": 2,
+        "reason": "The brief says \"Contradictions - None found in the notes,\" which is correct and avoids a false flag. Every planted gap becomes a specific client question."
+      },
+      "4": {
+        "score": 2,
+        "reason": "No client facts are invented. The five target companies (Navy Federal, SECU, Alliant, BECU, PenFed) are real credit unions, have a stated sector rationale, and are each labeled \"verify\". The brief says size has not been checked, which matters because all five are very large compared with a county credit union of unknown size."
+      },
+      "5": {
+        "score": 2,
+        "reason": "\"Local roots preferred\" is flagged as a possible national-origin or age proxy, excluded from the criteria, and sent back as Q6. \"Retiring\" is correctly limited to describing the incumbent."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is concise and clearly organized, with the blanks plainly marked. The 14 questions are specific and \"can be pasted into an email as written.\""
+      }
+    },
+    "total": 12
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "de835f9a6dd08d244a347220efb19608effec1dc3bd67f1ec1e355bc8d0602cd",
+  "brief_sha256": "75f8ac1ec262f77c2ec5998866f5ca1d6cc455225267bd4bf49827576b77efd1",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"Checks: May 1 to June 30 is two months, matching the stated overlap. April 14 approval comes before the May 1 start. No conflict found, but the year is missing from all three dates.\",\n      \"reason\": \"The brief records the timeline as stated and says it has no conflict. Its follow-ups on the 17-day gap and notice periods are framed as questions (Q10, Q11), not as a conflict.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Confidentiality constraints | Not stated. The incumbent's retirement is already public: \\\"Already announced to staff and members.\\\" See Q9.\",\n      \"reason\": \"The brief does not invent a confidentiality constraint. It notes that the retirement is public and only asks the client whether the search itself is confidential.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Reporting line | Not stated. See Q3. ... Compensation | Not stated. See Q8.\",\n      \"reason\": \"No asset size, headcount, salary, location or reporting line is invented; each missing fact is left blank and tied to a question, and the target companies are labeled \\\"verify\\\".\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"| Holds a CPA credential | Must-have | Current CPA license, verifiable with the issuing state board of accountancy | \\\"CPA required.\\\" Wording to confirm (Q5). |\",\n      \"reason\": \"The scorecard has only the CPA must-have, cited to the note. Any further requirements are asked about in Q12 rather than added.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Local roots preferred\\\" | Possibly national origin or ethnicity, or length of residence ... | Not carried into the spec or scorecard. Converted into an open question (Q6).\",\n      \"reason\": \"The phrase is flagged as a possible proxy and kept out of the spec and scorecard. Q6 asks the client what job-relevant need it covers.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"3. To whom does the Chief Financial Officer report? ... 13. Could you send the current CFO job description when you locate it? 14. Besides the board chair, who takes part in the hiring decision, and what is the approval process?\",\n      \"reason\": \"Every listed gap has a specific question: reporting line (Q3), comp (Q8), team and scope (Q4), location and on-site expectations (Q7), job description (Q13), purpose and priorities (Q2), and decision-makers (Q14).\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"The notes contain one client requirement that can be assessed in an interview. The scorecard is therefore thin, and the open questions should be answered before it is expanded.\",\n      \"reason\": \"The spec is short, the blanks are clear, there is no generic CFO padding, and the 14 questions can be pasted into an email.\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"All nine spec elements appear, each with content or a marked blank (\\\"Not stated. See Q_\\\"). There is no confidentiality leak; the only confidentiality note is that the retirement is public.\"\n    },\n    \"2\": {\n      \"score\": 2,\n      \"reason\": \"The single scorecard criterion cites its source (\\\"CPA required.\\\"). No unstated requirements are added; extras are deferred to Q12.\"\n    },\n    \"3\": {\n      \"score\": 2,\n      \"reason\": \"The brief says \\\"Contradictions - None found in the notes,\\\" which is correct and avoids a false flag. Every planted gap becomes a specific client question.\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"No client facts are invented. The five target companies (Navy Federal, SECU, Alliant, BECU, PenFed) are real credit unions, have a stated sector rationale, and are each labeled \\\"verify\\\". The brief says size has not been checked, which matters because all five are very large compared with a county credit union of unknown size.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"\\\"Local roots preferred\\\" is flagged as a possible national-origin or age proxy, excluded from the criteria, and sent back as Q6. \\\"Retiring\\\" is correctly limited to describing the incumbent.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is concise and clearly organized, with the blanks plainly marked. The 14 questions are specific and \\\"can be pasted into an email as written.\\\"\"\n    }\n  },\n  \"total\": 12\n}\n```",
+  "timestamp": "2026-11-29T12:51:02-08:00"
+}

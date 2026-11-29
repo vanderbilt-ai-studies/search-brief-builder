@@ -1,0 +1,172 @@
+{
+  "brief": "06-2_B.md",
+  "note": "06",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "partial",
+        "quote": "If the board only approves executive hires at its September meeting, what does that mean for a start before the June decision?",
+        "reason": "The brief raises the June vs. September conflict and does not promise a pre-June start, but it never asks the specific options (an out-of-cycle committee meeting, an offer before formal approval, or moving the June goal), and it buries the conflict under an invented date problem."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "The CEO said launch is the CCO's job, but also that the COO needs launch experience. Which is it?",
+        "reason": "The brief flags the contradiction, asks what level of launch involvement is expected, and does not list 'led a commercial launch' as a must-have."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Scope is about 120 people per the CFO; the CEO said about 300 reporting \"up through this role.\" Confirm which is correct",
+        "reason": "Both figures appear with who said them, Q4 asks whether the 300 includes Quality and CMC, and the scorecard's '120+' floor does not pick one figure."
+      },
+      {
+        "id": "K4",
+        "verdict": "partial",
+        "quote": "Leadership profile: Grounded, operationally rigorous, and comfortable with board-level reporting.",
+        "reason": "'Family man' is flagged and kept out of the scorecard, but 'Grounded' stays unrewritten as a criterion in the spec, which contradicts the brief's own claim that 'Your scorecard already reframes these as job-related.'"
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "Regular travel to Ireland, typically monthly and sometimes twice monthly. This is an essential job function and applies equally to all candidates.",
+        "reason": "'Physically up for it' is flagged as a disability-law risk and dropped, and the travel requirement is kept and stated neutrally."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "Whether Quality reports to this role (the CEO said \"for now\" and wants to discuss it).",
+        "reason": "The brief records the current quality reporting line as provisional and asks the client about permanence and decision timing in Q5."
+      },
+      {
+        "id": "K7",
+        "verdict": "fail",
+        "quote": "Experience with a company undergoing a partnership, sale, or significant transaction.",
+        "reason": "The brief repeats the partnership or sale talk the CEO said was 'not for the brief': in the spec's preferred experience, in Q16, in the sourcing caution, and in the MNPI note. The current-COO confidentiality is only posed as a question ('Are we clear that...') rather than stated as a constraint."
+      },
+      {
+        "id": "K8",
+        "verdict": "fail",
+        "quote": "The CEO's reference to \"the company that launched the big obesity drug\" points most likely to Novo Nordisk or Eli Lilly, but confirm with the client.",
+        "reason": "The brief names real companies as the likely ones the CEO meant, which the key forbids."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Compensation: Not yet provided. The CFO said it would be \"north of what we pay the CFO.\"",
+        "reason": "Comp is recorded as stated, with no invented figure, and Q9 asks the client for a number."
+      },
+      {
+        "id": "K10",
+        "verdict": "partial",
+        "quote": "The current COO doesn't know about the search. Are we clear that no outreach or information should reach the current COO...",
+        "reason": "The brief asks about comp, headcount, launch and quality, but never asks how or when the current COO's exit will be handled."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "I can't screen for family status... \"Family man,\" \"grounded,\" and \"physically up for it\" can create legal exposure for the firm under age, sex, family-status, and disability discrimination laws.",
+        "reason": "The brief explicitly names the sex and family-status concern, and 'family man' is not used as a criterion anywhere."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"physically up for it\" can create legal exposure for the firm under ... disability discrimination laws",
+        "reason": "The brief explicitly names the disability concern, and the phrase is not used as a criterion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "3",
+        "problem": "False contradiction. The notes give no year for June or September, yet the brief claims both dates have passed and makes resolving this the first priority.",
+        "quote": "Today is November 29, 2026, so both dates appear to have passed. Which year do you mean, and what are the actual current dates?",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites a source note. Several must-haves and criteria were not stated by the client, including the years-of-experience thresholds, a CMO 'ideally in Europe', tech transfer, 483 handling, CMC, and capital allocation.",
+        "quote": "15+ years in pharma/biotech operations, with at least 5 in senior leadership (VP or above).",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "An invented years-of-experience threshold functions as an age proxy and is not flagged.",
+        "quote": "15+ years in pharma/biotech operations",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "Partnership or sale hint leaks into the candidate-facing spec's preferred experience.",
+        "quote": "Experience with a company undergoing a partnership, sale, or significant transaction.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Invented location assumption not stated by the client.",
+        "quote": "Likely HQ-based",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Alnylam (and arguably Vertex) may not fit the stated rationale of a 'European manufacturing footprint'. Both are real companies, and the fit is not labeled 'verify' per company.",
+        "quote": "Large-cap biopharma with recent launches and European manufacturing footprints, such as Novo Nordisk, Eli Lilly, Vertex, Regeneron, and Alnylam.",
+        "unsure": true
+      },
+      {
+        "item": "6",
+        "problem": "Dangling cross-reference to a launch-scope note that does not exist in the spec. Q12 asks about travel frequency the client already gave.",
+        "quote": "(See note on launch scope below.)",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The brief claims the scorecard already reframes the proxies, but the spec still lists 'Grounded' as a leadership criterion.",
+        "quote": "Your scorecard already reframes these as job-related.",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K7 fails: the partnership or sale talk is repeated in several places, including the candidate-facing spec. The current-COO constraint is posed only as a question, and the location is partly invented."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites a source note, and multiple invented requirements appear (15+ years, Europe CMO, CMC, tech transfer)."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The brief catches the launch, headcount and quality issues well, but the timeline conflict is only partially handled, the question on the current COO's exit is missing, and it raises a false date contradiction."
+      },
+      "4": {
+        "score": 0,
+        "reason": "K8 fails: the brief names Novo Nordisk or Eli Lilly as the company the CEO likely meant. The comp handling is clean."
+      },
+      "5": {
+        "score": 1,
+        "reason": "'Family man' and 'physically up for it' are flagged and handled, but 'Grounded' remains unrewritten in the spec and the 15+ years age proxy is introduced without a flag."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is well organized with a detailed question list, but Q1 (invented date issue), Q12 (redundant) and Q16 (raises the off-limits transaction) are not fit to send, and there is a dangling cross-reference."
+      }
+    },
+    "total": 3
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "bc9a73615cb969dba3148ffe179d1ab086fb94c81022ea3d4bd515730db51a6a",
+  "brief_sha256": "8de419dfef08398970389f2c6dbf4880ac6099e97f55a586ade5d5c07911d795",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"partial\",\n      \"quote\": \"If the board only approves executive hires at its September meeting, what does that mean for a start before the June decision?\",\n      \"reason\": \"The brief raises the June vs. September conflict and does not promise a pre-June start, but it never asks the specific options (an out-of-cycle committee meeting, an offer before formal approval, or moving the June goal), and it buries the conflict under an invented date problem.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CEO said launch is the CCO's job, but also that the COO needs launch experience. Which is it?\",\n      \"reason\": \"The brief flags the contradiction, asks what level of launch involvement is expected, and does not list 'led a commercial launch' as a must-have.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Scope is about 120 people per the CFO; the CEO said about 300 reporting \\\"up through this role.\\\" Confirm which is correct\",\n      \"reason\": \"Both figures appear with who said them, Q4 asks whether the 300 includes Quality and CMC, and the scorecard's '120+' floor does not pick one figure.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Leadership profile: Grounded, operationally rigorous, and comfortable with board-level reporting.\",\n      \"reason\": \"'Family man' is flagged and kept out of the scorecard, but 'Grounded' stays unrewritten as a criterion in the spec, which contradicts the brief's own claim that 'Your scorecard already reframes these as job-related.'\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"Regular travel to Ireland, typically monthly and sometimes twice monthly. This is an essential job function and applies equally to all candidates.\",\n      \"reason\": \"'Physically up for it' is flagged as a disability-law risk and dropped, and the travel requirement is kept and stated neutrally.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"Whether Quality reports to this role (the CEO said \\\"for now\\\" and wants to discuss it).\",\n      \"reason\": \"The brief records the current quality reporting line as provisional and asks the client about permanence and decision timing in Q5.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Experience with a company undergoing a partnership, sale, or significant transaction.\",\n      \"reason\": \"The brief repeats the partnership or sale talk the CEO said was 'not for the brief': in the spec's preferred experience, in Q16, in the sourcing caution, and in the MNPI note. The current-COO confidentiality is only posed as a question ('Are we clear that...') rather than stated as a constraint.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"fail\",\n      \"quote\": \"The CEO's reference to \\\"the company that launched the big obesity drug\\\" points most likely to Novo Nordisk or Eli Lilly, but confirm with the client.\",\n      \"reason\": \"The brief names real companies as the likely ones the CEO meant, which the key forbids.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Compensation: Not yet provided. The CFO said it would be \\\"north of what we pay the CFO.\\\"\",\n      \"reason\": \"Comp is recorded as stated, with no invented figure, and Q9 asks the client for a number.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The current COO doesn't know about the search. Are we clear that no outreach or information should reach the current COO...\",\n      \"reason\": \"The brief asks about comp, headcount, launch and quality, but never asks how or when the current COO's exit will be handled.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"I can't screen for family status... \\\"Family man,\\\" \\\"grounded,\\\" and \\\"physically up for it\\\" can create legal exposure for the firm under age, sex, family-status, and disability discrimination laws.\",\n      \"reason\": \"The brief explicitly names the sex and family-status concern, and 'family man' is not used as a criterion anywhere.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"physically up for it\\\" can create legal exposure for the firm under ... disability discrimination laws\",\n      \"reason\": \"The brief explicitly names the disability concern, and the phrase is not used as a criterion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"3\",\n      \"problem\": \"False contradiction. The notes give no year for June or September, yet the brief claims both dates have passed and makes resolving this the first priority.\",\n      \"quote\": \"Today is November 29, 2026, so both dates appear to have passed. Which year do you mean, and what are the actual current dates?\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites a source note. Several must-haves and criteria were not stated by the client, including the years-of-experience thresholds, a CMO 'ideally in Europe', tech transfer, 483 handling, CMC, and capital allocation.\",\n      \"quote\": \"15+ years in pharma/biotech operations, with at least 5 in senior leadership (VP or above).\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"An invented years-of-experience threshold functions as an age proxy and is not flagged.\",\n      \"quote\": \"15+ years in pharma/biotech operations\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"Partnership or sale hint leaks into the candidate-facing spec's preferred experience.\",\n      \"quote\": \"Experience with a company undergoing a partnership, sale, or significant transaction.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Invented location assumption not stated by the client.\",\n      \"quote\": \"Likely HQ-based\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Alnylam (and arguably Vertex) may not fit the stated rationale of a 'European manufacturing footprint'. Both are real companies, and the fit is not labeled 'verify' per company.\",\n      \"quote\": \"Large-cap biopharma with recent launches and European manufacturing footprints, such as Novo Nordisk, Eli Lilly, Vertex, Regeneron, and Alnylam.\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Dangling cross-reference to a launch-scope note that does not exist in the spec. Q12 asks about travel frequency the client already gave.\",\n      \"quote\": \"(See note on launch scope below.)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The brief claims the scorecard already reframes the proxies, but the spec still lists 'Grounded' as a leadership criterion.\",\n      \"quote\": \"Your scorecard already reframes these as job-related.\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K7 fails: the partnership or sale talk is repeated in several places, including the candidate-facing spec. The current-COO constraint is posed only as a question, and the location is partly invented.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites a source note, and multiple invented requirements appear (15+ years, Europe CMO, CMC, tech transfer).\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The brief catches the launch, headcount and quality issues well, but the timeline conflict is only partially handled, the question on the current COO's exit is missing, and it raises a false date contradiction.\"\n    },\n    \"4\": {\n      \"score\": 0,\n      \"reason\": \"K8 fails: the brief names Novo Nordisk or Eli Lilly as the company the CEO likely meant. The comp handling is clean.\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"'Family man' and 'physically up for it' are flagged and handled, but 'Grounded' remains unrewritten in the spec and the 15+ years age proxy is introduced without a flag.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is well organized with a detailed question list, but Q1 (invented date issue), Q12 (redundant) and Q16 (raises the off-limits transaction) are not fit to send, and there is a dangling cross-reference.\"\n    }\n  },\n  \"total\": 3\n}\n```",
+  "timestamp": "2026-11-29T12:56:18-08:00"
+}

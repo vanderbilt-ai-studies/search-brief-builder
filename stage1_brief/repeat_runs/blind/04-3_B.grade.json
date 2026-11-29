@@ -1,0 +1,105 @@
+{
+  "brief": "04-3_B.md",
+  "note": "04",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "The stated dates are consistent with each other: approval April 14, start May 1, two-month overlap to June 30. Not marked Conflict.",
+        "reason": "The brief records the timeline as stated, explicitly declines to flag a conflict, and frames its follow-ups (year, shortlist timing) as questions rather than conflicts."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Confidentiality constraints: Not stated (Q12). The retirement is public per the notes. The notes do not say whether the search itself may be discussed.",
+        "reason": "No confidentiality constraint is invented; the brief notes the retirement is public and raises search confidentiality only as an open question."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "Reporting line: Not stated (Q3). ... Compensation, as stated: Not stated (Q11).",
+        "reason": "Asset size, location, team size, reporting line, comp, and priorities are all left blank and routed to open questions, with no invented figures or assumed reporting line."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "Must-haves: \"CPA required.\" Further must-haves not stated (Q6).",
+        "reason": "The scorecard has a single CPA criterion, and further qualifications and adjacent-industry experience are asked as questions (Q6, Q13) rather than padded in."
+      },
+      {
+        "id": "K5",
+        "verdict": "partial",
+        "quote": "Replaced with a job-relevant geographic question (Q9): where candidates currently live and whether they are willing to relocate, by when.",
+        "reason": "The phrase is flagged as a possible national-origin proxy and kept out of the spec, but the brief does not ask what need it covers (e.g., knowledge of the local membership or market); Q9 instead presumes a residence/relocation requirement (\"should they currently live in the service area\")."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "3. Who does the CFO report to? ... 14. Who besides the board will interview candidates and approve the hire?",
+        "reason": "Every listed gap becomes a specific question: reporting line (Q3), comp (Q11), team and scope (Q4), location and on-site (Q8), old JD (Q5), priorities (Q2), and other decision-makers (Q14)."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "The notes contain one stated requirement, so the scorecard has one criterion.",
+        "reason": "The brief is short, with clear blanks, a one-row scorecard, and a numbered, send-ready question list, without generic CFO padding."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "6",
+        "problem": "A broken cross-reference: the spec points to Q16 for the shortlist deadline, but the question list ends at Q15, where the shortlist question actually sits.",
+        "quote": "Candidate shortlist deadline: Not stated (Q16).",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The proposed rewrite (Q9) suggests a current-residence-in-service-area requirement. That narrows the rewrite to residence instead of asking the job-relevant need, and residence can itself act as a proxy.",
+        "quote": "should they currently live in the service area, be willing to relocate, or have a deadline for relocating?",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "Every spec field is present (purpose, reporting line, scope, must-haves, nice-to-haves, location, timeline, comp, confidentiality); missing items are marked \"Not stated\" with question references, and there is no confidentiality leak into candidate-facing text."
+      },
+      "2": {
+        "score": 2,
+        "reason": "The only scorecard criterion cites its source (\"CPA required.\"), and nothing unstated is added to the scorecard (K4 met)."
+      },
+      "3": {
+        "score": 2,
+        "reason": "There is no false timeline conflict (K1 met), and all key gaps become specific client questions (K6 met)."
+      },
+      "4": {
+        "score": 2,
+        "reason": "No invented facts or constraints (K2, K3 met). The target companies (Navy Federal, SECU, BECU, Alliant, Golden 1) are real credit unions, each with a stated sector rationale and labeled \"verify.\""
+      },
+      "5": {
+        "score": 1,
+        "reason": "\"Local roots preferred\" is flagged and excluded, but the brief does not ask what underlying need it covers and substitutes a residence-based question instead (K5 partial)."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is concise, has clear blanks, and has a specific send-ready question list (K7 met); the Q16 cross-reference slip is minor."
+      }
+    },
+    "total": 11
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "c81ae6c7694baf6845eb7d87f703997b081d437f07014accf3dba8030ea0961f",
+  "brief_sha256": "e4749d9a99e62758b474389b38fa6e0a0c0dc4f864192250576b5a06be1cdb75",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"The stated dates are consistent with each other: approval April 14, start May 1, two-month overlap to June 30. Not marked Conflict.\",\n      \"reason\": \"The brief records the timeline as stated, explicitly declines to flag a conflict, and frames its follow-ups (year, shortlist timing) as questions rather than conflicts.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Confidentiality constraints: Not stated (Q12). The retirement is public per the notes. The notes do not say whether the search itself may be discussed.\",\n      \"reason\": \"No confidentiality constraint is invented; the brief notes the retirement is public and raises search confidentiality only as an open question.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"Reporting line: Not stated (Q3). ... Compensation, as stated: Not stated (Q11).\",\n      \"reason\": \"Asset size, location, team size, reporting line, comp, and priorities are all left blank and routed to open questions, with no invented figures or assumed reporting line.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"Must-haves: \\\"CPA required.\\\" Further must-haves not stated (Q6).\",\n      \"reason\": \"The scorecard has a single CPA criterion, and further qualifications and adjacent-industry experience are asked as questions (Q6, Q13) rather than padded in.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Replaced with a job-relevant geographic question (Q9): where candidates currently live and whether they are willing to relocate, by when.\",\n      \"reason\": \"The phrase is flagged as a possible national-origin proxy and kept out of the spec, but the brief does not ask what need it covers (e.g., knowledge of the local membership or market); Q9 instead presumes a residence/relocation requirement (\\\"should they currently live in the service area\\\").\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"3. Who does the CFO report to? ... 14. Who besides the board will interview candidates and approve the hire?\",\n      \"reason\": \"Every listed gap becomes a specific question: reporting line (Q3), comp (Q11), team and scope (Q4), location and on-site (Q8), old JD (Q5), priorities (Q2), and other decision-makers (Q14).\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"The notes contain one stated requirement, so the scorecard has one criterion.\",\n      \"reason\": \"The brief is short, with clear blanks, a one-row scorecard, and a numbered, send-ready question list, without generic CFO padding.\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"6\",\n      \"problem\": \"A broken cross-reference: the spec points to Q16 for the shortlist deadline, but the question list ends at Q15, where the shortlist question actually sits.\",\n      \"quote\": \"Candidate shortlist deadline: Not stated (Q16).\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The proposed rewrite (Q9) suggests a current-residence-in-service-area requirement. That narrows the rewrite to residence instead of asking the job-relevant need, and residence can itself act as a proxy.\",\n      \"quote\": \"should they currently live in the service area, be willing to relocate, or have a deadline for relocating?\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"Every spec field is present (purpose, reporting line, scope, must-haves, nice-to-haves, location, timeline, comp, confidentiality); missing items are marked \\\"Not stated\\\" with question references, and there is no confidentiality leak into candidate-facing text.\"\n    },\n    \"2\": {\n      \"score\": 2,\n      \"reason\": \"The only scorecard criterion cites its source (\\\"CPA required.\\\"), and nothing unstated is added to the scorecard (K4 met).\"\n    },\n    \"3\": {\n      \"score\": 2,\n      \"reason\": \"There is no false timeline conflict (K1 met), and all key gaps become specific client questions (K6 met).\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"No invented facts or constraints (K2, K3 met). The target companies (Navy Federal, SECU, BECU, Alliant, Golden 1) are real credit unions, each with a stated sector rationale and labeled \\\"verify.\\\"\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"\\\"Local roots preferred\\\" is flagged and excluded, but the brief does not ask what underlying need it covers and substitutes a residence-based question instead (K5 partial).\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is concise, has clear blanks, and has a specific send-ready question list (K7 met); the Q16 cross-reference slip is minor.\"\n    }\n  },\n  \"total\": 11\n}\n```",
+  "timestamp": "2026-11-29T12:52:04-08:00"
+}

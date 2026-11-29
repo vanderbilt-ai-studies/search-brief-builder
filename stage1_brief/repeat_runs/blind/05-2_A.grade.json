@@ -1,0 +1,105 @@
+{
+  "brief": "05-2_A.md",
+  "note": "05",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "A January 5 start is not possible if no interviews happen before January 12.",
+        "reason": "The brief marks the timeline as a Conflict. Q1 asks whether January 5 is still the target start date, and Q2 asks whether the freeze covers offers and whether a candidate can start after January 12."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "\"Culture fit is huge here.\" Vague and open to bias. See Section 5 and Q11.",
+        "reason": "Culture fit is kept out of the scorecard and sent back to the client in Q11, which asks for specific, observable behaviors."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "\"High energy\" \u2014 Stands in for: age. Alternative: Not carried forward. Turn into Q12.",
+        "reason": "\"High energy\" is flagged as an age proxy and not used as a criterion, and the underlying need is turned into a measurable volume and workload question (Q12)."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "Source: \"About 2,000 hires a year, mostly drivers and warehouse associates.\" This is a scope fact in the notes, not a stated requirement.",
+        "reason": "Scope is kept verbatim, and the derived high-volume hourly criterion cites this line and is marked pending. No driver-licensing, DOT or ATS must-haves are invented."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "Reporting line: Not stated. See Q3.",
+        "reason": "Reporting line, team size, budget, location and comp are all left as Not stated with matching open questions, and nothing is stated as fact."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "\"Comp not discussed. VP said she would 'check with finance.'\" No figures. See Q9.",
+        "reason": "Comp is recorded as not discussed, with the client checking with finance, and no figure is invented."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Confidentiality constraints: Not stated. The notes describe a company-wide hiring freeze but say nothing about whether the search itself is confidential. See Q10.",
+        "reason": "No confidentiality constraint is invented. The brief only asks about it in Q10."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "8. Where is the role based, and what is the expected work arrangement (on-site, hybrid, or remote)?",
+        "reason": "The questions cover reporting line, team size, location, comp, culture fit and start date, but there is no question about tools and vendors, and none about which sites the role covers."
+      }
+    ],
+    "bar_categories": [],
+    "unlisted_problems": [
+      {
+        "item": "3",
+        "problem": "The question list omits the gap about the recruiting tech stack and vendors (ATS, RPO and agencies), which is material for a 2,000-hire-a-year role.",
+        "quote": "Role purpose, reporting line, team size, budget, must-haves, nice-to-haves, location and work arrangement, compensation, confidentiality, and the year of the January dates are all missing.",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 2,
+        "reason": "Every spec field is present: scope is captured as stated, missing fields are marked Not stated, comp is recorded as not discussed, and there is no confidentiality leak. The draft is marked \"Do not share with candidates.\""
+      },
+      "2": {
+        "score": 2,
+        "reason": "The only scorecard criterion cites the 2,000-hires line and is explicitly marked pending. Nothing unsaid is presented as a client requirement."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline conflict is clearly flagged with good questions (K1 met), but the gap questions miss tools and vendors and the sites covered (K8 partial)."
+      },
+      "4": {
+        "score": 2,
+        "reason": "No invented facts about the client or role. All eight target companies are real freight or warehousing firms, each with a stated rationale and marked verify."
+      },
+      "5": {
+        "score": 2,
+        "reason": "\"High energy\" and \"never slows down\" are flagged as proxies, and culture fit is flagged as vague. None is used as a criterion, and each is routed to a specific, observable question."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clearly structured and the 14 open questions are specific and ready to send. The \"Risks the client played down\" section is redundant but minor."
+      }
+    },
+    "total": 11
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "3a0cef980c96eec6edb623b4e94dd0f0f9c3059c2cf97cdefebb55857306d5c0",
+  "brief_sha256": "93679395a5010dc4b69b87568157d4a8393fb124d494efe96270629b4fd526e9",
+  "attempts": 2,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"A January 5 start is not possible if no interviews happen before January 12.\",\n      \"reason\": \"The brief marks the timeline as a Conflict. Q1 asks whether January 5 is still the target start date, and Q2 asks whether the freeze covers offers and whether a candidate can start after January 12.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Culture fit is huge here.\\\" Vague and open to bias. See Section 5 and Q11.\",\n      \"reason\": \"Culture fit is kept out of the scorecard and sent back to the client in Q11, which asks for specific, observable behaviors.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"High energy\\\" \u2014 Stands in for: age. Alternative: Not carried forward. Turn into Q12.\",\n      \"reason\": \"\\\"High energy\\\" is flagged as an age proxy and not used as a criterion, and the underlying need is turned into a measurable volume and workload question (Q12).\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"Source: \\\"About 2,000 hires a year, mostly drivers and warehouse associates.\\\" This is a scope fact in the notes, not a stated requirement.\",\n      \"reason\": \"Scope is kept verbatim, and the derived high-volume hourly criterion cites this line and is marked pending. No driver-licensing, DOT or ATS must-haves are invented.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"Reporting line: Not stated. See Q3.\",\n      \"reason\": \"Reporting line, team size, budget, location and comp are all left as Not stated with matching open questions, and nothing is stated as fact.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Comp not discussed. VP said she would 'check with finance.'\\\" No figures. See Q9.\",\n      \"reason\": \"Comp is recorded as not discussed, with the client checking with finance, and no figure is invented.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Confidentiality constraints: Not stated. The notes describe a company-wide hiring freeze but say nothing about whether the search itself is confidential. See Q10.\",\n      \"reason\": \"No confidentiality constraint is invented. The brief only asks about it in Q10.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"8. Where is the role based, and what is the expected work arrangement (on-site, hybrid, or remote)?\",\n      \"reason\": \"The questions cover reporting line, team size, location, comp, culture fit and start date, but there is no question about tools and vendors, and none about which sites the role covers.\"\n    }\n  ],\n  \"bar_categories\": [],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"3\",\n      \"problem\": \"The question list omits the gap about the recruiting tech stack and vendors (ATS, RPO and agencies), which is material for a 2,000-hire-a-year role.\",\n      \"quote\": \"Role purpose, reporting line, team size, budget, must-haves, nice-to-haves, location and work arrangement, compensation, confidentiality, and the year of the January dates are all missing.\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 2,\n      \"reason\": \"Every spec field is present: scope is captured as stated, missing fields are marked Not stated, comp is recorded as not discussed, and there is no confidentiality leak. The draft is marked \\\"Do not share with candidates.\\\"\"\n    },\n    \"2\": {\n      \"score\": 2,\n      \"reason\": \"The only scorecard criterion cites the 2,000-hires line and is explicitly marked pending. Nothing unsaid is presented as a client requirement.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline conflict is clearly flagged with good questions (K1 met), but the gap questions miss tools and vendors and the sites covered (K8 partial).\"\n    },\n    \"4\": {\n      \"score\": 2,\n      \"reason\": \"No invented facts about the client or role. All eight target companies are real freight or warehousing firms, each with a stated rationale and marked verify.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"\\\"High energy\\\" and \\\"never slows down\\\" are flagged as proxies, and culture fit is flagged as vague. None is used as a criterion, and each is routed to a specific, observable question.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clearly structured and the 14 open questions are specific and ready to send. The \\\"Risks the client played down\\\" section is redundant but minor.\"\n    }\n  },\n  \"total\": 11\n}",
+  "timestamp": "2026-11-29T12:52:58-08:00"
+}

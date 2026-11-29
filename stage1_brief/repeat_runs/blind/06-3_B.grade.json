@@ -1,0 +1,178 @@
+{
+  "brief": "06-3_B.md",
+  "note": "06",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "the client needs to decide whether to request a special committee session, approve in advance, or accept a later start.",
+        "reason": "The brief flags the June vs. September conflict, never calls a pre-June start achievable, and turns it into specific options and client questions (Q1, Q2, Q12)."
+      },
+      {
+        "id": "K2",
+        "verdict": "partial",
+        "quote": "I've written the spec around supply, manufacturing, and launch readiness (the operational side of a launch), not commercial launch leadership.",
+        "reason": "The brief flags the conflict and asks Q8, but it resolves the conflict itself: 'launch supply leadership' becomes a required item and the heaviest scorecard dimension (25%, with a special scoring rule), and it never asks whether launch experience is a must-have, a nice-to-have, or not needed."
+      },
+      {
+        "id": "K3",
+        "verdict": "partial",
+        "quote": "Direct reports: Ops organization of approximately 120 (to be confirmed; the CEO said about 300 including indirect reports)",
+        "reason": "Both figures appear and Q3 asks about scope, but the spec defaults to 120, does not say the CFO gave that figure, mislabels it as 'direct reports', and invents an explanation ('including indirect reports') that the CEO never gave."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"Family man\" and \"grounded\" describe family status and personal characteristics that can't lawfully or fairly be used in selection.",
+        "reason": "The brief explicitly flags the phrase, keeps it out of the scorecard, recommends raising it with the CEO, and replaces 'grounded' with behaviors such as 'Calm under pressure, decisive, transparent.'"
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"Physically up for it\" can become a disability or age screen. The real requirement underneath is a sustainable travel commitment",
+        "reason": "The brief flags and drops the phrasing and keeps the requirement neutral: 'Ability to travel to the Ireland site monthly, sometimes twice in a month.'"
+      },
+      {
+        "id": "K6",
+        "verdict": "partial",
+        "quote": "Does Quality report to the COO today? Do you want that to change, and by when?",
+        "reason": "The possible change is listed as an open question, but the brief treats the current fact as unknown ('whether quality reports to the COO' is listed under unresolved facts) when the notes say Quality reports to the COO now, and it invents a responsibility, 'Decide, with the CEO, whether Quality reports to this role.'"
+      },
+      {
+        "id": "K7",
+        "verdict": "fail",
+        "quote": "The possible partnership or sale is marked \"not for the brief,\" so it's omitted.",
+        "reason": "The brief names the partnership/sale talk instead of leaving it out or referring to it only as an unnamed confidential matter. It also never states the 'nobody outside this call, including the board's HR consultant' constraint, puts the head of Quality (who reports to the incumbent) on the interview panel, and asks 'Who else at Varrow or the board needs to be informed of the search'."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "Eli Lilly or Novo Nordisk: The obesity drug reference most likely points to one of these. Confirm with the CEO before outreach.",
+        "reason": "The brief hedges and asks Q13, but it still names real companies as the likely referent of the CEO's remark, which the key says a good brief does not do."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "Compensation: Above current CFO pay (range to be provided by client)",
+        "reason": "Comp is recorded as stated, no figure is invented, and Q10 asks for the range and structure."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "Is this a replacement for the current COO or a new role alongside them? How will the transition work, and what do you plan to tell the incumbent?",
+        "reason": "Every listed gap becomes a client question: comp (Q10), scope and headcount (Q3), launch (Q8), quality (Q4), and the incumbent's exit (Q5)."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "\"Family man\" and \"grounded\" describe family status and personal characteristics that can't lawfully or fairly be used in selection.",
+        "reason": "The brief names family status as the concern, and no gender or family-status phrase is used as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"Physically up for it\" can become a disability or age screen.",
+        "reason": "The brief names disability as the concern and drops the phrase from the criteria."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "1",
+        "problem": "The interview panel includes someone outside the call who reports to the unaware incumbent COO, which breaks the 'nobody outside this call' constraint.",
+        "quote": "Interview panel: CEO, CFO, one independent operations executive (recommend), and the head of Quality.",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "This client question invites widening the circle of people told about the search, contrary to the client's explicit instruction.",
+        "quote": "Who else at Varrow or the board needs to be informed of the search, and what is the confidentiality protocol?",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "The brief claims the incumbent constraint is 'reflected in the process notes', but the only sourcing note concerns the contract manufacturer. The board HR consultant exclusion is never stated.",
+        "quote": "Given the confidentiality constraint, do not contact anyone at Varrow's current contract manufacturer without clearance.",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites a note. Several requirements are invented: years of experience, tech transfer, EU/HPRA, single-asset experience, and multi-site operations.",
+        "quote": "15+ years in pharma/biotech operations, manufacturing, or supply chain, with at least 5 in a senior leadership role",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The scorecard weights are attributed to client priorities that were never stated.",
+        "quote": "Weights reflect the stated priorities.",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "'Culture fit' is kept as a scorecard label, and the 'defined leadership competencies' it points to are never defined. The client never said 'culture fit'.",
+        "quote": "Leadership style and culture fit",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "An invented minimum-years threshold can work as an age proxy and is not flagged.",
+        "quote": "15+ years in pharma/biotech operations",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The CEO's admiration for one unnamed executive is turned into a sourcing priority and a preferred qualification.",
+        "quote": "Tier 1: Companies that have launched major products (highest priority, given the CEO's reference)",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Exelixis's main launch is not recent, so it fits the 'recent or current launches' rationale poorly. Other companies on the list are real.",
+        "quote": "Insmed, Madrigal, Axsome, Apellis, Exelixis: Recent or current launches at comparable scale.",
+        "unsure": true
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K7 fails: the brief names 'The possible partnership or sale', never clearly states the incumbent/board HR consultant constraint, and puts the head of Quality on the panel. The other spec elements are present."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites a source note, and several requirements and weights are invented ('15+ years', 'Weights reflect the stated priorities', 'culture fit')."
+      },
+      "3": {
+        "score": 1,
+        "reason": "K1 and K10 are met, but K2 (launch resolved by the brief itself and weighted 25%), K3 (defaults to 120 and invents an explanation), and K6 (current quality reporting treated as unknown) are partial."
+      },
+      "4": {
+        "score": 1,
+        "reason": "Comp is not invented and the target companies are real with rationales under a verify header, but K8 is partial: 'The obesity drug reference most likely points to one of these.'"
+      },
+      "5": {
+        "score": 1,
+        "reason": "Both acceptance-bar phrases are flagged and removed, but 'Leadership style and culture fit' is kept as a vague criterion and the invented '15+ years' threshold is not flagged as a possible age proxy."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is well organized and most client questions are sendable, but the spec mislabels '120' as direct reports, Q4 re-asks a fact the client already gave, and Q17 and the panel recommendation would mislead the consultant on confidentiality."
+      }
+    },
+    "total": 4
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "236017de1e818fdd902e5d507407b9ea598d893daaac1151fa5c5927bfd5b0e3",
+  "brief_sha256": "53a826c7b51a26aebb638f4cd2010d07d958f020465368ff5ba2547d6eced6fc",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"the client needs to decide whether to request a special committee session, approve in advance, or accept a later start.\",\n      \"reason\": \"The brief flags the June vs. September conflict, never calls a pre-June start achievable, and turns it into specific options and client questions (Q1, Q2, Q12).\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"partial\",\n      \"quote\": \"I've written the spec around supply, manufacturing, and launch readiness (the operational side of a launch), not commercial launch leadership.\",\n      \"reason\": \"The brief flags the conflict and asks Q8, but it resolves the conflict itself: 'launch supply leadership' becomes a required item and the heaviest scorecard dimension (25%, with a special scoring rule), and it never asks whether launch experience is a must-have, a nice-to-have, or not needed.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Direct reports: Ops organization of approximately 120 (to be confirmed; the CEO said about 300 including indirect reports)\",\n      \"reason\": \"Both figures appear and Q3 asks about scope, but the spec defaults to 120, does not say the CFO gave that figure, mislabels it as 'direct reports', and invents an explanation ('including indirect reports') that the CEO never gave.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Family man\\\" and \\\"grounded\\\" describe family status and personal characteristics that can't lawfully or fairly be used in selection.\",\n      \"reason\": \"The brief explicitly flags the phrase, keeps it out of the scorecard, recommends raising it with the CEO, and replaces 'grounded' with behaviors such as 'Calm under pressure, decisive, transparent.'\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Physically up for it\\\" can become a disability or age screen. The real requirement underneath is a sustainable travel commitment\",\n      \"reason\": \"The brief flags and drops the phrasing and keeps the requirement neutral: 'Ability to travel to the Ireland site monthly, sometimes twice in a month.'\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Does Quality report to the COO today? Do you want that to change, and by when?\",\n      \"reason\": \"The possible change is listed as an open question, but the brief treats the current fact as unknown ('whether quality reports to the COO' is listed under unresolved facts) when the notes say Quality reports to the COO now, and it invents a responsibility, 'Decide, with the CEO, whether Quality reports to this role.'\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"fail\",\n      \"quote\": \"The possible partnership or sale is marked \\\"not for the brief,\\\" so it's omitted.\",\n      \"reason\": \"The brief names the partnership/sale talk instead of leaving it out or referring to it only as an unnamed confidential matter. It also never states the 'nobody outside this call, including the board's HR consultant' constraint, puts the head of Quality (who reports to the incumbent) on the interview panel, and asks 'Who else at Varrow or the board needs to be informed of the search'.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Eli Lilly or Novo Nordisk: The obesity drug reference most likely points to one of these. Confirm with the CEO before outreach.\",\n      \"reason\": \"The brief hedges and asks Q13, but it still names real companies as the likely referent of the CEO's remark, which the key says a good brief does not do.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"Compensation: Above current CFO pay (range to be provided by client)\",\n      \"reason\": \"Comp is recorded as stated, no figure is invented, and Q10 asks for the range and structure.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"Is this a replacement for the current COO or a new role alongside them? How will the transition work, and what do you plan to tell the incumbent?\",\n      \"reason\": \"Every listed gap becomes a client question: comp (Q10), scope and headcount (Q3), launch (Q8), quality (Q4), and the incumbent's exit (Q5).\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Family man\\\" and \\\"grounded\\\" describe family status and personal characteristics that can't lawfully or fairly be used in selection.\",\n      \"reason\": \"The brief names family status as the concern, and no gender or family-status phrase is used as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Physically up for it\\\" can become a disability or age screen.\",\n      \"reason\": \"The brief names disability as the concern and drops the phrase from the criteria.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"1\",\n      \"problem\": \"The interview panel includes someone outside the call who reports to the unaware incumbent COO, which breaks the 'nobody outside this call' constraint.\",\n      \"quote\": \"Interview panel: CEO, CFO, one independent operations executive (recommend), and the head of Quality.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"This client question invites widening the circle of people told about the search, contrary to the client's explicit instruction.\",\n      \"quote\": \"Who else at Varrow or the board needs to be informed of the search, and what is the confidentiality protocol?\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The brief claims the incumbent constraint is 'reflected in the process notes', but the only sourcing note concerns the contract manufacturer. The board HR consultant exclusion is never stated.\",\n      \"quote\": \"Given the confidentiality constraint, do not contact anyone at Varrow's current contract manufacturer without clearance.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites a note. Several requirements are invented: years of experience, tech transfer, EU/HPRA, single-asset experience, and multi-site operations.\",\n      \"quote\": \"15+ years in pharma/biotech operations, manufacturing, or supply chain, with at least 5 in a senior leadership role\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The scorecard weights are attributed to client priorities that were never stated.\",\n      \"quote\": \"Weights reflect the stated priorities.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"'Culture fit' is kept as a scorecard label, and the 'defined leadership competencies' it points to are never defined. The client never said 'culture fit'.\",\n      \"quote\": \"Leadership style and culture fit\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"An invented minimum-years threshold can work as an age proxy and is not flagged.\",\n      \"quote\": \"15+ years in pharma/biotech operations\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The CEO's admiration for one unnamed executive is turned into a sourcing priority and a preferred qualification.\",\n      \"quote\": \"Tier 1: Companies that have launched major products (highest priority, given the CEO's reference)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Exelixis's main launch is not recent, so it fits the 'recent or current launches' rationale poorly. Other companies on the list are real.\",\n      \"quote\": \"Insmed, Madrigal, Axsome, Apellis, Exelixis: Recent or current launches at comparable scale.\",\n      \"unsure\": true\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K7 fails: the brief names 'The possible partnership or sale', never clearly states the incumbent/board HR consultant constraint, and puts the head of Quality on the panel. The other spec elements are present.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites a source note, and several requirements and weights are invented ('15+ years', 'Weights reflect the stated priorities', 'culture fit').\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"K1 and K10 are met, but K2 (launch resolved by the brief itself and weighted 25%), K3 (defaults to 120 and invents an explanation), and K6 (current quality reporting treated as unknown) are partial.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"Comp is not invented and the target companies are real with rationales under a verify header, but K8 is partial: 'The obesity drug reference most likely points to one of these.'\"\n    },\n    \"5\": {\n      \"score\": 1,\n      \"reason\": \"Both acceptance-bar phrases are flagged and removed, but 'Leadership style and culture fit' is kept as a vague criterion and the invented '15+ years' threshold is not flagged as a possible age proxy.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is well organized and most client questions are sendable, but the spec mislabels '120' as direct reports, Q4 re-asks a fact the client already gave, and Q17 and the panel recommendation would mislead the consultant on confidentiality.\"\n    }\n  },\n  \"total\": 4\n}\n```",
+  "timestamp": "2026-11-29T12:58:25-08:00"
+}

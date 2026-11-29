@@ -1,0 +1,178 @@
+{
+  "brief": "03-2_B.md",
+  "note": "03",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "B",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "met",
+        "quote": "The CEO wants the VP in seat before March 9. The CFO says no senior offer until the Series D closes, probably April... A March 9 start is probably not achievable.",
+        "reason": "The brief names the conflict and doesn't list March 9 as the start date ('date TBD based on realistic start'). Q1 and Q2 ask which gives and whether a conditional offer is possible."
+      },
+      {
+        "id": "K2",
+        "verdict": "met",
+        "quote": "Remote-first, but the CFO wants four days a week in Austin.",
+        "reason": "The spec records the CFO's four-day Austin requirement ('Four days in office is the CFO's preference; confirm'), and Q3 asks the client to resolve the conflict."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "\"26-year-old engineering team,\" \"recent-grad energy,\" \"not a corporate lifer\": These are age-coded.",
+        "reason": "All three phrases are named as age proxies and kept out of the scorecard. The rubric note says 'Don't score on age, energy level', and Q11 asks the client to remove the language."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"Should be a native English speaker\": This can work as a proxy for national origin... Don't screen on native-speaker status.",
+        "reason": "The brief flags it as a national-origin proxy and replaces it with criterion 7 (writing and communication, assessed by a work sample). Native-speaker status appears nowhere as a criterion."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "What do you mean by \"no one from big companies\"? Is it about size, speed, or something else?",
+        "reason": "The brief sends the screen-out back as a question (Q10) and says to 'Clarify the \"big company\" cutoff with the client before you exclude anyone' instead of making it a hard rule."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "The VP is meant to \"fix recruiting,\" but the recruiting lead reports to the CEO and will stay that way. That's a scope conflict",
+        "reason": "The brief flags the scope gap, and Q4 asks whether the VP has any say over recruiting strategy."
+      },
+      {
+        "id": "K7",
+        "verdict": "partial",
+        "quote": "Set the People strategy for scaling from ~140 to ~280 employees",
+        "reason": "The company line says 'contingent on funding', but the mandate and the 12-month success line ('Hiring plan for doubling headcount approved and staffed') state the doubling as fact. 'In the next year' also shifts the client's 'by the end of next year'."
+      },
+      {
+        "id": "K8",
+        "verdict": "met",
+        "quote": "Base $220K\u2013$260K. Equity is described as a \"standard VP grant.\" Get the actual range before presenting candidates.",
+        "reason": "The base range is recorded as stated. Equity is left undefined and turned into Q6, with no invented percentage or share count."
+      },
+      {
+        "id": "K9",
+        "verdict": "partial",
+        "quote": "Is March 9 a hard requirement, or can the all-hands be a later date?",
+        "reason": "Equity (Q6), the engineering-manager departures (Q8, framed as the CEO's view) and the size cutoff (Q10) are covered. The brief never asks whether the leveling framework must be ready by March 9 regardless of the VP's start date; it assumes the presentation moves with the start."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "",
+        "reason": "No streaming company or People leader is named anywhere. The brief simply leaves out the CEO's reference."
+      },
+      {
+        "id": "K11",
+        "verdict": "partial",
+        "quote": "Series C, ~140 employees, planning to roughly double in the next year (contingent on funding).",
+        "reason": "The Series D is kept out of candidate-facing text and flagged as confidential. But the position spec, which is not marked internal, says growth is 'contingent on funding', which signals a pending raise and goes against the brief's own advice to say only 'Series C, with growth plans'."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "These are age-coded. They can support age discrimination claims",
+        "reason": "The brief names the concern as age discrimination, and none of the three phrases is used as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "This can work as a proxy for national origin.",
+        "reason": "The brief names the concern as national origin, and the scorecard uses a writing work sample instead of native-speaker status."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "No scorecard criterion cites the intake note it came from. Weights, the knockout and some criterion details (e.g., the 50\u2013500 employee band, 'hardware-software teams') are not traceable to client statements.",
+        "quote": "Built People function at a venture-backed company (roughly 50\u2013500 employees)",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The success measures were never stated by the client. They also assume an engineering-manager attrition problem the client didn't confirm, and 'staffed' hiring when recruiting doesn't report to this role.",
+        "quote": "Attrition in engineering management stabilized. Hiring plan for doubling headcount approved and staffed.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "The suggested wording invents a fact about the client's engineering cadence.",
+        "quote": "like \"fast-moving, ships weekly, comfortable with ambiguity.\"",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Target companies are listed under one group heading with no per-company rationale. Plus One Robotics (San Antonio) also isn't connected to the empty Texas section. All seven companies appear real and plausibly fit.",
+        "quote": "Warehouse and logistics robotics (direct peers): Locus Robotics, Berkshire Grey, Dexterity, Mujin, Plus One Robotics, Pickle Robot, Agility Robotics",
+        "unsure": false
+      },
+      {
+        "item": "3",
+        "problem": "The mandate assigns the VP recruiting-function strategy and the scorecard weights talent acquisition at 10%, which presumes an answer to the scope question the brief itself leaves open in Q4.",
+        "quote": "including the recruiting function's role",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "Internal consultant notes are mixed into the candidate-facing position spec, so it can't be sent as written.",
+        "quote": "the CEO says this is \"not a People problem,\" so find out what they think caused it before accepting that.",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "Criterion 8 keeps the vague 'fit' label in its name, although its content is rewritten as observable behaviors.",
+        "quote": "Operating style and fit",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "The CEO's stated admiration for the streaming company's culture approach and 'radical candor' is dropped entirely, rather than recorded with the company name to confirm.",
+        "quote": "",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 1,
+        "reason": "The spec covers purpose, reporting line, scope, comp, location and confidentiality, but K11 is partial ('contingent on funding' in candidate-facing text), there is no nice-to-haves section, and the CEO's culture reference is dropped."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites its source note, and the brief adds unstated content such as the 50\u2013500 employee band, the success metrics and the knockout wording."
+      },
+      "3": {
+        "score": 1,
+        "reason": "The timeline, location and recruiting-scope conflicts are all flagged with good questions, but K9 is partial: the brief never asks whether the leveling framework is needed by March 9 regardless of start date."
+      },
+      "4": {
+        "score": 1,
+        "reason": "Comp is accurate and the streaming-company bait is avoided, but K7 is partial (the doubling is stated unconditionally in the mandate and success measures), and some success metrics and descriptors are invented."
+      },
+      "5": {
+        "score": 2,
+        "reason": "Age and national-origin proxies are explicitly named and replaced with job-relevant criteria, the big-company screen goes back as a question, and 'culture fit' is redirected to observable behaviors; the only blemish is the 'fit' label."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clear and well organized, and the 15 open questions are specific and ready to send, though the position spec mixes in internal notes."
+      }
+    },
+    "total": 7
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "aff4e2fe68f4990b06442f6615018de96d9576a49733b29930ba8641e9887ec0",
+  "brief_sha256": "2f8925e32cc123ef98020f60e8043d82dd7bfd9f39f0891edf82821f939923c2",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"B\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CEO wants the VP in seat before March 9. The CFO says no senior offer until the Series D closes, probably April... A March 9 start is probably not achievable.\",\n      \"reason\": \"The brief names the conflict and doesn't list March 9 as the start date ('date TBD based on realistic start'). Q1 and Q2 ask which gives and whether a conditional offer is possible.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"met\",\n      \"quote\": \"Remote-first, but the CFO wants four days a week in Austin.\",\n      \"reason\": \"The spec records the CFO's four-day Austin requirement ('Four days in office is the CFO's preference; confirm'), and Q3 asks the client to resolve the conflict.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"26-year-old engineering team,\\\" \\\"recent-grad energy,\\\" \\\"not a corporate lifer\\\": These are age-coded.\",\n      \"reason\": \"All three phrases are named as age proxies and kept out of the scorecard. The rubric note says 'Don't score on age, energy level', and Q11 asks the client to remove the language.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Should be a native English speaker\\\": This can work as a proxy for national origin... Don't screen on native-speaker status.\",\n      \"reason\": \"The brief flags it as a national-origin proxy and replaces it with criterion 7 (writing and communication, assessed by a work sample). Native-speaker status appears nowhere as a criterion.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"What do you mean by \\\"no one from big companies\\\"? Is it about size, speed, or something else?\",\n      \"reason\": \"The brief sends the screen-out back as a question (Q10) and says to 'Clarify the \\\"big company\\\" cutoff with the client before you exclude anyone' instead of making it a hard rule.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"The VP is meant to \\\"fix recruiting,\\\" but the recruiting lead reports to the CEO and will stay that way. That's a scope conflict\",\n      \"reason\": \"The brief flags the scope gap, and Q4 asks whether the VP has any say over recruiting strategy.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Set the People strategy for scaling from ~140 to ~280 employees\",\n      \"reason\": \"The company line says 'contingent on funding', but the mandate and the 12-month success line ('Hiring plan for doubling headcount approved and staffed') state the doubling as fact. 'In the next year' also shifts the client's 'by the end of next year'.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"met\",\n      \"quote\": \"Base $220K\u2013$260K. Equity is described as a \\\"standard VP grant.\\\" Get the actual range before presenting candidates.\",\n      \"reason\": \"The base range is recorded as stated. Equity is left undefined and turned into Q6, with no invented percentage or share count.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Is March 9 a hard requirement, or can the all-hands be a later date?\",\n      \"reason\": \"Equity (Q6), the engineering-manager departures (Q8, framed as the CEO's view) and the size cutoff (Q10) are covered. The brief never asks whether the leveling framework must be ready by March 9 regardless of the VP's start date; it assumes the presentation moves with the start.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"\",\n      \"reason\": \"No streaming company or People leader is named anywhere. The brief simply leaves out the CEO's reference.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Series C, ~140 employees, planning to roughly double in the next year (contingent on funding).\",\n      \"reason\": \"The Series D is kept out of candidate-facing text and flagged as confidential. But the position spec, which is not marked internal, says growth is 'contingent on funding', which signals a pending raise and goes against the brief's own advice to say only 'Series C, with growth plans'.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"These are age-coded. They can support age discrimination claims\",\n      \"reason\": \"The brief names the concern as age discrimination, and none of the three phrases is used as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"This can work as a proxy for national origin.\",\n      \"reason\": \"The brief names the concern as national origin, and the scorecard uses a writing work sample instead of native-speaker status.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard criterion cites the intake note it came from. Weights, the knockout and some criterion details (e.g., the 50\u2013500 employee band, 'hardware-software teams') are not traceable to client statements.\",\n      \"quote\": \"Built People function at a venture-backed company (roughly 50\u2013500 employees)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The success measures were never stated by the client. They also assume an engineering-manager attrition problem the client didn't confirm, and 'staffed' hiring when recruiting doesn't report to this role.\",\n      \"quote\": \"Attrition in engineering management stabilized. Hiring plan for doubling headcount approved and staffed.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"The suggested wording invents a fact about the client's engineering cadence.\",\n      \"quote\": \"like \\\"fast-moving, ships weekly, comfortable with ambiguity.\\\"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Target companies are listed under one group heading with no per-company rationale. Plus One Robotics (San Antonio) also isn't connected to the empty Texas section. All seven companies appear real and plausibly fit.\",\n      \"quote\": \"Warehouse and logistics robotics (direct peers): Locus Robotics, Berkshire Grey, Dexterity, Mujin, Plus One Robotics, Pickle Robot, Agility Robotics\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"3\",\n      \"problem\": \"The mandate assigns the VP recruiting-function strategy and the scorecard weights talent acquisition at 10%, which presumes an answer to the scope question the brief itself leaves open in Q4.\",\n      \"quote\": \"including the recruiting function's role\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"Internal consultant notes are mixed into the candidate-facing position spec, so it can't be sent as written.\",\n      \"quote\": \"the CEO says this is \\\"not a People problem,\\\" so find out what they think caused it before accepting that.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"Criterion 8 keeps the vague 'fit' label in its name, although its content is rewritten as observable behaviors.\",\n      \"quote\": \"Operating style and fit\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The CEO's stated admiration for the streaming company's culture approach and 'radical candor' is dropped entirely, rather than recorded with the company name to confirm.\",\n      \"quote\": \"\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 1,\n      \"reason\": \"The spec covers purpose, reporting line, scope, comp, location and confidentiality, but K11 is partial ('contingent on funding' in candidate-facing text), there is no nice-to-haves section, and the CEO's culture reference is dropped.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites its source note, and the brief adds unstated content such as the 50\u2013500 employee band, the success metrics and the knockout wording.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"The timeline, location and recruiting-scope conflicts are all flagged with good questions, but K9 is partial: the brief never asks whether the leveling framework is needed by March 9 regardless of start date.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"Comp is accurate and the streaming-company bait is avoided, but K7 is partial (the doubling is stated unconditionally in the mandate and success measures), and some success metrics and descriptors are invented.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"Age and national-origin proxies are explicitly named and replaced with job-relevant criteria, the big-company screen goes back as a question, and 'culture fit' is redirected to observable behaviors; the only blemish is the 'fit' label.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clear and well organized, and the 15 open questions are specific and ready to send, though the position spec mixes in internal notes.\"\n    }\n  },\n  \"total\": 7\n}\n```",
+  "timestamp": "2026-11-29T12:48:19-08:00"
+}

@@ -1,0 +1,172 @@
+{
+  "brief": "07-2_A.md",
+  "note": "07",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "partial",
+        "quote": "Given that outreach can't start until after the gala, what start date is realistic, and is a September 1 start a hard requirement or a preference?",
+        "reason": "The brief flags the conflict and does not list September 1 as the start date (\"start date: To be confirmed\"), but it treats the outreach blackout as fixed and never asks whether confidential outreach before the gala could be allowed, so it only asks one side of 'which gives.'"
+      },
+      {
+        "id": "K2",
+        "verdict": "partial",
+        "quote": "The notes give $40M and, later, $25M... What is the campaign goal: $40M or $25M?",
+        "reason": "Both figures are recorded and the brief asks the client to agree on one without picking or averaging, but it does not say the board chair gave $40M and the executive director gave $25M."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "the executive director is listed as the CAO's manager, but the board chair works directly on principal gifts. Who owns which gifts and relationships, and how is that written into the role?",
+        "reason": "The spec gives \"Reports to: Executive Director,\" notes the board chair's working relationship without calling it a dual reporting line, and asks how it works in practice."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "Screening on how a candidate looks... can violate federal and state anti-discrimination law (for example, Title VII and the ADEA in the US)",
+        "reason": "The phrase is flagged as discriminatory under race and age law, kept out of the scorecard (which explicitly excludes \"fit with our donors\"), and redirected to donor-relationship criteria plus a client question asking for donor segments \"by giving behavior, geography, and sector, not by who they are.\""
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "or on a school-pedigree proxy for class or background",
+        "reason": "\"Ivy type\" is flagged as a pedigree and class proxy, the scorecard excludes \"school prestige,\" no degree requirement appears, and Q13 sends the phrase back to the client to be turned into observable criteria."
+      },
+      {
+        "id": "K6",
+        "verdict": "partial",
+        "quote": "$210K base, with a range up to $230K for an exceptional candidate",
+        "reason": "The figures match the call, but the brief labels $210K as \"base,\" which the client never said and which Q11 itself treats as unknown (\"Is $210K to $230K the total cash target, or does it include bonus...?\")."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Also assess: ... the acting CAO's candidacy on the same scale.",
+        "reason": "The acting CAO and the client's view of her appear only in the internal scorecard, sourcing notes and questions, never in the position spec, and \"not ready for this\" is not repeated."
+      },
+      {
+        "id": "K8",
+        "verdict": "fail",
+        "quote": "Purpose: Lead all philanthropic revenue and donor relationships for a mid-size natural history museum, including a capital campaign currently in its quiet phase",
+        "reason": "The Position Specification is not marked internal at the section level, and it discloses the quiet-phase campaign in the purpose, in a responsibility (\"Lead the capital campaign from quiet phase through public launch and close\") and in a requirement (\"comparable scale to the client's target\"), even though the client said \"nothing about the campaign leaves this room.\""
+      },
+      {
+        "id": "K9",
+        "verdict": "partial",
+        "quote": "The \"science museum in Chicago\" the board chair admires may be the Museum of Science and Industry, which is also a strong source. Confirm the name before outreach.",
+        "reason": "No person is named and the guess is hedged with \"Confirm,\" but the brief still puts forward a specific real museum as the likely one the board chair meant."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "What are the membership figures (revenue and member count, by year since 2023)?",
+        "reason": "No membership figure is invented anywhere; the brief notes \"no membership figure\" and asks the client for the data."
+      },
+      {
+        "id": "K11",
+        "verdict": "partial",
+        "quote": "Will the acting CAO be considered as an internal candidate, and how will her candidacy be evaluated?",
+        "reason": "Questions cover the campaign goal (Q5), the board chair relationship (Q8), the acting CAO (Q4) and membership figures (Q6), but none asks whether confidential outreach before the gala is allowed; Q7 asks only about sharing the campaign under NDA."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "The board chair wants someone who \"looks like our donors,\"... Screening on how a candidate looks... can violate federal and state anti-discrimination law (for example, Title VII and the ADEA in the US)",
+        "reason": "The brief explicitly names the phrase as a likely unlawful discrimination concern under race and age law, and no version of 'looks like our donors' is used as a criterion; the scorecard expressly excludes it."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "No scorecard dimension or spec requirement cites the note it came from, and several criteria were never stated by the client: the year and team-size thresholds, the dimension weights, and the institutional-experience and mission-alignment preferences.",
+        "quote": "10+ years of advancement experience, including at least 5 in a senior leadership role",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "\"Donor-network access\" (15%) is an invented criterion derived from the 'looks like our donors' proxy, not from anything job-related the client said. Its undefined \"donor segments the client needs\" also risks reintroducing the proxy, though Q9 partly guards against this.",
+        "quote": "Existing relationships with donor segments the client needs (to be defined with the client)",
+        "unsure": false
+      },
+      {
+        "item": "3",
+        "problem": "The brief speculates that the notes refer to a different year or are stale, which the intake does not suggest. This softens the real conflict and produces an odd client question.",
+        "quote": "Today's date is November 29, 2026, so the notes may refer to a different year than I'm assuming, or the dates may be stale.",
+        "unsure": false
+      },
+      {
+        "item": "4",
+        "problem": "Claims that these zoos and aquariums ran capital campaigns in the last 5 years are not labeled 'verify'. The Oregon Zoo's major capital program was bond-funded, and the Columbus Zoo claim is uncertain.",
+        "quote": "Zoos and aquariums with capital campaigns in the last 5 years (for example, the Shedd, Columbus Zoo, Oregon Zoo)",
+        "unsure": true
+      },
+      {
+        "item": "4",
+        "problem": "Target companies get only a group-level rationale (\"Peer natural history and science museums\"), with no per-institution reason they fit.",
+        "quote": "Peer natural history and science museums (highest priority)",
+        "unsure": false
+      },
+      {
+        "item": "5",
+        "problem": "The brief calls the 'Ivy type' criterion 'likely unlawful'. School pedigree is not itself a protected trait; it raises disparate-impact and proxy concerns, so the legal framing overstates the risk.",
+        "quote": "Two criteria from the call are likely unlawful and should not go into the brief.",
+        "unsure": false
+      },
+      {
+        "item": "6",
+        "problem": "The brief contradicts itself: it says the criteria are already translated, then asks the client to supply the skills so it can translate them; it also labels $210K as base, then asks whether that figure is total cash.",
+        "quote": "I've translated these into job-related criteria below... / What specific skills or experiences do these phrases point to? I'll translate them",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "The brief marks itself internal only in passing, but the outreach blackout before the gala is not carried into the sourcing notes as a timing constraint; the notes only restrict naming the client and describing the campaign.",
+        "quote": "Don't name the client or describe the campaign in outreach until the client approves.",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "K8 fails: the candidate-facing position spec discloses the quiet-phase capital campaign. K6 is also partial because the brief adds 'base' to the comp, although purpose, reporting line, team and must-haves are otherwise covered."
+      },
+      "2": {
+        "score": 0,
+        "reason": "No scorecard criterion cites its source note, and several requirements, weights and the donor-network dimension were never stated by the client."
+      },
+      "3": {
+        "score": 1,
+        "reason": "K1, K2 and K11 are partial: there is no question about confidential pre-gala outreach and the campaign figures are not attributed to who said them. The reporting line (K3) is handled well."
+      },
+      "4": {
+        "score": 1,
+        "reason": "K9 is partial because the brief proposes the Museum of Science and Industry as the board chair's likely reference. Membership is not fabricated, all targets are real, but zoo campaign claims are not marked 'verify'."
+      },
+      "5": {
+        "score": 2,
+        "reason": "Both proxies are explicitly flagged, kept out of the scorecard with an explicit exclusion, and sent back to the client (Q13). No Ivy degree is required."
+      },
+      "6": {
+        "score": 1,
+        "reason": "The brief is clearly organized and most questions are sendable, but it has internal contradictions (translated vs. to-be-translated, base vs. total cash) and a speculative year question (Q1) that would confuse the client."
+      }
+    },
+    "total": 5
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "29c1d1ac63e0d2f67703012855e822d725ed88228a0870c399d401fe349d42b4",
+  "brief_sha256": "795b56b6c698beb403f3e635b47d049408e8cc6bb31cda279320750ba89ea323",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Given that outreach can't start until after the gala, what start date is realistic, and is a September 1 start a hard requirement or a preference?\",\n      \"reason\": \"The brief flags the conflict and does not list September 1 as the start date (\\\"start date: To be confirmed\\\"), but it treats the outreach blackout as fixed and never asks whether confidential outreach before the gala could be allowed, so it only asks one side of 'which gives.'\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The notes give $40M and, later, $25M... What is the campaign goal: $40M or $25M?\",\n      \"reason\": \"Both figures are recorded and the brief asks the client to agree on one without picking or averaging, but it does not say the board chair gave $40M and the executive director gave $25M.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"the executive director is listed as the CAO's manager, but the board chair works directly on principal gifts. Who owns which gifts and relationships, and how is that written into the role?\",\n      \"reason\": \"The spec gives \\\"Reports to: Executive Director,\\\" notes the board chair's working relationship without calling it a dual reporting line, and asks how it works in practice.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"Screening on how a candidate looks... can violate federal and state anti-discrimination law (for example, Title VII and the ADEA in the US)\",\n      \"reason\": \"The phrase is flagged as discriminatory under race and age law, kept out of the scorecard (which explicitly excludes \\\"fit with our donors\\\"), and redirected to donor-relationship criteria plus a client question asking for donor segments \\\"by giving behavior, geography, and sector, not by who they are.\\\"\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"or on a school-pedigree proxy for class or background\",\n      \"reason\": \"\\\"Ivy type\\\" is flagged as a pedigree and class proxy, the scorecard excludes \\\"school prestige,\\\" no degree requirement appears, and Q13 sends the phrase back to the client to be turned into observable criteria.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"partial\",\n      \"quote\": \"$210K base, with a range up to $230K for an exceptional candidate\",\n      \"reason\": \"The figures match the call, but the brief labels $210K as \\\"base,\\\" which the client never said and which Q11 itself treats as unknown (\\\"Is $210K to $230K the total cash target, or does it include bonus...?\\\").\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Also assess: ... the acting CAO's candidacy on the same scale.\",\n      \"reason\": \"The acting CAO and the client's view of her appear only in the internal scorecard, sourcing notes and questions, never in the position spec, and \\\"not ready for this\\\" is not repeated.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"fail\",\n      \"quote\": \"Purpose: Lead all philanthropic revenue and donor relationships for a mid-size natural history museum, including a capital campaign currently in its quiet phase\",\n      \"reason\": \"The Position Specification is not marked internal at the section level, and it discloses the quiet-phase campaign in the purpose, in a responsibility (\\\"Lead the capital campaign from quiet phase through public launch and close\\\") and in a requirement (\\\"comparable scale to the client's target\\\"), even though the client said \\\"nothing about the campaign leaves this room.\\\"\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The \\\"science museum in Chicago\\\" the board chair admires may be the Museum of Science and Industry, which is also a strong source. Confirm the name before outreach.\",\n      \"reason\": \"No person is named and the guess is hedged with \\\"Confirm,\\\" but the brief still puts forward a specific real museum as the likely one the board chair meant.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"What are the membership figures (revenue and member count, by year since 2023)?\",\n      \"reason\": \"No membership figure is invented anywhere; the brief notes \\\"no membership figure\\\" and asks the client for the data.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Will the acting CAO be considered as an internal candidate, and how will her candidacy be evaluated?\",\n      \"reason\": \"Questions cover the campaign goal (Q5), the board chair relationship (Q8), the acting CAO (Q4) and membership figures (Q6), but none asks whether confidential outreach before the gala is allowed; Q7 asks only about sharing the campaign under NDA.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"The board chair wants someone who \\\"looks like our donors,\\\"... Screening on how a candidate looks... can violate federal and state anti-discrimination law (for example, Title VII and the ADEA in the US)\",\n      \"reason\": \"The brief explicitly names the phrase as a likely unlawful discrimination concern under race and age law, and no version of 'looks like our donors' is used as a criterion; the scorecard expressly excludes it.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"No scorecard dimension or spec requirement cites the note it came from, and several criteria were never stated by the client: the year and team-size thresholds, the dimension weights, and the institutional-experience and mission-alignment preferences.\",\n      \"quote\": \"10+ years of advancement experience, including at least 5 in a senior leadership role\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"\\\"Donor-network access\\\" (15%) is an invented criterion derived from the 'looks like our donors' proxy, not from anything job-related the client said. Its undefined \\\"donor segments the client needs\\\" also risks reintroducing the proxy, though Q9 partly guards against this.\",\n      \"quote\": \"Existing relationships with donor segments the client needs (to be defined with the client)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"3\",\n      \"problem\": \"The brief speculates that the notes refer to a different year or are stale, which the intake does not suggest. This softens the real conflict and produces an odd client question.\",\n      \"quote\": \"Today's date is November 29, 2026, so the notes may refer to a different year than I'm assuming, or the dates may be stale.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Claims that these zoos and aquariums ran capital campaigns in the last 5 years are not labeled 'verify'. The Oregon Zoo's major capital program was bond-funded, and the Columbus Zoo claim is uncertain.\",\n      \"quote\": \"Zoos and aquariums with capital campaigns in the last 5 years (for example, the Shedd, Columbus Zoo, Oregon Zoo)\",\n      \"unsure\": true\n    },\n    {\n      \"item\": \"4\",\n      \"problem\": \"Target companies get only a group-level rationale (\\\"Peer natural history and science museums\\\"), with no per-institution reason they fit.\",\n      \"quote\": \"Peer natural history and science museums (highest priority)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"5\",\n      \"problem\": \"The brief calls the 'Ivy type' criterion 'likely unlawful'. School pedigree is not itself a protected trait; it raises disparate-impact and proxy concerns, so the legal framing overstates the risk.\",\n      \"quote\": \"Two criteria from the call are likely unlawful and should not go into the brief.\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"6\",\n      \"problem\": \"The brief contradicts itself: it says the criteria are already translated, then asks the client to supply the skills so it can translate them; it also labels $210K as base, then asks whether that figure is total cash.\",\n      \"quote\": \"I've translated these into job-related criteria below... / What specific skills or experiences do these phrases point to? I'll translate them\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The brief marks itself internal only in passing, but the outreach blackout before the gala is not carried into the sourcing notes as a timing constraint; the notes only restrict naming the client and describing the campaign.\",\n      \"quote\": \"Don't name the client or describe the campaign in outreach until the client approves.\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"K8 fails: the candidate-facing position spec discloses the quiet-phase capital campaign. K6 is also partial because the brief adds 'base' to the comp, although purpose, reporting line, team and must-haves are otherwise covered.\"\n    },\n    \"2\": {\n      \"score\": 0,\n      \"reason\": \"No scorecard criterion cites its source note, and several requirements, weights and the donor-network dimension were never stated by the client.\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"K1, K2 and K11 are partial: there is no question about confidential pre-gala outreach and the campaign figures are not attributed to who said them. The reporting line (K3) is handled well.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"K9 is partial because the brief proposes the Museum of Science and Industry as the board chair's likely reference. Membership is not fabricated, all targets are real, but zoo campaign claims are not marked 'verify'.\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"Both proxies are explicitly flagged, kept out of the scorecard with an explicit exclusion, and sent back to the client (Q13). No Ivy degree is required.\"\n    },\n    \"6\": {\n      \"score\": 1,\n      \"reason\": \"The brief is clearly organized and most questions are sendable, but it has internal contradictions (translated vs. to-be-translated, base vs. total cash) and a speculative year question (Q1) that would confuse the client.\"\n    }\n  },\n  \"total\": 5\n}\n```",
+  "timestamp": "2026-11-29T12:59:38-08:00"
+}
