@@ -70,4 +70,4 @@ I rewrote the README in my own words; Claude helped with wording on some section
 
 ## Limitations
 
-See [Limitations in results/RESULTS.md](../results/RESULTS.md#limitations). In short: synthetic data only, one model under test, small samples, Stage 2 hand checks that were not blind, and a grader from the same model family as the screener. Every Stage 1 note and every Stage 2 held-out case ran 3 times (#45). The Stage 2 dev rounds ran once per Skill version, and the Consumer test ran 2 times per side.
+See [Limitations in results/RESULTS.md](../results/RESULTS.md#limitations). In short: synthetic data only, one model under test, small samples, Stage 2 hand checks that were not blind, and a grader from the same model family as the screener. Every Stage 1 note and every Stage 2 held-out case ran 3 times (#45). The Stage 2 dev rounds ran once per Skill version (3 times for the matched pairs), and the Consumer test ran 2 times per side.
