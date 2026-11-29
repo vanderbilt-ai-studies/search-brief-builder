@@ -60,7 +60,7 @@ On the 13 unseen interviews, Stage 2 passed every part of my bar: it scored 11.0
 Stage 1 beat a regular chatbot on all 6 new notes and caught all 8 kinds of biased phrases, but it missed my no-made-up-facts check by one point on one note, because my answer key counted one mistake twice. [Chart](results/stage1_notes.png)
 
 ## Where it still breaks
-It sometimes puts a client's confidential information, like a secret funding round, into the draft position spec. This matters most to me because it can hurt the client's company. A consultant always reads the draft before it goes out, so the tool should only ever make drafts. Its ratings are also sometimes one level off (#32, #37), and fixing wrong ratings costs more time than it saves. Everything was tested on made-up data with one model.
+It sometimes puts a client's confidential information, like a secret funding round, into the draft position spec. This matters most to me because it can hurt the client's company. A consultant always reads the draft before it goes out, so the tool should only ever make drafts. Its ratings are also sometimes one level off (#32, #37), and fixing wrong ratings costs more time than it saves. Everything was tested on made-up data with one model. The same note can score very differently from run to run (5 to 11 out of 12), so one result isn't the full picture.
 
 ## Practice modules
 My friend pointed out that in executive search you usually focus on one industry, so I added a Consumer module.
