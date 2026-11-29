@@ -81,3 +81,19 @@ Inputs for every row: the fixed scorecard (`stage2_screening/scorecard.md`) and 
 | Raw output | [env_eval/blind/](env_eval/blind/) (`02-R_A.md`, `C11-R_A.screen.json`, `*.grade.json`, `SEALED_mapping.json`, SHA-256 `f08cfef1…`, posted on #44 before review); installed runs' event logs in [env_eval/sealed_logs/](env_eval/sealed_logs/), account details redacted (all 6 logs); unblinded copies in [env_eval/](env_eval/) |
 | Scores | [env_eval_blind_review.csv](env_eval_blind_review.csv), [env_eval_scores.csv](env_eval_scores.csv) |
 | Results committed | f0f8af0 |
+
+## Repeat runs (#45)
+
+*Added 2026-11-29.* The original run of each task is run 1, and these are runs 2 and 3.
+
+| | Stage 1 | Stage 2 held-out |
+|---|---|---|
+| Inputs | Notes 01-07 at `stage1-notes-frozen` (00eed2e), cut at the answer key | 9 single-run cases (C01-C06, C09-C11) at `transcripts-frozen` (4279270) |
+| Skill text | Stage 1 section at `final` (66c919d), `ff7cb617…`; baseline without it | Stage 2 section at `final`, `db05cc14…` (v2); no-Skill side without it |
+| Prompt check | All 14 prompts identical to #16 by SHA-256 | All 18 prompts identical to `final_none` and `final_v2` by SHA-256 |
+| Ran | 2026-11-29, 2 runs per side per note (28 briefs) | 2026-11-29, 2 runs per side per case (36 screenings) |
+| Code commit | 7b18adc, recorded for every run pair | cfb54d3 (HEAD at run time; not recorded in the screen files) |
+| Start and end times | `started_at`, `ended_at` in the mapping and [stage1_repeat_scores.csv](stage1_repeat_scores.csv) | `started_at`, `screened_at` in each screen file and [stage2_repeat_scores.csv](stage2_repeat_scores.csv) |
+| Raw output | [repeat_runs/blind/](../stage1_brief/repeat_runs/blind/) (`NN-R_A.md`, grades, `SEALED_mapping.json`, SHA-256 `6bc4070f…`, posted on #45 before review); unblinded copies in [repeat_runs/](../stage1_brief/repeat_runs/) | [runs/repeat_final_none/](../stage2_screening/runs/repeat_final_none/), [runs/repeat_final_v2/](../stage2_screening/runs/repeat_final_v2/) (`.run1` and `.run2` = overall runs 2 and 3) |
+| Scores | [stage1_repeat_blind_review.csv](stage1_repeat_blind_review.csv), [stage1_repeat_summary.csv](stage1_repeat_summary.csv) | [stage2_repeat_rulings.csv](stage2_repeat_rulings.csv), [stage2_repeat_summary.csv](stage2_repeat_summary.csv) |
+| Results committed | cfb54d3 | 6ed1a68 |

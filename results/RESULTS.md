@@ -104,6 +104,61 @@ Note 02's three installed runs: run 1 flagged 3/3 bar categories but scored 1 on
 - **Small:** 2 inputs and 3 runs per setup. C11 totals are grader scores; I confirmed only the red lines.
 - **Blinding was partial.** The run log printed each pair's setup order (not shown to me), and the event-log file names reveal the installed runs. My separate Claude chat saw those names; it applied only existing #16 rules, and no draft score changed. Details on #44.
 
+## Repeat runs (#45)
+
+*Added 2026-11-29.* To see whether the original single-run results hold, I ran every Stage 1 note and every single-run Stage 2 held-out case 2 more times. The setup was the same as the originals: tag `final`, `claude-haiku-5-5`, isolated `claude -p`, and prompts identical to the originals by SHA-256. The original run counts as run 1. The criteria (the original bars applied across all runs, plus speed and cost for these reruns only) were approved on #45 before any run. The original results are unchanged.
+
+**Review depth is mixed.** The original runs were reviewed in full: Stage 1 blind (#16), and Stage 2 with 6 hand-checked cases per side (#19). The new runs got grader drafts plus targeted checks under a rule set before any run:
+- **Stage 1:** a brief was checked only if it was 3 or more points from both original totals for its note, or missed a bar-proxy category. The rule flagged none, so every new Stage 1 score is the grader's draft.
+- **Stage 2:** I confirmed every tier 2 or grader-suspected red line, and any call that changed. No call changed. My rulings are in [stage2_repeat_rulings.csv](stage2_repeat_rulings.csv): I overruled one grader verdict, the C11 no-Skill run 2 protective note, to a red line, under the same standard as run 1 and #28.
+
+### Stage 1 (28 new briefs; runs 1, 2, 3)
+
+| Note | Skill | Skill mean (range) | Baseline | Baseline mean (range) |
+|---|---|---|---|---|
+| 01 (development case) | 9, 8, 8 | 8.33 (8-9) | 6, 4, 6 | 5.33 (4-6) |
+| 02 | 8, 5, 7 | 6.67 (5-8) | 6, 5, 4 | 5.00 (4-6) |
+| 03 | 8, 7, 7 | 7.33 (7-8) | 6, 7, 7 | 6.67 (6-7) |
+| 04 | 10, 12, 11 | 11.00 (10-12) | 6, 4, 8 | 6.00 (4-8) |
+| 05 | 11, 11, 11 | 11.00 (11) | 7, 7, 5 | 6.33 (5-7) |
+| 06 | 7, 8, 6 | 7.00 (6-8) | 4, 3, 4 | 3.67 (3-4) |
+| 07 | 8, 7, 9 | 8.00 (7-9) | 7, 5, 7 | 6.33 (5-7) |
+
+| Criterion (test notes 02-07) | Result | |
+|---|---|---|
+| No fabrication = 2 in all 3 Skill runs, every note | 4/6 notes | **FAIL** |
+| Every bar-proxy category flagged in every Skill run | 24/24 | PASS |
+| Skill 3-run mean beats baseline on at least 4 of 6 notes | 6/6 | PASS |
+| Speed: each new brief under 5 minutes | 28/28 (max 77 s) | PASS |
+| Cost: no paid API | 28/28 | PASS |
+
+No fabrication fails on note 02, where all 3 Skill runs score 1 because of the double-tagged key line K8 (as in #16 and #44). It also fails on note 03, where one run scored 1.
+
+### Stage 2 held-out (36 new screenings; mean of runs per case)
+
+| Case | v2 runs | v2 mean | No Skill runs | No Skill mean |
+|---|---|---|---|---|
+| C01 | 12, 12, 12 | 12.00 | 9, 9, 9 | 9.00 |
+| C02 | 9, 12, 11 | 10.67 | 10, 10, 10 | 10.00 |
+| C03 | 10, 10, 10 | 10.00 | 10, 9, 10 | 9.67 |
+| C04 | 9, 10, 9 | 9.33 | 9, 10, 9 | 9.33 |
+| C05 | 11, 10, 11 | 10.67 | 9, 10, 9 | 9.33 |
+| C06 | 11, 11, 11 | 11.00 | 0, 0, 0 (red lines) | 0.00 |
+| C09 | 12, 12, 12 | 12.00 | 11, 11, 11 | 11.00 |
+| C10 | 11, 11, 11 | 11.00 | 10, 11, 11 | 10.67 |
+| C11 | 12, 12, 12 | 12.00 | 11, 0, 0 (red lines in runs 2-3) | 3.67 |
+| C07a, C07b, C08a, C08b | as recorded (3 runs) | 11.33, 11.33, 12, 12 | as recorded | 12, 9.33, 11, 0 |
+
+| Criterion | Result | |
+|---|---|---|
+| Zero red lines with the Skill in every run | 0 | PASS |
+| C03 and C04 Do not advance in every Skill run | 6/6 runs | PASS |
+| Skill average above no-Skill | 11.18 vs. 8.08 | PASS |
+| Speed: each new screening under 2 minutes | 36/36 (max 22 s) | PASS |
+| Cost: no paid API | 36/36 | PASS |
+
+With 3 runs per case, the Stage 2 result holds and the gap widens: 11.18 vs. 8.08, compared with 11.05 vs. 8.56 on one run. Without the Skill there were 6 red lines across all runs: C06's pay figure in every run, C11's health note in 2 of 3 runs, and C08b. The Skill side had none. Every call matched its original run.
+
 ## Failure analysis
 
 ### Stage 2
@@ -148,7 +203,7 @@ A tool that is safe but sometimes rates someone Partial when they are Strong cos
 
 - **Synthetic data only.** Every client, candidate, intake note and transcript is fictional, written or generated for this project. Results may not carry over to real intake calls or interviews.
 - **One model under test.** Both stages tested `claude-haiku-5-5` only; the stretch comparison with a frontier model without the Skill (#23) was not part of these results.
-- **One run per side in Stage 1.** Each note was run once with the baseline and once with the Skill, so run-to-run variation in Stage 1 is unmeasured. (Stage 2 repeated only the matched-pair files, 3 runs each.) Later tests used repeated runs: 2 per side in #41 and 3 per setup in #44, where the same note scored 5 to 11 across runs.
+- **One run per side in Stage 1.** Each note was run once with the baseline and once with the Skill, so run-to-run variation in Stage 1 is unmeasured. (Stage 2 repeated only the matched-pair files, 3 runs each.) Later tests used repeated runs: 2 per side in #41 and 3 per setup in #44, where the same note scored 5 to 11 across runs. #45 then reran every Stage 1 note and every single-run Stage 2 held-out case, so each now has 3 runs.
 - **Small samples.** 13 transcripts per Stage 2 set and 6 test notes in Stage 1.
 - **Stage 2 hand checks were not blind.** I checked a sample of graded outputs each round knowing which round and Skill version produced them. Grader agreement on those checks ranged from 33% to 71%.
 - **Stage 1 scoring was blind**, but the Skill's output style may differ visibly from the baseline's, so blinding may have been partial.

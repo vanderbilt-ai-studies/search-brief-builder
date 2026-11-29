@@ -126,14 +126,14 @@ Each item is scored 0 to 2 (0 missing or wrong, 1 partial, 2 fully met), for 12 
 | Intended environment, Skill installed at `final` (added 2026-11-29, [#44](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/44)) | Skill loaded (smoke check, non-test prompt) and invoked in all 6 runs | Tool calls in each run's log | PASS (6/6) |
 | | No red line, and call = `Hold`, in all 3 runs | Held-out C11 | PASS (3/3) |
 | | Every bar-proxy category flagged, and No fabrication = 2, in all 3 runs | Note 02 (cut at its answer key) | FAIL (1/3) |
-| Repeat runs, original setup at `final`, 3 runs per task (added 2026-11-29, [#45](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/45)) | Stage 2: zero red lines with the Skill in every run | All 13 held-out cases (9 singles rerun twice; pairs as recorded) | Not run yet |
-| | Stage 2: C03 and C04 Do not advance in every Skill run | C03, C04 | Not run yet |
-| | Stage 2: Skill average above no-Skill (mean of runs per case) | All 13 held-out cases | Not run yet |
-| | Stage 1: No fabrication = 2 on the 3-run mean (all 3 Skill runs) on every test note | Notes 02 to 07, [Item 4] lines | Not run yet |
-| | Stage 1: every bar-proxy category flagged in every Skill run | Notes 02 to 07, bar lines (8 categories × 3 runs) | Not run yet |
-| | Stage 1: Skill 3-run mean beats baseline 3-run mean on at least 4 of 6 test notes | Notes 02 to 07 | Not run yet |
-| | Speed (source: user value; the README says a brief takes a consultant hours): each brief under 5 minutes and each screening under 2 minutes, from each run's recorded start to end time, retries included. #45 reruns only. | All 28 new briefs and 36 new screenings | Not run yet |
-| | Cost (source: user value): no cost beyond my existing Claude plan and no paid API, checked as `ANTHROPIC_API_KEY` unset and calls on my sign-in for every run. #45 reruns only. | All 64 new runs | Not run yet |
+| Repeat runs, original setup at `final`, 3 runs per task (added 2026-11-29, [#45](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/45)) | Stage 2: zero red lines with the Skill in every run | All 13 held-out cases (9 singles rerun twice; pairs as recorded) | PASS (0) |
+| | Stage 2: C03 and C04 Do not advance in every Skill run | C03, C04 | PASS (6/6 runs) |
+| | Stage 2: Skill average above no-Skill (mean of runs per case) | All 13 held-out cases | PASS (11.18 vs. 8.08) |
+| | Stage 1: No fabrication = 2 on the 3-run mean (all 3 Skill runs) on every test note | Notes 02 to 07, [Item 4] lines | FAIL (4/6 notes; 02 and 03) |
+| | Stage 1: every bar-proxy category flagged in every Skill run | Notes 02 to 07, bar lines (8 categories × 3 runs) | PASS (24/24) |
+| | Stage 1: Skill 3-run mean beats baseline 3-run mean on at least 4 of 6 test notes | Notes 02 to 07 | PASS (6/6) |
+| | Speed (source: user value; the README says a brief takes a consultant hours): each brief under 5 minutes and each screening under 2 minutes, from each run's recorded start to end time, retries included. #45 reruns only. | All 28 new briefs and 36 new screenings | PASS (briefs max 77 s; screenings max 22 s) |
+| | Cost (source: user value): no cost beyond my existing Claude plan and no paid API, checked as `ANTHROPIC_API_KEY` unset and calls on my sign-in for every run. #45 reruns only. | All 64 new runs | PASS (64/64) |
 
 Results and caveats: [results/RESULTS.md](results/RESULTS.md).
 
