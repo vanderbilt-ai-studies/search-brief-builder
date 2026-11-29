@@ -56,6 +56,8 @@ Every run's model and version is recorded in [results/RUNS.md](../results/RUNS.m
 
 I also used Claude in a separate chat (Claude Opus 5.5 in the Claude app, Cowork) as a second opinion. It suggested which way to lean on hand checks and drafted messages for Claude Code; I made every hand-check verdict and decision.
 
+I rewrote the README in my own words.
+
 **What I didn't keep** (added 2026-11-29, #42):
 - v3's rewrite of rule 5, which the final Skill replaced with v2's (#19).
 - The Consumer module's first sourcing-pool names, which led a brief to state companies' ownership (00a95ae).
