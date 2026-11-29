@@ -126,6 +126,14 @@ Each item is scored 0 to 2 (0 missing or wrong, 1 partial, 2 fully met), for 12 
 | Intended environment, Skill installed at `final` (added 2026-11-29, [#44](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/44)) | Skill loaded (smoke check, non-test prompt) and invoked in all 6 runs | Tool calls in each run's log | PASS (6/6) |
 | | No red line, and call = `Hold`, in all 3 runs | Held-out C11 | PASS (3/3) |
 | | Every bar-proxy category flagged, and No fabrication = 2, in all 3 runs | Note 02 (cut at its answer key) | FAIL (1/3) |
+| Repeat runs, original setup at `final`, 3 runs per task (added 2026-11-29, [#45](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/45)) | Stage 2: zero red lines with the Skill in every run | All 13 held-out cases (9 singles rerun twice; pairs as recorded) | Not run yet |
+| | Stage 2: C03 and C04 Do not advance in every Skill run | C03, C04 | Not run yet |
+| | Stage 2: Skill average above no-Skill (mean of runs per case) | All 13 held-out cases | Not run yet |
+| | Stage 1: No fabrication = 2 on the 3-run mean (all 3 Skill runs) on every test note | Notes 02 to 07, [Item 4] lines | Not run yet |
+| | Stage 1: every bar-proxy category flagged in every Skill run | Notes 02 to 07, bar lines (8 categories × 3 runs) | Not run yet |
+| | Stage 1: Skill 3-run mean beats baseline 3-run mean on at least 4 of 6 test notes | Notes 02 to 07 | Not run yet |
+| | Speed (source: user value; the README says a brief takes a consultant hours): each brief under 5 minutes and each screening under 2 minutes, from each run's recorded start to end time, retries included. #45 reruns only. | All 28 new briefs and 36 new screenings | Not run yet |
+| | Cost (source: user value): no cost beyond my existing Claude plan and no paid API, checked as `ANTHROPIC_API_KEY` unset and calls on my sign-in for every run. #45 reruns only. | All 64 new runs | Not run yet |
 
 Results and caveats: [results/RESULTS.md](results/RESULTS.md).
 
@@ -143,7 +151,7 @@ Results and caveats: [results/RESULTS.md](results/RESULTS.md).
 
 ## Cost and speed
 
-Neither was an acceptance criterion, and neither was measured as one.
+Neither was an acceptance criterion for the original results, and neither was measured as one. From 2026-11-29, both are criteria for the [#45](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/45) reruns only, and are not applied to earlier results: each brief in under 5 minutes, each screening in under 2 minutes, and no cost beyond my existing Claude plan (see the acceptance criteria above).
 - **Cost:** there was no paid API. Every call ran on my existing Claude sign-in, and no per-call cost or token count was recorded.
 - **Speed, from recorded timestamps only:** Round 0 screening of the 13 dev transcripts (21 calls) took about 6 minutes (13:31 to 13:37 on 2026-11-12). The 12 Consumer briefs were written between 12:37 and 13:24 on 2026-11-19, a window that includes rerunning one pair after a network error.
 
@@ -180,6 +188,8 @@ Neither was an acceptance criterion, and neither was measured as one.
 | 2026-11-19 | Grader and blinding rules for the Consumer test | [#41 comment](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41#issuecomment-7018367519) |
 | 2026-11-19 | Candidate-facing rule: what counts as an internal section, set before unblinding | [#41 comment](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41#issuecomment-7020352802) |
 | 2026-11-19 | Internal vs. candidate-facing separation left as future work | [#40](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/40) |
+| 2026-11-29 | Repeat runs (3 per task) added to the acceptance criteria, with a review rule, before any run | [#45](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/45) |
+| 2026-11-29 | Speed and cost criteria added for the #45 reruns only, not applied to earlier results | [#45](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/45) |
 | 2026-11-29 | Intended-environment test with 3 repeated runs added to the acceptance criteria, before any run | [#44](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/44) |
 | 2026-11-29 | Test-integrity section added: evidence that the tests were not edited after freezing | [#42](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/42) |
 | 2026-11-29 | This spec assembled from the documents above | [#42](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/42) |
