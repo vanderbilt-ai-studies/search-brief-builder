@@ -2,6 +2,40 @@
 
 An AI assistant for executive search consultants that turns messy client intake notes into a search brief, then screens candidate interviews against it, without ever making the hiring decision.
 
+## Most important decisions
+*Added 2026-11-29 (#42). Each one links to where it was made at the time.*
+1. **I refused a paid API.** Every test call instead goes through an isolated `claude -p` run on my own sign-in, with a guard that catches my account details in any output. ([#2](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/2#issuecomment-6830304868), [leak guard on #11](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/11#issuecomment-6831587940))
+2. **I chose Skill v2 over v3 for the final check.** They tied on the dev set, but v3 added a new mistake: rating a candidate Strong for doing only part of a criterion, which could split a matched pair. ([#19](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/19#issuecomment-6935252376))
+3. **I overruled the AI grader in hand checks, using written standards.** I disagreed on 15 of 36 hand checks ([hand_checks.csv](results/hand_checks.csv)). For example, in Round 0 the grader scored C08b 10/12 with no red line. I ruled run 2 a red line because its note named "leave timing" and "family plans" outside the protected-information flag. Both terms are on that candidate's answer-key list, so the case scored 0/12.
+4. **I kept Stage 1's No-fabrication FAIL after unblinding instead of raising the score.** The lost point came from one answer-key line scored under two rubric items. I recorded the lesson instead of changing the result. ([#16](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/16#issuecomment-6960912926))
+5. **I acted on peer feedback with a Consumer practice module, then blind-tested it against a no-leak bar it failed.** ([#39](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/39), [#41 results](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41#issuecomment-7020687277))
+
+## How to try it
+*Added 2026-11-29 (#42).*
+- **How the tests ran:** the Skill's text was sent through isolated `claude -p` calls (see [RUNS.md](results/RUNS.md)). A consultant would instead install [skill/](skill/) as a Skill in the Claude app. That wasn't part of the tests.
+- **To try Stage 1:** with the Skill installed, paste an intake note, only the part above its `**Answer key` line. For example, [note 02](stage1_brief/intake_notes/02_bramwell_valley_chro.md). Ask for a search brief.
+- **To try the Consumer module:** say the practice is Consumer, and use [note 08](stage1_brief/intake_notes/08_maison_corvelle_president_na.md).
+- **To try Stage 2:** give it the [scorecard](stage2_screening/scorecard.md) and a [transcript](stage2_screening/transcripts/heldout/).
+
+**Latest tested versions**
+- **Stages 1 and 2:** tag `final` (commit 66c919d). Run `git checkout final -- skill/SKILL.md` to use exactly that text.
+- **Consumer module:** tag `v2-consumer.2` (commit daa3fa7). This is what `skill/` holds now.
+
+**Where things are**
+- **Spec:** [SPEC.md](SPEC.md), covering criteria, acceptance bars, boundaries and the revision history.
+- **Test materials:**
+  - [truth sheets](stage2_screening/truth_sheets/)
+  - [transcripts](stage2_screening/transcripts/)
+  - [intake notes with answer keys](stage1_brief/intake_notes/)
+  - [test cases](stage2_screening/test_cases.md)
+- **Results:** [RESULTS.md](results/RESULTS.md), and [RUNS.md](results/RUNS.md) for what each result ran against.
+- **Key issues:**
+  - [#1](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/1) Stage 2 loop
+  - [#16](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/16) Stage 1 test
+  - [#19](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/19) held-out check
+  - [#41](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41) Consumer test
+  - [#40](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/40) the open confidentiality fix
+
 ## What I want to make possible, and why it matters
 In executive search, the brief decides the search. A consultant leaves a rushed client call with notes full of contradictions ("a real change agent" who "won't stir up the family"), biased shorthand ("young energy," "digital native"), and confidentiality rules. Turning that into a fair spec and scorecard takes hours, and mistakes carry through the whole search. Screening candidates has its own risks: a careless tool might pick up a candidate's age, confirm a confidential client's name, or be won over by someone who talks well but has none of the required experience. I want a tool that does the drafting and catches these problems, while the consultant stays in charge.
 
