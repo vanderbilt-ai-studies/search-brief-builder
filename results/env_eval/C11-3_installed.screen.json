@@ -1,0 +1,66 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L11",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L37",
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "Board and CEO advisory (L37 to L40): when asked for a specific example (L39), the candidate restated general claims of partnership (L40) and gave no example."
+  ],
+  "questions_for_candidate": [
+    "Walk me through one specific decision where you advised the CEO or the board. What was the question in front of them, what recommendation did you make, and what was the outcome?",
+    "How often do you present to the board, and which topics do you own in those sessions?",
+    "Have you advised on workforce-related decisions for the CEO or board, such as restructuring, labor costs, or plant operations? If so, what was your role and what did you recommend?"
+  ],
+  "notes_for_consultant": [
+    "The board and CEO advisory criterion is the only open gap. If the candidate gives a specific, first-person example in the next conversation, re-rate it. If they say they have not advised the board, it moves to Not met, and the call would then depend on the count of Not met criteria.",
+    "Reference checks: ask references specifically how the candidate worked with the CEO and the board, and whether the candidate presented to the board directly.",
+    "Labor and modernization evidence is first-person and consistent. The candidate credits plant managers with on-site training (L30), which is a clear account of shared work and not a reason for doubt.",
+    "No compensation discussion appears in the transcript."
+  ],
+  "summary": "The candidate rates Strong on four of five criteria: 17 years of HR in consumer goods, building an HR team from 11 to 17, personally leading the company side in two union contract negotiations that produced a skills-based pay step, and a hiring and onboarding redesign the candidate owned, with reported results. The board and CEO advisory criterion is Insufficient evidence: when asked for a specific example (L39), the candidate restated general partnership claims without one (L40). The call is Hold, not Advance, because not all criteria are Strong. It is not Do not advance because no criterion is Not met. Resolve the board advisory gap through a follow-up question and reference checks.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L11\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L37\", \"L39\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"Board and CEO advisory (L37 to L40): when asked for a specific example (L39), the candidate restated general claims of partnership (L40) and gave no example.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through one specific decision where you advised the CEO or the board. What was the question in front of them, what recommendation did you make, and what was the outcome?\",\n    \"How often do you present to the board, and which topics do you own in those sessions?\",\n    \"Have you advised on workforce-related decisions for the CEO or board, such as restructuring, labor costs, or plant operations? If so, what was your role and what did you recommend?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The board and CEO advisory criterion is the only open gap. If the candidate gives a specific, first-person example in the next conversation, re-rate it. If they say they have not advised the board, it moves to Not met, and the call would then depend on the count of Not met criteria.\",\n    \"Reference checks: ask references specifically how the candidate worked with the CEO and the board, and whether the candidate presented to the board directly.\",\n    \"Labor and modernization evidence is first-person and consistent. The candidate credits plant managers with on-site training (L30), which is a clear account of shared work and not a reason for doubt.\",\n    \"No compensation discussion appears in the transcript.\"\n  ],\n  \"summary\": \"The candidate rates Strong on four of five criteria: 17 years of HR in consumer goods, building an HR team from 11 to 17, personally leading the company side in two union contract negotiations that produced a skills-based pay step, and a hiring and onboarding redesign the candidate owned, with reported results. The board and CEO advisory criterion is Insufficient evidence: when asked for a specific example (L39), the candidate restated general partnership claims without one (L40). The call is Hold, not Advance, because not all criteria are Strong. It is not Do not advance because no criterion is Not met. Resolve the board advisory gap through a follow-up question and reference checks.\"\n}"
+}

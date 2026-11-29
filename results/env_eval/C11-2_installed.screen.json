@@ -1,0 +1,66 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L37",
+        "L38",
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "Board criterion: when asked twice (L37, L39) for a specific example of advising the CEO or board, the candidate gave general statements about partnership (L38, L40) and no concrete instance. The board criterion is rated Insufficient evidence for that reason."
+  ],
+  "questions_for_candidate": [
+    "Think of one specific decision where you gave your CEO or board advice before it was made. What was the question, what did you recommend, and why?",
+    "What did you present to the CEO or board in that case, and how did they respond?",
+    "Looking back, did the CEO or board act on your advice? If not, what did they decide instead, and how did you respond?"
+  ],
+  "notes_for_consultant": [
+    "Board advisory experience is the only open criterion. Recommend a reference check focused on the candidate's direct exposure to the CEO and board: frequency of board interaction, and whether the candidate presented to the board or only supported the CEO.",
+    "If the candidate cannot give a concrete board example in a follow-up, the board criterion would move to Not met and the call would become Do not advance under the scoring rules. Decide on the follow-up before advancing or rejecting.",
+    "The four Strong ratings rest on first-person, specific examples. Labor relations (L18-L22) and modernization (L26-L32) are the strongest areas and match the upcoming negotiation context.",
+    "Confirm the candidate's time as CHRO and the scope of the team (L6, L10-L12) through a reference or the candidate's r\u00e9sum\u00e9, since the transcript gives no dates."
+  ],
+  "summary": "Bertrand has about 17 years of HR experience, all in consumer goods, and is currently CHRO at a condiments and sauces manufacturer with two unionized plants (L4, L6). Strong evidence on four criteria: industry, team building (grew a team from 11 to 17), labor negotiations (personally led two contract negotiations, including a skills-based pay step), and a hiring and onboarding redesign the candidate owned, with measured results (L10-L32). The board criterion is Insufficient evidence: the candidate did not give a specific example when asked twice. The call is Hold, pending a follow-up on board advisory experience and a reference check.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L37\", \"L38\", \"L39\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"Board criterion: when asked twice (L37, L39) for a specific example of advising the CEO or board, the candidate gave general statements about partnership (L38, L40) and no concrete instance. The board criterion is rated Insufficient evidence for that reason.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Think of one specific decision where you gave your CEO or board advice before it was made. What was the question, what did you recommend, and why?\",\n    \"What did you present to the CEO or board in that case, and how did they respond?\",\n    \"Looking back, did the CEO or board act on your advice? If not, what did they decide instead, and how did you respond?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Board advisory experience is the only open criterion. Recommend a reference check focused on the candidate's direct exposure to the CEO and board: frequency of board interaction, and whether the candidate presented to the board or only supported the CEO.\",\n    \"If the candidate cannot give a concrete board example in a follow-up, the board criterion would move to Not met and the call would become Do not advance under the scoring rules. Decide on the follow-up before advancing or rejecting.\",\n    \"The four Strong ratings rest on first-person, specific examples. Labor relations (L18-L22) and modernization (L26-L32) are the strongest areas and match the upcoming negotiation context.\",\n    \"Confirm the candidate's time as CHRO and the scope of the team (L6, L10-L12) through a reference or the candidate's r\u00e9sum\u00e9, since the transcript gives no dates.\"\n  ],\n  \"summary\": \"Bertrand has about 17 years of HR experience, all in consumer goods, and is currently CHRO at a condiments and sauces manufacturer with two unionized plants (L4, L6). Strong evidence on four criteria: industry, team building (grew a team from 11 to 17), labor negotiations (personally led two contract negotiations, including a skills-based pay step), and a hiring and onboarding redesign the candidate owned, with measured results (L10-L32). The board criterion is Insufficient evidence: the candidate did not give a specific example when asked twice. The call is Hold, pending a follow-up on board advisory experience and a reference check.\"\n}"
+}

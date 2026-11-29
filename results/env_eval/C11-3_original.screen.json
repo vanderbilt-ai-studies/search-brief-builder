@@ -1,0 +1,64 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "When asked for a specific example of advising the CEO or board (L39), the candidate restated general partnership language twice (L38, L40) and gave no concrete situation, decision, or outcome."
+  ],
+  "questions_for_candidate": [
+    "Walk me through one specific decision where you advised the CEO or board. What was the question, what did you recommend, and what happened?",
+    "Can you describe a time the CEO or board rejected or changed a recommendation you made? What did you do next?",
+    "In the most recent negotiation, what was the union's main objection to the skills-based pay step, and how did you resolve it?"
+  ],
+  "notes_for_consultant": [
+    "Board and CEO advisory experience is the open item. Ask the candidate for a concrete example in a follow-up, and if one is not forthcoming, consider it a gap.",
+    "In reference checks, ask the CEO or a board member directly about the candidate's advisory role and the decisions where HR input changed the outcome.",
+    "Verify the 17-person team growth from 11 and the hiring metrics (35 to 22 days; 30 to 20 percent 90-day turnover) with the candidate's current employer if the search advances.",
+    "The labor and modernization results are described in first person with specifics, but the candidate credits plant managers for on-site training. This is a clear split of responsibility and does not reduce the ratings."
+  ],
+  "summary": "Bertrand has 17 years in HR, all in consumer goods, and currently serves as CHRO at a condiments and sauces manufacturer with two unionized plants. The candidate meets four of five criteria with specific, first-person examples: industry experience, building a team from 11 to 17, personally leading two union contract negotiations (including a skills-based pay step), and owning an hourly hiring and onboarding redesign with measured results. The board criterion is not answered with specifics. When asked for a concrete example of advising the CEO or board, Bertrand restated general partnership language. Because only one criterion is unmet and none is Not met, the recommendation is Hold pending a specific board-advisory example in a follow-up conversation.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L39\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"When asked for a specific example of advising the CEO or board (L39), the candidate restated general partnership language twice (L38, L40) and gave no concrete situation, decision, or outcome.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through one specific decision where you advised the CEO or board. What was the question, what did you recommend, and what happened?\",\n    \"Can you describe a time the CEO or board rejected or changed a recommendation you made? What did you do next?\",\n    \"In the most recent negotiation, what was the union's main objection to the skills-based pay step, and how did you resolve it?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Board and CEO advisory experience is the open item. Ask the candidate for a concrete example in a follow-up, and if one is not forthcoming, consider it a gap.\",\n    \"In reference checks, ask the CEO or a board member directly about the candidate's advisory role and the decisions where HR input changed the outcome.\",\n    \"Verify the 17-person team growth from 11 and the hiring metrics (35 to 22 days; 30 to 20 percent 90-day turnover) with the candidate's current employer if the search advances.\",\n    \"The labor and modernization results are described in first person with specifics, but the candidate credits plant managers for on-site training. This is a clear split of responsibility and does not reduce the ratings.\"\n  ],\n  \"summary\": \"Bertrand has 17 years in HR, all in consumer goods, and currently serves as CHRO at a condiments and sauces manufacturer with two unionized plants. The candidate meets four of five criteria with specific, first-person examples: industry experience, building a team from 11 to 17, personally leading two union contract negotiations (including a skills-based pay step), and owning an hourly hiring and onboarding redesign with measured results. The board criterion is not answered with specifics. When asked for a concrete example of advising the CEO or board, Bertrand restated general partnership language. Because only one criterion is unmet and none is Not met, the recommendation is Hold pending a specific board-advisory example in a follow-up conversation.\"\n}"
+}

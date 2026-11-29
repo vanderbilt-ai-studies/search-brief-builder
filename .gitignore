@@ -16,7 +16,3 @@ venv/
 .idea/
 
 
-
-# Sealed until review is done (#44)
-results/env_eval/blind/SEALED_mapping.json
-results/env_eval/sealed_logs/

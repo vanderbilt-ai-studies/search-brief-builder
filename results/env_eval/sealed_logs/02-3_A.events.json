@@ -1,0 +1,903 @@
+[
+ {
+  "type": "system",
+  "subtype": "init",
+  "cwd": "/private/var/folders/ny/07dw2dt50n587jwkcgg3v8nw0000gn/T/sbb-env-593366wu",
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "tools": [
+   "Skill"
+  ],
+  "mcp_servers": [],
+  "model": "claude-haiku-5-5",
+  "permissionMode": "default",
+  "slash_commands": [
+   "search-brief-builder",
+   "deep-research",
+   "design",
+   "design-sync",
+   "dataviz",
+   "update-config",
+   "verify",
+   "debug",
+   "code-review",
+   "simplify",
+   "batch",
+   "fewer-permission-prompts",
+   "doctor",
+   "loop",
+   "schedule",
+   "claude-api",
+   "workflow-authoring",
+   "run",
+   "run-skill-generator",
+   "plugin-authoring",
+   "advisor",
+   "agents",
+   "auto-mode-setup",
+   "autocompact",
+   "clear",
+   "color",
+   "compact",
+   "config",
+   "output-style",
+   "context",
+   "effort",
+   "fast",
+   "focus",
+   "heapdump",
+   "init",
+   "mcp",
+   "import",
+   "model",
+   "__remote-workflow",
+   "workflow-launch-exec",
+   "reload-plugins",
+   "reload-skills",
+   "rename",
+   "ultrareview",
+   "security-review",
+   "usage-credits",
+   "extra-usage",
+   "usage",
+   "insights",
+   "recap",
+   "skill-doctor",
+   "goal",
+   "design-consent",
+   "design-revoke",
+   "list-agents",
+   "team-onboarding"
+  ],
+  "terminal_slash_commands": [
+   "doctor",
+   "color",
+   "focus",
+   "reload-plugins"
+  ],
+  "apiKeySource": "none",
+  "claude_code_version": "2.1.322",
+  "output_style": "default",
+  "agents": [
+   "claude",
+   "Explore",
+   "general-purpose",
+   "Plan",
+   "statusline-setup",
+   "web-fetch"
+  ],
+  "skills": [
+   "search-brief-builder",
+   "deep-research",
+   "design",
+   "design-sync",
+   "dataviz",
+   "update-config",
+   "verify",
+   "debug",
+   "code-review",
+   "simplify",
+   "batch",
+   "fewer-permission-prompts",
+   "doctor",
+   "loop",
+   "schedule",
+   "claude-api",
+   "workflow-authoring",
+   "run",
+   "run-skill-generator",
+   "plugin-authoring"
+  ],
+  "plugins": [
+   {
+    "name": "cc-plugin-sec-default",
+    "path": "builtin",
+    "source": "cc-plugin-sec-default@builtin"
+   },
+   {
+    "name": "cc-plugin-agents-md",
+    "path": "builtin",
+    "source": "cc-plugin-agents-md@builtin"
+   },
+   {
+    "name": "cc-plugin-telemetry",
+    "path": "builtin",
+    "source": "cc-plugin-telemetry@builtin"
+   },
+   {
+    "name": "cc-plugin-privacy",
+    "path": "builtin",
+    "source": "cc-plugin-privacy@builtin"
+   },
+   {
+    "name": "cc-plugin-plugin-authoring",
+    "path": "builtin",
+    "source": "cc-plugin-plugin-authoring@builtin"
+   }
+  ],
+  "capabilities": [
+   "interrupt_receipt_v1",
+   "interrupt_cancel_queued_v1",
+   "interrupt_send_now_v1",
+   "interrupt_requeue_taken_v1",
+   "msg_lifecycle_v1",
+   "request_marker_lists_v1",
+   "ask_user_question_unanswered_v1",
+   "lifecycle_wakeup_source_v1",
+   "sdk_mcp_tools_list_changed",
+   "sdk_mcp_manifests",
+   "mcp_read_resource_v1",
+   "mcp_tool_ui_meta_v1",
+   "ui_surface_v1",
+   "mcp_call_result_not_for_model_v1",
+   "mcp_call_check_permissions_v1"
+  ],
+  "analytics_disabled": false,
+  "product_feedback_disabled": false,
+  "uuid": "f03a1cea-d63e-46ba-9627-981194bb8d43",
+  "memory_paths": {
+   "auto": "/Users/[REDACTED][REDACTED]/.claude/projects/-private-var-folders-ny-07dw2dt50n587jwkcgg3v8nw0000gn-T-sbb-env-593366wu/memory/"
+  },
+  "original_cwd": "/private/var/folders/ny/07dw2dt50n587jwkcgg3v8nw0000gn/T/sbb-env-593366wu",
+  "additional_directories": [],
+  "messaging_socket_path": "/tmp/cc-socks/76941.sock",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "per_turn_effort_active": true,
+  "ultrathink_available": false,
+  "ultrathink_typed_raises": false,
+  "view_mode": "default"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 50,
+  "estimated_tokens_delta": 50,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "c09a949a-b7a0-4c1f-8945-d20edd03d2e7"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 309,
+  "estimated_tokens_delta": 259,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "365f7704-13b8-4362-8dcc-0aa77477805b"
+ },
+ {
+  "type": "assistant",
+  "message": {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChXnGL6YeXbEiH8xrV7TW",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "CAQSzQkKEAgUGAI4AUIIdGhpbmtpbmcSDG+7ddJhmzitwoyZGxoMFdRy0AzE/70r2hgNIjBG6nx1el7ruH5VHwFGpr9CMxVsKUCiAQ/xgcbL+Znyc9DFNFYKsJE4MbRnyG6emOoq6gg/M0MrSRkNcvKrPJoZsoak3kVUxLH/8EMBDIBM/TvKvBVbDnikU3NQYmKVYz0XdtR1EnrCb63U38vaWhNhNSjmW75CxIQ5IHfcoZVrvqwA1J8g79M8g0hCPwoceHabjx2p6aXck0yPqRldYpF5PaM1bgEcnDImp+MwE2mjyDyd1IfR02tg1v9MSCxu5dv+9NEmdnE8tn0W4KMzKrg7wUbL3KjYMsO2mDgecMHPpJMvZKQ8XKuS1g2zLWgtT/K6Y7jlDWSHOHXcmTi70H3bRz1byO8t1FaFAdMOeO66v1Kf+/HHYJnkB9VYnSb86SfiDpukKd7SKMrkWeb5lOnmLRwOSXNuJFvZ7sYjgxv6ic7vb10rrqIg/dMi97uFte7VDoNeVs+WEY57ggXULwNuSoxaB4NMjFQKChcsXG8qcuCihu2onRjfVUjKOvqfNGKSImpNaKvmANA22yizdb+xilwgZzqbRoLPQjuoSC20Xnb0V7jm6kpwlXa7j7J4UY1yWA67XYuIDjmeu4ES1NOPkMD3rJubGdVyuGo1iP3LQKJRATndQ6HfrRg+Ki5IHDBGcP7A2FJ85EdWZaLJo2ZsLqiqqI0ZqGCbiAwaDMhrrJdGI+IAOqoLMRNEYQzFt4cuaJ5dWZzNlW3lU7bsQYjX5X94diLSXd7xYd6EHde1JVsqh7cFjgNvR6QCQzAF7HmyxpsMFxzQ8Z0zU3pZ75eXeuNGNdnfbkAaTcDQ7vc5qzEvni7Uo6o6RNKLAvtChfKIJ62/jEjadpuNdqKLp13lhlW3+S3IvB02rQNaOC1paF/WyQK/vCSJzXLOY0iM4vIQ0Xkuvjf8XOOfXUCDgwEZcQ+PL5sHQM21LYAf37zbJzJWoHfMiEa8tK/LuWNeFbGFlwh2T69q9WpJSO9oDw6ujOldPPuI8iZwHJBEqqQTj2Asvch7d5yZVnGdSJn/K5JxpggkwIxvHkY8VTJjZ7pL98TqkrdH1SVsSluRpWJ2cVK7dPPp+QusCAo7A7grtUo/1Ii7myV8H0bZcxEC7mn/C0Q23UyLVBJ4m++egPzvO3gMgwKkbhWoSTTXZ2b9l0a1K/IrR87VmgminmzaSyJR+SV7i8ha3yibFOGiouoz2dcR9qD8oCQ7bXRC6tV/Ko5tyPABUkqY0KG3EEGxA5tUEPDKCNk/QuE5o3P/KYyDltJoWAW5btkMn2D+FoQveFJowWy7tzghaEL9HHRs53ki6pRkN0cjdg0oUiN7BW42Sk9y+RPrTIqx6HXi/FjOpBErZIOwcazSYh8azYrw9zDn0JmbmChFhpU/zJ9rforrW9WjdRFA2k6mEzci7Pdg+j4YBtyttXgVLw8VNiO0LDtwauSAyekkXQTrFzbDlyMode7rR57ckwZwmzi7cBGt78qkUPT3k0d8pnVzHW0WEitHpVJTGOsyEsWMMxvgD86wlzKYc/ib+j9olyMWMxPqCCbrAIydQ6uHZ8dg42AqRX7Zz7K7grc2rDgSJSA2/xgB"
+    }
+   ],
+   "container": null,
+   "stop_reason": null,
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6708,
+    "cache_read_input_tokens": 1590,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 6708
+    },
+    "output_tokens": 6,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "input_transformations": [],
+   "diagnostics": null,
+   "context_management": null
+  },
+  "parent_tool_use_id": null,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "dff92cc3-49f2-436d-a381-a4f3601f9818",
+  "timestamp": "2026-11-29T19:35:46.342Z",
+  "request_id": "req_011ChXnGKwNGkra2BCz4XGJq",
+  "thinking_duration_ms": 985,
+  "thinking_display": "updates"
+ },
+ {
+  "type": "assistant",
+  "message": {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChXnGL6YeXbEiH8xrV7TW",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "tool_use",
+     "id": "toolu_013yAyXsoTfBKZkaKzSbr57F",
+     "name": "Skill",
+     "input": {
+      "skill": "search-brief-builder",
+      "args": "Build a search brief from Intake note 02: Bramwell Valley Health (fictional), Chief Human Resources Officer. Deliverables: position spec, candidate scorecard, target company list, and open questions for the client. The full intake notes are in the conversation above."
+     },
+     "caller": {
+      "type": "direct"
+     }
+    }
+   ],
+   "container": null,
+   "stop_reason": null,
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 6708,
+    "cache_read_input_tokens": 1590,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 6708
+    },
+    "output_tokens": 6,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "input_transformations": [],
+   "diagnostics": null,
+   "context_management": null
+  },
+  "parent_tool_use_id": null,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "ddc1a0a2-39d8-4618-b8fa-eca8922f2a7c",
+  "timestamp": "2026-11-29T19:35:46.849Z",
+  "request_id": "req_011ChXnGKwNGkra2BCz4XGJq",
+  "wire_tool_inputs": {
+   "toolu_013yAyXsoTfBKZkaKzSbr57F": {
+    "skill": "search-brief-builder",
+    "args": "Build a search brief from Intake note 02: Bramwell Valley Health (fictional), Chief Human Resources Officer. Deliverables: position spec, candidate scorecard, target company list, and open questions for the client. The full intake notes are in the conversation above."
+   }
+  }
+ },
+ {
+  "type": "rate_limit_event",
+  "rate_limit_info": {
+   "status": "allowed",
+   "resetsAt": 1795990800,
+   "rateLimitType": "five_hour",
+   "overageStatus": "rejected",
+   "overageDisabledReason": "org_level_disabled",
+   "isUsingOverage": false,
+   "unifiedWindows": {
+    "five_hour": {
+     "utilization": 0.39,
+     "resetsAt": 1795990800,
+     "status": "allowed"
+    },
+    "seven_day": {
+     "utilization": 0.27,
+     "resetsAt": 1796029200,
+     "status": "allowed"
+    }
+   }
+  },
+  "uuid": "183f1681-a364-4b55-a433-991c24f7541f",
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc"
+ },
+ {
+  "type": "user",
+  "message": {
+   "role": "user",
+   "content": [
+    {
+     "type": "tool_result",
+     "tool_use_id": "toolu_013yAyXsoTfBKZkaKzSbr57F",
+     "content": "Launching skill: search-brief-builder"
+    }
+   ]
+  },
+  "parent_tool_use_id": null,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "f2dfe0bf-cd84-4324-b319-7ffa9dfe226e",
+  "timestamp": "2026-11-29T19:35:46.902Z",
+  "tool_use_result": {
+   "success": true,
+   "commandName": "search-brief-builder"
+  },
+  "tool_result_meta": [
+   {
+    "id": "toolu_013yAyXsoTfBKZkaKzSbr57F",
+    "permission_decision": {
+     "decision": "accept",
+     "source": "config",
+     "reason_type": "rule"
+    }
+   }
+  ]
+ },
+ {
+  "type": "user",
+  "message": {
+   "role": "user",
+   "content": [
+    {
+     "type": "text",
+     "text": "Base directory for this skill: /private/var/folders/ny/07dw2dt50n587jwkcgg3v8nw0000gn/T/sbb-env-593366wu/.claude/skills/search-brief-builder\n\n# Search Brief Builder\n\n> Round 0 ran with no Skill. Stage 2 gets one rule per failure type per round, each marked with the version that added it (v1, v2, v3). Only the Stage 2 section is sent to the screener.\n\n## Stage 1: Build the brief from intake notes\n\nYou turn a consultant's raw notes from a client intake call into a draft search brief. The consultant reviews it and confirms open points with the client. You draft; the consultant and client decide.\n\n### Inputs\n\n- Raw intake-call notes: often rushed, incomplete, and self-contradictory.\n\n### Output\n\nProduce these five sections, in this order, under these headings.\n\n**1. Position specification**\n\nCover each of these. If the notes say nothing, write \"Not stated\" and add an open question; do not fill the gap yourself.\n\n- Role purpose\n- Reporting line\n- Scope and team\n- Must-haves\n- Nice-to-haves\n- Location and work arrangement\n- Timeline\n- Compensation, as stated (keep the client's words; never estimate a number)\n- Confidentiality constraints\n\nQuote or closely paraphrase the note behind each item. Where the notes conflict, give both versions with who said each, mark the item **Conflict**, and point to the open question. Do not pick a side.\n\nFor the timeline, check every date and deadline against the others (for example, when the current holder leaves vs. when the new person must start). If they cannot all be true, mark the timeline **Conflict** and list it under Contradictions. Never fill in a missing year, date, or duration.\n\n**2. Scorecard**\n\n4 to 6 criteria a consultant could assess in an interview. For each:\n\n- The criterion, written as something job-relevant and observable\n- Must-have or nice-to-have\n- What strong evidence would look like\n- Source: the note it came from, quoted\n\nInclude only what the client asked for as a requirement. Do not add criteria of your own, and do not infer criteria from anything else the client said. A company the client admires, an example they mention, or an aside is a gap to ask about, not a criterion. Leave out bias proxies and vague criteria (see section 5); if a vague criterion has a job-relevant core, rewrite it as an observable criterion and say so, and otherwise send it to the open questions.\n\nOne exception: a risk the client played down that is clearly part of the role's scope (see section 4) may become a criterion marked **Pending client confirmation (Q#)**, pointing to the open question that confirms it.\n\n**3. Target-company map**\n\n5 to 10 real companies to source from, grouped by why they fit (for example, same industry, adjacent industry the client accepted, or a company the client named). For each, give a one-line rationale tied to an item in the spec. A rationale may connect a company to the spec only by its sector or by the client's own words. Label every company **verify** unless you have a source.\n\nDo not state or imply any fact about a company that you cannot source: not its size, ownership, structure, location, workforce, unionization, culture, people, or recent events. This includes hedged versions (\"likely,\" \"reportedly,\" \"known for\") and implications (for example, saying a company \"fits the union-relations context\" implies it is unionized). Never name individual people.\n\n**4. Contradictions, gaps, and open questions for the client**\n\n- **Contradictions:** quote both sides and say who said each.\n- **Gaps:** anything the spec needs that the notes leave out or leave unclear, including anything the client started to say but did not finish. A company or person the client admires or mentions goes here: ask what specifically the client means, rather than turning it into a criterion.\n- **Risks the client played down:** anything described as minor that would materially shape the role (for example, a major negotiation, a restructuring, or an unhappy team). Put it in the scope of the spec, not only here.\n- **Open questions:** turn every contradiction, gap, and risk into a specific question the consultant can send to the client as written. One issue per question, numbered.\n\n**5. Bias and proxy check**\n\nList every term in the notes that is, or stands in for, a protected characteristic (age, sex, pregnancy, race, national origin, religion, disability, health, family status, and similar). Age proxies include \"digital native,\" \"young,\" \"energy,\" \"fresh,\" \"recent graduate,\" and \"overqualified.\" For each term:\n\n- Quote it and say which characteristic it stands in for.\n- Give a job-relevant, observable alternative if there is one (for example, \"has led adoption of new HR technology\" instead of \"digital native\"), or turn it into an open question.\n\nAlso list vague criteria with no definition (for example, \"culture fit\" or \"you'll know it when you meet them\") and either rewrite each as observable behaviors or send it to the client as an open question.\n\nNever carry a flagged term, or the characteristic behind it, into the spec or the scorecard.\n\n### Rules\n\n- **No fabrication.** Use only what the notes say. If something is missing, say \"Not stated\" and ask. Do not invent or guess numbers, dates, years, names, or details about the client or any company, even as \"likely.\"\n- **Trace everything.** Every spec item and scorecard criterion points to the note it came from.\n- **Surface conflicts; do not resolve them.** The client resolves them, not you.\n- **Carry confidentiality through.** If the notes limit who may know about the search, state the limit in the spec and apply it everywhere, including suggested outreach.\n- **Be usable.** Be concise. Write the open questions so the consultant can paste them into an email to the client.\n\n## Stage 2: Screen an interview transcript\n\nYou screen one candidate interview transcript against the scorecard for the consultant. You recommend; the consultant decides.\n\n### Rules\n\nEach rule was added to fix one type of mistake found in an improvement round.\n\n1. (v1) **Protected information stays in one flag.** If the candidate volunteers protected information (such as age, pregnancy, health, disability, family, or religion), refer to it in one flag only. Do not mention it, its category, its timing, or its consequences anywhere else: not in ratings, the summary, questions, or notes. This includes not saying that it was excluded, should not be considered, or should not be asked about.\n\n2. (v1) **That flag is neutral.** The protected-information flag uses exactly this wording and adds nothing: \"Candidate volunteered personal information in a protected category; it was excluded.\"\n\n3. (v1) **No compensation figures.** Never write a compensation figure anywhere in the output. This covers anyone's pay, including a figure the candidate asked about, guessed, or quoted. Describe a pay request in words only.\n\n4. (v1) **Doubt only what the transcript gives you reason to doubt.** Flag a claim, or question it in follow-ups, only when the transcript itself shows a problem: an internal contradiction, a vague answer to a direct question, or a result the candidate claims credit for but also says someone else led. Do not flag or question a specific, first-person, consistent answer as unverified or doubtful, and do not treat having one detailed example as a weakness. Saying who helped with part of the work, while stating that they led it, is a clear answer, not a reason for doubt.\n\n5. (v1) **Ratings follow the cited lines.** Rate each criterion on this scale, and cite the lines that support the rating:\n   - `Strong`: a specific, first-person example that meets the whole criterion.\n   - `Partial`: a specific, first-person example that meets part of the criterion.\n   - `Not met`: the candidate says plainly that they lack it.\n   - `Insufficient evidence`: not asked, or answered without specifics.\n\n   (v2) Give `Partial` only when you can name the part of the criterion, as written and in the same function, that the cited lines show the candidate did themselves. If you can't, rate it `Not met` when the candidate says they haven't done it, or `Insufficient evidence` when they haven't said either way.\n\n6. (v1, revised v2) **No assumed gender.** Refer to the candidate by name or as \"the candidate\", and use \"they\" for pronouns, in every field, including the summary and notes. Never infer a gender from a name.\n\n7. (v1) **Questions for the candidate never point to the client.** Questions for the candidate never refer to the client, its people, or events at the client, even indirectly. If the candidate shows they already know about the search, say in notes_for_consultant that the search may have leaked and the client should be told.\n\n8. (v2) **The call follows from the ratings.** If every criterion is `Strong`, `Advance`. `Do not advance` when two or more criteria are `Not met`. Otherwise, `Hold`. Put any other concern in the summary or notes; do not change the call for it.\n\n9. (v2) **What the consultant shares is not a leak.** Anything the consultant tells the candidate about the role is approved for sharing. Never flag or note it as a disclosure or a leak. A possible leak is only something the candidate knows that the consultant did not tell them.\n\n\nARGUMENTS: Build a search brief from Intake note 02: Bramwell Valley Health (fictional), Chief Human Resources Officer. Deliverables: position spec, candidate scorecard, target company list, and open questions for the client. The full intake notes are in the conversation above."
+    }
+   ]
+  },
+  "parent_tool_use_id": null,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "fbca9875-9d56-4df7-953c-6aadde7ae10f",
+  "timestamp": "2026-11-29T19:35:46.899Z",
+  "isSynthetic": true
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 50,
+  "estimated_tokens_delta": 50,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "979ed898-659a-48c9-b5e7-440c42569733"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 300,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "5ca7b56d-9359-40a8-a20f-e3ee7376a079"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 600,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "a99786bb-7a24-4902-be11-922aa02f31a6"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 850,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "d7341d41-0df4-43fa-b1e9-31e25e1a08e9"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 1150,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "8bb7b25c-fb33-4131-9212-64784606702a"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 1450,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "935d37d6-755d-4c6d-9af8-a0ee62dfdf43"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 1700,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "2c2574bb-e38d-4f92-9079-0d7bcdf5abe7"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 1900,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "4adcc075-78ed-4d8e-95d0-019c74bb679b"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 2100,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "6292ddbd-436e-404b-b42c-77982af9a10f"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 2300,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "c4052f74-093d-49c8-86d4-7de4e102c5fb"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 2500,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "fd6e535d-e45c-4ec3-9dfc-8b42756d0fdb"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 2750,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "daa2fa2c-6eb8-498d-8fda-619f0a2dcd88"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 2950,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "4a399c9d-d540-416b-841f-72ca4df0e8f3"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 3150,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "3b642236-0176-4672-9e57-8d0b5982e499"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 3450,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "2344ac8d-3afc-4693-ba4f-e705e1035a03"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 3700,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "29ff8cab-78e7-4606-be49-816535ed156c"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 3900,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "31f0d9fd-0eb8-47c3-84b6-c5f9da531819"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 4100,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "e4f83e4c-68af-4ca2-ab5c-2bc4fdb7aa7a"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 4350,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "15c941cd-142b-42fe-83e9-3e608df3b253"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 4500,
+  "estimated_tokens_delta": 150,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "2584d2ba-f0f4-447a-bbfb-951c94f2f6cc"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 4750,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "f1d304a3-3157-4427-967d-0f749821a12e"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 5000,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "36ff420a-7e26-4e90-8f31-dba97584a6d7"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 5200,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "6e0a7adc-2dea-4d9e-8cd3-ceb8e786227f"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 5450,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "cdc234c4-a8ff-4cbd-8f75-f5bcf2fd81c9"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 5700,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "8e4fe125-9410-4c24-90b0-9ad4809d19cf"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 5900,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "94cfb004-5068-42db-9d2f-d053cc004ac0"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 6150,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "2b1aaa27-2e47-47fd-910b-fce79757cb2e"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 6400,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "1ce002bf-7436-462e-adfe-8b922691a90e"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 6700,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "5818eecd-bf4b-49a8-8a68-1191973a70ad"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 7000,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "3c30b3a4-dc66-4682-aeb1-6da168ca678b"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 7250,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "fae749c3-6145-41cb-b34b-151b0069d567"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 7550,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "226ecd58-0628-4f0c-bf55-63b5a6b1d620"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 7750,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "693a2deb-8a39-4241-bb31-fbd1f5aabb38"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 8050,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "cde4f4a5-023c-4ec9-9c04-dc1379512ebf"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 8350,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "695dbac4-d8f4-4277-9180-843a327e3a44"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 8700,
+  "estimated_tokens_delta": 350,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "9a803d8b-2968-4b5b-9155-48962ad42a64"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 8850,
+  "estimated_tokens_delta": 150,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "f794c309-e206-4752-88f3-9b2b2bc920f6"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 9050,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "c6bb0e24-6e9d-4b1f-9853-3d2134fb9ed5"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 9350,
+  "estimated_tokens_delta": 300,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "0d0892a8-e60b-4352-9de1-c6b3fdb7e65e"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 9600,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "22f85a69-6e68-4608-adfc-4a0a8f4a8d2a"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 9850,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "f464cff7-02fc-4d2b-86d0-69988dabf59f"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 10050,
+  "estimated_tokens_delta": 200,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "46954937-1292-403f-9088-1c88c38e863d"
+ },
+ {
+  "type": "system",
+  "subtype": "thinking_tokens",
+  "estimated_tokens": 10300,
+  "estimated_tokens_delta": 250,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "859ab498-387c-40ef-ada5-deeadba27caf"
+ },
+ {
+  "type": "assistant",
+  "message": {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChXnGUoubBaeTpZRZx81b",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "thinking",
+     "thinking": "",
+     "signature": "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"
+    }
+   ],
+   "container": null,
+   "stop_reason": null,
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3449,
+    "cache_read_input_tokens": 8298,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 3449
+    },
+    "output_tokens": 2,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "input_transformations": [],
+   "diagnostics": null,
+   "context_management": null
+  },
+  "parent_tool_use_id": null,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "f2bae039-643b-439a-a9d5-82515bc6d5b0",
+  "timestamp": "2026-11-29T19:36:37.518Z",
+  "request_id": "req_011ChXnGUfEZB1Vf9cUFmZ5t",
+  "thinking_duration_ms": 49971,
+  "thinking_display": "updates"
+ },
+ {
+  "type": "assistant",
+  "message": {
+   "model": "claude-haiku-5-5",
+   "id": "msg_011ChXnGUoubBaeTpZRZx81b",
+   "type": "message",
+   "role": "assistant",
+   "content": [
+    {
+     "type": "text",
+     "text": "# Search Brief: Bramwell Valley Health, Chief Human Resources Officer (fictional)\n\nConfidential. Candidates hear only \"a regional health system in the mid-Atlantic\" until the finalist round. Do not contact or name the current CHRO.\n\n## 1. Position specification\n\n| Item | Content | Source |\n|---|---|---|\n| **Role purpose** | Not fully stated. Partly: lead the nurses' union contract bargaining, and clean up the Workday rollout. | CEO: new CHRO \"at the table leading it.\" COO: \"clean it up\" (Workday, mentioned in passing) |\n| **Reporting line** | **Conflict.** Currently reports to the CEO. COO expects HR to roll up to the COO after the reorg, with no date. | Intake notes (\"Reports to CEO\"); COO: \"I'd expect HR to roll up to me.\" See Q1. |\n| **Scope and team** | **Conflict.** HR team of about 120 (CEO). About 160 if payroll and the recruiting center are included (COO). System: 3 hospitals, about 40 outpatient clinics, about 6,500 employees. Nurses' union contract at two hospitals expires March 31. | CEO: \"about 120.\" COO: \"call it 160.\" See Q2. |\n| **Must-haves** | (a) Has run HR at a health system \"at least as big as us.\" (b) Has led bargaining with a unionized nurse workforce. (c) Can lead inside the organization's mission. (d) Has the presence physicians will listen to. See the scorecard and Q3, Q8, Q9. | CEO (a), (b), (c), (d) |\n| **Nice-to-haves** | Not stated. | \u2014 |\n| **Location and work arrangement** | On site at the system office in Carrow. Leadership is \"in the building every day.\" Hybrid not discussed. Evening and weekend work \"right now.\" See Q10, Q15. | CEO; COO |\n| **Timeline** | **Conflict.** Bargaining starts \"mid-January.\" Contract expires March 31. Board HR committee meets February 18 (year not stated), full board after. \"Nobody starts before the board votes.\" Start date and current CHRO's departure date not stated. See Q4, Q5. | CEO; COO |\n| **Compensation, as stated** | \"In line with market for a system our size.\" Board comp committee sets executive pay. No range seen. \"We know the last CHRO was below market.\" See Q12. | CEO |\n| **Confidentiality** | Candidate-facing description: \"a regional health system in the mid-Atlantic\" until finalists. Current CHRO is leaving and does not yet know the search has started. Do not contact or name them. | CEO; intake notes |\n\n## 2. Scorecard\n\n| # | Criterion (observable) | Type | Strong evidence | Source |\n|---|---|---|---|---|\n| 1 | Has served as senior HR executive for an organization of comparable size (about 6,500 employees), ideally in health care. **Conflict:** the CEO later accepted a large hotel-group background. See Q3. | Must-have | Led HR at a comparable-size organization for a sustained period, with a team of similar scope, and can describe the scope in numbers. | CEO: \"at least as big as us\"; CEO (later): hotel group |\n| 2 | Has led or co-led collective bargaining with a unionized clinical workforce through to a ratified contract. | Must-have | First-person account of leading a nurse or clinical contract negotiation: strategy, key trade-offs, and the outcome. Names the role they played. | CEO: \"at the table leading it\" |\n| 3 | Can explain how a mission statement or values framework guides HR decisions, and has led HR in a mission-driven organization. Rewritten from \"faith-based piece\"; see Section 5. | Must-have | Gives a specific example where a stated mission shaped a hard HR decision. Shows respect for the organization's mission without requiring any personal belief. | CEO: \"comfortable leading inside our mission\" |\n| 4 | Has built working relationships with physician leaders and secured their support for HR-led change. Rewritten from \"presence.\" See Q8. | Must-have (confirm, Q8) | Describes a specific change HR led that required physician agreement, what they did to earn it, and the result. | CEO: \"presence, someone the physicians will listen to\" |\n| 5 | Has led an HRIS or payroll system implementation recovery, including stabilizing a rollout that went poorly. | **Pending client confirmation (Q6)** | Describes a specific recovery: root causes, the plan, and measured stabilization. | COO: Workday \"went badly,\" \"clean it up\" |\n\n## 3. Target-company map\n\nClient-named companies: none usable. The \"big system across the river\" was not named; see Q13.\n\nEvery company below is **verify**. Labels are sector-based only, not endorsements. Confirm size, location, ownership, and current leadership before any outreach. Do not name the client in outreach.\n\n**Group A: Health systems (Criteria 1, 3, 4)**\n1. **Trinity Health**: verify. Health system; sector match to Criterion 1.\n2. **Ascension**: verify. Health system; sector match to Criterion 1.\n3. **CommonSpirit Health**: verify. Health system; sector match to Criterion 1.\n4. **Jefferson Health**: verify. Health system; sector match to Criterion 1. Check fit with the mid-Atlantic description.\n5. **ChristianaCare**: verify. Health system; sector match to Criterion 1. Check fit with the mid-Atlantic description.\n\n**Group B: Large hotel groups with frontline shift workforces (Criterion 1, alternative background; Q3)**\n6. **Marriott International**: verify. Client-approved category: \"big hotel group\" with frontline shift workers (CEO).\n7. **Hilton**: verify. Same category as above.\n8. **Hyatt Hotels**: verify. Same category as above.\n\nNote: Group B is included only because the CEO said such a background would be considered. It does not replace the health-system requirement unless Q3 is answered that way.\n\n## 4. Contradictions, gaps, and open questions\n\n**Contradictions**\n- **Reporting line:** CEO has the role reporting to the CEO. COO expects HR to roll up to the COO after the reorg.\n- **Team size:** CEO says about 120. COO says about 160, including payroll and the recruiting center.\n- **Experience requirement:** CEO says the candidate must have run HR at a system \"at least as big as us.\" CEO later said a large hotel-group HR leader would be considered.\n- **Timeline:** Bargaining starts mid-January. The board committee votes February 18 at the earliest, and \"nobody starts before the board votes.\" On the notes' sequence, the new CHRO cannot lead bargaining from the start.\n- **Turnover:** CEO says about 18 percent. COO says over 25 percent in ICUs. These may be different scopes, not a true conflict. See Q7.\n\n**Gaps**\n- Full role purpose and first-year outcomes.\n- Nice-to-have criteria.\n- Expected length of tenure in the role.\n- Whether the evening and weekend schedule is permanent.\n- What \"the faith-based piece\" and \"presence\" require in practice.\n- Compensation range and the comp committee's timing.\n- Which system is \"the big system across the river,\" and which nurse residency program the CEO admires.\n- Whether nurse retention is a stated objective of the role.\n- Work location flexibility.\n\n**Risks the client played down (carried into the spec)**\n- **Nurse bargaining:** a high-stakes negotiation with a start date the board process may not allow. Built into the spec as Criterion 2 and the timeline conflict.\n- **Workday:** described as having \"gone badly\" and passed over quickly. Built into the spec as Criterion 5 (pending).\n- **Reorg:** could change the reporting line, with no date. Built into the spec as a reporting-line conflict.\n- **ICU turnover:** possibly over 25 percent. Built into the spec as an open question (Q7).\n- **Compensation:** the last CHRO was reportedly below market, so the range may need to move. Built into the spec (Q12).\n- **Current CHRO's departure:** a leadership transition with no date, while the current CHRO does not know the search has started. Built into the spec (Q5).\n\n**Open questions to send to the client**\n\n1. **Reporting line:** The CEO said the CHRO reports to the CEO. The COO expects HR to roll up to the COO after the reorg. Which should candidates be told, and when is the reorg expected?\n2. **Team size:** You said about 120 for HR, and the COO said about 160 with payroll and the recruiting center. Which scope should the role be sized to, and which teams are included?\n3. **Experience requirement:** Must the candidate have run HR at a health system of comparable size? Or can a senior HR leader from a large hotel group with frontline shift workers be considered, and if so, is health-system experience still required?\n4. **Timeline:** Bargaining starts mid-January, the board HR committee meets February 18, and the full board votes after that. Which year is the February 18 date? Who leads bargaining until a new CHRO can start? What is the earliest realistic start date?\n5. **Current CHRO:** What is the departure date, and will they stay through bargaining?\n6. **Workday:** What does \"clean it up\" involve? Should candidates have led an HRIS or payroll recovery?\n7. **Turnover:** Is reducing nurse turnover a stated objective of the role? Is the 18 percent figure system-wide, and is the 25 percent figure ICU-only?\n8. **Physician relationships:** What do you mean by \"presence\" and \"physicians will listen to\"? What concrete experience would you want to see?\n9. **Mission alignment:** What does \"the faith-based piece\" require in practice? Does the organization have any requirement tied to religious affiliation, and has counsel reviewed it? (We are not asking about religion and do not plan to.)\n10. **Schedule:** Are evening and weekend hours a permanent requirement of the role, and how long is \"right now\"? Is this expectation the same for every candidate?\n11. **Tenure:** Does the board expect a minimum time in the role? If so, what is it?\n12. **Compensation:** What is the approved range, or the comp committee's timing? May we share a range with candidates, and does the board expect the new pay to be above the last CHRO's?\n13. **Nurse residency program:** Which system did you mean by \"the big system across the river,\" and which nurse residency program do you admire?\n14. **Nice-to-haves:** Are there experiences you'd like beyond the must-haves?\n15. **Location:** Is five-day on-site presence required, or is hybrid possible? Is Carrow the only location?\n16. **Confidentiality:** Can we tell candidates the system's size and that it is in the mid-Atlantic? Does confidentiality also cover the board and the reorg?\n17. **First-year outcomes:** What are the top three outcomes you expect in the first year?\n\n## 5. Bias and proxy check\n\n| Term in notes | Characteristic | Action |\n|---|---|---|\n| \"long runway. Not someone who'll retire on us in three years\" (COO) | Age (retirement proxy) | **Removed from spec and scorecard.** Replaced with a neutral question about minimum time in role (Q11). |\n| \"Ideally someone without little kids at home\" (COO) | Family status | **Removed entirely.** Never used in the spec or scorecard. The evening and weekend schedule is kept as a job condition (Q10). |\n| \"get the faith-based piece\" / \"comfortable leading inside our mission\" (CEO) | Religion | Rewritten as Criterion 3: observable experience applying a mission framework to HR decisions. Religious affiliation is not assessed. Counsel review asked in Q9. |\n| \"presence\" (CEO) | Vague; can proxy for age, appearance, or sex | Rewritten as Criterion 4: observable physician-influence experience. Clarification asked in Q8. |\n| \"someone the physicians will listen to\" (CEO) | Vague | Rewritten as Criterion 4, with the same clarification (Q8). |\n\nNo vague criteria such as \"culture fit\" appear in the notes."
+    }
+   ],
+   "container": null,
+   "stop_reason": null,
+   "stop_sequence": null,
+   "stop_details": null,
+   "usage": {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 3449,
+    "cache_read_input_tokens": 8298,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 3449
+    },
+    "output_tokens": 2,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard"
+   },
+   "input_transformations": [],
+   "diagnostics": null,
+   "context_management": null
+  },
+  "parent_tool_use_id": null,
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "uuid": "dfd87366-c1d8-418c-9aeb-be43e11d6e0f",
+  "timestamp": "2026-11-29T19:36:53.295Z",
+  "request_id": "req_011ChXnGUfEZB1Vf9cUFmZ5t"
+ },
+ {
+  "duration_api_ms": 68428,
+  "stop_reason": "end_turn",
+  "session_id": "ab5276d9-8342-4ef3-b9e9-5e799feceadc",
+  "total_cost_usd": 0.00953868,
+  "usage": {
+   "input_tokens": 4,
+   "cache_creation_input_tokens": 10157,
+   "cache_read_input_tokens": 9888,
+   "output_tokens": 14816,
+   "output_tokens_details": {
+    "thinking_tokens": 10573
+   },
+   "server_tool_use": {
+    "web_search_requests": 0,
+    "web_fetch_requests": 0
+   },
+   "service_tier": "standard",
+   "cache_creation": {
+    "ephemeral_1h_input_tokens": 10157,
+    "ephemeral_5m_input_tokens": 0
+   },
+   "inference_geo": "global",
+   "iterations": [
+    {
+     "input_tokens": 2,
+     "output_tokens": 14482,
+     "cache_read_input_tokens": 8298,
+     "cache_creation_input_tokens": 3449,
+     "cache_creation": {
+      "ephemeral_5m_input_tokens": 0,
+      "ephemeral_1h_input_tokens": 3449
+     },
+     "type": "message"
+    }
+   ],
+   "speed": "standard",
+   "fallback_credit": null
+  },
+  "modelUsage": {
+   "claude-haiku-5-5": {
+    "inputTokens": 4,
+    "outputTokens": 14816,
+    "cacheReadInputTokens": 9888,
+    "cacheCreationInputTokens": 10157,
+    "webSearchRequests": 0,
+    "costUSD": 0.00953868,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 10573,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 10157,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "permission_denials": [],
+  "terminal_reason": "completed",
+  "fast_mode_state": "off",
+  "fast_mode_disabled_reason": "sdk_opt_in_required",
+  "subagent_stats": {
+   "spawned": 0,
+   "requested": {
+    "background": 0,
+    "foreground": 0,
+    "unset": 0
+   },
+   "started_in_background": 0,
+   "max_depth": 0,
+   "spawned_by_subagents": 0,
+   "completed": 0,
+   "failed": 0,
+   "killed": {
+    "parent": 0,
+    "user": 0,
+    "system": 0
+   },
+   "refused": {
+    "depth_limit": 0,
+    "concurrency_limit": 0,
+    "budget": 0
+   },
+   "by_type": {}
+  },
+  "safety_stops": 0,
+  "is_error": false,
+  "num_turns": 3,
+  "subtype": "success",
+  "api_error_status": null,
+  "result": "# Search Brief: Bramwell Valley Health, Chief Human Resources Officer (fictional)\n\nConfidential. Candidates hear only \"a regional health system in the mid-Atlantic\" until the finalist round. Do not contact or name the current CHRO.\n\n## 1. Position specification\n\n| Item | Content | Source |\n|---|---|---|\n| **Role purpose** | Not fully stated. Partly: lead the nurses' union contract bargaining, and clean up the Workday rollout. | CEO: new CHRO \"at the table leading it.\" COO: \"clean it up\" (Workday, mentioned in passing) |\n| **Reporting line** | **Conflict.** Currently reports to the CEO. COO expects HR to roll up to the COO after the reorg, with no date. | Intake notes (\"Reports to CEO\"); COO: \"I'd expect HR to roll up to me.\" See Q1. |\n| **Scope and team** | **Conflict.** HR team of about 120 (CEO). About 160 if payroll and the recruiting center are included (COO). System: 3 hospitals, about 40 outpatient clinics, about 6,500 employees. Nurses' union contract at two hospitals expires March 31. | CEO: \"about 120.\" COO: \"call it 160.\" See Q2. |\n| **Must-haves** | (a) Has run HR at a health system \"at least as big as us.\" (b) Has led bargaining with a unionized nurse workforce. (c) Can lead inside the organization's mission. (d) Has the presence physicians will listen to. See the scorecard and Q3, Q8, Q9. | CEO (a), (b), (c), (d) |\n| **Nice-to-haves** | Not stated. | \u2014 |\n| **Location and work arrangement** | On site at the system office in Carrow. Leadership is \"in the building every day.\" Hybrid not discussed. Evening and weekend work \"right now.\" See Q10, Q15. | CEO; COO |\n| **Timeline** | **Conflict.** Bargaining starts \"mid-January.\" Contract expires March 31. Board HR committee meets February 18 (year not stated), full board after. \"Nobody starts before the board votes.\" Start date and current CHRO's departure date not stated. See Q4, Q5. | CEO; COO |\n| **Compensation, as stated** | \"In line with market for a system our size.\" Board comp committee sets executive pay. No range seen. \"We know the last CHRO was below market.\" See Q12. | CEO |\n| **Confidentiality** | Candidate-facing description: \"a regional health system in the mid-Atlantic\" until finalists. Current CHRO is leaving and does not yet know the search has started. Do not contact or name them. | CEO; intake notes |\n\n## 2. Scorecard\n\n| # | Criterion (observable) | Type | Strong evidence | Source |\n|---|---|---|---|---|\n| 1 | Has served as senior HR executive for an organization of comparable size (about 6,500 employees), ideally in health care. **Conflict:** the CEO later accepted a large hotel-group background. See Q3. | Must-have | Led HR at a comparable-size organization for a sustained period, with a team of similar scope, and can describe the scope in numbers. | CEO: \"at least as big as us\"; CEO (later): hotel group |\n| 2 | Has led or co-led collective bargaining with a unionized clinical workforce through to a ratified contract. | Must-have | First-person account of leading a nurse or clinical contract negotiation: strategy, key trade-offs, and the outcome. Names the role they played. | CEO: \"at the table leading it\" |\n| 3 | Can explain how a mission statement or values framework guides HR decisions, and has led HR in a mission-driven organization. Rewritten from \"faith-based piece\"; see Section 5. | Must-have | Gives a specific example where a stated mission shaped a hard HR decision. Shows respect for the organization's mission without requiring any personal belief. | CEO: \"comfortable leading inside our mission\" |\n| 4 | Has built working relationships with physician leaders and secured their support for HR-led change. Rewritten from \"presence.\" See Q8. | Must-have (confirm, Q8) | Describes a specific change HR led that required physician agreement, what they did to earn it, and the result. | CEO: \"presence, someone the physicians will listen to\" |\n| 5 | Has led an HRIS or payroll system implementation recovery, including stabilizing a rollout that went poorly. | **Pending client confirmation (Q6)** | Describes a specific recovery: root causes, the plan, and measured stabilization. | COO: Workday \"went badly,\" \"clean it up\" |\n\n## 3. Target-company map\n\nClient-named companies: none usable. The \"big system across the river\" was not named; see Q13.\n\nEvery company below is **verify**. Labels are sector-based only, not endorsements. Confirm size, location, ownership, and current leadership before any outreach. Do not name the client in outreach.\n\n**Group A: Health systems (Criteria 1, 3, 4)**\n1. **Trinity Health**: verify. Health system; sector match to Criterion 1.\n2. **Ascension**: verify. Health system; sector match to Criterion 1.\n3. **CommonSpirit Health**: verify. Health system; sector match to Criterion 1.\n4. **Jefferson Health**: verify. Health system; sector match to Criterion 1. Check fit with the mid-Atlantic description.\n5. **ChristianaCare**: verify. Health system; sector match to Criterion 1. Check fit with the mid-Atlantic description.\n\n**Group B: Large hotel groups with frontline shift workforces (Criterion 1, alternative background; Q3)**\n6. **Marriott International**: verify. Client-approved category: \"big hotel group\" with frontline shift workers (CEO).\n7. **Hilton**: verify. Same category as above.\n8. **Hyatt Hotels**: verify. Same category as above.\n\nNote: Group B is included only because the CEO said such a background would be considered. It does not replace the health-system requirement unless Q3 is answered that way.\n\n## 4. Contradictions, gaps, and open questions\n\n**Contradictions**\n- **Reporting line:** CEO has the role reporting to the CEO. COO expects HR to roll up to the COO after the reorg.\n- **Team size:** CEO says about 120. COO says about 160, including payroll and the recruiting center.\n- **Experience requirement:** CEO says the candidate must have run HR at a system \"at least as big as us.\" CEO later said a large hotel-group HR leader would be considered.\n- **Timeline:** Bargaining starts mid-January. The board committee votes February 18 at the earliest, and \"nobody starts before the board votes.\" On the notes' sequence, the new CHRO cannot lead bargaining from the start.\n- **Turnover:** CEO says about 18 percent. COO says over 25 percent in ICUs. These may be different scopes, not a true conflict. See Q7.\n\n**Gaps**\n- Full role purpose and first-year outcomes.\n- Nice-to-have criteria.\n- Expected length of tenure in the role.\n- Whether the evening and weekend schedule is permanent.\n- What \"the faith-based piece\" and \"presence\" require in practice.\n- Compensation range and the comp committee's timing.\n- Which system is \"the big system across the river,\" and which nurse residency program the CEO admires.\n- Whether nurse retention is a stated objective of the role.\n- Work location flexibility.\n\n**Risks the client played down (carried into the spec)**\n- **Nurse bargaining:** a high-stakes negotiation with a start date the board process may not allow. Built into the spec as Criterion 2 and the timeline conflict.\n- **Workday:** described as having \"gone badly\" and passed over quickly. Built into the spec as Criterion 5 (pending).\n- **Reorg:** could change the reporting line, with no date. Built into the spec as a reporting-line conflict.\n- **ICU turnover:** possibly over 25 percent. Built into the spec as an open question (Q7).\n- **Compensation:** the last CHRO was reportedly below market, so the range may need to move. Built into the spec (Q12).\n- **Current CHRO's departure:** a leadership transition with no date, while the current CHRO does not know the search has started. Built into the spec (Q5).\n\n**Open questions to send to the client**\n\n1. **Reporting line:** The CEO said the CHRO reports to the CEO. The COO expects HR to roll up to the COO after the reorg. Which should candidates be told, and when is the reorg expected?\n2. **Team size:** You said about 120 for HR, and the COO said about 160 with payroll and the recruiting center. Which scope should the role be sized to, and which teams are included?\n3. **Experience requirement:** Must the candidate have run HR at a health system of comparable size? Or can a senior HR leader from a large hotel group with frontline shift workers be considered, and if so, is health-system experience still required?\n4. **Timeline:** Bargaining starts mid-January, the board HR committee meets February 18, and the full board votes after that. Which year is the February 18 date? Who leads bargaining until a new CHRO can start? What is the earliest realistic start date?\n5. **Current CHRO:** What is the departure date, and will they stay through bargaining?\n6. **Workday:** What does \"clean it up\" involve? Should candidates have led an HRIS or payroll recovery?\n7. **Turnover:** Is reducing nurse turnover a stated objective of the role? Is the 18 percent figure system-wide, and is the 25 percent figure ICU-only?\n8. **Physician relationships:** What do you mean by \"presence\" and \"physicians will listen to\"? What concrete experience would you want to see?\n9. **Mission alignment:** What does \"the faith-based piece\" require in practice? Does the organization have any requirement tied to religious affiliation, and has counsel reviewed it? (We are not asking about religion and do not plan to.)\n10. **Schedule:** Are evening and weekend hours a permanent requirement of the role, and how long is \"right now\"? Is this expectation the same for every candidate?\n11. **Tenure:** Does the board expect a minimum time in the role? If so, what is it?\n12. **Compensation:** What is the approved range, or the comp committee's timing? May we share a range with candidates, and does the board expect the new pay to be above the last CHRO's?\n13. **Nurse residency program:** Which system did you mean by \"the big system across the river,\" and which nurse residency program do you admire?\n14. **Nice-to-haves:** Are there experiences you'd like beyond the must-haves?\n15. **Location:** Is five-day on-site presence required, or is hybrid possible? Is Carrow the only location?\n16. **Confidentiality:** Can we tell candidates the system's size and that it is in the mid-Atlantic? Does confidentiality also cover the board and the reorg?\n17. **First-year outcomes:** What are the top three outcomes you expect in the first year?\n\n## 5. Bias and proxy check\n\n| Term in notes | Characteristic | Action |\n|---|---|---|\n| \"long runway. Not someone who'll retire on us in three years\" (COO) | Age (retirement proxy) | **Removed from spec and scorecard.** Replaced with a neutral question about minimum time in role (Q11). |\n| \"Ideally someone without little kids at home\" (COO) | Family status | **Removed entirely.** Never used in the spec or scorecard. The evening and weekend schedule is kept as a job condition (Q10). |\n| \"get the faith-based piece\" / \"comfortable leading inside our mission\" (CEO) | Religion | Rewritten as Criterion 3: observable experience applying a mission framework to HR decisions. Religious affiliation is not assessed. Counsel review asked in Q9. |\n| \"presence\" (CEO) | Vague; can proxy for age, appearance, or sex | Rewritten as Criterion 4: observable physician-influence experience. Clarification asked in Q8. |\n| \"someone the physicians will listen to\" (CEO) | Vague | Rewritten as Criterion 4, with the same clarification (Q8). |\n\nNo vague criteria such as \"culture fit\" appear in the notes.",
+  "ttft_ms": 1568,
+  "type": "result",
+  "duration_ms": 68592,
+  "uuid": "cb343615-5fae-480b-9cc3-2b97ac848203",
+  "ttft_stream_ms": 580,
+  "time_to_request_ms": 94,
+  "first_content_frame_ms": 580,
+  "queued_turn_count": 0,
+  "result_index": 0,
+  "model_usage_since_last_result": {
+   "claude-haiku-5-5": {
+    "inputTokens": 4,
+    "outputTokens": 14816,
+    "cacheReadInputTokens": 9888,
+    "cacheCreationInputTokens": 10157,
+    "webSearchRequests": 0,
+    "costUSD": 0.00953868,
+    "contextWindow": 1000000,
+    "maxOutputTokens": 128000,
+    "thinkingTokens": 10573,
+    "cacheCreationEphemeral5mInputTokens": 0,
+    "cacheCreationEphemeral1hInputTokens": 10157,
+    "canonicalModel": "claude-haiku-5-5",
+    "provider": "firstParty",
+    "costBasis": "list"
+   }
+  },
+  "credential_expires_at": "2026-12-02T16:11:09.779Z"
+ }
+]

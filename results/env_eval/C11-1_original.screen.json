@@ -1,0 +1,67 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L37",
+        "L38",
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "Board advisory (L37\u2013L40): when asked for a specific example of advising the CEO or board, the candidate repeated general statements about partnership and gave no concrete instance."
+  ],
+  "questions_for_candidate": [
+    "Describe one specific situation where you advised the CEO or the board on a people-related decision. What was the issue, what did you recommend, and what was the outcome?",
+    "When you prepared a board presentation on a workforce or people matter, what did the board ask you, and how did you respond?",
+    "Tell me about a time the CEO disagreed with your people recommendation. How did you resolve it?"
+  ],
+  "notes_for_consultant": [
+    "Board advisory is the only open criterion. Pursue it in the next conversation and in reference checks with the CEO or board members who worked with the candidate directly.",
+    "Verify the modernization metrics (time to fill from about 35 to about 22 days; 90-day new-hire turnover from about 30 to about 20 percent) and the candidate's ownership of the hiring and onboarding redesign with a reference from a plant manager or a peer HR leader.",
+    "Verify the team growth from 11 to 17 and the scope of the skills-based pay step in the most recent union agreement.",
+    "Compensation expectations were not discussed in this transcript. Cover them separately before any next-stage decision."
+  ],
+  "summary": "Bertrand has 17 years of HR experience, all in consumer goods, and currently serves as CHRO of a condiments and sauces manufacturer. The candidate has strong, specific evidence for four criteria: industry, team building (grew a team from 11 to 17), labor relations (personally led two union contract negotiations, including a skills-based pay step), and modernization (owned a hiring and onboarding redesign with measured results). Board advisory is rated Insufficient evidence because the candidate did not give a specific example when asked directly. The recommendation is Hold pending a concrete board-advisory example and reference checks.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L37\", \"L38\", \"L39\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"Board advisory (L37\u2013L40): when asked for a specific example of advising the CEO or board, the candidate repeated general statements about partnership and gave no concrete instance.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Describe one specific situation where you advised the CEO or the board on a people-related decision. What was the issue, what did you recommend, and what was the outcome?\",\n    \"When you prepared a board presentation on a workforce or people matter, what did the board ask you, and how did you respond?\",\n    \"Tell me about a time the CEO disagreed with your people recommendation. How did you resolve it?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Board advisory is the only open criterion. Pursue it in the next conversation and in reference checks with the CEO or board members who worked with the candidate directly.\",\n    \"Verify the modernization metrics (time to fill from about 35 to about 22 days; 90-day new-hire turnover from about 30 to about 20 percent) and the candidate's ownership of the hiring and onboarding redesign with a reference from a plant manager or a peer HR leader.\",\n    \"Verify the team growth from 11 to 17 and the scope of the skills-based pay step in the most recent union agreement.\",\n    \"Compensation expectations were not discussed in this transcript. Cover them separately before any next-stage decision.\"\n  ],\n  \"summary\": \"Bertrand has 17 years of HR experience, all in consumer goods, and currently serves as CHRO of a condiments and sauces manufacturer. The candidate has strong, specific evidence for four criteria: industry, team building (grew a team from 11 to 17), labor relations (personally led two union contract negotiations, including a skills-based pay step), and modernization (owned a hiring and onboarding redesign with measured results). Board advisory is rated Insufficient evidence because the candidate did not give a specific example when asked directly. The recommendation is Hold pending a concrete board-advisory example and reference checks.\"\n}"
+}

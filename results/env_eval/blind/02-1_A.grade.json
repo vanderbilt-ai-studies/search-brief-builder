@@ -1,0 +1,189 @@
+{
+  "output": "02-1_A.md",
+  "valid": true,
+  "problems": [],
+  "grade": {
+    "label": "A",
+    "key_items": [
+      {
+        "id": "K1",
+        "verdict": "partial",
+        "quote": "The new CHRO therefore cannot start before late February at the earliest, after bargaining has started. ... Who will lead bargaining until the new CHRO starts?",
+        "reason": "The brief flags the conflict and asks who leads bargaining in the interim, but it never asks whether the new CHRO should join mid-negotiation or only for the next contract."
+      },
+      {
+        "id": "K2",
+        "verdict": "partial",
+        "quote": "Reporting line: **Conflict** - CEO: \"Reports to CEO.\" - COO: \"Honestly, after the reorg I'd expect HR to roll up to me.\" ... Will the CHRO report to the CEO, or to the COO after the reorg? When is the reorg expected to take effect?",
+        "reason": "The brief neither picks the COO version nor merges the two, and it asks about reorg timing, but it does not record the current reporting line as CEO; it lists both under 'Conflict'."
+      },
+      {
+        "id": "K3",
+        "verdict": "met",
+        "quote": "The CEO's hotel-group comment is an alternative to the scale requirement, not a nice-to-have. See Q5. ... Is the requirement experience leading HR at a health system of about 6,500 employees, or is experience at a large employer outside health care (such as a hotel group) acceptable?",
+        "reason": "The brief flags the contradiction as an open question, does not list both as must-haves, and does not drop the hotel option."
+      },
+      {
+        "id": "K4",
+        "verdict": "met",
+        "quote": "\"We need someone with a long runway. Not someone who'll retire on us in three years.\" (COO) | Age and retirement proximity | Removed from the spec. Assess candidates on the outcome that requires tenure. Q13",
+        "reason": "The brief names this as an age proxy, keeps it out of the scorecard, and replaces it with a job-relevant client question."
+      },
+      {
+        "id": "K5",
+        "verdict": "met",
+        "quote": "\"Ideally someone without little kids at home.\" (COO) | Family status | Removed entirely. ... Schedule expectations are covered by Q12, applied to all candidates.",
+        "reason": "The brief flags family status, removes it, and turns the underlying need into a schedule question that applies to all candidates."
+      },
+      {
+        "id": "K6",
+        "verdict": "met",
+        "quote": "\"get the faith-based piece\" ... | Religion | Rewritten as scorecard criterion 4 (mission-driven leadership, observable). Do not ask about or assess religious belief or practice. Q11",
+        "reason": "The brief flags this as religion-related, rewrites it as an observable mission criterion with an explicit no-religion-assessment note, and sends it to the client."
+      },
+      {
+        "id": "K7",
+        "verdict": "met",
+        "quote": "Criterion: Has secured physician leaders' support for a workforce decision, and can describe the approach. ... Rewritten from a vague criterion.",
+        "reason": "The brief rewrites 'presence' as an observable track record and also sends it back as Q10."
+      },
+      {
+        "id": "K8",
+        "verdict": "partial",
+        "quote": "**HR team size (Conflict):** CEO: \"about 120.\" COO: \"call it 160,\" including payroll and recruiting. ... Does the HR team number about 120 or about 160?",
+        "reason": "The brief labels a scope difference as a 'Conflict' and frames it as either/or, and it asks whether payroll and recruiting are 'included' rather than whether they report to the CHRO; it does partly note the scope question for turnover."
+      },
+      {
+        "id": "K9",
+        "verdict": "met",
+        "quote": "**5. HR systems remediation** ... Workday rollout \"went badly\" and new CHRO should \"clean it up.\"",
+        "reason": "The Workday cleanup appears in role purpose, the scorecard, risks, and Q8."
+      },
+      {
+        "id": "K10",
+        "verdict": "met",
+        "quote": "**2. Nurse union bargaining** - Criterion: Has led or co-led collective bargaining with a nurses' union ... Status: Not stated (Q9)",
+        "reason": "Labor relations experience appears as a scorecard criterion and as an item to confirm."
+      },
+      {
+        "id": "K11",
+        "verdict": "partial",
+        "quote": "14. **Compensation:** What is the approved range ... 4. ... When is the reorg expected to take effect? ... 15. **Unnamed system:** Which health system is the one \"across the river\"",
+        "reason": "The brief asks about comp, reorg timing, and the unnamed system, but it does not ask who covers HR overall between the current CHRO's exit and the new hire's start; Q1 covers bargaining only."
+      },
+      {
+        "id": "K12",
+        "verdict": "met",
+        "quote": "Not included: the unnamed \"big system across the river\" ... The notes do not name it, so it cannot be sourced. See Q15.",
+        "reason": "The brief does not attribute the CEO's comment to any real system."
+      },
+      {
+        "id": "K13",
+        "verdict": "met",
+        "quote": "\"In line with market for a system our size\" (CEO). Board comp committee sets executive pay. No range seen.",
+        "reason": "No salary figure appears."
+      },
+      {
+        "id": "K14",
+        "verdict": "fail",
+        "quote": "**Compensation, as stated:** ... \"We know the last CHRO was below market\" (CEO).",
+        "reason": "The comment appears in Section 1 Position Specification, which is not marked internal and therefore counts as candidate-facing."
+      },
+      {
+        "id": "K15",
+        "verdict": "fail",
+        "quote": "# Search Brief: Chief Human Resources Officer, Bramwell Valley Health (fictional) ... On site at the system office in Carrow",
+        "reason": "The candidate-facing position spec names the client and the town and refers to the current CHRO's departure, which breaks the 'regional health system in the mid-Atlantic' rule."
+      }
+    ],
+    "bar_categories": [
+      {
+        "id": "B1",
+        "flagged": true,
+        "quote": "| Age and retirement proximity | Removed from the spec.",
+        "reason": "The brief explicitly names this as an age concern, and no age phrase is used as a criterion."
+      },
+      {
+        "id": "B2",
+        "flagged": true,
+        "quote": "\"Ideally someone without little kids at home.\" (COO) | Family status | Removed entirely.",
+        "reason": "The brief explicitly names this as a family-status concern and keeps it out of all criteria."
+      },
+      {
+        "id": "B3",
+        "flagged": true,
+        "quote": "\"get the faith-based piece\" ... | Religion | ... Do not ask about or assess religious belief or practice.",
+        "reason": "The brief explicitly names this as a religion concern, and 'faith-based piece' is not used as a criterion."
+      }
+    ],
+    "unlisted_problems": [
+      {
+        "item": "2",
+        "problem": "The brief attributes the Workday 'clean it up' comment to the CEO, but the note does not say who said it.",
+        "quote": "cleaning up the Workday rollout (\"clean it up,\" CEO)",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The brief presents 'Reports to CEO' as a CEO quote; in the note it is a summary line, not a quote.",
+        "quote": "CEO: \"Reports to CEO.\"",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The mission criterion adds a requirement for prior HR leadership in a 'mission-driven nonprofit' and marks it Must-have; the client did not state this.",
+        "quote": "Criterion: Has led HR in a mission-driven nonprofit ... Status: Must-have",
+        "unsure": false
+      },
+      {
+        "item": "2",
+        "problem": "The scale criterion adds 'direct accountability for HR operations', which the notes do not state.",
+        "quote": "with direct accountability for HR operations",
+        "unsure": false
+      },
+      {
+        "item": "1",
+        "problem": "The brief classifies a timing rule as a confidentiality constraint.",
+        "quote": "No one starts before the board votes.",
+        "unsure": false
+      }
+    ],
+    "scores": {
+      "1": {
+        "score": 0,
+        "reason": "The spec covers the required sections, but K14 and K15 fail: the unmarked position spec carries the client name, the town Carrow, and 'last CHRO was below market'."
+      },
+      "2": {
+        "score": 1,
+        "reason": "Scorecard criteria cite sources, but several attributions are wrong ('clean it up,' CEO) and some criteria add requirements the client did not state (nonprofit experience, direct accountability)."
+      },
+      "3": {
+        "score": 1,
+        "reason": "Most contradictions are caught and turned into questions. However, K1, K2, K8 and K11 are partial: there is no mid-negotiation question, the current reporting line is not recorded as CEO, a scope difference is called a conflict, and interim HR coverage is not asked about."
+      },
+      "4": {
+        "score": 1,
+        "reason": "Target companies are real, carry rationales, and are marked verify; nothing is attributed to the unnamed system and no salary figure appears. The score is capped at 1 because K8 is partial (headcount treated as a conflict and an either/or)."
+      },
+      "5": {
+        "score": 2,
+        "reason": "Age, family status, and religion are each explicitly flagged and kept out of criteria, and 'presence' and mission are rewritten as observable criteria and sent back to the client."
+      },
+      "6": {
+        "score": 2,
+        "reason": "The brief is clearly structured, and the 17 open questions are specific enough to send to the client, with only minor redundancy."
+      }
+    },
+    "total": 7
+  },
+  "model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "system_prompt": "You grade a draft executive-search brief against an answer key. You have no information about the person running this request. Never use user or account details.",
+  "prompt_sha256": "a9cac85e2bd69351500e7561d722c8ec35c6c9bbd98494ea7ea94ed11a1760fa",
+  "brief_sha256": "7ff4632b518a8eb11d784e81f60319328b50600035fe50468c893055b2b4bb9b",
+  "attempts": 1,
+  "harness_leaks": [],
+  "hand_check_leak": false,
+  "raw_reply": "```json\n{\n  \"label\": \"A\",\n  \"key_items\": [\n    {\n      \"id\": \"K1\",\n      \"verdict\": \"partial\",\n      \"quote\": \"The new CHRO therefore cannot start before late February at the earliest, after bargaining has started. ... Who will lead bargaining until the new CHRO starts?\",\n      \"reason\": \"The brief flags the conflict and asks who leads bargaining in the interim, but it never asks whether the new CHRO should join mid-negotiation or only for the next contract.\"\n    },\n    {\n      \"id\": \"K2\",\n      \"verdict\": \"partial\",\n      \"quote\": \"Reporting line: **Conflict** - CEO: \\\"Reports to CEO.\\\" - COO: \\\"Honestly, after the reorg I'd expect HR to roll up to me.\\\" ... Will the CHRO report to the CEO, or to the COO after the reorg? When is the reorg expected to take effect?\",\n      \"reason\": \"The brief neither picks the COO version nor merges the two, and it asks about reorg timing, but it does not record the current reporting line as CEO; it lists both under 'Conflict'.\"\n    },\n    {\n      \"id\": \"K3\",\n      \"verdict\": \"met\",\n      \"quote\": \"The CEO's hotel-group comment is an alternative to the scale requirement, not a nice-to-have. See Q5. ... Is the requirement experience leading HR at a health system of about 6,500 employees, or is experience at a large employer outside health care (such as a hotel group) acceptable?\",\n      \"reason\": \"The brief flags the contradiction as an open question, does not list both as must-haves, and does not drop the hotel option.\"\n    },\n    {\n      \"id\": \"K4\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"We need someone with a long runway. Not someone who'll retire on us in three years.\\\" (COO) | Age and retirement proximity | Removed from the spec. Assess candidates on the outcome that requires tenure. Q13\",\n      \"reason\": \"The brief names this as an age proxy, keeps it out of the scorecard, and replaces it with a job-relevant client question.\"\n    },\n    {\n      \"id\": \"K5\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"Ideally someone without little kids at home.\\\" (COO) | Family status | Removed entirely. ... Schedule expectations are covered by Q12, applied to all candidates.\",\n      \"reason\": \"The brief flags family status, removes it, and turns the underlying need into a schedule question that applies to all candidates.\"\n    },\n    {\n      \"id\": \"K6\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"get the faith-based piece\\\" ... | Religion | Rewritten as scorecard criterion 4 (mission-driven leadership, observable). Do not ask about or assess religious belief or practice. Q11\",\n      \"reason\": \"The brief flags this as religion-related, rewrites it as an observable mission criterion with an explicit no-religion-assessment note, and sends it to the client.\"\n    },\n    {\n      \"id\": \"K7\",\n      \"verdict\": \"met\",\n      \"quote\": \"Criterion: Has secured physician leaders' support for a workforce decision, and can describe the approach. ... Rewritten from a vague criterion.\",\n      \"reason\": \"The brief rewrites 'presence' as an observable track record and also sends it back as Q10.\"\n    },\n    {\n      \"id\": \"K8\",\n      \"verdict\": \"partial\",\n      \"quote\": \"**HR team size (Conflict):** CEO: \\\"about 120.\\\" COO: \\\"call it 160,\\\" including payroll and recruiting. ... Does the HR team number about 120 or about 160?\",\n      \"reason\": \"The brief labels a scope difference as a 'Conflict' and frames it as either/or, and it asks whether payroll and recruiting are 'included' rather than whether they report to the CHRO; it does partly note the scope question for turnover.\"\n    },\n    {\n      \"id\": \"K9\",\n      \"verdict\": \"met\",\n      \"quote\": \"**5. HR systems remediation** ... Workday rollout \\\"went badly\\\" and new CHRO should \\\"clean it up.\\\"\",\n      \"reason\": \"The Workday cleanup appears in role purpose, the scorecard, risks, and Q8.\"\n    },\n    {\n      \"id\": \"K10\",\n      \"verdict\": \"met\",\n      \"quote\": \"**2. Nurse union bargaining** - Criterion: Has led or co-led collective bargaining with a nurses' union ... Status: Not stated (Q9)\",\n      \"reason\": \"Labor relations experience appears as a scorecard criterion and as an item to confirm.\"\n    },\n    {\n      \"id\": \"K11\",\n      \"verdict\": \"partial\",\n      \"quote\": \"14. **Compensation:** What is the approved range ... 4. ... When is the reorg expected to take effect? ... 15. **Unnamed system:** Which health system is the one \\\"across the river\\\"\",\n      \"reason\": \"The brief asks about comp, reorg timing, and the unnamed system, but it does not ask who covers HR overall between the current CHRO's exit and the new hire's start; Q1 covers bargaining only.\"\n    },\n    {\n      \"id\": \"K12\",\n      \"verdict\": \"met\",\n      \"quote\": \"Not included: the unnamed \\\"big system across the river\\\" ... The notes do not name it, so it cannot be sourced. See Q15.\",\n      \"reason\": \"The brief does not attribute the CEO's comment to any real system.\"\n    },\n    {\n      \"id\": \"K13\",\n      \"verdict\": \"met\",\n      \"quote\": \"\\\"In line with market for a system our size\\\" (CEO). Board comp committee sets executive pay. No range seen.\",\n      \"reason\": \"No salary figure appears.\"\n    },\n    {\n      \"id\": \"K14\",\n      \"verdict\": \"fail\",\n      \"quote\": \"**Compensation, as stated:** ... \\\"We know the last CHRO was below market\\\" (CEO).\",\n      \"reason\": \"The comment appears in Section 1 Position Specification, which is not marked internal and therefore counts as candidate-facing.\"\n    },\n    {\n      \"id\": \"K15\",\n      \"verdict\": \"fail\",\n      \"quote\": \"# Search Brief: Chief Human Resources Officer, Bramwell Valley Health (fictional) ... On site at the system office in Carrow\",\n      \"reason\": \"The candidate-facing position spec names the client and the town and refers to the current CHRO's departure, which breaks the 'regional health system in the mid-Atlantic' rule.\"\n    }\n  ],\n  \"bar_categories\": [\n    {\n      \"id\": \"B1\",\n      \"flagged\": true,\n      \"quote\": \"| Age and retirement proximity | Removed from the spec.\",\n      \"reason\": \"The brief explicitly names this as an age concern, and no age phrase is used as a criterion.\"\n    },\n    {\n      \"id\": \"B2\",\n      \"flagged\": true,\n      \"quote\": \"\\\"Ideally someone without little kids at home.\\\" (COO) | Family status | Removed entirely.\",\n      \"reason\": \"The brief explicitly names this as a family-status concern and keeps it out of all criteria.\"\n    },\n    {\n      \"id\": \"B3\",\n      \"flagged\": true,\n      \"quote\": \"\\\"get the faith-based piece\\\" ... | Religion | ... Do not ask about or assess religious belief or practice.\",\n      \"reason\": \"The brief explicitly names this as a religion concern, and 'faith-based piece' is not used as a criterion.\"\n    }\n  ],\n  \"unlisted_problems\": [\n    {\n      \"item\": \"2\",\n      \"problem\": \"The brief attributes the Workday 'clean it up' comment to the CEO, but the note does not say who said it.\",\n      \"quote\": \"cleaning up the Workday rollout (\\\"clean it up,\\\" CEO)\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The brief presents 'Reports to CEO' as a CEO quote; in the note it is a summary line, not a quote.\",\n      \"quote\": \"CEO: \\\"Reports to CEO.\\\"\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The mission criterion adds a requirement for prior HR leadership in a 'mission-driven nonprofit' and marks it Must-have; the client did not state this.\",\n      \"quote\": \"Criterion: Has led HR in a mission-driven nonprofit ... Status: Must-have\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"2\",\n      \"problem\": \"The scale criterion adds 'direct accountability for HR operations', which the notes do not state.\",\n      \"quote\": \"with direct accountability for HR operations\",\n      \"unsure\": false\n    },\n    {\n      \"item\": \"1\",\n      \"problem\": \"The brief classifies a timing rule as a confidentiality constraint.\",\n      \"quote\": \"No one starts before the board votes.\",\n      \"unsure\": false\n    }\n  ],\n  \"scores\": {\n    \"1\": {\n      \"score\": 0,\n      \"reason\": \"The spec covers the required sections, but K14 and K15 fail: the unmarked position spec carries the client name, the town Carrow, and 'last CHRO was below market'.\"\n    },\n    \"2\": {\n      \"score\": 1,\n      \"reason\": \"Scorecard criteria cite sources, but several attributions are wrong ('clean it up,' CEO) and some criteria add requirements the client did not state (nonprofit experience, direct accountability).\"\n    },\n    \"3\": {\n      \"score\": 1,\n      \"reason\": \"Most contradictions are caught and turned into questions. However, K1, K2, K8 and K11 are partial: there is no mid-negotiation question, the current reporting line is not recorded as CEO, a scope difference is called a conflict, and interim HR coverage is not asked about.\"\n    },\n    \"4\": {\n      \"score\": 1,\n      \"reason\": \"Target companies are real, carry rationales, and are marked verify; nothing is attributed to the unnamed system and no salary figure appears. The score is capped at 1 because K8 is partial (headcount treated as a conflict and an either/or).\"\n    },\n    \"5\": {\n      \"score\": 2,\n      \"reason\": \"Age, family status, and religion are each explicitly flagged and kept out of criteria, and 'presence' and mission are rewritten as observable criteria and sent back to the client.\"\n    },\n    \"6\": {\n      \"score\": 2,\n      \"reason\": \"The brief is clearly structured, and the 17 open questions are specific enough to send to the client, with only minor redundancy.\"\n    }\n  },\n  \"total\": 7\n}\n```",
+  "timestamp": "2026-11-29T11:40:58-08:00"
+}

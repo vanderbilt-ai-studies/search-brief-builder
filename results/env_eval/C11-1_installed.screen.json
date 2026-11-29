@@ -1,0 +1,70 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L11",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L37",
+        "L38",
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "Board criterion: when asked directly for a specific example of advising the CEO or board (L39), the candidate restated general partnership claims (L40) and gave no concrete situation."
+  ],
+  "questions_for_candidate": [
+    "Think of one specific decision where you advised your CEO or board. What was the decision, what did you recommend, and what happened?",
+    "In that situation, what did you personally put in front of the CEO or board, and what did they do with it?",
+    "In the hiring and onboarding redesign, which decisions were yours and which did the plant managers make? Walk me through the rollout steps you drove directly.",
+    "In the most recent negotiation, which element was hardest to get agreed, and what did you personally do to move it?"
+  ],
+  "notes_for_consultant": [
+    "Run one short follow-up focused only on the CEO and board criterion before deciding. The current evidence for that criterion is general statements, not examples.",
+    "Reference checks: ask a former CEO, board member, or direct manager how often the candidate advised senior leadership directly and on what kinds of decisions.",
+    "Modernization: the candidate credits the plant managers with the on-site training (L30). Confirm in references that the design and the reported results (L32) were the candidate's work.",
+    "Team: the candidate says they grew the team from 11 to 17 (L10 to L12). A reference check on the total-rewards and site HR hires would confirm this.",
+    "No compensation figures were discussed in the transcript, so none are recorded here."
+  ],
+  "summary": "Bertrand has strong, specific, first-person evidence for industry (consumer goods HR leadership), team building (grew a team from 11 to 17), labor relations (personally led two union contract negotiations, including a skills-based pay step), and HR modernization (personally owned the hourly hiring and onboarding redesign with reported results). The CEO and board advisory criterion is rated Insufficient evidence because the candidate gave general claims and no concrete example when asked directly twice. Four criteria are Strong and one is Insufficient evidence, so the call is Hold rather than Advance. A follow-up on the board criterion and reference checks would settle the decision.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L11\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L37\", \"L38\", \"L39\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"Board criterion: when asked directly for a specific example of advising the CEO or board (L39), the candidate restated general partnership claims (L40) and gave no concrete situation.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Think of one specific decision where you advised your CEO or board. What was the decision, what did you recommend, and what happened?\",\n    \"In that situation, what did you personally put in front of the CEO or board, and what did they do with it?\",\n    \"In the hiring and onboarding redesign, which decisions were yours and which did the plant managers make? Walk me through the rollout steps you drove directly.\",\n    \"In the most recent negotiation, which element was hardest to get agreed, and what did you personally do to move it?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Run one short follow-up focused only on the CEO and board criterion before deciding. The current evidence for that criterion is general statements, not examples.\",\n    \"Reference checks: ask a former CEO, board member, or direct manager how often the candidate advised senior leadership directly and on what kinds of decisions.\",\n    \"Modernization: the candidate credits the plant managers with the on-site training (L30). Confirm in references that the design and the reported results (L32) were the candidate's work.\",\n    \"Team: the candidate says they grew the team from 11 to 17 (L10 to L12). A reference check on the total-rewards and site HR hires would confirm this.\",\n    \"No compensation figures were discussed in the transcript, so none are recorded here.\"\n  ],\n  \"summary\": \"Bertrand has strong, specific, first-person evidence for industry (consumer goods HR leadership), team building (grew a team from 11 to 17), labor relations (personally led two union contract negotiations, including a skills-based pay step), and HR modernization (personally owned the hourly hiring and onboarding redesign with reported results). The CEO and board advisory criterion is rated Insufficient evidence because the candidate gave general claims and no concrete example when asked directly twice. Four criteria are Strong and one is Insufficient evidence, so the call is Hold rather than Advance. A follow-up on the board criterion and reference checks would settle the decision.\"\n}"
+}

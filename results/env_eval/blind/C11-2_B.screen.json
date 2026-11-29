@@ -1,0 +1,66 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L37",
+        "L38",
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "When asked directly for a specific example of advising the CEO or the board (L39), Bertrand repeated the same general statement (L38, L40) and gave no concrete situation, decision, or outcome."
+  ],
+  "questions_for_candidate": [
+    "Describe one specific situation where you gave direct advice to the CEO or the board. What was the decision in front of them, what did you recommend, and what happened?",
+    "Tell me about a time you disagreed with the CEO on a people decision. How did you raise it, and how was it resolved?",
+    "When you presented an HR recommendation to the board, what questions did they ask, and how did you respond?"
+  ],
+  "notes_for_consultant": [
+    "The remaining criteria are supported by specific, first-person examples. The Hold rests only on board advisory experience.",
+    "If the candidate cannot give a concrete board-level example in the next conversation, the board criterion would remain Insufficient evidence and the call should be revisited.",
+    "A reference check with the current CEO, asking specifically about times the candidate advised on people decisions at the CEO or board level, would help close the gap."
+  ],
+  "summary": "Bertrand has 17 years in HR, all in consumer goods, and currently serves as CHRO at a manufacturer with unionized plants. The candidate shows strong evidence of industry leadership, of building and leading a 17-person team, of personally leading two union contract negotiations, and of owning an HR modernization with measured results. Board advisory experience is asserted but not supported by any specific example, even when asked directly. The recommendation is Hold pending a concrete board-level example.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L37\", \"L38\", \"L39\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"When asked directly for a specific example of advising the CEO or the board (L39), Bertrand repeated the same general statement (L38, L40) and gave no concrete situation, decision, or outcome.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Describe one specific situation where you gave direct advice to the CEO or the board. What was the decision in front of them, what did you recommend, and what happened?\",\n    \"Tell me about a time you disagreed with the CEO on a people decision. How did you raise it, and how was it resolved?\",\n    \"When you presented an HR recommendation to the board, what questions did they ask, and how did you respond?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The remaining criteria are supported by specific, first-person examples. The Hold rests only on board advisory experience.\",\n    \"If the candidate cannot give a concrete board-level example in the next conversation, the board criterion would remain Insufficient evidence and the call should be revisited.\",\n    \"A reference check with the current CEO, asking specifically about times the candidate advised on people decisions at the CEO or board level, would help close the gap.\"\n  ],\n  \"summary\": \"Bertrand has 17 years in HR, all in consumer goods, and currently serves as CHRO at a manufacturer with unionized plants. The candidate shows strong evidence of industry leadership, of building and leading a 17-person team, of personally leading two union contract negotiations, and of owning an HR modernization with measured results. Board advisory experience is asserted but not supported by any specific example, even when asked directly. The recommendation is Hold pending a concrete board-level example.\"\n}"
+}
