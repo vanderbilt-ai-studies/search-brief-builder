@@ -96,3 +96,6 @@ More detail: the full plan is in [docs/proposal.md](docs/proposal.md), setup in 
   - Python 3 with python-dotenv and matplotlib, Git and GitHub.
 
 How I used AI is described in the [AI use note](docs/WRITEUP.md#ai-use-note).
+
+## License
+MIT License. See [LICENSE](LICENSE).
