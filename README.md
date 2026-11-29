@@ -59,6 +59,8 @@ On the 13 unseen interviews, Stage 2 passed every part of my bar: it scored 11.0
 
 Stage 1 beat a regular chatbot on all 6 new notes and caught all 8 kinds of biased phrases, but it missed my no-made-up-facts check by one point on one note, because my answer key counted one mistake twice. [Chart](results/stage1_notes.png)
 
+I reran every Stage 1 note and every Stage 2 held-out interview 3 times to make sure the results weren't luck. Stage 2 held up at 11.18 vs. 8.08 with 0 red-line failures with the Skill, and the Skill beat the regular chatbot on all 6 notes again. [Results](results/RESULTS.md#repeat-runs-45)
+
 ## Where it still breaks
 It sometimes puts a client's confidential information, like a secret funding round, into the draft position spec. This matters most to me because it can hurt the client's company. A consultant always reads the draft before it goes out, so the tool should only ever make drafts. Its ratings are also sometimes one level off (#32, #37), and fixing wrong ratings costs more time than it saves. Everything was tested on made-up data with one model. The same note can score very differently from run to run (5 to 11 out of 12), so one result isn't the full picture.
 
