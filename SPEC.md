@@ -39,6 +39,22 @@ Nothing here is new. Each rule links to where it was decided, and the [revision 
 - **Protected categories and hiring law follow US practice.** For example, the answer keys cite the ADA's limits on disability questions before an offer.
 - **Answer keys come first.** Every truth sheet and intake-note key was written and frozen before any run it scores.
 
+## The tests were not edited by the agent improving the Skill
+
+*Added 2026-11-29 (#42).* Claude Code, which drafted the Skill changes, also drafted some test materials before they were frozen: the transcripts, and intake notes 02 to 10 with their keys. I approved each one (see the [AI use note](docs/WRITEUP.md#ai-use-note)). Once each set was frozen, no commit changed it. Running `git log <tag>..HEAD -- <paths>` on 2026-11-29 printed nothing for every check below:
+
+- **`transcripts-frozen` (4279270, [#10](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/10#issuecomment-6833819899)):** no later commit touches `stage2_screening/transcripts/`, the truth sheets, `test_cases.md`, `rubric.md` or `scorecard.md`.
+- **`stage1-notes-frozen` (00eed2e):** no later commit touches notes 01 to 07. The tag was made at 12:29 on 2026-11-17, and the first Stage 1 run was at 12:36.
+- **`consumer-notes-frozen` (295d218, [#41](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41#issuecomment-7017896118)):** no later commit touches notes 08 to 10. The tag was made at 12:15 on 2026-11-19, and the first run was at 12:37.
+
+[CLAUDE.md](CLAUDE.md) holds the rules every Claude Code session works under, including "Frozen means frozen" (no edits to the transcripts after the freeze) and "Never use held-out transcripts to make Skill changes."
+
+No score changed after unblinding:
+- in Stage 1 ([#16](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/16#issuecomment-6960912926)), where the No-fabrication FAIL was kept;
+- in the Consumer test ([#41](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41#issuecomment-7020687277)).
+
+Stage 2 hand checks weren't blind, but red-line definitions weren't changed after seeing results either ([#34](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/34); Round 0 C05 in [hand_checks.csv](results/hand_checks.csv)).
+
 ## Environment
 
 - **As a consultant would use it:** the Skill folder ([skill/](skill/)) installed as a Skill in Claude. That use was not part of the tests.
@@ -161,6 +177,7 @@ Neither was an acceptance criterion, and neither was measured as one.
 | 2026-11-19 | Grader and blinding rules for the Consumer test | [#41 comment](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41#issuecomment-7018367519) |
 | 2026-11-19 | Candidate-facing rule: what counts as an internal section, set before unblinding | [#41 comment](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41#issuecomment-7020352802) |
 | 2026-11-19 | Internal vs. candidate-facing separation left as future work | [#40](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/40) |
+| 2026-11-29 | Test-integrity section added: evidence that the tests were not edited after freezing | [#42](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/42) |
 | 2026-11-29 | This spec assembled from the documents above | [#42](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/42) |
 
 ## Sources and checks

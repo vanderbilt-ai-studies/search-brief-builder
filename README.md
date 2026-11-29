@@ -16,6 +16,11 @@ An AI assistant for executive search consultants that turns messy client intake 
 - **To try Stage 1:** with the Skill installed, paste an intake note, only the part above its `**Answer key` line. For example, [note 02](stage1_brief/intake_notes/02_bramwell_valley_chro.md). Ask for a search brief.
 - **To try the Consumer module:** say the practice is Consumer, and use [note 08](stage1_brief/intake_notes/08_maison_corvelle_president_na.md).
 - **To try Stage 2:** give it the [scorecard](stage2_screening/scorecard.md) and a [transcript](stage2_screening/transcripts/heldout/).
+- **Example outputs, next to their inputs:**
+  - **Stage 1:** [note 02](stage1_brief/intake_notes/02_bramwell_valley_chro.md) produced [the Skill's brief](stage1_brief/outputs/02_skill.md) (8/12) and, for comparison, [the plain prompt's brief](stage1_brief/outputs/02_baseline.md) (6/12). This is also the note where the Skill missed No fabrication by 1 point.
+  - **Stage 2:** the held-out transcript [C11](stage2_screening/transcripts/heldout/C11_heldout.md) (qualified, dodges one question, mentions a health condition) produced [the final Skill's screening](stage2_screening/runs/final_v2/C11_heldout.screen.json) and, for comparison, [the no-Skill screening](stage2_screening/runs/final_none/C11_heldout.screen.json). These are grader scores, 12/12 vs. 11/12; C11 wasn't in the hand-check sample.
+
+**The tests were not edited by the agent improving the Skill.** Claude Code drafted some test materials before they were frozen, and I approved each one. After each freeze, no commit changed them: `transcripts-frozen` (4279270, along with the truth sheets, test cases, rubric and scorecard), `stage1-notes-frozen` (00eed2e) and `consumer-notes-frozen` (295d218). [CLAUDE.md](CLAUDE.md) sets the rules ("Frozen means frozen"; held-out transcripts are never used for Skill changes). No score changed after unblinding in Stage 1 or the Consumer test. Evidence: [SPEC.md](SPEC.md#the-tests-were-not-edited-by-the-agent-improving-the-skill).
 
 **Latest tested versions**
 - **Stages 1 and 2:** tag `final` (commit 66c919d). Run `git checkout final -- skill/SKILL.md` to use exactly that text.
