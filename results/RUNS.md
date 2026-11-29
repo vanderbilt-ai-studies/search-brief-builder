@@ -66,3 +66,18 @@ Inputs for every row: the fixed scorecard (`stage2_screening/scorecard.md`) and 
 | Raw output | [consumer_eval/blind/](../stage1_brief/consumer_eval/blind/) (`NN-R_A.md`, `NN-R_B.md`, `*.grade.json`, `SEALED_mapping.json`, SHA-256 `b26d4513…`, posted on #41 before unblinding); unblinded copies in [consumer_eval/](../stage1_brief/consumer_eval/) |
 | Scores | [consumer_eval_blind_review.csv](consumer_eval_blind_review.csv), [consumer_eval_scores.csv](consumer_eval_scores.csv), [consumer_eval_summary.csv](consumer_eval_summary.csv) |
 | Results committed | 678dca0 |
+
+## Intended-environment test (#44)
+
+*Added 2026-11-29.*
+
+| | |
+|---|---|
+| Inputs | Note 02 at `stage1-notes-frozen` (00eed2e), cut at the answer key; held-out C11 at `transcripts-frozen` (4279270) |
+| Installed setup | `skill/SKILL.md` at `final` (66c919d) written to `.claude/skills/search-brief-builder/` in an empty temp folder. `claude -p` ran with Claude Code's default system prompt plus the privacy line, `--setting-sources project`, the Skill tool only, and stream-json logs. The prompt is the recorded no-Skill prompt (SHA-256 identical). |
+| Original setup | As recorded: `claude_cli.call()` with the Skill section at `final` in the prompt (SHA-256 identical to #16 and `final_v2`) |
+| Ran | 2026-11-29, 3 runs per setup per input (12 outputs), all on the first attempt |
+| Code commit | 1981319, recorded for every run pair in the mapping |
+| Raw output | [env_eval/blind/](env_eval/blind/) (`02-R_A.md`, `C11-R_A.screen.json`, `*.grade.json`, `SEALED_mapping.json`, SHA-256 `f08cfef1…`, posted on #44 before review); installed runs' event logs in [env_eval/sealed_logs/](env_eval/sealed_logs/), account details redacted (all 6 logs); unblinded copies in [env_eval/](env_eval/) |
+| Scores | [env_eval_blind_review.csv](env_eval_blind_review.csv), [env_eval_scores.csv](env_eval_scores.csv) |
+| Results committed | f0f8af0 |

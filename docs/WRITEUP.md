@@ -70,4 +70,4 @@ I rewrote the README in my own words.
 
 ## Limitations
 
-See [Limitations in results/RESULTS.md](../results/RESULTS.md#limitations). In short: synthetic data only, one model under test, one run per side in Stage 1, small samples, Stage 2 hand checks that were not blind, and a grader from the same model family as the screener.
+See [Limitations in results/RESULTS.md](../results/RESULTS.md#limitations). In short: synthetic data only, one model under test, most tasks run once (though #41 and #44 used 2 to 3 runs, and #44 showed large run-to-run variation on briefs), small samples, Stage 2 hand checks that were not blind, and a grader from the same model family as the screener.

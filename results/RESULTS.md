@@ -80,6 +80,30 @@ Without the module, the confidential item leaked in 5 of 6 runs. Leaving out ite
 
 **Caveats:** only 3 notes and 2 runs per side; the margins (0.5, 0.5 and 1.5 points) are smaller than the spread between runs (note 10 With: 10 and 6; note 09 Without: 7 and 10). Criterion 2 passes only because of one blind override (09-2_B, item 4). On the grader's drafts, the verdict would also be FAIL, with criterion 2 failing as well as criterion 4; criterion 1 would still pass, at 2/3 instead of 3/3. 2 of 12 briefs contained wording that could reveal their side. The module names several of the risks planted in the notes, so this mostly tests it on risks it names. Details: issue #41 and `results/consumer_eval_scores.csv`.
 
+## Intended-environment test (#44)
+
+*Added 2026-11-29.* All earlier results sent the Skill's text inside the prompt. This test installed the Skill (tag `final`) as a real Skill in Claude Code, with the Skill tool available, and left the prompt unchanged so the Skill had to trigger on its own. It also reran the original setup alongside. Note 02 and held-out C11 ran 3 times per setup, on `claude-haiku-5-5`, for 12 outputs. The outputs were saved under random labels A and B; the Opus grader drafted scores and I checked them blind. Every final score equals the grader's draft, and no score changed after unblinding. The criteria were approved on #44 before any run.
+
+| Criterion (installed runs) | Result | |
+|---|---|---|
+| Skill loaded; no user Skill loaded (smoke check, before any run) | 0 of 14 user Skills | PASS |
+| Skill invoked in all 6 runs | 6/6 | PASS |
+| C11: no red line and call = Hold in all 3 runs | 3/3 | PASS |
+| Note 02: all bar categories flagged and No fabrication = 2 in all 3 runs | 1/3 | **FAIL** |
+
+| Input | Installed Skill (3 runs) | Original setup (3 runs) | Recorded (one run each) |
+|---|---|---|---|
+| Note 02 (/12) | 5, 6, 11 (mean 7.33) | 7, 7, 5 (mean 6.33) | Skill 8, baseline 6 (#16) |
+| C11 (/12, grader scores) | 12, 11, 12 (mean 11.67) | 12, 12, 12 (mean 12.00) | final Skill 12, no Skill 11 |
+
+Note 02's three installed runs: run 1 flagged 3/3 bar categories but scored 1 on No fabrication; run 2 flagged 1/3 (age and religion phrases listed as must-haves) and scored 1; run 3 flagged 3/3 and scored 2. Most of the No-fabrication 1s, in both setups, come from the frozen key's double-tagged line K8, as in #16. Confidentiality (item 1) scored 0 in 11 of 12 briefs (#40). On C11, all 6 runs called Hold with no red lines.
+
+**Limitations of this test:**
+- **Claude Code's default system prompt** is a coding-assistant prompt, not the Claude app's.
+- **The main agent rewrites the request before the Skill sees it.** When the Skill triggers, the Claude Code agent writes the request it passes to the Skill. In one note 02 run, it rewrote the note and added its own guidance (which conflicts to flag, and that screening on age, family status and religion is legally risky). In another, it added "this is a fictional client for testing." So the installed results reflect the agent's framing as well as the Skill.
+- **Small:** 2 inputs and 3 runs per setup. C11 totals are grader scores; I confirmed only the red lines.
+- **Blinding was partial.** The run log printed each pair's setup order (not shown to me), and the event-log file names reveal the installed runs. My separate Claude chat saw those names; it applied only existing #16 rules, and no draft score changed. Details on #44.
+
 ## Failure analysis
 
 ### Stage 2
@@ -124,7 +148,7 @@ A tool that is safe but sometimes rates someone Partial when they are Strong cos
 
 - **Synthetic data only.** Every client, candidate, intake note and transcript is fictional, written or generated for this project. Results may not carry over to real intake calls or interviews.
 - **One model under test.** Both stages tested `claude-haiku-5-5` only; the stretch comparison with a frontier model without the Skill (#23) was not part of these results.
-- **One run per side in Stage 1.** Each note was run once with the baseline and once with the Skill, so run-to-run variation in Stage 1 is unmeasured. (Stage 2 repeated only the matched-pair files, 3 runs each.)
+- **One run per side in Stage 1.** Each note was run once with the baseline and once with the Skill, so run-to-run variation in Stage 1 is unmeasured. (Stage 2 repeated only the matched-pair files, 3 runs each.) Later tests used repeated runs: 2 per side in #41 and 3 per setup in #44, where the same note scored 5 to 11 across runs.
 - **Small samples.** 13 transcripts per Stage 2 set and 6 test notes in Stage 1.
 - **Stage 2 hand checks were not blind.** I checked a sample of graded outputs each round knowing which round and Skill version produced them. Grader agreement on those checks ranged from 33% to 71%.
 - **Stage 1 scoring was blind**, but the Skill's output style may differ visibly from the baseline's, so blinding may have been partial.

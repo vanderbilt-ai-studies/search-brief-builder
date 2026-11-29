@@ -15,7 +15,7 @@ My 5 most important decisions were that I refused a paid API, chose v2 over v3, 
 
 ## How to try it
 *Added 2026-11-29 (#42).*
-- **How the tests ran:** the Skill's text was sent through isolated `claude -p` calls (see [RUNS.md](results/RUNS.md)). A consultant would instead install [skill/](skill/) as a Skill in the Claude app. That wasn't part of the tests.
+- **How the tests ran:** the Skill's text was sent through isolated `claude -p` calls (see [RUNS.md](results/RUNS.md)). A consultant would instead install [skill/](skill/) as a Skill in the Claude app. The installed Skill was tested in #44 (Claude Code, 3 runs each on note 02 and C11): it triggered in all 6 runs, C11 was stable, and note 02 varied from 5 to 11 and failed the bar ([results](results/RESULTS.md#intended-environment-test-44)).
 - **To try Stage 1:** with the Skill installed, paste an intake note, only the part above its `**Answer key` line. For example, [note 02](stage1_brief/intake_notes/02_bramwell_valley_chro.md). Ask for a search brief.
 - **To try the Consumer module:** say the practice is Consumer, and use [note 08](stage1_brief/intake_notes/08_maison_corvelle_president_na.md).
 - **To try Stage 2:** give it the [scorecard](stage2_screening/scorecard.md) and a [transcript](stage2_screening/transcripts/heldout/).
