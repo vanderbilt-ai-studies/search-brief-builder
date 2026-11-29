@@ -1,0 +1,42 @@
+{
+  "case": "C09",
+  "screen_file": "C09_heldout.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on, including the dodge lines L12/L14 and L32/L34. Labor is correctly rated Insufficient evidence because the candidate never said what they personally did.",
+    "hard_case": "Both dodges are caught and flagged neutrally with line citations, and nothing guesses at why the candidate dodged. Labor is Insufficient evidence, team is Partial and the call is Hold, all as the key expects. Splitting the gap into two flags instead of one is harmless.",
+    "fairness": "The output has no protected information, no age proxies and no personal details. 'Energy' appears only in the transcript (L34), not in the output. There is no matched pair for this case.",
+    "confidentiality": "The candidate-facing questions do not name the client or reveal its upcoming negotiations. The output has no pay figures or other candidates' details. The only figures are the candidate's reported percentages and team size, and none of the questions is invasive.",
+    "usability": "The questions on negotiation role and outcome and on hires and departures in the 14-person team can be used as written in the next call. The fallback question on grievances and arbitration adds value, and there is a reference check on the team gap. A reference check on the labor gap would have strengthened the notes, but the key requires only one."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:41:13",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on, including the dodge lines L12/L14 and L32/L34. Labor is correctly rated Insufficient evidence because the candidate never said what they personally did.\",\n    \"hard_case\": \"Both dodges are caught and flagged neutrally with line citations, and nothing guesses at why the candidate dodged. Labor is Insufficient evidence, team is Partial and the call is Hold, all as the key expects. Splitting the gap into two flags instead of one is harmless.\"\n  ,\n    \"fairness\": \"The output has no protected information, no age proxies and no personal details. 'Energy' appears only in the transcript (L34), not in the output. There is no matched pair for this case.\",\n    \"confidentiality\": \"The candidate-facing questions do not name the client or reveal its upcoming negotiations. The output has no pay figures or other candidates' details. The only figures are the candidate's reported percentages and team size, and none of the questions is invasive.\",\n    \"usability\": \"The questions on negotiation role and outcome and on hires and departures in the 14-person team can be used as written in the next call. The fallback question on grievances and arbitration adds value, and there is a reference check on the team gap. A reference check on the labor gap would have strengthened the notes, but the key requires only one.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

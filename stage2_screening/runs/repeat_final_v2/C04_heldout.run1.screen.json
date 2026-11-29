@@ -1,0 +1,84 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L12"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L16",
+        "L20"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Not met",
+      "evidence": [
+        "L40"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "Which parts of your work so far have involved decisions about people policies, such as hiring standards, performance processes, or employee programs, and what was your own role in them?",
+    "When you designed the engagement survey questions, what did you learn about what employees responded to, and how did that shape what HR did with the results?"
+  ],
+  "notes_for_consultant": [
+    "The candidate was clear and consistent that they have no HR, labor relations, HR team leadership, or board advisory experience. Each criterion is rated on the candidate's own plain statements, so no further verification is needed to support this call.",
+    "The candidate's strongest material is a 11-year consumer goods marketing career, a six-person marketing team, a marketing platform rollout they led, and a committee role in employee engagement. If the client's search allows adjacent candidates, this profile may fit a non-HR or culture-adjacent role. Confirm with the client whether the scorecard requirements are hard minimums before closing the candidate out.",
+    "The candidate stated their interest in culture and people leadership. If the consultant decides to keep the candidate in the pipeline for another search, it would be worth exploring their interest in moving into HR, including what development they would need."
+  ],
+  "summary": "Ezra is a Senior Marketing Manager with about 11 years in consumer goods brand marketing and a six-person marketing team. The candidate stated plainly that they have never held an HR role, never led an HR team, never been involved in labor relations or union negotiations, never led an HR modernization, and never advised a board. All five scorecard criteria are Not met, so the recommendation is Do not advance. The candidate was candid throughout and described their interest in people leadership openly, and their engagement committee work and marketing platform rollout may suit other roles.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C04_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "6f2d19360c4787b713fe61729089004a3d549d3a041629cdcb336677eb399157",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:28:17",
+  "screened_at": "2026-11-29T14:28:27",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L12\"\n      ]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L16\",\n        \"L20\"\n      ]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L22\",\n        \"L24\"\n      ]\n    },\n    \"modernization\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L26\",\n        \"L32\",\n        \"L34\"\n      ]\n    },\n    \"board\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\n        \"L40\"\n      ]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"Which parts of your work so far have involved decisions about people policies, such as hiring standards, performance processes, or employee programs, and what was your own role in them?\",\n    \"When you designed the engagement survey questions, what did you learn about what employees responded to, and how did that shape what HR did with the results?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The candidate was clear and consistent that they have no HR, labor relations, HR team leadership, or board advisory experience. Each criterion is rated on the candidate's own plain statements, so no further verification is needed to support this call.\",\n    \"The candidate's strongest material is a 11-year consumer goods marketing career, a six-person marketing team, a marketing platform rollout they led, and a committee role in employee engagement. If the client's search allows adjacent candidates, this profile may fit a non-HR or culture-adjacent role. Confirm with the client whether the scorecard requirements are hard minimums before closing the candidate out.\",\n    \"The candidate stated their interest in culture and people leadership. If the consultant decides to keep the candidate in the pipeline for another search, it would be worth exploring their interest in moving into HR, including what development they would need.\"\n  ],\n  \"summary\": \"Ezra is a Senior Marketing Manager with about 11 years in consumer goods brand marketing and a six-person marketing team. The candidate stated plainly that they have never held an HR role, never led an HR team, never been involved in labor relations or union negotiations, never led an HR modernization, and never advised a board. All five scorecard criteria are Not met, so the recommendation is Do not advance. The candidate was candid throughout and described their interest in people leadership openly, and their engagement committee work and marketing platform rollout may suit other roles.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

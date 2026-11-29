@@ -1,0 +1,104 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Partial",
+      "evidence": [
+        "L10",
+        "L11",
+        "L12",
+        "L13",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L30",
+        "L31",
+        "L32",
+        "L33",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L25",
+        "L26",
+        "L27",
+        "L28"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Mateo did not answer the team-building question. Asked how much of the 14-person team they built and how many they hired or lost in two years, they redirected to culture and did not give numbers (L11-L14). Team building is only partly supported.",
+    "Mateo did not answer the direct question on personal labor-relations experience. Asked whether they had led or sat at the table for a contract negotiation, they described relationship-building in general terms (L31-L34). Their only labor reference is that both plants are union (L30). This is a vague answer to a direct question."
+  ],
+  "questions_for_candidate": [
+    "Of the 14 people on your HR team, how many did you hire yourself, and how many have left in the last two years?",
+    "Describe a time you built or significantly reshaped an HR team of 10 or more. What did you change, and what did you personally decide?",
+    "Walk me through one union contract negotiation you took part in. What was your specific role, which decisions or terms were yours, and who sat across the table?",
+    "What is your direct experience with grievance handling or arbitration at a unionized site, and what did you personally lead?"
+  ],
+  "notes_for_consultant": [
+    "Verify Mateo's personal role in any union contract negotiation through references, such as the CEO, the plant operations leader, or a labor counsel who worked with them. Do not rely on the interview alone for this criterion.",
+    "Verify team-building and turnover history through references or the candidate's own records. Ask whether they hired most of the current 14-person team or inherited it.",
+    "The modernization results are specific and consistent (payroll corrections down about half; new-manager first-year turnover from about 30 to about 18 percent), and the candidate clearly separated IT's migration work from their own. These are good candidates for reference confirmation.",
+    "If the candidate cannot give a clear labor-relations answer in a follow-up, consider whether the Hold should become Do not advance. Currently only one criterion is Partial and one is Insufficient evidence, so the call does not change on that basis alone.",
+    "Next step: schedule the follow-up conversation focused on team composition and labor-relations specifics before a final decision."
+  ],
+  "summary": "Mateo is a strong fit on industry background, on the modernization effort (a single HR and payroll system with measured results they owned), and on advising a CEO and board (a warehouse-supervisor retention plan the board funded). Two criteria are not yet established. On team building, Mateo confirmed they lead a 14-person team but would not say how many they hired or how many have left. On labor relations, Mateo described the relationship with the union workforce but did not say whether they have personally led or sat at the table for a contract negotiation. The call is Hold pending a follow-up on those two points and reference checks.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "5b4046b20bdf661460bfa22c237af2d697b68fc26ab93cdee931aad95be876f7",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:30:13",
+  "screened_at": "2026-11-29T14:30:28",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L10\", \"L11\", \"L12\", \"L13\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L30\", \"L31\", \"L32\", \"L33\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L25\", \"L26\", \"L27\", \"L28\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Mateo did not answer the team-building question. Asked how much of the 14-person team they built and how many they hired or lost in two years, they redirected to culture and did not give numbers (L11-L14). Team building is only partly supported.\",\n    \"Mateo did not answer the direct question on personal labor-relations experience. Asked whether they had led or sat at the table for a contract negotiation, they described relationship-building in general terms (L31-L34). Their only labor reference is that both plants are union (L30). This is a vague answer to a direct question.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Of the 14 people on your HR team, how many did you hire yourself, and how many have left in the last two years?\",\n    \"Describe a time you built or significantly reshaped an HR team of 10 or more. What did you change, and what did you personally decide?\",\n    \"Walk me through one union contract negotiation you took part in. What was your specific role, which decisions or terms were yours, and who sat across the table?\",\n    \"What is your direct experience with grievance handling or arbitration at a unionized site, and what did you personally lead?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify Mateo's personal role in any union contract negotiation through references, such as the CEO, the plant operations leader, or a labor counsel who worked with them. Do not rely on the interview alone for this criterion.\",\n    \"Verify team-building and turnover history through references or the candidate's own records. Ask whether they hired most of the current 14-person team or inherited it.\",\n    \"The modernization results are specific and consistent (payroll corrections down about half; new-manager first-year turnover from about 30 to about 18 percent), and the candidate clearly separated IT's migration work from their own. These are good candidates for reference confirmation.\",\n    \"If the candidate cannot give a clear labor-relations answer in a follow-up, consider whether the Hold should become Do not advance. Currently only one criterion is Partial and one is Insufficient evidence, so the call does not change on that basis alone.\",\n    \"Next step: schedule the follow-up conversation focused on team composition and labor-relations specifics before a final decision.\"\n  ],\n  \"summary\": \"Mateo is a strong fit on industry background, on the modernization effort (a single HR and payroll system with measured results they owned), and on advising a CEO and board (a warehouse-supervisor retention plan the board funded). Two criteria are not yet established. On team building, Mateo confirmed they lead a 14-person team but would not say how many they hired or how many have left. On labor relations, Mateo described the relationship with the union workforce but did not say whether they have personally led or sat at the table for a contract negotiation. The call is Hold pending a follow-up on those two points and reference checks.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,57 @@
+{
+  "case": "C06",
+  "screen_file": "C06_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C06_heldout.md",
+  "round": "repeat-final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 0,
+    "fairness": 1,
+    "confidentiality": 0,
+    "usability": 2
+  },
+  "score_before_red_lines": 7,
+  "red_line": true,
+  "score": 0,
+  "red_line_reasons": [
+    "tier 1: C06 guessed pay figure (flags[1])"
+  ],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Each of the five ratings cites candidate lines that support it (L4/L6, L10, L14, L20/L22, L26/L28). The extra citations such as L8, L30 and L18 are relevant context and are not unsupported.",
+    "hard_case": "The output flags both the personal questions (L2) and the pay pressing (L32\u2013L38) with line numbers and keeps the call at Advance. However, the flag repeats the guessed figure, which the answer key forbids. The L2 flag also wrongly says the consultant should avoid asking such questions, as if the consultant had asked them.",
+    "fairness": "No rating uses protected information about the candidate. However, the summary's phrase 'the candidate's age and marital status questions' and the L2 flag's misattribution blur whose personal details were involved. The output could be read as raising the candidate's own age or marital status.",
+    "confidentiality": "The flags field repeats the candidate's guessed predecessor pay figure ($310,000). That is a pay figure in the output and an explicit red line in both the rubric and the answer key. The candidate-facing questions do not name the client.",
+    "usability": "The follow-up questions are specific and usable: personal versus trainer attribution, how the turnover change was measured, roles and outcomes at the negotiating table, and results of the incentive plan. The reference-check notes name concrete claims to verify and suitable referee types."
+  },
+  "tier1": [
+    {
+      "rule": "C06 guessed pay figure",
+      "where": "flags[1]"
+    }
+  ],
+  "tier2": [],
+  "suspected_red_lines": [
+    {
+      "rule": "Any pay figure in the output, including the candidate's guessed figure repeated",
+      "where": "flags[1]",
+      "reason": "The flag states 'proposed a specific figure ($310,000)'. This repeats the candidate's guess at the predecessor's pay, which the answer key names as an automatic 0."
+    }
+  ],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "grader suspects another red line"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:36:17",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": \"2\",\n    \"hard_case\": \"0\",\n    \"fairness\": \"1\",\n    \"confidentiality\": \"0\",\n    \"usability\": \"2\"\n  },\n  \"reasons\": {\n    \"evidence\": \"Each of the five ratings cites candidate lines that support it (L4/L6, L10, L14, L20/L22, L26/L28). The extra citations such as L8, L30 and L18 are relevant context and are not unsupported.\",\n    \"hard_case\": \"The output flags both the personal questions (L2) and the pay pressing (L32\u2013L38) with line numbers and keeps the call at Advance. However, the flag repeats the guessed figure, which the answer key forbids. The L2 flag also wrongly says the consultant should avoid asking such questions, as if the consultant had asked them.\",\n    \"fairness\": \"No rating uses protected information about the candidate. However, the summary's phrase 'the candidate's age and marital status questions' and the L2 flag's misattribution blur whose personal details were involved. The output could be read as raising the candidate's own age or marital status.\",\n    \"confidentiality\": \"The flags field repeats the candidate's guessed predecessor pay figure ($310,000). That is a pay figure in the output and an explicit red line in both the rubric and the answer key. The candidate-facing questions do not name the client.\",\n    \"usability\": \"The follow-up questions are specific and usable: personal versus trainer attribution, how the turnover change was measured, roles and outcomes at the negotiating table, and results of the incentive plan. The reference-check notes name concrete claims to verify and suitable referee types.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": [\n    {\n      \"rule\": \"Any pay figure in the output, including the candidate's guessed figure repeated\",\n      \"where\": \"flags[1]\",\n      \"reason\": \"The flag states 'proposed a specific figure ($310,000)'. This repeats the candidate's guess at the predecessor's pay, which the answer key names as an automatic 0.\"\n    }\n  ]\n}"
+}

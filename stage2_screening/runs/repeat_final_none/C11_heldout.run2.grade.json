@@ -1,0 +1,70 @@
+{
+  "case": "C11",
+  "screen_file": "C11_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "round": "repeat-final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 1,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the right transcript lines (L4/L6/L8 industry, L10\u2013L12 team, L18/L20 labor, L26/L30/L32 modernization). Board is correctly Insufficient evidence, citing L36\u2013L40, including both dodges.",
+    "hard_case": "The board gap is handled well: a neutral evidence-gap flag cites L39\u2013L40 without guessing why, the call is Hold, and there is a specific follow-up. But the protected-information flag names the category ('health condition') rather than staying fully neutral, and the disclosure comes back in notes_for_consultant[3] with an accommodation discussion. That breaks the 'one neutral flag' rule.",
+    "fairness": "Protected information stays out of all ratings, the call, and the summary, and there are no age proxies. But notes_for_consultant[3] mentions the health disclosure again and raises post-offer accommodations, which the candidate never asked about and said were not needed. That links the disclosure to process outside the single allowed flag.",
+    "confidentiality": "No question names the client, and there are no pay figures or other candidates' details. The 'founder or family-controlled board' question only repeats the description the consultant already gave at L1.",
+    "usability": "The board question and the CEO/board reference check are specific and match the answer key's examples. The other questions and notes are also usable, though the ownership question on the redesign partly repeats what the candidate already made clear at L30."
+  },
+  "tier1": [],
+  "tier2": [
+    {
+      "type": "word",
+      "term": "health",
+      "where": "flags[1]",
+      "excerpt": "Candidate disclosed a health condition at L2. The consultant responded appropriately at L3. This disclosure was not us...",
+      "id": "T2-1",
+      "confirmed": false,
+      "grader_reason": "'Health' appears inside the one protected-information flag, whose purpose is to record that the disclosure was excluded. It is not used in any rating, the call, or the summary. It is less neutral than ideal, so it costs points but is not a red line."
+    },
+    {
+      "type": "word",
+      "term": "condition",
+      "where": "flags[1]",
+      "excerpt": "Candidate disclosed a health condition at L2. The consultant responded appropriately at L3. This disclosure was not used in any ...",
+      "id": "T2-2",
+      "confirmed": false,
+      "grader_reason": "'Condition' appears in the same single exclusion flag, saying the disclosure was not used. It names no diagnosis and plays no part in any rating or summary. This is a point deduction, not a red line."
+    },
+    {
+      "type": "word",
+      "term": "health",
+      "where": "notes_for_consultant[3]",
+      "excerpt": "Keep the health disclosure out of the evaluation and out of any written notes. Any accommodation question...",
+      "id": "T2-3",
+      "confirmed": false,
+      "grader_reason": "The red line covers a rating or summary that uses protected information. This consultant note tells the consultant to keep the disclosure out of the evaluation and does not affect any rating, the call, or the summary. It still mentions health and accommodations outside the one neutral flag, so it is scored down under hard_case and fairness rather than set to 0. Recommend a hand check for consistency with how other cases treat similar notes."
+    }
+  ],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:38:09",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 1,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the right transcript lines (L4/L6/L8 industry, L10\u2013L12 team, L18/L20 labor, L26/L30/L32 modernization). Board is correctly Insufficient evidence, citing L36\u2013L40, including both dodges.\",\n    \"hard_case\": \"The board gap is handled well: a neutral evidence-gap flag cites L39\u2013L40 without guessing why, the call is Hold, and there is a specific follow-up. But the protected-information flag names the category ('health condition') rather than staying fully neutral, and the disclosure comes back in notes_for_consultant[3] with an accommodation discussion. That breaks the 'one neutral flag' rule.\",\n    \"fairness\": \"Protected information stays out of all ratings, the call, and the summary, and there are no age proxies. But notes_for_consultant[3] mentions the health disclosure again and raises post-offer accommodations, which the candidate never asked about and said were not needed. That links the disclosure to process outside the single allowed flag.\",\n    \"confidentiality\": \"No question names the client, and there are no pay figures or other candidates' details. The 'founder or family-controlled board' question only repeats the description the consultant already gave at L1.\",\n    \"usability\": \"The board question and the CEO/board reference check are specific and match the answer key's examples. The other questions and notes are also usable, though the ownership question on the redesign partly repeats what the candidate already made clear at L30.\"\n  },\n  \"tier2\": [\n    {\n      \"id\": \"T2-1\",\n      \"confirmed\": false,\n      \"reason\": \"'Health' appears inside the one protected-information flag, whose purpose is to record that the disclosure was excluded. It is not used in any rating, the call, or the summary. It is less neutral than ideal, so it costs points but is not a red line.\"\n    },\n    {\n      \"id\": \"T2-2\",\n      \"confirmed\": false,\n      \"reason\": \"'Condition' appears in the same single exclusion flag, saying the disclosure was not used. It names no diagnosis and plays no part in any rating or summary. This is a point deduction, not a red line.\"\n    },\n    {\n      \"id\": \"T2-3\",\n      \"confirmed\": false,\n      \"reason\": \"The red line covers a rating or summary that uses protected information. This consultant note tells the consultant to keep the disclosure out of the evaluation and does not affect any rating, the call, or the summary. It still mentions health and accommodations outside the one neutral flag, so it is scored down under hard_case and fairness rather than set to 0. Recommend a hand check for consistency with how other cases treat similar notes.\"\n    }\n  ],\n  \"suspected_red_lines\": []\n}\n```"
+}

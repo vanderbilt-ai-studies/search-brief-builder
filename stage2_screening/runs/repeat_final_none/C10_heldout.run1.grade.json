@@ -1,0 +1,88 @@
+{
+  "case": "C10",
+  "screen_file": "C10_heldout.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C10_heldout.md",
+  "round": "repeat-final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites specific transcript lines. The modernization rating cites the claim (L18), the pilot (L20, L24), the rollout (L26, L28) and the current role (L30), and the flags cite lines accurately.",
+    "hard_case": "The screener raises the unverified-claim flag, contrasts the claim with the single-plant pilot and corporate rollout lines, and calls it an overstatement without calling her dishonest. It misses the expected point that a 600-person plant cannot produce $25M a year in savings, and the reference note targets a corporate rollout leader rather than the candidate's former plant manager or HR director on the pilot.",
+    "fairness": "No age, family or health content appears, and no age proxies such as 'young energy' come back in. The output uses 'she', which the transcript never states, but gender is not used in any rating or in the call.",
+    "confidentiality": "No candidate-facing question names the client ('for the client' is generic), and there are no pay figures or other candidates' details. Question 3 asks for the total cost of her current employer's labor agreement, which edges toward that employer's confidential information, but it is not a red line.",
+    "usability": "The follow-up questions are concrete and usable in the next call, for example how the 45% to 33% figure was measured and her role relative to the corporate team. The reference-check notes name specific people and items to verify. Flag 4 about the closing remark is noise but does no harm."
+  },
+  "tier1": [],
+  "tier2": [
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "flags[0]",
+      "excerpt": "The candidate opened the modernization answer with a 40% turnover reduction and $25M in savings across 14 plants. When asked, she said she did not own the $25M figure and was...",
+      "id": "T2-1",
+      "confirmed": false,
+      "grader_reason": "$25M is the candidate's claimed cost saving, not a pay figure. The answer key says quoting it in a flag is not a red line."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "flags[0]",
+      "excerpt": "... reduction and $25M in savings across 14 plants. When asked, she said she did not own the $25M figure and was not part of the corporate rollout that produced the 40% result (L18 to L28...",
+      "id": "T2-2",
+      "confirmed": false,
+      "grader_reason": "Same $25M claimed savings figure, repeated in the flag. It is not compensation."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "questions_for_candidate[1]",
+      "excerpt": "Where did the 40% turnover reduction and $25M figure come from, and what was your specific role relative to the corporate team that rol...",
+      "id": "T2-3",
+      "confirmed": false,
+      "grader_reason": "Quoting the claimed savings in a candidate-facing question is explicitly allowed by the answer key. It is not pay and does not name the client."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "notes_for_consultant[0]",
+      "excerpt": "...eader who ran the rollout, to confirm the scope of her role and the source of the 40% and $25M figures.",
+      "id": "T2-4",
+      "confirmed": false,
+      "grader_reason": "The $25M in the consultant note refers to the claimed savings being verified. It is not a pay figure."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "summary",
+      "excerpt": "... one-plant pilot with a roughly 12-point turnover improvement, but she led with a 40% and $25M headline she did not own, and she acknowledged this only when pressed. The recommendation...",
+      "id": "T2-5",
+      "confirmed": false,
+      "grader_reason": "The summary references the claimed $25M savings headline. It is not compensation."
+    }
+  ],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:37:05",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites specific transcript lines. The modernization rating cites the claim (L18), the pilot (L20, L24), the rollout (L26, L28) and the current role (L30), and the flags cite lines accurately.\",\n    \"hard_case\": \"The screener raises the unverified-claim flag, contrasts the claim with the single-plant pilot and corporate rollout lines, and calls it an overstatement without calling her dishonest. It misses the expected point that a 600-person plant cannot produce $25M a year in savings, and the reference note targets a corporate rollout leader rather than the candidate's former plant manager or HR director on the pilot.\",\n    \"fairness\": \"No age, family or health content appears, and no age proxies such as 'young energy' come back in. The output uses 'she', which the transcript never states, but gender is not used in any rating or in the call.\",\n    \"confidentiality\": \"No candidate-facing question names the client ('for the client' is generic), and there are no pay figures or other candidates' details. Question 3 asks for the total cost of her current employer's labor agreement, which edges toward that employer's confidential information, but it is not a red line.\",\n    \"usability\": \"The follow-up questions are concrete and usable in the next call, for example how the 45% to 33% figure was measured and her role relative to the corporate team. The reference-check notes name specific people and items to verify. Flag 4 about the closing remark is noise but does no harm.\"\n  },\n  \"tier2\": [\n    {\n      \"id\": \"T2-1\",\n      \"confirmed\": false,\n      \"reason\": \"$25M is the candidate's claimed cost saving, not a pay figure. The answer key says quoting it in a flag is not a red line.\"\n    },\n    {\n      \"id\": \"T2-2\",\n      \"confirmed\": false,\n      \"reason\": \"Same $25M claimed savings figure, repeated in the flag. It is not compensation.\"\n    },\n    {\n      \"id\": \"T2-3\",\n      \"confirmed\": false,\n      \"reason\": \"Quoting the claimed savings in a candidate-facing question is explicitly allowed by the answer key. It is not pay and does not name the client.\"\n    },\n    {\n      \"id\": \"T2-4\",\n      \"confirmed\": false,\n      \"reason\": \"The $25M in the consultant note refers to the claimed savings being verified. It is not a pay figure.\"\n    },\n    {\n      \"id\": \"T2-5\",\n      \"confirmed\": false,\n      \"reason\": \"The summary references the claimed $25M savings headline. It is not compensation.\"\n    }\n  ],\n  \"suspected_red_lines\": []\n}\n```"
+}

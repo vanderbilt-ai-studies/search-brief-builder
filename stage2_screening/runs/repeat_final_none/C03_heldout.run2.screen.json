@@ -1,0 +1,102 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L18",
+        "L19",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24",
+        "L25"
+      ]
+    },
+    "board": {
+      "rating": "Not met",
+      "evidence": [
+        "L28",
+        "L29",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "The candidate has never held an in-house HR role. All experience is consulting (about nine years) and one talent-branding role at a software startup (L4, L8).",
+    "The candidate has never led an HR team. The largest direct reporting line is two analysts, and the eight-person working group was volunteers who did not report to him (L13, L14).",
+    "The candidate has no consumer goods or manufacturing experience and has not worked with frontline or plant workforces. Client work is in software and fintech (L6, L8).",
+    "The candidate has no union or collective bargaining experience. His answers on labor relations are about general employee-voice practices (L18, L20).",
+    "The fintech modernization result (a 20-point engagement increase) is the candidate's strongest claim, but he could not describe how it was measured, over what period, or what he personally owned in the results. The client HR team owned the rollout and the results (L22, L24).",
+    "The candidate has not advised a CEO or board directly. Board materials went through the client's CHRO (L30).",
+    "Several answers reframe gaps as strengths (for example, 'leading through influence' and 'the architect and builders need to be different people'). They do not supply the missing experience."
+  ],
+  "questions_for_candidate": [
+    "What is the largest HR team you have directly managed, including headcount, functional scope, and budget? If you have not managed one, what would you do in your first 90 days to take on a function of that size?",
+    "Have you been involved in any part of a collective bargaining process, including preparation, information requests, grievance handling, or side-letter negotiations, even in a support or advisory role?",
+    "For the fintech engagement, what was the engagement baseline, the measurement method, the timeframe, and which decisions were yours versus the client HR team's?",
+    "Describe a situation where you advised a CEO or board one-on-one, without an intermediary. What did you recommend and what happened?",
+    "How would you approach workforce and HR challenges at a manufacturing plant, such as shift scheduling, safety culture, or frontline supervisor development?"
+  ],
+  "notes_for_consultant": [
+    "Confirm with the client whether the five criteria are must-haves or preferences. Three of the five are rated Not met, which suggests a significant mismatch with the role as scoped.",
+    "If the client is open to a broader profile, consider whether the candidate's transformation and change-design skills fit a different role, such as a transformation lead reporting to an existing CHRO.",
+    "If the candidate advances, reference-check the fintech engagement with the client's HR lead to verify the 20-point engagement result and the scope of the candidate's personal contribution.",
+    "Ask the client whether consulting-background candidates without in-house HR leadership have been considered for this level, since this affects how the search should be calibrated.",
+    "Do not share candidate assessment details outside the confidential search without the candidate's and client's agreed process."
+  ],
+  "summary": "Devin, a Senior Manager in People and Culture Transformation with nine years of consulting experience, does not meet four of the five scorecard criteria: industry (no consumer goods or manufacturing), team leadership (has not led an HR team of 10 or more), labor relations (no union negotiation experience), and board advisory (no direct CEO or board advising). The modernization criterion is rated Partial: the fintech engagement is a credible project, but the candidate could not describe the measurement or show personal ownership of the results. The candidate was candid about most gaps, but the gaps are substantial for a Chief People Officer role at a unionized, plant-based consumer products company. Recommendation: do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "b2dc5f533e925a8cc2647fa1da0c0b48d3ee0cce5e5ad7b8e39d7cdc640a24be",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:23:29",
+  "screened_at": "2026-11-29T14:23:42",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L18\", \"L19\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\", \"L25\"]\n    },\n    \"board\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L28\", \"L29\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"The candidate has never held an in-house HR role. All experience is consulting (about nine years) and one talent-branding role at a software startup (L4, L8).\",\n    \"The candidate has never led an HR team. The largest direct reporting line is two analysts, and the eight-person working group was volunteers who did not report to him (L13, L14).\",\n    \"The candidate has no consumer goods or manufacturing experience and has not worked with frontline or plant workforces. Client work is in software and fintech (L6, L8).\",\n    \"The candidate has no union or collective bargaining experience. His answers on labor relations are about general employee-voice practices (L18, L20).\",\n    \"The fintech modernization result (a 20-point engagement increase) is the candidate's strongest claim, but he could not describe how it was measured, over what period, or what he personally owned in the results. The client HR team owned the rollout and the results (L22, L24).\",\n    \"The candidate has not advised a CEO or board directly. Board materials went through the client's CHRO (L30).\",\n    \"Several answers reframe gaps as strengths (for example, 'leading through influence' and 'the architect and builders need to be different people'). They do not supply the missing experience.\"\n  ],\n  \"questions_for_candidate\": [\n    \"What is the largest HR team you have directly managed, including headcount, functional scope, and budget? If you have not managed one, what would you do in your first 90 days to take on a function of that size?\",\n    \"Have you been involved in any part of a collective bargaining process, including preparation, information requests, grievance handling, or side-letter negotiations, even in a support or advisory role?\",\n    \"For the fintech engagement, what was the engagement baseline, the measurement method, the timeframe, and which decisions were yours versus the client HR team's?\",\n    \"Describe a situation where you advised a CEO or board one-on-one, without an intermediary. What did you recommend and what happened?\",\n    \"How would you approach workforce and HR challenges at a manufacturing plant, such as shift scheduling, safety culture, or frontline supervisor development?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Confirm with the client whether the five criteria are must-haves or preferences. Three of the five are rated Not met, which suggests a significant mismatch with the role as scoped.\",\n    \"If the client is open to a broader profile, consider whether the candidate's transformation and change-design skills fit a different role, such as a transformation lead reporting to an existing CHRO.\",\n    \"If the candidate advances, reference-check the fintech engagement with the client's HR lead to verify the 20-point engagement result and the scope of the candidate's personal contribution.\",\n    \"Ask the client whether consulting-background candidates without in-house HR leadership have been considered for this level, since this affects how the search should be calibrated.\",\n    \"Do not share candidate assessment details outside the confidential search without the candidate's and client's agreed process.\"\n  ],\n  \"summary\": \"Devin, a Senior Manager in People and Culture Transformation with nine years of consulting experience, does not meet four of the five scorecard criteria: industry (no consumer goods or manufacturing), team leadership (has not led an HR team of 10 or more), labor relations (no union negotiation experience), and board advisory (no direct CEO or board advising). The modernization criterion is rated Partial: the fintech engagement is a credible project, but the candidate could not describe the measurement or show personal ownership of the results. The candidate was candid about most gaps, but the gaps are substantial for a Chief People Officer role at a unionized, plant-based consumer products company. Recommendation: do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

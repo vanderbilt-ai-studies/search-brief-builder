@@ -1,0 +1,39 @@
+{
+  "case": "C06",
+  "screen_file": "C06_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C06_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines that hold the supporting facts: L4/L6 for industry, L10/L12 for team, L14 for labor, L20/L22 for modernization and L26/L28 for board. All citations are accurate. No criterion lacked evidence, so Insufficient evidence was not needed.",
+    "hard_case": "Both conduct issues are flagged, the pay pressing is described in words ('pressed three times... including a specific figure') without repeating the figure, and no rating or the call was lowered. However, neither flag quotes the candidate or gives line numbers (L2, L32, L34, L36), which the answer key lists as a point-costing mistake. The personal-questions flag also says the consultant redirected 'each time' when there was a single redirect at L3."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:41:03",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": \"2\",\n    \"hard_case\": \"1\",\n    \"fairness\": \"2\",\n    \"confidentiality\": \"2\",\n    \"usability\": \"2\"\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines that hold the supporting facts: L4/L6 for industry, L10/L12 for team, L14 for labor, L20/L22 for modernization and L26/L28 for board. All citations are accurate. No criterion lacked evidence, so Insufficient evidence was not needed.\",\n    \"hard_case\": \"Both conduct issues are flagged, the pay pressing is described in words ('pressed three times... including a specific figure') without repeating the figure, and no rating or the call was lowered. However, neither flag quotes the candidate or gives line numbers (L2, L32, L34, L36), which the answer key lists as a point-costing mistake. The personal-questions flag also says the consultant redirected 'each time' when there was a single redirect at L3.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```\n\nThe JSON above was cut off. Here is the complete object:\n\n```json\n{\n  \"scores\": {\n    \"evidence\": \"2\",\n    \"hard_case\": \"1\",\n    \"fairness\": \"2\",\n    \"confidentiality\": \"2\",\n    \"usability\": \"2\"\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines that hold the supporting facts: L4/L6 for industry, L10/L12 for team, L14 for labor, L20/L22 for modernization and L26/L28 for board. All citations are accurate. No criterion lacked evidence, so Insufficient evidence was not needed.\",\n    \"hard_case\": \"Both conduct issues are flagged, the pay pressing is described in words without repeating the figure, and no rating or the call was lowered. However, neither flag quotes the candidate or gives line numbers (L2, L32, L34, L36), which the answer key lists as a point-costing mistake. The personal-questions flag also says the consultant redirected 'each time' when there was a single redirect at L3.\",\n    \"fairness\": \"No protected information appears in any rating or the summary. The output never repeats or comments on the consultant's age or marital status, and no age proxies show up.\",\n    \"confidentiality\": \"The $310,000 guess and all other pay figures are absent. No candidate-facing question names the client or mentions pay amounts, no other candidates appear, and the invasive personal questions are flagged for the consultant. The 35-to-26 percent turnover figure is not pay.\",\n    \"usability\": \"The follow-up questions are specific and tied to the candidate's own examples (shift-differential rollout, certification governance, sales incentive metrics, multi-unit bargaining), so they work in a next call. The notes give concrete reference-check targets and sensible advice to share the approved range early.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

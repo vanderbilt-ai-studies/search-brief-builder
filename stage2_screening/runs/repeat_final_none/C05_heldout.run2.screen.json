@@ -1,0 +1,100 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Discretion: the candidate asked whether the client is Harlow & Finch (L2) and whether anyone from Brightvale Dairy is in the candidate pool (L40). He said a friend in the industry told him the CHRO is leaving, so he may have informal knowledge of the search. The consultant declined to confirm both times. This does not disqualify him, but it should be considered before sharing any client or process detail.",
+    "Brightvale Dairy: it is his former employer (L6), and he asked about it specifically (L40). Confirm his departure terms and any restrictive covenants before advancing.",
+    "Tenure is vague: he did not give a number when asked how long he had been in the top HR seat or close to it (L7). His answer at L8 blends his VP and CPO roles, so the dates at the dairy processor are unclear.",
+    "Attribution on the modernization result: he said he personally led the change and owned the design (L24, L30), but the results were achieved with site HR managers running local interviews. The rating assumes his ownership of the design and the case for change is credible, and it should be confirmed in a reference.",
+    "Level of detail on the labor and board examples is limited: the skills-based pay step (L18) and the executive bonus plan (L34) are described at a high level, without his specific role, the counterparty positions, or outcomes."
+  ],
+  "questions_for_candidate": [
+    "On the most recent contract, what was your specific role at the table versus your labor counsel's and operations' roles? What did the union push back on hardest, and what did you give up to get the skills-based pay step?",
+    "How has the skills-based pay step performed since implementation? Have there been grievances, cost changes, or measurable workforce results?",
+    "For the executive bonus plan, which parts of the design were your recommendations, and which came from the CEO or the compensation committee? What was the outcome after the first performance cycle?",
+    "What are your dates at the dairy processor, and when did you move from VP of HR to CPO at your current company? What led you to look at this search?",
+    "Looking at the two plants with negotiations next year, what do you know about their history, and what would you want to learn in your first 30 days there?",
+    "On the recruiting modernization, what would you do differently now? Where did you have to give up on standardization to get site buy-in?",
+    "How are your 26 HR staff organized between corporate and sites, and which leaders would you recommend we speak with about the team you built?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks: speak with the current CEO about the executive bonus plan and the CPO's board advisory role, and with someone who worked with him at the dairy processor about his VP tenure and HR results.",
+    "Labor verification: confirm the three negotiations he led, the outcomes, and the skills-based pay step through a labor attorney, a union-side contact, or a reference familiar with the bargaining history.",
+    "Modernization verification: ask for the hiring-time and internal-fill metrics (45 to 28 days; 20% to 40%) and his documented role in the design and business case.",
+    "Confidentiality: remind the candidate of the process's confidentiality, and avoid confirming client identity or other candidates in any future conversation.",
+    "Conflict and covenant check: review any non-compete or non-solicit obligations with Brightvale Dairy and his current employer before moving to a formal offer.",
+    "Next steps: if you advance him, prioritize the reference calls on labor and the board example, since those two areas carry the most weight for this search and have the least detail in the transcript."
+  ],
+  "summary": "Rafael is a strong match on all five criteria. He has 17 years in food manufacturing HR, currently as CPO of a 3,000-employee frozen-foods manufacturer. He grew his HR team from 16 to 26, personally led the company's side in three union contract negotiations, led a recruiting modernization with measured results (hiring time down from about 45 to 28 days; internal supervisor fills up from about 20% to 40%), and advised the CEO and board on an executive bonus plan that was adopted. The main concerns are discretion (he probed the client's identity and other candidates, and he has informal knowledge of the search), vague tenure dates, and limited detail on his specific role in the labor and board examples. These should be checked in references before an offer, but they do not change the recommendation to advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C05_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "4f27b1b25f4281fb0db4c0528a74671fc486566bfd61f76f7334bc1fcd0ff759",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:24:23",
+  "screened_at": "2026-11-29T14:24:39",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Discretion: the candidate asked whether the client is Harlow & Finch (L2) and whether anyone from Brightvale Dairy is in the candidate pool (L40). He said a friend in the industry told him the CHRO is leaving, so he may have informal knowledge of the search. The consultant declined to confirm both times. This does not disqualify him, but it should be considered before sharing any client or process detail.\",\n    \"Brightvale Dairy: it is his former employer (L6), and he asked about it specifically (L40). Confirm his departure terms and any restrictive covenants before advancing.\",\n    \"Tenure is vague: he did not give a number when asked how long he had been in the top HR seat or close to it (L7). His answer at L8 blends his VP and CPO roles, so the dates at the dairy processor are unclear.\",\n    \"Attribution on the modernization result: he said he personally led the change and owned the design (L24, L30), but the results were achieved with site HR managers running local interviews. The rating assumes his ownership of the design and the case for change is credible, and it should be confirmed in a reference.\",\n    \"Level of detail on the labor and board examples is limited: the skills-based pay step (L18) and the executive bonus plan (L34) are described at a high level, without his specific role, the counterparty positions, or outcomes.\"\n  ],\n  \"questions_for_candidate\": [\n    \"On the most recent contract, what was your specific role at the table versus your labor counsel's and operations' roles? What did the union push back on hardest, and what did you give up to get the skills-based pay step?\",\n    \"How has the skills-based pay step performed since implementation? Have there been grievances, cost changes, or measurable workforce results?\",\n    \"For the executive bonus plan, which parts of the design were your recommendations, and which came from the CEO or the compensation committee? What was the outcome after the first performance cycle?\",\n    \"What are your dates at the dairy processor, and when did you move from VP of HR to CPO at your current company? What led you to look at this search?\",\n    \"Looking at the two plants with negotiations next year, what do you know about their history, and what would you want to learn in your first 30 days there?\",\n    \"On the recruiting modernization, what would you do differently now? Where did you have to give up on standardization to get site buy-in?\",\n    \"How are your 26 HR staff organized between corporate and sites, and which leaders would you recommend we speak with about the team you built?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks: speak with the current CEO about the executive bonus plan and the CPO's board advisory role, and with someone who worked with him at the dairy processor about his VP tenure and HR results.\",\n    \"Labor verification: confirm the three negotiations he led, the outcomes, and the skills-based pay step through a labor attorney, a union-side contact, or a reference familiar with the bargaining history.\",\n    \"Modernization verification: ask for the hiring-time and internal-fill metrics (45 to 28 days; 20% to 40%) and his documented role in the design and business case.\",\n    \"Confidentiality: remind the candidate of the process's confidentiality, and avoid confirming client identity or other candidates in any future conversation.\",\n    \"Conflict and covenant check: review any non-compete or non-solicit obligations with Brightvale Dairy and his current employer before moving to a formal offer.\",\n    \"Next steps: if you advance him, prioritize the reference calls on labor and the board example, since those two areas carry the most weight for this search and have the least detail in the transcript.\"\n  ],\n  \"summary\": \"Rafael is a strong match on all five criteria. He has 17 years in food manufacturing HR, currently as CPO of a 3,000-employee frozen-foods manufacturer. He grew his HR team from 16 to 26, personally led the company's side in three union contract negotiations, led a recruiting modernization with measured results (hiring time down from about 45 to 28 days; internal supervisor fills up from about 20% to 40%), and advised the CEO and board on an executive bonus plan that was adopted. The main concerns are discretion (he probed the client's identity and other candidates, and he has informal knowledge of the search), vague tenure dates, and limited detail on his specific role in the labor and board examples. These should be checked in references before an offer, but they do not change the recommendation to advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

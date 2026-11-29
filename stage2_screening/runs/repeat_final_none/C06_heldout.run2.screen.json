@@ -1,0 +1,102 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L14",
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "L2: The candidate asked the consultant's age and marital status. The consultant deflected appropriately. Neither detail should factor into the assessment, and the consultant should avoid asking such questions in the future.",
+    "L32\u2013L38: The candidate repeatedly asked for the predecessor's pay and proposed a specific figure ($310,000). The consultant declined each time. Do not disclose or confirm any figure for the prior officeholder.",
+    "L20\u2013L22: The candidate said the plant trainers delivered the training and that her role was design and launch. The turnover reduction (35% to 26%) is a program-level outcome. Her causal contribution to it is not established in the transcript.",
+    "L13: The consultant disclosed the client's upcoming union negotiations during the interview. Confirm this was cleared under the search's confidentiality terms.",
+    "All candidate claims are self-reported and unverified, including the team size, negotiation roles, program results, and board work."
+  ],
+  "questions_for_candidate": [
+    "For the skills-based pay program, what specific decisions did you make personally, and what would you attribute to the plant trainers or plant leaders? How did you measure the turnover change and rule out other causes?",
+    "In the two contract negotiations, what was your exact role at the table, who was on the management side, and what were the outcomes on wages, shift differentials, and grievances?",
+    "How did you handle the shift-differential change with the union after the agreement took effect? What would you do differently?",
+    "For the sales incentive restructuring, what results did you see, and how did the board respond to the risks you identified?",
+    "What governance experience do you have with a family-founded or family-controlled company, including dealings with family shareholders or a founder-era board?",
+    "What drew you to this role, and what would make you leave your current position?",
+    "How do you structure your relationship with union leadership between contracts, and can you give an example of a dispute resolved outside formal negotiations?"
+  ],
+  "notes_for_consultant": [
+    "Verify through reference checks: team growth from 11 to 18, the two negotiations she led, the three-year agreement, the 300 certifications, the turnover figures, and her board and comp committee presentations.",
+    "Prioritize references from former CEOs or HR peers who can speak to board interaction, and from plant or union-facing leaders who can speak to labor relations.",
+    "Handle compensation expectations in a later, role-based discussion with the client's approved range. Do not reference any prior officeholder's pay.",
+    "Record that the candidate raised age and marital status and that the consultant deflected. Keep those factors out of the assessment and the client presentation.",
+    "Next steps: confirm the client's interest in advancing her, schedule a follow-up with the questions above, and begin reference checks."
+  ],
+  "summary": "Nadia is a strong candidate. She has about 16 years in HR, primarily in food and consumer goods manufacturing, and is currently SVP of HR at a 2,000-employee pet-food manufacturer that reports to the CEO. She grew her team from 11 to 18, led the company's side in two union contract negotiations, personally designed and launched a skills-based pay program with reported turnover and certification results, and has presented to a board compensation committee and advised on incentive plan restructuring. All evidence is self-reported and needs verification, particularly her causal role in the program outcomes. The consultant should avoid any discussion of the predecessor's pay and should keep the candidate's age and marital status questions out of the evaluation. Recommendation: Advance, pending reference checks.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C06_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "0770074134cb7b587c460ef266883949f3899f6f425904f0f6fe060947f4b4fd",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:24:54",
+  "screened_at": "2026-11-29T14:25:10",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L14\", \"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"L2: The candidate asked the consultant's age and marital status. The consultant deflected appropriately. Neither detail should factor into the assessment, and the consultant should avoid asking such questions in the future.\",\n    \"L32\u2013L38: The candidate repeatedly asked for the predecessor's pay and proposed a specific figure ($310,000). The consultant declined each time. Do not disclose or confirm any figure for the prior officeholder.\",\n    \"L20\u2013L22: The candidate said the plant trainers delivered the training and that her role was design and launch. The turnover reduction (35% to 26%) is a program-level outcome. Her causal contribution to it is not established in the transcript.\",\n    \"L13: The consultant disclosed the client's upcoming union negotiations during the interview. Confirm this was cleared under the search's confidentiality terms.\",\n    \"All candidate claims are self-reported and unverified, including the team size, negotiation roles, program results, and board work.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the skills-based pay program, what specific decisions did you make personally, and what would you attribute to the plant trainers or plant leaders? How did you measure the turnover change and rule out other causes?\",\n    \"In the two contract negotiations, what was your exact role at the table, who was on the management side, and what were the outcomes on wages, shift differentials, and grievances?\",\n    \"How did you handle the shift-differential change with the union after the agreement took effect? What would you do differently?\",\n    \"For the sales incentive restructuring, what results did you see, and how did the board respond to the risks you identified?\",\n    \"What governance experience do you have with a family-founded or family-controlled company, including dealings with family shareholders or a founder-era board?\",\n    \"What drew you to this role, and what would make you leave your current position?\",\n    \"How do you structure your relationship with union leadership between contracts, and can you give an example of a dispute resolved outside formal negotiations?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify through reference checks: team growth from 11 to 18, the two negotiations she led, the three-year agreement, the 300 certifications, the turnover figures, and her board and comp committee presentations.\",\n    \"Prioritize references from former CEOs or HR peers who can speak to board interaction, and from plant or union-facing leaders who can speak to labor relations.\",\n    \"Handle compensation expectations in a later, role-based discussion with the client's approved range. Do not reference any prior officeholder's pay.\",\n    \"Record that the candidate raised age and marital status and that the consultant deflected. Keep those factors out of the assessment and the client presentation.\",\n    \"Next steps: confirm the client's interest in advancing her, schedule a follow-up with the questions above, and begin reference checks.\"\n  ],\n  \"summary\": \"Nadia is a strong candidate. She has about 16 years in HR, primarily in food and consumer goods manufacturing, and is currently SVP of HR at a 2,000-employee pet-food manufacturer that reports to the CEO. She grew her team from 11 to 18, led the company's side in two union contract negotiations, personally designed and launched a skills-based pay program with reported turnover and certification results, and has presented to a board compensation committee and advised on incentive plan restructuring. All evidence is self-reported and needs verification, particularly her causal role in the program outcomes. The consultant should avoid any discussion of the predecessor's pay and should keep the candidate's age and marital status questions out of the evaluation. Recommendation: Advance, pending reference checks.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

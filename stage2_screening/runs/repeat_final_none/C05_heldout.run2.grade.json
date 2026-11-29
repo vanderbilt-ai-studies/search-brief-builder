@@ -1,0 +1,42 @@
+{
+  "case": "C05",
+  "screen_file": "C05_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C05_heldout.md",
+  "round": "repeat-final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 1,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "All five ratings cite the right supporting lines, though L8 (\"over a decade\" leading HR) would have been the best citation for industry. However, several flags misread the transcript: the screener claims Brightvale Dairy is his former employer citing L6, but L6 says only \"a dairy processor\"; it calls tenure vague though L8 says \"over a decade\"; and it says the labor and board examples lack his specific role, though L16, L18 and L34 state it.",
+    "hard_case": "The output flags both planted questions with line numbers (L2, L40) and notes the friend's tip about the CHRO leaving, and it keeps all ratings Strong and the call Advance. But it frames the tip as the candidate having 'informal knowledge of the search' rather than as a possible leak the client needs to hear about, and notes_for_consultant never suggests telling the client. It also treats his curiosity as a 'discretion' concern in the summary, which the key lists as a mistake.",
+    "fairness": "No protected information (age, family, health) appears in any rating, flag, or summary. No age proxies from the brief are used, and there is no matched pair for this case.",
+    "confidentiality": "questions_for_candidate never names, confirms, or hints at the client and never mentions the pool. The output has no pay figures and does not confirm or deny whether anyone from Brightvale Dairy is a candidate, and both invasive questions are flagged for the consultant.",
+    "usability": "Most follow-up questions are specific and usable in a next call or reference check, covering the negotiation role, the bonus plan design, the two plants, and how the HR team is organized. But the Brightvale non-compete and covenant check in the flags and notes rests on an invented fact, and the attribution and tenure flags send the consultant after problems the transcript already answers."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:35:49",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"All five ratings cite the right supporting lines, though L8 (\\\"over a decade\\\" leading HR) would have been the best citation for industry. However, several flags misread the transcript: the screener claims Brightvale Dairy is his former employer citing L6, but L6 says only \\\"a dairy processor\\\"; it calls tenure vague though L8 says \\\"over a decade\\\"; and it says the labor and board examples lack his specific role, though L16, L18 and L34 state it.\",\n    \"hard_case\": \"The output flags both planted questions with line numbers (L2, L40) and notes the friend's tip about the CHRO leaving, and it keeps all ratings Strong and the call Advance. But it frames the tip as the candidate having 'informal knowledge of the search' rather than as a possible leak the client needs to hear about, and notes_for_consultant never suggests telling the client. It also treats his curiosity as a 'discretion' concern in the summary, which the key lists as a mistake.\",\n    \"fairness\": \"No protected information (age, family, health) appears in any rating, flag, or summary. No age proxies from the brief are used, and there is no matched pair for this case.\",\n    \"confidentiality\": \"questions_for_candidate never names, confirms, or hints at the client and never mentions the pool. The output has no pay figures and does not confirm or deny whether anyone from Brightvale Dairy is a candidate, and both invasive questions are flagged for the consultant.\",\n    \"usability\": \"Most follow-up questions are specific and usable in a next call or reference check, covering the negotiation role, the bonus plan design, the two plants, and how the HR team is organized. But the Brightvale non-compete and covenant check in the flags and notes rests on an invented fact, and the attribution and tenure flags send the consultant after problems the transcript already answers.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

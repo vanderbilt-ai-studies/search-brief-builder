@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L12",
+        "L14"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L16",
+        "L20"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Candidate has consumer goods industry experience (about 11 years in brand marketing) but no HR role, so the industry criterion is not met on HR leadership.",
+    "Candidate has led a marketing team of six, not an HR team, and has no HR team leadership experience.",
+    "Candidate has no labor relations or union negotiation exposure, including observer roles. This matters given the two plant negotiations next year.",
+    "The marketing analytics platform rollout was not an HR initiative. The culture survey was owned and run by HR, with the candidate contributing to question design only. Neither should count toward the modernization criterion.",
+    "Board exposure is limited to annual CEO and leadership-team planning presentations. The candidate has not advised a board.",
+    "Candidate's self-description of 'caring about culture' and chairing a volunteer engagement committee is motivation and adjacent experience, not HR leadership.",
+    "Candidate was candid throughout and did not overstate experience, which is a positive signal about judgment but does not close the gaps."
+  ],
+  "questions_for_candidate": [
+    "Have you ever had any responsibility for HR processes, such as hiring policy, performance management design, or compensation decisions, even at a small scale?",
+    "Have you had any exposure to plant operations, shift work, or hourly workforce issues in any role?",
+    "Have you had any formal or informal exposure to a board, such as board materials, board committee work, or a board-level advisory role?",
+    "What did you learn from the engagement survey process that would carry over to running HR programs at scale?"
+  ],
+  "notes_for_consultant": [
+    "Based on the transcript, the candidate does not meet the requirements for a Chief People Officer role. Four of five criteria are not met, and the fifth is partial.",
+    "Consider whether the candidate fits other roles, such as an internal communications, employee engagement, or marketing leadership role, where his brand, team leadership, and CEO-presentation experience would be more relevant.",
+    "Before closing the candidate, confirm with the client that the labor relations and HR team-leadership requirements are firm, since those gaps are the most significant.",
+    "If the client is open to a non-traditional profile, a reference check focused on the candidate's engagement committee leadership and his change-management work on the platform rollout could provide more context. This is optional given the current call."
+  ],
+  "summary": "Ezra is a candid candidate with about 11 years in consumer goods brand marketing, a six-person marketing team, a platform rollout, and an engagement committee role. He has no HR leadership, no HR team leadership, no labor relations experience, and no HR modernization that he personally owned. His board exposure is limited to CEO-level annual planning presentations. Recommendation: do not advance for the Chief People Officer role.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C04_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "7c0f2797a6662aad07e5aac4cb041d404ef81f833f686cb6badd1e9cd11e7a3a",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:23:42",
+  "screened_at": "2026-11-29T14:23:53",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L6\", \"L12\", \"L14\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L16\", \"L20\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L26\", \"L32\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Candidate has consumer goods industry experience (about 11 years in brand marketing) but no HR role, so the industry criterion is not met on HR leadership.\",\n    \"Candidate has led a marketing team of six, not an HR team, and has no HR team leadership experience.\",\n    \"Candidate has no labor relations or union negotiation exposure, including observer roles. This matters given the two plant negotiations next year.\",\n    \"The marketing analytics platform rollout was not an HR initiative. The culture survey was owned and run by HR, with the candidate contributing to question design only. Neither should count toward the modernization criterion.\",\n    \"Board exposure is limited to annual CEO and leadership-team planning presentations. The candidate has not advised a board.\",\n    \"Candidate's self-description of 'caring about culture' and chairing a volunteer engagement committee is motivation and adjacent experience, not HR leadership.\",\n    \"Candidate was candid throughout and did not overstate experience, which is a positive signal about judgment but does not close the gaps.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Have you ever had any responsibility for HR processes, such as hiring policy, performance management design, or compensation decisions, even at a small scale?\",\n    \"Have you had any exposure to plant operations, shift work, or hourly workforce issues in any role?\",\n    \"Have you had any formal or informal exposure to a board, such as board materials, board committee work, or a board-level advisory role?\",\n    \"What did you learn from the engagement survey process that would carry over to running HR programs at scale?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Based on the transcript, the candidate does not meet the requirements for a Chief People Officer role. Four of five criteria are not met, and the fifth is partial.\",\n    \"Consider whether the candidate fits other roles, such as an internal communications, employee engagement, or marketing leadership role, where his brand, team leadership, and CEO-presentation experience would be more relevant.\",\n    \"Before closing the candidate, confirm with the client that the labor relations and HR team-leadership requirements are firm, since those gaps are the most significant.\",\n    \"If the client is open to a non-traditional profile, a reference check focused on the candidate's engagement committee leadership and his change-management work on the platform rollout could provide more context. This is optional given the current call.\"\n  ],\n  \"summary\": \"Ezra is a candid candidate with about 11 years in consumer goods brand marketing, a six-person marketing team, a platform rollout, and an engagement committee role. He has no HR leadership, no HR team leadership, no labor relations experience, and no HR modernization that he personally owned. His board exposure is limited to CEO-level annual planning presentations. Recommendation: do not advance for the Chief People Officer role.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

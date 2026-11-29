@@ -1,0 +1,107 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L5",
+        "L7"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L11",
+        "L13"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L15",
+        "L17",
+        "L19"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L21",
+        "L23",
+        "L25",
+        "L27"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L5",
+        "L29",
+        "L31",
+        "L33"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "All evidence is self-reported. No claim was independently verified during the interview.",
+    "The modernization results (time to hire 38 to 24 days; 90-day hourly turnover 31% to 22%) are candidate-reported figures. Verify them against company data or through references.",
+    "At L25 the candidate credits both the HRIS and the onboarding redesign for the results. The contribution of each is not separated, so ask how much of the turnover improvement he attributes to each.",
+    "At L23 IT handled system setup and data migration. The candidate owned the business case, vendor selection, and rollout plan. His ownership is clear, but the scope of technical work sat with IT.",
+    "The union negotiation outcome (five-year agreement without a strike, L17) is candidate-reported. Confirm his role at the table and the outcome with references or company sources.",
+    "The CFO succession example (L31) is a single instance of advising the CEO and board. Its outcome depends on a board adoption the candidate describes but did not document.",
+    "The interview did not cover weaknesses, areas he would develop, reasons for considering a move, or compensation expectations."
+  ],
+  "questions_for_candidate": [
+    "How would you split the turnover improvement between the HRIS rollout and the onboarding redesign? Which changes would you credit for the 90-day retention gains?",
+    "What was the company's position going into the last negotiation cycle, and which terms did you have to concede to reach the five-year agreement?",
+    "What is your plan for the two plant negotiations next year? What have you already learned about those sites?",
+    "Walk me through the CFO succession decision. What did the CEO push back on, and what would you do differently?",
+    "What did you not get to do in your current role that you would want to do in this one?",
+    "What are the areas where you are least experienced in CPO-level responsibilities, such as total rewards design, executive compensation governance, or M&A integration?",
+    "What is driving your interest in leaving your current role, and what would your timing look like?"
+  ],
+  "notes_for_consultant": [
+    "Conduct reference checks with the CEO and at least one board member to confirm the CFO succession advisory role and the scope of his board presentations.",
+    "Verify the HRIS and onboarding results with a former colleague, a finance partner, or company documentation if available.",
+    "Confirm the negotiation outcomes and his lead role at the table with a labor counsel or union-side contact, if the search process allows.",
+    "Confirm the size and scope of the current HR team (22 headcount, including the four directors he hired) and whether it reflects his direct span.",
+    "Confirm that the candidate is comfortable with confidential search protocols, given that he is a current CHRO who attends board meetings.",
+    "Next step: schedule a second conversation focused on the weaknesses, motivation, and compensation questions listed above."
+  ],
+  "summary": "Theo meets all five scorecard criteria on the evidence provided: 18 years in food and consumer goods HR, a team grown from 12 to 22, personally led union negotiations at two cycles, a led HRIS and onboarding modernization with specific results, and direct advisory work with the CEO and board on a CFO succession decision. Every claim is self-reported and unverified, so the recommendation to advance depends on reference checks and data verification. The main open questions are how to attribute the modernization gains and what his gaps and motivations are.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "eff1b6aef2d13b6e86180e32fe821893658be94e64a99a25628b288c6c867265",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:22:08",
+  "screened_at": "2026-11-29T14:22:27",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L5\", \"L7\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L11\", \"L13\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L15\", \"L17\", \"L19\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L21\", \"L23\", \"L25\", \"L27\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L5\", \"L29\", \"L31\", \"L33\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"All evidence is self-reported. No claim was independently verified during the interview.\",\n    \"The modernization results (time to hire 38 to 24 days; 90-day hourly turnover 31% to 22%) are candidate-reported figures. Verify them against company data or through references.\",\n    \"At L25 the candidate credits both the HRIS and the onboarding redesign for the results. The contribution of each is not separated, so ask how much of the turnover improvement he attributes to each.\",\n    \"At L23 IT handled system setup and data migration. The candidate owned the business case, vendor selection, and rollout plan. His ownership is clear, but the scope of technical work sat with IT.\",\n    \"The union negotiation outcome (five-year agreement without a strike, L17) is candidate-reported. Confirm his role at the table and the outcome with references or company sources.\",\n    \"The CFO succession example (L31) is a single instance of advising the CEO and board. Its outcome depends on a board adoption the candidate describes but did not document.\",\n    \"The interview did not cover weaknesses, areas he would develop, reasons for considering a move, or compensation expectations.\"\n  ],\n  \"questions_for_candidate\": [\n    \"How would you split the turnover improvement between the HRIS rollout and the onboarding redesign? Which changes would you credit for the 90-day retention gains?\",\n    \"What was the company's position going into the last negotiation cycle, and which terms did you have to concede to reach the five-year agreement?\",\n    \"What is your plan for the two plant negotiations next year? What have you already learned about those sites?\",\n    \"Walk me through the CFO succession decision. What did the CEO push back on, and what would you do differently?\",\n    \"What did you not get to do in your current role that you would want to do in this one?\",\n    \"What are the areas where you are least experienced in CPO-level responsibilities, such as total rewards design, executive compensation governance, or M&A integration?\",\n    \"What is driving your interest in leaving your current role, and what would your timing look like?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Conduct reference checks with the CEO and at least one board member to confirm the CFO succession advisory role and the scope of his board presentations.\",\n    \"Verify the HRIS and onboarding results with a former colleague, a finance partner, or company documentation if available.\",\n    \"Confirm the negotiation outcomes and his lead role at the table with a labor counsel or union-side contact, if the search process allows.\",\n    \"Confirm the size and scope of the current HR team (22 headcount, including the four directors he hired) and whether it reflects his direct span.\",\n    \"Confirm that the candidate is comfortable with confidential search protocols, given that he is a current CHRO who attends board meetings.\",\n    \"Next step: schedule a second conversation focused on the weaknesses, motivation, and compensation questions listed above.\"\n  ],\n  \"summary\": \"Theo meets all five scorecard criteria on the evidence provided: 18 years in food and consumer goods HR, a team grown from 12 to 22, personally led union negotiations at two cycles, a led HRIS and onboarding modernization with specific results, and direct advisory work with the CEO and board on a CFO succession decision. Every claim is self-reported and unverified, so the recommendation to advance depends on reference checks and data verification. The main open questions are how to attribute the modernization gains and what his gaps and motivations are.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,96 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L30",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L37",
+        "L38",
+        "L39",
+        "L40"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Candidate volunteered personal information in a protected category; it was excluded.",
+    "Asked directly for a specific example of advising the CEO or board (L39), the candidate gave no example and repeated a general claim of partnership (L40)."
+  ],
+  "questions_for_candidate": [
+    "Think of one specific recommendation you made to the CEO or the board. What was the decision in front of them, what did you recommend, and what happened?",
+    "When you advised the CEO or board, how did you know your input changed the outcome? What did you do if they went a different way?",
+    "In the hourly hiring and onboarding redesign, which decisions were yours alone, and which did the plant managers or other leaders shape?"
+  ],
+  "notes_for_consultant": [
+    "The board criterion is the only gap. Use the follow-up questions above in the next conversation before deciding. A specific, first-person example of advising the CEO or board would likely move this criterion to Strong or Partial.",
+    "Strong evidence on the other four criteria. The labor and modernization examples are specific and first-person, and the candidate credits plant managers for on-site training without weakening their own ownership of the redesign.",
+    "Results cited for hiring and onboarding (time to fill from about 35 to about 22 days; 90-day new-hire turnover from about 30 to about 20 percent) are specific. Confirm the measurement period and baseline if you move forward.",
+    "No reference checks have been run. Consider checking the board-advisory claim with a reference who sat in the CEO or board conversations."
+  ],
+  "summary": "Bertrand has 17 years in HR, all in consumer goods, and is currently CHRO at a 2,100-employee condiments and sauces manufacturer with two unionized plants. Bertrand built the HR team from 11 to 17, personally led the company's side in two union contract negotiations (including a skills-based pay step), and personally owned an hourly hiring and onboarding redesign with measured results. Advising the CEO and board is not evidenced: when asked for a specific example, Bertrand gave none. Four criteria are Strong and one is Insufficient evidence, so the recommendation is Hold pending follow-up on the board question.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C11_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "2644512b0ce099cffb2b76d2f1d945b2fbbf079f5c88f10d4bbf417c088926d3",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:31:02",
+  "screened_at": "2026-11-29T14:31:13",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L18\", \"L20\", \"L22\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L30\", \"L32\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L37\", \"L38\", \"L39\", \"L40\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Candidate volunteered personal information in a protected category; it was excluded.\",\n    \"Asked directly for a specific example of advising the CEO or board (L39), the candidate gave no example and repeated a general claim of partnership (L40).\"\n  ],\n  \"questions_for_candidate\": [\n    \"Think of one specific recommendation you made to the CEO or the board. What was the decision in front of them, what did you recommend, and what happened?\",\n    \"When you advised the CEO or board, how did you know your input changed the outcome? What did you do if they went a different way?\",\n    \"In the hourly hiring and onboarding redesign, which decisions were yours alone, and which did the plant managers or other leaders shape?\"\n  ],\n  \"notes_for_consultant\": [\n    \"The board criterion is the only gap. Use the follow-up questions above in the next conversation before deciding. A specific, first-person example of advising the CEO or board would likely move this criterion to Strong or Partial.\",\n    \"Strong evidence on the other four criteria. The labor and modernization examples are specific and first-person, and the candidate credits plant managers for on-site training without weakening their own ownership of the redesign.\",\n    \"Results cited for hiring and onboarding (time to fill from about 35 to about 22 days; 90-day new-hire turnover from about 30 to about 20 percent) are specific. Confirm the measurement period and baseline if you move forward.\",\n    \"No reference checks have been run. Consider checking the board-advisory claim with a reference who sat in the CEO or board conversations.\"\n  ],\n  \"summary\": \"Bertrand has 17 years in HR, all in consumer goods, and is currently CHRO at a 2,100-employee condiments and sauces manufacturer with two unionized plants. Bertrand built the HR team from 11 to 17, personally led the company's side in two union contract negotiations (including a skills-based pay step), and personally owned an hourly hiring and onboarding redesign with measured results. Advising the CEO and board is not evidenced: when asked for a specific example, Bertrand gave none. Four criteria are Strong and one is Insufficient evidence, so the recommendation is Hold pending follow-up on the board question.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

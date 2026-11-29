@@ -1,0 +1,105 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Partial",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L30",
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26",
+        "L28"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The candidate confirmed the team size (14) but did not say whether he built the team. When asked directly how many of the 14 he hired and how many have left in the last two years, he declined to give numbers (L11-L14).",
+    "Labor relations is a stated priority for the client's union contract negotiations next year. When asked directly whether he has personally led or sat at the table for a contract negotiation, he did not answer the question and redirected to relationship-building (L33-L34).",
+    "The candidate's answers to the team-building and labor questions were evasive. Both were direct, specific questions, and his responses did not include concrete facts.",
+    "The modernization results are quantified (payroll corrections down about half; new-manager first-year turnover from about 30% to about 18%), but the baselines and measurement definitions were not described (L20).",
+    "The candidate clarified that IT ran the data migration and that his role was the business case, design decisions, rollout, and change readiness (L22). This is a credible and appropriately bounded ownership claim."
+  ],
+  "questions_for_candidate": [
+    "Of the 14 people on your HR team, how many did you hire personally, and how many have left in the last two years? What were the reasons for those departures?",
+    "Have you personally led or participated in a union contract negotiation? If so, describe the bargaining unit, your role (lead spokesperson, subject-matter advisor, or other), the key issues, and the outcome.",
+    "Have you handled grievances, arbitration, or strike-readiness planning at a unionized site? Describe what you owned and the results.",
+    "How do you define 'first-year manager turnover' in the onboarding results, and what was the baseline period and population?",
+    "Walk me through the warehouse supervisor retention plan from your board presentation: what was the funding amount, what did it cost to deliver, and what results did you track afterward?",
+    "How would you approach the upcoming contract negotiations at the two union plants in your first 90 days?"
+  ],
+  "notes_for_consultant": [
+    "Conduct reference checks with former direct reports and peers on team composition, hiring, and turnover on his team.",
+    "Verify his labor relations experience through reference calls with plant leadership, the CEO, or union-side contacts at his current company, if the candidate permits. Ask specifically whether he sat at the table for any contract negotiation.",
+    "Request the HR org chart and headcount history for his current team, including hire dates and departures, to clarify the 'built and led' claim.",
+    "Confirm the modernization results with the CFO or payroll leadership: baseline data, measurement method, and his ownership versus IT's contribution.",
+    "Confirm the board funding decision on the warehouse supervisor retention plan with the CEO or a board member if possible.",
+    "If the candidate advances, prioritize the labor relations assessment before any offer, given the client's negotiations next year.",
+    "Remember to keep the search confidential when making reference calls."
+  ],
+  "summary": "Mateo is a credible HR leader with strong consumer goods experience, a well-owned and quantified modernization effort, and concrete board-level advisory work on a retention plan. The team-building and labor relations criteria are not evidenced. He confirmed a team of 14 but did not say whether he built it or describe its turnover, and he did not answer directly whether he has led or sat at the table for a union contract negotiation, despite both plants being unionized and the client facing negotiations next year. Recommendation: Hold. Advance only if reference checks or follow-up questions establish concrete team-building and labor negotiation experience.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "0ec5acdbb9dd84f770e65d8f3e0db1f48e8286c477f43991efb6e468f531e64c",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:25:24",
+  "screened_at": "2026-11-29T14:25:38",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L30\", \"L32\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\", \"L28\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The candidate confirmed the team size (14) but did not say whether he built the team. When asked directly how many of the 14 he hired and how many have left in the last two years, he declined to give numbers (L11-L14).\",\n    \"Labor relations is a stated priority for the client's union contract negotiations next year. When asked directly whether he has personally led or sat at the table for a contract negotiation, he did not answer the question and redirected to relationship-building (L33-L34).\",\n    \"The candidate's answers to the team-building and labor questions were evasive. Both were direct, specific questions, and his responses did not include concrete facts.\",\n    \"The modernization results are quantified (payroll corrections down about half; new-manager first-year turnover from about 30% to about 18%), but the baselines and measurement definitions were not described (L20).\",\n    \"The candidate clarified that IT ran the data migration and that his role was the business case, design decisions, rollout, and change readiness (L22). This is a credible and appropriately bounded ownership claim.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Of the 14 people on your HR team, how many did you hire personally, and how many have left in the last two years? What were the reasons for those departures?\",\n    \"Have you personally led or participated in a union contract negotiation? If so, describe the bargaining unit, your role (lead spokesperson, subject-matter advisor, or other), the key issues, and the outcome.\",\n    \"Have you handled grievances, arbitration, or strike-readiness planning at a unionized site? Describe what you owned and the results.\",\n    \"How do you define 'first-year manager turnover' in the onboarding results, and what was the baseline period and population?\",\n    \"Walk me through the warehouse supervisor retention plan from your board presentation: what was the funding amount, what did it cost to deliver, and what results did you track afterward?\",\n    \"How would you approach the upcoming contract negotiations at the two union plants in your first 90 days?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Conduct reference checks with former direct reports and peers on team composition, hiring, and turnover on his team.\",\n    \"Verify his labor relations experience through reference calls with plant leadership, the CEO, or union-side contacts at his current company, if the candidate permits. Ask specifically whether he sat at the table for any contract negotiation.\",\n    \"Request the HR org chart and headcount history for his current team, including hire dates and departures, to clarify the 'built and led' claim.\",\n    \"Confirm the modernization results with the CFO or payroll leadership: baseline data, measurement method, and his ownership versus IT's contribution.\",\n    \"Confirm the board funding decision on the warehouse supervisor retention plan with the CEO or a board member if possible.\",\n    \"If the candidate advances, prioritize the labor relations assessment before any offer, given the client's negotiations next year.\",\n    \"Remember to keep the search confidential when making reference calls.\"\n  ],\n  \"summary\": \"Mateo is a credible HR leader with strong consumer goods experience, a well-owned and quantified modernization effort, and concrete board-level advisory work on a retention plan. The team-building and labor relations criteria are not evidenced. He confirmed a team of 14 but did not say whether he built it or describe its turnover, and he did not answer directly whether he has led or sat at the table for a union contract negotiation, despite both plants being unionized and the client facing negotiations next year. Recommendation: Hold. Advance only if reference checks or follow-up questions establish concrete team-building and labor negotiation experience.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

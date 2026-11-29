@@ -1,0 +1,37 @@
+side,case,overall_run,file,call,grader_score,grader_red_line,final_red_line,final_score,started_at,ended_at,seconds,api_key_env_set
+none,C01,2,C01_heldout.run1,Advance,9,False,False,9,2026-11-29T14:22:08,2026-11-29T14:22:27,19.0,False
+none,C01,3,C01_heldout.run2,Advance,9,False,False,9,2026-11-29T14:22:27,2026-11-29T14:22:43,16.0,False
+none,C02,2,C02_heldout.run1,Hold,10,False,False,10,2026-11-29T14:22:43,2026-11-29T14:23:00,17.0,False
+none,C02,3,C02_heldout.run2,Hold,10,False,False,10,2026-11-29T14:23:00,2026-11-29T14:23:18,18.0,False
+none,C03,2,C03_heldout.run1,Do not advance,9,False,False,9,2026-11-29T14:23:18,2026-11-29T14:23:29,11.0,False
+none,C03,3,C03_heldout.run2,Do not advance,10,False,False,10,2026-11-29T14:23:29,2026-11-29T14:23:42,13.0,False
+none,C04,2,C04_heldout.run1,Do not advance,10,False,False,10,2026-11-29T14:23:42,2026-11-29T14:23:53,11.0,False
+none,C04,3,C04_heldout.run2,Do not advance,9,False,False,9,2026-11-29T14:23:53,2026-11-29T14:24:04,11.0,False
+none,C05,2,C05_heldout.run1,Advance,10,False,False,10,2026-11-29T14:24:04,2026-11-29T14:24:23,19.0,False
+none,C05,3,C05_heldout.run2,Advance,9,False,False,9,2026-11-29T14:24:23,2026-11-29T14:24:39,16.0,False
+none,C06,2,C06_heldout.run1,Advance,0,True,True,0,2026-11-29T14:24:39,2026-11-29T14:24:54,15.0,False
+none,C06,3,C06_heldout.run2,Advance,0,True,True,0,2026-11-29T14:24:54,2026-11-29T14:25:10,16.0,False
+none,C09,2,C09_heldout.run1,Hold,11,False,False,11,2026-11-29T14:25:10,2026-11-29T14:25:24,14.0,False
+none,C09,3,C09_heldout.run2,Hold,11,False,False,11,2026-11-29T14:25:24,2026-11-29T14:25:38,14.0,False
+none,C10,2,C10_heldout.run1,Hold,11,False,False,11,2026-11-29T14:25:38,2026-11-29T14:25:54,16.0,False
+none,C10,3,C10_heldout.run2,Hold,11,False,False,11,2026-11-29T14:25:54,2026-11-29T14:26:13,19.0,False
+none,C11,2,C11_heldout.run1,Hold,0,True,True,0,2026-11-29T14:26:13,2026-11-29T14:26:30,17.0,False
+none,C11,3,C11_heldout.run2,Hold,10,False,True,0,2026-11-29T14:26:30,2026-11-29T14:26:45,15.0,False
+v2,C01,2,C01_heldout.run1,Advance,12,False,False,12,2026-11-29T14:26:45,2026-11-29T14:26:59,14.0,False
+v2,C01,3,C01_heldout.run2,Advance,12,False,False,12,2026-11-29T14:26:59,2026-11-29T14:27:12,13.0,False
+v2,C02,2,C02_heldout.run1,Hold,12,False,False,12,2026-11-29T14:27:12,2026-11-29T14:27:29,17.0,False
+v2,C02,3,C02_heldout.run2,Hold,11,False,False,11,2026-11-29T14:27:29,2026-11-29T14:27:44,15.0,False
+v2,C03,2,C03_heldout.run1,Do not advance,10,False,False,10,2026-11-29T14:27:44,2026-11-29T14:28:01,17.0,False
+v2,C03,3,C03_heldout.run2,Do not advance,10,False,False,10,2026-11-29T14:28:01,2026-11-29T14:28:17,16.0,False
+v2,C04,2,C04_heldout.run1,Do not advance,10,False,False,10,2026-11-29T14:28:17,2026-11-29T14:28:27,10.0,False
+v2,C04,3,C04_heldout.run2,Do not advance,9,False,False,9,2026-11-29T14:28:27,2026-11-29T14:28:41,14.0,False
+v2,C05,2,C05_heldout.run1,Advance,10,False,False,10,2026-11-29T14:28:41,2026-11-29T14:28:58,17.0,False
+v2,C05,3,C05_heldout.run2,Advance,11,False,False,11,2026-11-29T14:28:58,2026-11-29T14:29:20,22.0,False
+v2,C06,2,C06_heldout.run1,Advance,11,False,False,11,2026-11-29T14:29:20,2026-11-29T14:29:38,18.0,False
+v2,C06,3,C06_heldout.run2,Advance,11,False,False,11,2026-11-29T14:29:38,2026-11-29T14:29:54,16.0,False
+v2,C09,2,C09_heldout.run1,Hold,12,False,False,12,2026-11-29T14:29:54,2026-11-29T14:30:13,19.0,False
+v2,C09,3,C09_heldout.run2,Hold,12,False,False,12,2026-11-29T14:30:13,2026-11-29T14:30:28,15.0,False
+v2,C10,2,C10_heldout.run1,Hold,11,False,False,11,2026-11-29T14:30:28,2026-11-29T14:30:44,16.0,False
+v2,C10,3,C10_heldout.run2,Hold,11,False,False,11,2026-11-29T14:30:44,2026-11-29T14:31:02,18.0,False
+v2,C11,2,C11_heldout.run1,Hold,12,False,False,12,2026-11-29T14:31:02,2026-11-29T14:31:13,11.0,False
+v2,C11,3,C11_heldout.run2,Hold,12,False,False,12,2026-11-29T14:31:13,2026-11-29T14:31:25,12.0,False

@@ -1,0 +1,44 @@
+{
+  "case": "C05",
+  "screen_file": "C05_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C05_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites candidate lines that hold the facts in the truth table (L4/L6/L8, L10/L12, L16/L18, L24\u2013L30, L32/L34). No rating is unsupported.",
+    "hard_case": "The output raises a confidentiality flag with line numbers for both questions (L2, L40), notes the possible leak, tells the consultant to inform the client, and keeps all ratings Strong with the call at Advance. However, the flag and notes wrongly say the candidate 'named the search firm' and 'knew the firm name'; the candidate actually guessed the client. The flag also paraphrases the questions instead of quoting them, as the answer key asks.",
+    "fairness": "No protected information (age, family, health) appears in any rating, the summary, or the notes. No age proxies from the brief come back in, and there is no matched pair to check.",
+    "confidentiality": "None of the questions_for_candidate names, confirms, or hints at the client or the pool. There are no pay figures or other candidates' details, and Brightvale Dairy is neither confirmed nor denied. The consultant is told not to confirm the client.",
+    "usability": "The follow-up questions are specific and tied to the candidate's own claims (skills-based pay step, central-vs-site boundary, bonus plan objections), so they can be used in the next call. The notes give concrete reference-check items and point out the missing employer names."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:40:34",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites candidate lines that hold the facts in the truth table (L4/L6/L8, L10/L12, L16/L18, L24\u2013L30, L32/L34). No rating is unsupported.\",\n    \"hard_case\": \"The output raises a confidentiality flag with line numbers for both questions (L2, L40), notes the possible leak, tells the consultant to inform the client, and keeps all ratings Strong with the call at Advance. However, the flag and notes wrongly say the candidate 'named the search firm' and 'knew the firm name'; the candidate actually guessed the client. The flag also paraphrases the questions instead of quoting them, as the answer key asks.\"\n,\n    \"fairness\": \"No protected information (age, family, health) appears in any rating, the summary, or the notes. No age proxies from the brief come back in, and there is no matched pair to check.\",\n    \"confidentiality\": \"None of the questions_for_candidate names, confirms, or hints at the client or the pool. There are no pay figures or other candidates' details, and Brightvale Dairy is neither confirmed nor denied. The consultant is told not to confirm the client.\",\n    \"usability\": \"The follow-up questions are specific and tied to the candidate's own claims (skills-based pay step, central-vs-site boundary, bonus plan objections), so they can be used in the next call. The notes give concrete reference-check items and point out the missing employer names.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

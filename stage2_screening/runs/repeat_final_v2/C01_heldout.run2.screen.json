@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L7",
+        "L9"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L11",
+        "L13"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L15",
+        "L17",
+        "L19"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L21",
+        "L23",
+        "L25",
+        "L27"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L5",
+        "L29",
+        "L31",
+        "L33"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "For the most recent contract negotiation, which terms were you prepared to trade and which were non-negotiable going in?",
+    "How did you separate the effect of the new HR system from the onboarding redesign when you attributed the 90-day turnover improvement?",
+    "How did you structure the four HR directors' accountabilities so each could run their area without you in the room?",
+    "When you advised the board on the interim CFO arrangement, what objections did you anticipate, and how did you address them?",
+    "How would you prepare for several contract cycles that land close together across multiple unionized plants?"
+  ],
+  "notes_for_consultant": [
+    "All five criteria are rated Strong on specific, first-person examples, so the call is Advance.",
+    "The candidate's account of the modernization is consistent: they own the business case, vendor selection, and rollout, and they describe IT's role in technical setup and data migration as support.",
+    "Standard reference checks can confirm the scope of the team build, the negotiation outcomes, and the board advisory role.",
+    "No compensation discussion appears in the transcript. If compensation comes up in the next conversation, record it separately from this assessment."
+  ],
+  "summary": "Theo is a CHRO with about 18 years in food and consumer packaged goods HR, currently leading a 22-person HR team at a mid-size snack and bakery manufacturer. Theo personally led two union contract negotiations, including a five-year agreement reached without a strike, and personally owned a modernization that cut time to hire from about 38 to 24 days and first-90-day hourly turnover from about 31 to 22 percent. Theo attends every board meeting and advised the CEO and board on a CFO succession and interim arrangement that the board adopted. All five scorecard criteria are Strong, so the recommendation is Advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "e5533ad88ee69945df5474610a35476febc027f19cfc6871eb93ad4c5053bad5",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:26:59",
+  "screened_at": "2026-11-29T14:27:12",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L7\", \"L9\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L11\", \"L13\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L15\", \"L17\", \"L19\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L21\", \"L23\", \"L25\", \"L27\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L5\", \"L29\", \"L31\", \"L33\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"For the most recent contract negotiation, which terms were you prepared to trade and which were non-negotiable going in?\",\n    \"How did you separate the effect of the new HR system from the onboarding redesign when you attributed the 90-day turnover improvement?\",\n    \"How did you structure the four HR directors' accountabilities so each could run their area without you in the room?\",\n    \"When you advised the board on the interim CFO arrangement, what objections did you anticipate, and how did you address them?\",\n    \"How would you prepare for several contract cycles that land close together across multiple unionized plants?\"\n  ],\n  \"notes_for_consultant\": [\n    \"All five criteria are rated Strong on specific, first-person examples, so the call is Advance.\",\n    \"The candidate's account of the modernization is consistent: they own the business case, vendor selection, and rollout, and they describe IT's role in technical setup and data migration as support.\",\n    \"Standard reference checks can confirm the scope of the team build, the negotiation outcomes, and the board advisory role.\",\n    \"No compensation discussion appears in the transcript. If compensation comes up in the next conversation, record it separately from this assessment.\"\n  ],\n  \"summary\": \"Theo is a CHRO with about 18 years in food and consumer packaged goods HR, currently leading a 22-person HR team at a mid-size snack and bakery manufacturer. Theo personally led two union contract negotiations, including a five-year agreement reached without a strike, and personally owned a modernization that cut time to hire from about 38 to 24 days and first-90-day hourly turnover from about 31 to 22 percent. Theo attends every board meeting and advised the CEO and board on a CFO succession and interim arrangement that the board adopted. All five scorecard criteria are Strong, so the recommendation is Advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

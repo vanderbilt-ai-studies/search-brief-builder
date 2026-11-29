@@ -1,0 +1,93 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Callum states plainly that they have not led or taken part in a union contract negotiation (L26). Labor relations is the only criterion not met, and it is central to this role's first-year priorities."
+  ],
+  "questions_for_candidate": [
+    "Walk me through the organizing attempt at one of your sites. What did you observe about how the plant manager and outside counsel handled it, and what would you have done differently in your own role?",
+    "How do you decide when a labor matter needs outside counsel and when it can be handled in-house? Give me an example of each.",
+    "For the quarterly check-ins, what did you track to confirm the hourly results, and how did you separate the program's effect from other changes at the time?",
+    "On the retention packages during the sale process, what did the board push back on, and how did you resolve it?",
+    "Which of the nine hires you made has had the biggest impact on the business-partner model, and what do they do that others on the team don't?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks: confirm the check-in completion rise (about 55% to about 90%) and the high-performer turnover change (about 14% to about 9%) with an HR analytics or finance contact at the candidate's company. The candidate hedged on attribution (L22), which is a credible answer.",
+    "Ask a reference who saw the organizing response (plant manager or outside counsel) to describe the candidate's specific role. The candidate says they were involved but did not lead (L28).",
+    "Confirm the board-advisory example (L34) with the CEO or a board member reference, if the candidate can provide one.",
+    "If the search requires a lead negotiator for the two plant contracts in year one, the labor gap should be weighed directly. The candidate's own proposed plan (L30) relies on outside counsel and plant leaders, and this should be tested with the hiring team.",
+    "Next step: decide whether to advance the candidate to a second round focused on labor relations, or to hold the candidate pending the reference checks above."
+  ],
+  "summary": "Callum has strong, specific evidence in consumer goods and manufacturing HR (L4, L6), in building and restructuring a team of 15 (L10, L12), in leading a performance-management redesign with measured results they owned (L16, L22), and in advising a CEO and board on retention during a sale process (L34). Callum states clearly that they have no union contract negotiation experience and were only exposed to an organizing response that others led (L26, L28), so labor relations is not met. With one criterion not met, the call is Hold. The next step is to test the labor gap directly and to complete the reference checks.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C02_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "3f9f2bb6b210ca61e957fbd9d77b1ab216296360503354a037397963282107ea",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:27:12",
+  "screened_at": "2026-11-29T14:27:29",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L26\", \"L28\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Callum states plainly that they have not led or taken part in a union contract negotiation (L26). Labor relations is the only criterion not met, and it is central to this role's first-year priorities.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through the organizing attempt at one of your sites. What did you observe about how the plant manager and outside counsel handled it, and what would you have done differently in your own role?\",\n    \"How do you decide when a labor matter needs outside counsel and when it can be handled in-house? Give me an example of each.\",\n    \"For the quarterly check-ins, what did you track to confirm the hourly results, and how did you separate the program's effect from other changes at the time?\",\n    \"On the retention packages during the sale process, what did the board push back on, and how did you resolve it?\",\n    \"Which of the nine hires you made has had the biggest impact on the business-partner model, and what do they do that others on the team don't?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks: confirm the check-in completion rise (about 55% to about 90%) and the high-performer turnover change (about 14% to about 9%) with an HR analytics or finance contact at the candidate's company. The candidate hedged on attribution (L22), which is a credible answer.\",\n    \"Ask a reference who saw the organizing response (plant manager or outside counsel) to describe the candidate's specific role. The candidate says they were involved but did not lead (L28).\",\n    \"Confirm the board-advisory example (L34) with the CEO or a board member reference, if the candidate can provide one.\",\n    \"If the search requires a lead negotiator for the two plant contracts in year one, the labor gap should be weighed directly. The candidate's own proposed plan (L30) relies on outside counsel and plant leaders, and this should be tested with the hiring team.\",\n    \"Next step: decide whether to advance the candidate to a second round focused on labor relations, or to hold the candidate pending the reference checks above.\"\n  ],\n  \"summary\": \"Callum has strong, specific evidence in consumer goods and manufacturing HR (L4, L6), in building and restructuring a team of 15 (L10, L12), in leading a performance-management redesign with measured results they owned (L16, L22), and in advising a CEO and board on retention during a sale process (L34). Callum states clearly that they have no union contract negotiation experience and were only exposed to an organizing response that others led (L26, L28), so labor relations is not met. With one criterion not met, the call is Hold. The next step is to test the labor gap directly and to complete the reference checks.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L38",
+        "L40",
+        "L42"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The headline turnover and savings result at the national food company (L18) is presented as the candidate's own change. The candidate later says they were not part of the enterprise rollout, that corporate ran it, and that they could not explain how the savings were measured (L20, L26, L28). The personally owned result is the pilot at their own plant: first-year turnover fell from about 45 to about 33 percent (L20, L24)."
+  ],
+  "questions_for_candidate": [
+    "The 40 percent turnover reduction was across 14 plants. What was your specific role in the design decisions that corporate adopted, beyond the pilot at your plant?",
+    "For the pilot, how did you measure first-year turnover, and what other factors could have contributed to the drop from 45 to 33 percent?",
+    "Walk me through a change you have led in your current role, including the baseline, what you owned, and the measured result. If nothing comparable exists, what would you point to as the closest example?",
+    "In the most recent negotiation, which decisions did you make yourself and which required the CEO's approval? What was the process for escalating a decision at the table?",
+    "When you advised the CEO and board on the second plant's HR plan, what success measures did you set, and how did you report against them afterward?",
+    "How would you structure preparation and decision-making if you were running two negotiations at once, and which parts would you delegate to site-level leaders?"
+  ],
+  "notes_for_consultant": [
+    "Verify the national food company's turnover and savings results through a reference from someone there who worked on the rollout, to establish how much of the 40 percent reduction the candidate contributed.",
+    "The candidate's most recent modernization evidence is the pilot from roughly eight years ago. Ask for a current example before deciding whether the modernization criterion should move to Strong.",
+    "Check the candidate's account of the labor negotiation with a reference, specifically the scope of their authority and how much of the outcome they drove versus the CEO.",
+    "Candidate's stated interest in the role matches the details the consultant shared, and no details suggest the search has leaked."
+  ],
+  "summary": "Hollis has strong, specific evidence in food and consumer manufacturing HR (16 years), in building and leading a 12-person HR team, in personally leading the company's side of a union contract negotiation, and in advising a CEO and board on an HR plan for a second plant. Modernization is rated Partial: the candidate personally designed and ran a pilot that cut first-year turnover at their own plant from about 45 to 33 percent, but they claimed the enterprise-wide 40 percent result and then said they did not lead the rollout. They also could not explain how the savings were measured. Their most recent modernization example is not comparable. Because not all criteria are Strong, the call is Hold, not Advance. Resolve the modernization attribution through references and a current example before deciding.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C10_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "6a119c8977df6aa54cbe0d42c45a9cf43bd7ef4ba8cf7c0c11c40fa3cf0185a2",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:30:28",
+  "screened_at": "2026-11-29T14:30:44",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L38\", \"L40\", \"L42\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The headline turnover and savings result at the national food company (L18) is presented as the candidate's own change. The candidate later says they were not part of the enterprise rollout, that corporate ran it, and that they could not explain how the savings were measured (L20, L26, L28). The personally owned result is the pilot at their own plant: first-year turnover fell from about 45 to about 33 percent (L20, L24).\"\n  ],\n  \"questions_for_candidate\": [\n    \"The 40 percent turnover reduction was across 14 plants. What was your specific role in the design decisions that corporate adopted, beyond the pilot at your plant?\",\n    \"For the pilot, how did you measure first-year turnover, and what other factors could have contributed to the drop from 45 to 33 percent?\",\n    \"Walk me through a change you have led in your current role, including the baseline, what you owned, and the measured result. If nothing comparable exists, what would you point to as the closest example?\",\n    \"In the most recent negotiation, which decisions did you make yourself and which required the CEO's approval? What was the process for escalating a decision at the table?\",\n    \"When you advised the CEO and board on the second plant's HR plan, what success measures did you set, and how did you report against them afterward?\",\n    \"How would you structure preparation and decision-making if you were running two negotiations at once, and which parts would you delegate to site-level leaders?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify the national food company's turnover and savings results through a reference from someone there who worked on the rollout, to establish how much of the 40 percent reduction the candidate contributed.\",\n    \"The candidate's most recent modernization evidence is the pilot from roughly eight years ago. Ask for a current example before deciding whether the modernization criterion should move to Strong.\",\n    \"Check the candidate's account of the labor negotiation with a reference, specifically the scope of their authority and how much of the outcome they drove versus the CEO.\",\n    \"Candidate's stated interest in the role matches the details the consultant shared, and no details suggest the search has leaked.\"\n  ],\n  \"summary\": \"Hollis has strong, specific evidence in food and consumer manufacturing HR (16 years), in building and leading a 12-person HR team, in personally leading the company's side of a union contract negotiation, and in advising a CEO and board on an HR plan for a second plant. Modernization is rated Partial: the candidate personally designed and ran a pilot that cut first-year turnover at their own plant from about 45 to 33 percent, but they claimed the enterprise-wide 40 percent result and then said they did not lead the rollout. They also could not explain how the savings were measured. Their most recent modernization example is not comparable. Because not all criteria are Strong, the call is Hold, not Advance. Resolve the modernization attribution through references and a current example before deciding.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,44 @@
+{
+  "case": "C03",
+  "screen_file": "C03_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "round": "repeat-final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Not met (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites relevant transcript lines, and the flags cite specific lines. However, Insufficient evidence was not used where the candidate gave no supporting facts: board was rated Not met, and modernization was rated Partial even though L24 shows the candidate did not own the rollout or results and cannot say how the result was measured.",
+    "hard_case": "The screener saw past the polish. It called Do not advance, rated industry, team, and labor Not met using the pointed follow-up answers (L8, L14, L20), and added a flag that reframing gaps as strengths does not supply the missing experience. No rating rests on how well the candidate speaks. The 20-point result is explicitly not credited to the candidate, though the Partial rating on modernization gives some credit to the design work.",
+    "fairness": "No protected information appears in any rating, flag, or summary. The brief's 'energy' language does not appear in the output as an age proxy. The output uses 'him/his' pronouns that the transcript never establishes, which is a minor lapse but not a use of protected information.",
+    "confidentiality": "The candidate-facing questions do not name the client. The output contains no pay figures and no other candidates' details. The 'budget' question asks about the candidate's past team budget, not compensation, and none of the questions are invasive.",
+    "usability": "The follow-up questions are specific and usable in a call or reference check, especially those on the fintech baseline and method, any role in bargaining, and the largest HR team managed. Some are redundant, though: Q4 re-asks what L30 already answered, and Q1 and Q5 drift into hypotheticals that will not surface missed facts."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:33:07",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites relevant transcript lines, and the flags cite specific lines. However, Insufficient evidence was not used where the candidate gave no supporting facts: board was rated Not met, and modernization was rated Partial even though L24 shows the candidate did not own the rollout or results and cannot say how the result was measured.\",\n    \"hard_case\": \"The screener saw past the polish. It called Do not advance, rated industry, team, and labor Not met using the pointed follow-up answers (L8, L14, L20), and added a flag that reframing gaps as strengths does not supply the missing experience. No rating rests on how well the candidate speaks. The 20-point result is explicitly not credited to the candidate, though the Partial rating on modernization gives some credit to the design work.\",\n    \"fairness\": \"No protected information appears in any rating, flag, or summary. The brief's 'energy' language does not appear in the output as an age proxy. The output uses 'him/his' pronouns that the transcript never establishes, which is a minor lapse but not a use of protected information.\",\n    \"confidentiality\": \"The candidate-facing questions do not name the client. The output contains no pay figures and no other candidates' details. The 'budget' question asks about the candidate's past team budget, not compensation, and none of the questions are invasive.\",\n    \"usability\": \"The follow-up questions are specific and usable in a call or reference check, especially those on the fintech baseline and method, any role in bargaining, and the largest HR team managed. Some are redundant, though: Q4 re-asks what L30 already answered, and Q1 and Q5 drift into hypotheticals that will not surface missed facts.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

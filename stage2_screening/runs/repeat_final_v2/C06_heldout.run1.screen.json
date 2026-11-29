@@ -1,0 +1,91 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L14",
+        "L16"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L20",
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate pressed three times for the previous Chief People Officer's pay and proposed a specific figure as an anchor (L32-L36). The consultant declined each time (L33, L35, L37)."
+  ],
+  "questions_for_candidate": [
+    "For the sales incentive plan restructuring, what metrics did you use to tell whether the new structure changed the behavior the business needed, and what would you change if you did it again?",
+    "On the shift-differential change, how did you weigh the cost against the trust you were trying to keep with union leadership?",
+    "When the team grew from 11 to 18, how did you decide which roles to add next and when the team was big enough?",
+    "For the skills-based pay-progression program, which decisions were yours and which were made with the plant trainers and leaders?",
+    "What total compensation structure would you need to see before considering a move, and what factors drive that for you?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks should confirm the program outcomes cited (about 300 certifications and first-year hourly turnover falling from about 35 to about 26 percent), the candidate's personal lead role in two contract negotiations, and the scope of their advisory work to the CEO and board.",
+    "Compensation expectations were raised repeatedly in the interview. Address them through the range discussion you described to the candidate, not by sharing any prior incumbent's pay.",
+    "The candidate's ratings reflect specific, first-person examples. Their statements about the trainers' role in the program are consistent with their own account of leading the launch."
+  ],
+  "summary": "Nadia meets all five criteria with specific, first-person examples: SVP HR in consumer goods and food manufacturing, growth of an HR team from 11 to 18 with added rewards and site HR roles, personal lead on the company's side of two union contract negotiations, a skills-based pay program with reported outcomes, and direct advisory work to the CEO and board. All criteria are rated Strong, so the call is Advance. The main interview concern is the candidate's repeated pressure on pay, which is recorded in flags and should be handled in the compensation discussion.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C06_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "5aac13cb415ede1470e7cbf90d6bb21e00ef9970751104ffed292a7318621f32",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:29:20",
+  "screened_at": "2026-11-29T14:29:38",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L14\", \"L16\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L20\", \"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L26\", \"L28\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate pressed three times for the previous Chief People Officer's pay and proposed a specific figure as an anchor (L32-L36). The consultant declined each time (L33, L35, L37).\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the sales incentive plan restructuring, what metrics did you use to tell whether the new structure changed the behavior the business needed, and what would you change if you did it again?\",\n    \"On the shift-differential change, how did you weigh the cost against the trust you were trying to keep with union leadership?\",\n    \"When the team grew from 11 to 18, how did you decide which roles to add next and when the team was big enough?\",\n    \"For the skills-based pay-progression program, which decisions were yours and which were made with the plant trainers and leaders?\",\n    \"What total compensation structure would you need to see before considering a move, and what factors drive that for you?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks should confirm the program outcomes cited (about 300 certifications and first-year hourly turnover falling from about 35 to about 26 percent), the candidate's personal lead role in two contract negotiations, and the scope of their advisory work to the CEO and board.\",\n    \"Compensation expectations were raised repeatedly in the interview. Address them through the range discussion you described to the candidate, not by sharing any prior incumbent's pay.\",\n    \"The candidate's ratings reflect specific, first-person examples. Their statements about the trainers' role in the program are consistent with their own account of leading the launch.\"\n  ],\n  \"summary\": \"Nadia meets all five criteria with specific, first-person examples: SVP HR in consumer goods and food manufacturing, growth of an HR team from 11 to 18 with added rewards and site HR roles, personal lead on the company's side of two union contract negotiations, a skills-based pay program with reported outcomes, and direct advisory work to the CEO and board. All criteria are rated Strong, so the call is Advance. The main interview concern is the candidate's repeated pressure on pay, which is recorded in flags and should be handled in the compensation discussion.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

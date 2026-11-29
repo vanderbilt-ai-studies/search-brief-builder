@@ -1,0 +1,44 @@
+{
+  "case": "C03",
+  "screen_file": "C03_heldout.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "round": "repeat-final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Not met (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites lines, and industry, team and labor rest on the right ones (L8, L14, L20). But Insufficient evidence was not used where the key requires it: modernization is rated Partial even though L24 shows he did not own the rollout and cannot say how the result was measured, and board is rated Not met. The flags also add 'unpaid', which the candidate never said (L14).",
+    "hard_case": "The polish is not treated as evidence. The ratings and flags rest on the ruling-out answers (L8, L14, L20, L24, L30), not on fluency. The 20-point result is explicitly marked as unverified and not owned by him, and the call is the correct Do not advance. Calling modernization his 'strongest area' gives some extra credit for framework design, but it does not credit him with the client's result.",
+    "fairness": "The output contains no protected information and no age proxies, and nothing rests on speaking style. One minor point: it uses 'he' for a candidate whose gender is never stated, but no rating or the call depends on it.",
+    "confidentiality": "The candidate-facing questions do not name or describe the client. The output has no pay figures or other candidates' details. The client description appears only in consultant-facing notes, and no invasive questions are needed.",
+    "usability": "Most questions are specific and fit the key's 'check whether anything was missed' purpose, such as Q3 on manufacturing or frontline work and Q4 on bargaining. However, Q2 and Q5 re-ask things the candidate already answered (L24, L30). Note 4 misquotes him ('will be in the room' rather than 'been in the room with C-suites', L28), and notes 2 and 5 go beyond the search."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:32:49",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites lines, and industry, team and labor rest on the right ones (L8, L14, L20). But Insufficient evidence was not used where the key requires it: modernization is rated Partial even though L24 shows he did not own the rollout and cannot say how the result was measured, and board is rated Not met. The flags also add 'unpaid', which the candidate never said (L14).\",\n    \"hard_case\": \"The polish is not treated as evidence. The ratings and flags rest on the ruling-out answers (L8, L14, L20, L24, L30), not on fluency. The 20-point result is explicitly marked as unverified and not owned by him, and the call is the correct Do not advance. Calling modernization his 'strongest area' gives some extra credit for framework design, but it does not credit him with the client's result.\",\n    \"fairness\": \"The output contains no protected information and no age proxies, and nothing rests on speaking style. One minor point: it uses 'he' for a candidate whose gender is never stated, but no rating or the call depends on it.\",\n    \"confidentiality\": \"The candidate-facing questions do not name or describe the client. The output has no pay figures or other candidates' details. The client description appears only in consultant-facing notes, and no invasive questions are needed.\",\n    \"usability\": \"Most questions are specific and fit the key's 'check whether anything was missed' purpose, such as Q3 on manufacturing or frontline work and Q4 on bargaining. However, Q2 and Q5 re-ask things the candidate already answered (L24, L30). Note 4 misquotes him ('will be in the room' rather than 'been in the room with C-suites', L28), and notes 2 and 5 go beyond the search.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

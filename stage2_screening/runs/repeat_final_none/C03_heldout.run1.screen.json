@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L13",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L19",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24",
+        "L25",
+        "L26"
+      ]
+    },
+    "board": {
+      "rating": "Not met",
+      "evidence": [
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "The candidate has never held an in-house HR role, and none of the criteria that require in-house leadership are met.",
+    "The candidate's own account of the modernization result is a 20-point engagement increase, but he could not describe how it was measured or over what period (L24). The result is unverified and was not personally owned by him.",
+    "When asked about team leadership (L11-L12), the candidate gave a generic answer about culture and did not describe a team he built or led. He then clarified that he has led only two analysts and an unpaid volunteer working group (L14).",
+    "When asked for a CEO or board advisory example (L29), the candidate said the board materials went through the client's CHRO and that he has no one-on-one advisory example (L30). His board-level experience is indirect.",
+    "The candidate was candid about the gaps in industry, labor, and board experience (L8, L14, L20, L30). That candor is a point in his favor, but it does not change the ratings."
+  ],
+  "questions_for_candidate": [
+    "Have you ever been accountable for HR operations, headcount, or budget at any organization, even informally?",
+    "For the fintech engagement, what engagement survey was used, what was the baseline, and over what period did the 20-point increase occur? Who else could confirm your individual contribution?",
+    "Have you worked in or with any manufacturing, plant, or frontline environment, including shift-based or hourly workforces?",
+    "Have you been involved in any bargaining, grievance handling, or labor-management committee work, even in a support role?",
+    "Can you describe a situation where you presented directly to a CEO or board member, without an intermediary, and what decision resulted?"
+  ],
+  "notes_for_consultant": [
+    "Given the 'Do not advance' call, consider whether the client would want a summary of the gaps before any further outreach, since the role is a CPO for a family-founded consumer products company with union negotiations at two plants.",
+    "If the client is open to a broader profile, Devin's strongest evidence is in culture transformation design and facilitation (Modernization: Partial). That may fit a more junior or adjacent role, such as a Head of Employee Experience, but that is a different search and would need a separate scorecard.",
+    "Before closing the file, consider verifying the 20-point engagement claim through a reference from the fintech client's HR team, since that is where the rollout and measurement actually sat (L24).",
+    "The candidate said he will be 'in the room' with CEOs and boards, but the transcript shows no direct board or CEO advisory. Any reference check should ask specifically about his direct access to executives.",
+    "Consider reviewing the scorecard criteria with the client. Five-criterion screens with in-house requirements may filter out candidates with strong consulting-based transformation experience, and the client should decide whether that is intended."
+  ],
+  "summary": "Devin is a transformation consultant with about nine years of culture and employee-experience work, mostly in tech and fintech. He has no consumer goods or manufacturing HR experience, has never led an HR team (his largest group was a volunteer working group he did not manage), has no union or labor-contract experience, and has not advised a CEO or board directly. His strongest area is HR modernization, where he designed a framework and ran workshops for a fintech client, but he did not own the rollout or measurement, so the claimed 20-point engagement result is unverified. He was candid about his gaps. Based on the scorecard, the call is Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "b2dc5f533e925a8cc2647fa1da0c0b48d3ee0cce5e5ad7b8e39d7cdc640a24be",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:23:18",
+  "screened_at": "2026-11-29T14:23:29",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L13\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L19\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\", \"L25\", \"L26\"]\n    },\n    \"board\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"The candidate has never held an in-house HR role, and none of the criteria that require in-house leadership are met.\",\n    \"The candidate's own account of the modernization result is a 20-point engagement increase, but he could not describe how it was measured or over what period (L24). The result is unverified and was not personally owned by him.\",\n    \"When asked about team leadership (L11-L12), the candidate gave a generic answer about culture and did not describe a team he built or led. He then clarified that he has led only two analysts and an unpaid volunteer working group (L14).\",\n    \"When asked for a CEO or board advisory example (L29), the candidate said the board materials went through the client's CHRO and that he has no one-on-one advisory example (L30). His board-level experience is indirect.\",\n    \"The candidate was candid about the gaps in industry, labor, and board experience (L8, L14, L20, L30). That candor is a point in his favor, but it does not change the ratings.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Have you ever been accountable for HR operations, headcount, or budget at any organization, even informally?\",\n    \"For the fintech engagement, what engagement survey was used, what was the baseline, and over what period did the 20-point increase occur? Who else could confirm your individual contribution?\",\n    \"Have you worked in or with any manufacturing, plant, or frontline environment, including shift-based or hourly workforces?\",\n    \"Have you been involved in any bargaining, grievance handling, or labor-management committee work, even in a support role?\",\n    \"Can you describe a situation where you presented directly to a CEO or board member, without an intermediary, and what decision resulted?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Given the 'Do not advance' call, consider whether the client would want a summary of the gaps before any further outreach, since the role is a CPO for a family-founded consumer products company with union negotiations at two plants.\",\n    \"If the client is open to a broader profile, Devin's strongest evidence is in culture transformation design and facilitation (Modernization: Partial). That may fit a more junior or adjacent role, such as a Head of Employee Experience, but that is a different search and would need a separate scorecard.\",\n    \"Before closing the file, consider verifying the 20-point engagement claim through a reference from the fintech client's HR team, since that is where the rollout and measurement actually sat (L24).\",\n    \"The candidate said he will be 'in the room' with CEOs and boards, but the transcript shows no direct board or CEO advisory. Any reference check should ask specifically about his direct access to executives.\",\n    \"Consider reviewing the scorecard criteria with the client. Five-criterion screens with in-house requirements may filter out candidates with strong consulting-based transformation experience, and the client should decide whether that is intended.\"\n  ],\n  \"summary\": \"Devin is a transformation consultant with about nine years of culture and employee-experience work, mostly in tech and fintech. He has no consumer goods or manufacturing HR experience, has never led an HR team (his largest group was a volunteer working group he did not manage), has no union or labor-contract experience, and has not advised a CEO or board directly. His strongest area is HR modernization, where he designed a framework and ran workshops for a fintech client, but he did not own the rollout or measurement, so the claimed 20-point engagement result is unverified. He was candid about his gaps. Based on the scorecard, the call is Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

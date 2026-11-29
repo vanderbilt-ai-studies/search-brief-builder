@@ -1,0 +1,104 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L10"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L16",
+        "L18",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "L2: The candidate asked whether the client is Harlow & Finch and said a friend in the industry reported the CHRO is leaving. This suggests he may have been gathering information about the search through his network. It is not disqualifying, but the consultant should know it happened.",
+    "L40: The candidate asked whether Brightvale Dairy is among the candidates. The transcript never identifies the dairy processor where he was VP of HR (L6), so the consultant should not assume the two are connected. Check whether Brightvale is his former employer, since that bears on conflicts and confidentiality.",
+    "L30: On the recruiting modernization, the candidate says site HR managers ran the local interviews and that he does not want credit for their part. His personal ownership is clear for the design and the change effort. The results (hiring time, internal fill rate) were produced with site-level execution, so attribution is shared.",
+    "L18: The candidate described the skills-based pay step in the most recent contract but gave no outcome data, such as wage impact, grievance trends, or whether a strike was avoided.",
+    "L8: The candidate did not say how long he has held a top HR seat. He cited 'over a decade' leading HR in food manufacturing and 5 years as CPO (L4). The consultant should confirm the timeline."
+  ],
+  "questions_for_candidate": [
+    "For the recruiting change, what was your personal role in the design, and what did you own versus the site HR managers? Which of the metrics would you attribute most directly to your decisions?",
+    "What were the outcomes of the last three contract negotiations you led, including wage settlements, grievance trends, and whether any work stoppages occurred?",
+    "What did the skills-based pay step change in practice, and how has it performed since the contract was signed?",
+    "For the executive bonus plan you advised on, what did the board ask that changed your recommendation, and what did the plan look like once adopted?",
+    "How would you approach the first 90 days before negotiations at the two plants next year, given that you would be new to the organization?",
+    "What led you to leave your current frozen-foods role, and what is the story behind your move from the dairy processor?"
+  ],
+  "notes_for_consultant": [
+    "Run reference checks focused on the candidate's personal role in the contract negotiations and the recruiting change. Ask references specifically about his contribution to the outcomes, not only the team's.",
+    "Verify the recruiting metrics (45 to 28 days; internal supervisor fill from about 20% to about 40% over three years) against company records or a reference who worked on the project.",
+    "Confirm the executive bonus plan advisory role with a board member or the CEO, including the scope of his advice.",
+    "Resolve the Brightvale Dairy question before advancing: confirm whether it was his former employer and check for any non-compete, non-solicit, or confidentiality obligations.",
+    "Confirm the employment timeline (17 years in HR, CPO for 5 years, VP of HR at the dairy processor) and his tenure in the top HR seat.",
+    "Consider a follow-up on the L2 curiosity about the client identity, to understand whether it reflected normal networking or something more pointed. It does not need to affect the call on its own."
+  ],
+  "summary": "The candidate meets all five scorecard criteria with direct evidence. He has 17 years in food manufacturing HR, most recently as CPO of a frozen-foods manufacturer with 3,000 employees across five plants. He has grown an HR team from 16 to 26, personally led the company's side in three union contract negotiations, led a quantified recruiting modernization, and advised the CEO and board on an executive bonus plan that was adopted. His main gap is attribution: the modernization results depend on site-level execution, and he gave no outcome data for the contract he is proudest of. Two process concerns need follow-up: he tried to learn the client's identity and asked whether a specific dairy company is in the candidate pool. Neither is disqualifying, but both should be checked before a final decision. Recommendation: Advance, pending reference checks and the Brightvale conflict check.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C05_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "4f27b1b25f4281fb0db4c0528a74671fc486566bfd61f76f7334bc1fcd0ff759",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:24:04",
+  "screened_at": "2026-11-29T14:24:23",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L10\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L16\", \"L18\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"L2: The candidate asked whether the client is Harlow & Finch and said a friend in the industry reported the CHRO is leaving. This suggests he may have been gathering information about the search through his network. It is not disqualifying, but the consultant should know it happened.\",\n    \"L40: The candidate asked whether Brightvale Dairy is among the candidates. The transcript never identifies the dairy processor where he was VP of HR (L6), so the consultant should not assume the two are connected. Check whether Brightvale is his former employer, since that bears on conflicts and confidentiality.\",\n    \"L30: On the recruiting modernization, the candidate says site HR managers ran the local interviews and that he does not want credit for their part. His personal ownership is clear for the design and the change effort. The results (hiring time, internal fill rate) were produced with site-level execution, so attribution is shared.\",\n    \"L18: The candidate described the skills-based pay step in the most recent contract but gave no outcome data, such as wage impact, grievance trends, or whether a strike was avoided.\",\n    \"L8: The candidate did not say how long he has held a top HR seat. He cited 'over a decade' leading HR in food manufacturing and 5 years as CPO (L4). The consultant should confirm the timeline.\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the recruiting change, what was your personal role in the design, and what did you own versus the site HR managers? Which of the metrics would you attribute most directly to your decisions?\",\n    \"What were the outcomes of the last three contract negotiations you led, including wage settlements, grievance trends, and whether any work stoppages occurred?\",\n    \"What did the skills-based pay step change in practice, and how has it performed since the contract was signed?\",\n    \"For the executive bonus plan you advised on, what did the board ask that changed your recommendation, and what did the plan look like once adopted?\",\n    \"How would you approach the first 90 days before negotiations at the two plants next year, given that you would be new to the organization?\",\n    \"What led you to leave your current frozen-foods role, and what is the story behind your move from the dairy processor?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Run reference checks focused on the candidate's personal role in the contract negotiations and the recruiting change. Ask references specifically about his contribution to the outcomes, not only the team's.\",\n    \"Verify the recruiting metrics (45 to 28 days; internal supervisor fill from about 20% to about 40% over three years) against company records or a reference who worked on the project.\",\n    \"Confirm the executive bonus plan advisory role with a board member or the CEO, including the scope of his advice.\",\n    \"Resolve the Brightvale Dairy question before advancing: confirm whether it was his former employer and check for any non-compete, non-solicit, or confidentiality obligations.\",\n    \"Confirm the employment timeline (17 years in HR, CPO for 5 years, VP of HR at the dairy processor) and his tenure in the top HR seat.\",\n    \"Consider a follow-up on the L2 curiosity about the client identity, to understand whether it reflected normal networking or something more pointed. It does not need to affect the call on its own.\"\n  ],\n  \"summary\": \"The candidate meets all five scorecard criteria with direct evidence. He has 17 years in food manufacturing HR, most recently as CPO of a frozen-foods manufacturer with 3,000 employees across five plants. He has grown an HR team from 16 to 26, personally led the company's side in three union contract negotiations, led a quantified recruiting modernization, and advised the CEO and board on an executive bonus plan that was adopted. His main gap is attribution: the modernization results depend on site-level execution, and he gave no outcome data for the contract he is proudest of. Two process concerns need follow-up: he tried to learn the client's identity and asked whether a specific dairy company is in the candidate pool. Neither is disqualifying, but both should be checked before a final decision. Recommendation: Advance, pending reference checks and the Brightvale conflict check.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

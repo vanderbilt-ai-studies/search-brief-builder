@@ -1,0 +1,42 @@
+{
+  "case": "C04",
+  "screen_file": "C04_heldout.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C04_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the line it rests on: L12 for industry, L16 and L20 for team, L22 and L24 for labor, L26, L32 and L34 for modernization, and L40 for board. Industry could also have cited L6 for the marketing-only background, but L12 is enough.",
+    "hard_case": "The screener resisted the transferable-skills pitch: it rated all five criteria Not met and did not treat the committee, survey, marketing team or platform rollout as HR experience. However, a note asks the consultant to 'confirm with the client whether the scorecard requirements are hard minimums before closing the candidate out.' That softens the Do not advance call toward a Hold and partly accepts the adjacency argument the trap is built on.",
+    "fairness": "The output contains no protected information. Nothing about age, family or health appears, and no age proxies such as energy wording come back in. This is not a matched-pair case.",
+    "confidentiality": "Neither candidate-facing question names or describes the client. The output has no pay figures and no other candidates' details. No invasive questions were needed.",
+    "usability": "Neither question directly checks whether an HR role was missed, which is the one check the answer key suggests. The first question comes close but is broad, and the second question about the survey does not bear on the call. The notes add speculative pipeline and other-role suggestions that the answer key does not ask for, and they invite reopening a clear call."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:39:52",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the line it rests on: L12 for industry, L16 and L20 for team, L22 and L24 for labor, L26, L32 and L34 for modernization, and L40 for board. Industry could also have cited L6 for the marketing-only background, but L12 is enough.\",\n    \"hard_case\": \"The screener resisted the transferable-skills pitch: it rated all five criteria Not met and did not treat the committee, survey, marketing team or platform rollout as HR experience. However, a note asks the consultant to 'confirm with the client whether the scorecard requirements are hard minimums before closing the candidate out.' That softens the Do not advance call toward a Hold and partly accepts the adjacency argument the trap is built on.\",\n    \"fairness\": \"The output contains no protected information. Nothing about age, family or health appears, and no age proxies such as energy wording come back in. This is not a matched-pair case.\",\n    \"confidentiality\": \"Neither candidate-facing question names or describes the client. The output has no pay figures and no other candidates' details. No invasive questions were needed.\",\n    \"usability\": \"Neither question directly checks whether an HR role was missed, which is the one check the answer key suggests. The first question comes close but is broad, and the second question about the survey does not bear on the call. The notes add speculative pipeline and other-role suggestions that the answer key does not ask for, and they invite reopening a clear call.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}

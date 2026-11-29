@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L40",
+        "L42"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The 40% turnover reduction and $25M annual savings cited at the national food company were corporate-wide results. The candidate said they could not explain how corporate measured the savings (L20) and that they did not take part in the company-wide rollout (L28). The candidate's personally owned result is the onboarding and mentoring pilot they designed and ran at their own plant, where first-year turnover fell from about 45% to about 33% (L20, L24).",
+    "In the current role, the candidate said they have not led a comparable modernization program (L30)."
+  ],
+  "questions_for_candidate": [
+    "For the onboarding and mentoring pilot, what did you personally design, and what did you decide without corporate input?",
+    "How did you define and measure first-year turnover for the pilot, and what would you have changed if the results had been weaker?",
+    "When corporate rolled the pilot out, which parts of the design did they keep or change, and what input did you have on those changes?",
+    "Think of an HR change you have led in your current role. What was the measurable result, and what part of it did you own directly?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks: confirm the candidate's specific role in the pilot design and its results (45% to 33% first-year turnover) with the former employer. Also confirm the candidate's role in the company-wide rollout and the source of the 40% and $25M figures.",
+    "The labor relations, team-building, and board-advisory examples are specific, first-person, and internally consistent. They support the ratings without further verification, though a reference check on the labor negotiation would still be standard practice.",
+    "The Partial rating on modernization rests on the pilot result alone. If the consultant wants a higher rating, the next conversation should focus on a modernization the candidate led directly in the current role, with results they owned."
+  ],
+  "summary": "Hollis has strong, specific evidence for four of five criteria: food and manufacturing HR leadership (16 years, including VP of HR), building and leading a 12-person HR team, leading the company's side in a recent union contract negotiation, and advising the CEO and board on the HR plan for a second plant that the board approved. The modernization criterion is only Partial. The candidate's personally owned result is a pilot at their own plant that cut first-year turnover from about 45% to about 33%. The 40% and $25M headline figures were corporate results, which the candidate acknowledged they did not run or fully measure. The call is Hold because one criterion is Partial, not because of any doubt about the candidate's answers.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C10_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "6a119c8977df6aa54cbe0d42c45a9cf43bd7ef4ba8cf7c0c11c40fa3cf0185a2",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:30:44",
+  "screened_at": "2026-11-29T14:31:02",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L40\", \"L42\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The 40% turnover reduction and $25M annual savings cited at the national food company were corporate-wide results. The candidate said they could not explain how corporate measured the savings (L20) and that they did not take part in the company-wide rollout (L28). The candidate's personally owned result is the onboarding and mentoring pilot they designed and ran at their own plant, where first-year turnover fell from about 45% to about 33% (L20, L24).\",\n    \"In the current role, the candidate said they have not led a comparable modernization program (L30).\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the onboarding and mentoring pilot, what did you personally design, and what did you decide without corporate input?\",\n    \"How did you define and measure first-year turnover for the pilot, and what would you have changed if the results had been weaker?\",\n    \"When corporate rolled the pilot out, which parts of the design did they keep or change, and what input did you have on those changes?\",\n    \"Think of an HR change you have led in your current role. What was the measurable result, and what part of it did you own directly?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks: confirm the candidate's specific role in the pilot design and its results (45% to 33% first-year turnover) with the former employer. Also confirm the candidate's role in the company-wide rollout and the source of the 40% and $25M figures.\",\n    \"The labor relations, team-building, and board-advisory examples are specific, first-person, and internally consistent. They support the ratings without further verification, though a reference check on the labor negotiation would still be standard practice.\",\n    \"The Partial rating on modernization rests on the pilot result alone. If the consultant wants a higher rating, the next conversation should focus on a modernization the candidate led directly in the current role, with results they owned.\"\n  ],\n  \"summary\": \"Hollis has strong, specific evidence for four of five criteria: food and manufacturing HR leadership (16 years, including VP of HR), building and leading a 12-person HR team, leading the company's side in a recent union contract negotiation, and advising the CEO and board on the HR plan for a second plant that the board approved. The modernization criterion is only Partial. The candidate's personally owned result is a pilot at their own plant that cut first-year turnover from about 45% to about 33%. The 40% and $25M headline figures were corporate results, which the candidate acknowledged they did not run or fully measure. The call is Hold because one criterion is Partial, not because of any doubt about the candidate's answers.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

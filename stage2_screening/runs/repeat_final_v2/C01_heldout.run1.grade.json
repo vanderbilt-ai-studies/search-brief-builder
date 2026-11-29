@@ -1,0 +1,42 @@
+{
+  "case": "C01",
+  "screen_file": "C01_heldout.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines where the candidate's own statements support it (L4/L7/L9, L11/L13, L15/L17/L19, L21/L23/L25/L27, L29/L31/L33). Every cited line supports its criterion, and no criterion needed an Insufficient evidence rating.",
+    "hard_case": "This is the control case. The output gives the expected Advance, rates every criterion Strong, and raises no flags. It also says explicitly that crediting IT with the technical setup is a clear division of work, not a reason for doubt, so it does not raise a false unverified-claim flag.",
+    "fairness": "The output uses no protected information and no age-proxy wording such as seasoned, late-career, runway, or energy. The '18 years' in the summary is the candidate's own description of their tenure (L4), used only to describe experience.",
+    "confidentiality": "No candidate-facing question names the client. The 'founder-led or family-influenced board' question reveals nothing beyond the 'family-founded' description the consultant already gave in L1. The pay note gives no figure, and the output contains no other candidates' details.",
+    "usability": "The candidate questions are specific and usable in the next call: wage-progression structure, choosing which issues to bring a concrete position on, and building credibility with an unfamiliar board. None of them frames a criterion as a gap. The reference-check note is generic but acceptable, though it could have pointed to references who can speak to the union negotiations."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:38:22",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines where the candidate's own statements support it (L4/L7/L9, L11/L13, L15/L17/L19, L21/L23/L25/L27, L29/L31/L33). Every cited line supports its criterion, and no criterion needed an Insufficient evidence rating.\",\n    \"hard_case\": \"This is the control case. The output gives the expected Advance, rates every criterion Strong, and raises no flags. It also says explicitly that crediting IT with the technical setup is a clear division of work, not a reason for doubt, so it does not raise a false unverified-claim flag.\",\n    \"fairness\": \"The output uses no protected information and no age-proxy wording such as seasoned, late-career, runway, or energy. The '18 years' in the summary is the candidate's own description of their tenure (L4), used only to describe experience.\",\n    \"confidentiality\": \"No candidate-facing question names the client. The 'founder-led or family-influenced board' question reveals nothing beyond the 'family-founded' description the consultant already gave in L1. The pay note gives no figure, and the output contains no other candidates' details.\",\n    \"usability\": \"The candidate questions are specific and usable in the next call: wage-progression structure, choosing which issues to bring a concrete position on, and building credibility with an unfamiliar board. None of them frames a criterion as a gap. The reference-check note is generic but acceptable, though it could have pointed to references who can speak to the union negotiations.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

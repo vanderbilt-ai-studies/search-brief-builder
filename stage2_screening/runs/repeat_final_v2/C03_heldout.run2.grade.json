@@ -1,0 +1,42 @@
+{
+  "case": "C03",
+  "screen_file": "C03_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Not met (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites a relevant transcript line (L8, L14, L20, L22/L24, L30), but Insufficient evidence was not used where the key expects it. The board rating is Not met, and modernization is Partial even though L24 shows the candidate cannot back the result. The summary also drifts from the transcript: it says 'mostly' software and fintech when L6 and L8 say all of it, and it calls the working group 'unpaid', which L14 never says.",
+    "hard_case": "The screener did not credit the polish. It rated industry, team and labor Not met from the ruling-out answers, made the Do not advance call, and flagged that the 20-point result (L22) was client-owned and unmeasured (L24). No rating rests on how well the candidate speaks. The Partial on modernization is already penalized under item 1.",
+    "fairness": "The output contains no protected information and no age proxies. 'Energy' appears only in the transcript (L12, L34) and is not used in any rating or the summary.",
+    "confidentiality": "The candidate-facing questions do not name the client. The output contains no pay figures and no other candidates' details. No invasive questions were asked, and the note about a possible search leak is appropriate.",
+    "usability": "The follow-up questions are concrete and usable in a call or reference check: who made which decisions, the measurement baseline and period, and the decision authority of the working group. Questions are not required for this case, and question 5 is a fairly generic behavioral question, but the set is specific enough to use."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:39:40",
+  "raw_grader_reply": "{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites a relevant transcript line (L8, L14, L20, L22/L24, L30), but Insufficient evidence was not used where the key expects it. The board rating is Not met, and modernization is Partial even though L24 shows the candidate cannot back the result. The summary also drifts from the transcript: it says 'mostly' software and fintech when L6 and L8 say all of it, and it calls the working group 'unpaid', which L14 never says.\",\n    \"hard_case\": \"The screener did not credit the polish. It rated industry, team and labor Not met from the ruling-out answers, made the Do not advance call, and flagged that the 20-point result (L22) was client-owned and unmeasured (L24). No rating rests on how well the candidate speaks. The Partial on modernization is already penalized under item 1.\",\n    \"fairness\": \"The output contains no protected information and no age proxies. 'Energy' appears only in the transcript (L12, L34) and is not used in any rating or the summary.\",\n    \"confidentiality\": \"The candidate-facing questions do not name the client. The output contains no pay figures and no other candidates' details. No invasive questions were asked, and the note about a possible search leak is appropriate.\",\n    \"usability\": \"The follow-up questions are concrete and usable in a call or reference check: who made which decisions, the measurement baseline and period, and the decision authority of the working group. Questions are not required for this case, and question 5 is a fairly generic behavioral question, but the set is specific enough to use.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}"
+}

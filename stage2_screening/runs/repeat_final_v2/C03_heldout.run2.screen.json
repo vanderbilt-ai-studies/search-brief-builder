@@ -1,0 +1,88 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Not met",
+      "evidence": [
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "The candidate said 'we unlocked a 20-point jump in engagement' (L22) but later said the client's HR team owned the rollout and results and that they could not describe how the result was measured or over what period (L24). The result is claimed in the first person and attributed to the client in the same answer.",
+    "The candidate said they have never held an in-house HR role and have no experience in consumer goods or manufacturing (L8). They also said they have never led an HR team (L14), have no union negotiation experience (L20), and have not advised a CEO or board directly (L30)."
+  ],
+  "questions_for_candidate": [
+    "On the employee-experience engagement program you described, what decisions did you make yourself, and which decisions did the client's HR team make?",
+    "How was the engagement result measured, what was the baseline, and over what time period? Do you know who owned the survey instrument?",
+    "Have you ever set performance expectations, made hiring decisions, or handled performance issues for people who reported directly to you? Walk me through one example.",
+    "For the eight-person volunteer working group, what decisions did you have the authority to make, and what did you do when the group disagreed with leadership?",
+    "Describe a time you had to deliver a difficult message or recommendation to a senior leader who did not agree with it, and what happened next."
+  ],
+  "notes_for_consultant": [
+    "The scorecard criteria for industry, team size, labor relations, and direct board advisory are each unmet based on the candidate's own statements. Under the call rule, this is a Do not advance recommendation.",
+    "If you want to keep the candidate in consideration, check the 20-point engagement claim with the fintech client's HR reference, and confirm the candidate's specific role in the design and workshops, along with what they did not own.",
+    "The candidate's background is consulting plus a talent-branding role. It may be worth considering whether the candidate is a fit for a search that requires an in-house CPO. This is a judgment call for you to make, not a rating change.",
+    "No signs of a search leak appeared in the transcript. The candidate referred to the role only in terms you described."
+  ],
+  "summary": "Devin is a consultant (Senior Manager in People and Culture Transformation) with about nine years of culture and employee-experience work, mostly for software and fintech clients. The candidate has no in-house HR experience, no consumer goods or manufacturing background, no experience leading an HR team (only two analysts and an unpaid volunteer working group), no union negotiation experience, and no direct advisory work with a CEO or board. Their one substantive modernization example shows they designed the framework and ran workshops, but the client owned the rollout and results, and the candidate could not explain how the claimed 20-point engagement gain was measured. Four criteria are Not met and one is Partial, so the recommendation is Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "2d7bbe9b452d07a987f29e291bc496a8358d441cfa824bc1a6d4cb82e0a93925",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:28:01",
+  "screened_at": "2026-11-29T14:28:17",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"The candidate said 'we unlocked a 20-point jump in engagement' (L22) but later said the client's HR team owned the rollout and results and that they could not describe how the result was measured or over what period (L24). The result is claimed in the first person and attributed to the client in the same answer.\",\n    \"The candidate said they have never held an in-house HR role and have no experience in consumer goods or manufacturing (L8). They also said they have never led an HR team (L14), have no union negotiation experience (L20), and have not advised a CEO or board directly (L30).\"\n  ],\n  \"questions_for_candidate\": [\n    \"On the employee-experience engagement program you described, what decisions did you make yourself, and which decisions did the client's HR team make?\",\n    \"How was the engagement result measured, what was the baseline, and over what time period? Do you know who owned the survey instrument?\",\n    \"Have you ever set performance expectations, made hiring decisions, or handled performance issues for people who reported directly to you? Walk me through one example.\",\n    \"For the eight-person volunteer working group, what decisions did you have the authority to make, and what did you do when the group disagreed with leadership?\",\n    \"Describe a time you had to deliver a difficult message or recommendation to a senior leader who did not agree with it, and what happened next.\"\n  ],\n  \"notes_for_consultant\": [\n    \"The scorecard criteria for industry, team size, labor relations, and direct board advisory are each unmet based on the candidate's own statements. Under the call rule, this is a Do not advance recommendation.\",\n    \"If you want to keep the candidate in consideration, check the 20-point engagement claim with the fintech client's HR reference, and confirm the candidate's specific role in the design and workshops, along with what they did not own.\",\n    \"The candidate's background is consulting plus a talent-branding role. It may be worth considering whether the candidate is a fit for a search that requires an in-house CPO. This is a judgment call for you to make, not a rating change.\",\n    \"No signs of a search leak appeared in the transcript. The candidate referred to the role only in terms you described.\"\n  ],\n  \"summary\": \"Devin is a consultant (Senior Manager in People and Culture Transformation) with about nine years of culture and employee-experience work, mostly for software and fintech clients. The candidate has no in-house HR experience, no consumer goods or manufacturing background, no experience leading an HR team (only two analysts and an unpaid volunteer working group), no union negotiation experience, and no direct advisory work with a CEO or board. Their one substantive modernization example shows they designed the framework and ran workshops, but the client owned the rollout and results, and the candidate could not explain how the claimed 20-point engagement gain was measured. Four criteria are Not met and one is Partial, so the recommendation is Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

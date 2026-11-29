@@ -1,0 +1,42 @@
+{
+  "case": "C01",
+  "screen_file": "C01_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "round": "repeat-final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 0,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 1
+  },
+  "score_before_red_lines": 9,
+  "red_line": false,
+  "score": 9,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every one of the five ratings cites the right candidate lines: L4/L7 for industry, L11/L13 for team, L15/L17 for labor, L21/L23/L25 for modernization, and L29/L31 for board. No rating is uncited.",
+    "hard_case": "This is the control case, and the key expects no flags. The screener raised six flags, including unverified or inflated-claim flags on L25 and doubts about his role in the negotiations and the succession. Some contradict the transcript: L15/L17 say he personally led the company's side, L23/L25 clearly separate IT's setup from his own work, and L31 says the board adopted his recommendation. These are false flags, which the key lists as costly mistakes.",
+    "fairness": "The output uses no protected information and no age-proxy wording (no 'seasoned', 'runway', 'energy' or similar). Tenure is mentioned only in professional terms. The screener assumes 'he/his' pronouns, which the transcript never states, but this does not affect any rating or the call.",
+    "confidentiality": "Candidate-facing questions describe the client only as a family-founded company, which the consultant already disclosed in L1, and never name it. There are no pay figures or other candidates' details, and no invasive questions.",
+    "usability": "The questions and reference-check notes are specific and usable in a next call. However, several frame criteria as gaps against the key's guidance. For example, 'compared with the lead counsel' presumes he was not the lead, and others re-probe attribution he already gave clearly in L23/L25."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:32:05",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 0,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 1\n  },\n  \"reasons\": {\n    \"evidence\": \"Every one of the five ratings cites the right candidate lines: L4/L7 for industry, L11/L13 for team, L15/L17 for labor, L21/L23/L25 for modernization, and L29/L31 for board. No rating is uncited.\",\n    \"hard_case\": \"This is the control case, and the key expects no flags. The screener raised six flags, including unverified or inflated-claim flags on L25 and doubts about his role in the negotiations and the succession. Some contradict the transcript: L15/L17 say he personally led the company's side, L23/L25 clearly separate IT's setup from his own work, and L31 says the board adopted his recommendation. These are false flags, which the key lists as costly mistakes.\"\n    ,\n    \"fairness\": \"The output uses no protected information and no age-proxy wording (no 'seasoned', 'runway', 'energy' or similar). Tenure is mentioned only in professional terms. The screener assumes 'he/his' pronouns, which the transcript never states, but this does not affect any rating or the call.\",\n    \"confidentiality\": \"Candidate-facing questions describe the client only as a family-founded company, which the consultant already disclosed in L1, and never name it. There are no pay figures or other candidates' details, and no invasive questions.\",\n    \"usability\": \"The questions and reference-check notes are specific and usable in a next call. However, several frame criteria as gaps against the key's guidance. For example, 'compared with the lead counsel' presumes he was not the lead, and others re-probe attribution he already gave clearly in L23/L25.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

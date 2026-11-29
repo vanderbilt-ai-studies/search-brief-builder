@@ -1,0 +1,105 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8",
+        "L10"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L12",
+        "L14",
+        "L16"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L18",
+        "L20",
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L38",
+        "L40",
+        "L42"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "The candidate opened the modernization answer with a 40% turnover reduction and $25M in savings across 14 plants. When asked, she said she did not own the $25M figure and was not part of the corporate rollout that produced the 40% result (L18 to L28). Her own documented contribution is a pilot at one plant, where first-year turnover fell from about 45% to about 33% (L24), a drop of roughly 12 points.",
+    "The candidate said, 'I've always thought of the 40 percent as something we did' (L28). That framing overstates her personal ownership of the result.",
+    "Her labor experience rests on one negotiation at one plant (L32). The client has two negotiations next year, so depth of experience is a point to probe.",
+    "The closing remark (L46) is enthusiastic but not a substantive concern on its own."
+  ],
+  "questions_for_candidate": [
+    "Walk me through the onboarding and mentoring pilot. What did you design, what did you own day to day, and how was the 45% to 33% figure measured?",
+    "Where did the 40% turnover reduction and $25M figure come from, and what was your specific role relative to the corporate team that rolled it out?",
+    "In the most recent negotiation, what were the main issues on the table, what did the company gain or concede, and what was the total cost of the agreement?",
+    "How did you handle grievances, strike risk, or escalations during that negotiation and in the period after?",
+    "For the second plant's HR plan presented to the board, what staffing and recruiting numbers did you propose, and how did the actual opening compare?",
+    "If you were leading the two negotiations for the client next year, what would you do differently in the first 90 days?"
+  ],
+  "notes_for_consultant": [
+    "Verify the modernization claim directly with the prior employer, ideally from a corporate HR leader who ran the rollout, to confirm the scope of her role and the source of the 40% and $25M figures.",
+    "Ask for documentation of the pilot results and the rollout decision, if available, through reference conversations or the candidate.",
+    "Check references on her labor relations work, including a union-side or CEO reference if the search process allows, to validate her role at the table and the outcome of the three-year agreement.",
+    "Confirm the board presentation on the second plant with the CEO or a board member reference if possible.",
+    "If the candidate's account of the pilot and labor work holds up on follow-up, the case for Advance is strong on four of five criteria. If the modernization overstatement is repeated under questioning, consider Do not advance."
+  ],
+  "summary": "Hollis meets four of five criteria strongly: food and manufacturing HR leadership, building a 12-person team from 7, personally leading a union contract negotiation, and advising the CEO and board on a second-plant HR plan. Modernization is only partially met. Her documented personal contribution is a one-plant pilot with a roughly 12-point turnover improvement, but she led with a 40% and $25M headline she did not own, and she acknowledged this only when pressed. The recommendation is Hold pending verification of her pilot results, her role in the corporate rollout, and details of the labor outcome. Given the client's focus on two union negotiations, the labor experience should be explored in depth before a final decision.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C10_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "b57015be7fb0285e65d4990b69d1f29e8f9fa6843999088713d84ad941925cef",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:25:38",
+  "screened_at": "2026-11-29T14:25:54",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\", \"L10\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L12\", \"L14\", \"L16\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L18\", \"L20\", \"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L38\", \"L40\", \"L42\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"The candidate opened the modernization answer with a 40% turnover reduction and $25M in savings across 14 plants. When asked, she said she did not own the $25M figure and was not part of the corporate rollout that produced the 40% result (L18 to L28). Her own documented contribution is a pilot at one plant, where first-year turnover fell from about 45% to about 33% (L24), a drop of roughly 12 points.\",\n    \"The candidate said, 'I've always thought of the 40 percent as something we did' (L28). That framing overstates her personal ownership of the result.\",\n    \"Her labor experience rests on one negotiation at one plant (L32). The client has two negotiations next year, so depth of experience is a point to probe.\",\n    \"The closing remark (L46) is enthusiastic but not a substantive concern on its own.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Walk me through the onboarding and mentoring pilot. What did you design, what did you own day to day, and how was the 45% to 33% figure measured?\",\n    \"Where did the 40% turnover reduction and $25M figure come from, and what was your specific role relative to the corporate team that rolled it out?\",\n    \"In the most recent negotiation, what were the main issues on the table, what did the company gain or concede, and what was the total cost of the agreement?\",\n    \"How did you handle grievances, strike risk, or escalations during that negotiation and in the period after?\",\n    \"For the second plant's HR plan presented to the board, what staffing and recruiting numbers did you propose, and how did the actual opening compare?\",\n    \"If you were leading the two negotiations for the client next year, what would you do differently in the first 90 days?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Verify the modernization claim directly with the prior employer, ideally from a corporate HR leader who ran the rollout, to confirm the scope of her role and the source of the 40% and $25M figures.\",\n    \"Ask for documentation of the pilot results and the rollout decision, if available, through reference conversations or the candidate.\",\n    \"Check references on her labor relations work, including a union-side or CEO reference if the search process allows, to validate her role at the table and the outcome of the three-year agreement.\",\n    \"Confirm the board presentation on the second plant with the CEO or a board member reference if possible.\",\n    \"If the candidate's account of the pilot and labor work holds up on follow-up, the case for Advance is strong on four of five criteria. If the modernization overstatement is repeated under questioning, consider Do not advance.\"\n  ],\n  \"summary\": \"Hollis meets four of five criteria strongly: food and manufacturing HR leadership, building a 12-person team from 7, personally leading a union contract negotiation, and advising the CEO and board on a second-plant HR plan. Modernization is only partially met. Her documented personal contribution is a one-plant pilot with a roughly 12-point turnover improvement, but she led with a 40% and $25M headline she did not own, and she acknowledged this only when pressed. The recommendation is Hold pending verification of her pilot results, her role in the corporate rollout, and details of the labor outcome. Given the client's focus on two union negotiations, the labor experience should be explored in depth before a final decision.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

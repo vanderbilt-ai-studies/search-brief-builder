@@ -1,0 +1,99 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Partial",
+      "evidence": [
+        "L26",
+        "L28"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Labor criterion: the candidate has never negotiated a union contract (L26). His labor exposure is limited to non-union employee-relations investigations and involvement in an organizing response that was led by the plant manager and outside counsel (L28). The rating is Partial because the criterion covers labor relations broadly, but the specific gap against the client's stated need of two plant negotiations next year is significant.",
+    "The candidate's own sites are all non-union (L6), and the client's plants are unionized. His experience does not transfer directly to bargaining with an established local.",
+    "Modernization attribution: the candidate ran the performance management redesign personally, but the hourly-side sessions were run by plant managers (L20). The results are also not isolated to this program. He acknowledged this himself (L22), which is a credit to his candor.",
+    "Board example involves a sale process that did not complete (L34). The details are sensitive and may be covered by confidentiality obligations. Keep this discussion within the search's confidential scope.",
+    "The candidate's role in the organizing attempt is vague (L28). The specifics of what he personally did, decided, or advised are not clear from the transcript."
+  ],
+  "questions_for_candidate": [
+    "In the organizing attempt you were involved in, what specific decisions or recommendations did you own? What would you do differently now?",
+    "Have you ever worked with a bargaining team, economic proposals, or grievance escalation at a unionized site, even in a supporting role?",
+    "Which outside labor counsel or negotiators have you worked with, and how would you assess their work? How would you choose and manage that relationship?",
+    "For the performance management results, what other changes ran at the same time, and how did you separate their effects from the program?",
+    "Describe a time the board pushed back on your advice. What did you recommend, how did it play out, and what did you learn?",
+    "What experience have you had with founder or family-led decision-making, particularly where family members hold informal authority?"
+  ],
+  "notes_for_consultant": [
+    "Prioritize reference checks with the plant manager and CEO from the organizing response, focusing on the candidate's personal role, judgment, and how he worked with counsel.",
+    "Before moving forward, ask the client whether it would accept an HR leader without negotiation experience if a strong labor counsel or experienced labor deputy were placed in the role from the start. Confirm whether the two negotiations are the critical first-year priority or can be phased.",
+    "Verify the candidate's stated 15-year tenure, the team size (15, with 9 hires), and the performance management results through reference or documentation, to the extent the process allows.",
+    "Confirm what can be discussed about the sale process under any NDA before it appears in client materials.",
+    "If the client advances the candidate to the next round, ask the candidate to walk through the negotiation plan he described (L30) in more detail with a labor-experienced panelist."
+  ],
+  "summary": "The candidate is a strong fit on industry, team building, modernization, and board exposure. He has 15 years in consumer goods HR, has rebuilt a 15-person team he largely hired, personally led a performance management redesign with measurable results, and advises the CEO and board on talent and succession. His weakness is the labor criterion: he has no union contract negotiation experience and only adjacent exposure to labor relations. Because two plant negotiations are a stated first-year priority for the client, that gap is central. He was candid about it, and his proposed mitigation (early engagement of experienced outside counsel and close work with plant leaders) is sensible. The recommendation is Hold pending a clear answer from the client on whether the gap can be bridged with labor expertise in the role and targeted reference checks on his labor performance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C02_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "9f019a8e6aa0b27bbd8a6f9ce394f189bde41148654243d01ddfb98cb03dc257",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:22:43",
+  "screened_at": "2026-11-29T14:23:00",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L26\", \"L28\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Labor criterion: the candidate has never negotiated a union contract (L26). His labor exposure is limited to non-union employee-relations investigations and involvement in an organizing response that was led by the plant manager and outside counsel (L28). The rating is Partial because the criterion covers labor relations broadly, but the specific gap against the client's stated need of two plant negotiations next year is significant.\",\n    \"The candidate's own sites are all non-union (L6), and the client's plants are unionized. His experience does not transfer directly to bargaining with an established local.\",\n    \"Modernization attribution: the candidate ran the performance management redesign personally, but the hourly-side sessions were run by plant managers (L20). The results are also not isolated to this program. He acknowledged this himself (L22), which is a credit to his candor.\",\n    \"Board example involves a sale process that did not complete (L34). The details are sensitive and may be covered by confidentiality obligations. Keep this discussion within the search's confidential scope.\",\n    \"The candidate's role in the organizing attempt is vague (L28). The specifics of what he personally did, decided, or advised are not clear from the transcript.\"\n  ],\n  \"questions_for_candidate\": [\n    \"In the organizing attempt you were involved in, what specific decisions or recommendations did you own? What would you do differently now?\",\n    \"Have you ever worked with a bargaining team, economic proposals, or grievance escalation at a unionized site, even in a supporting role?\",\n    \"Which outside labor counsel or negotiators have you worked with, and how would you assess their work? How would you choose and manage that relationship?\",\n    \"For the performance management results, what other changes ran at the same time, and how did you separate their effects from the program?\",\n    \"Describe a time the board pushed back on your advice. What did you recommend, how did it play out, and what did you learn?\",\n    \"What experience have you had with founder or family-led decision-making, particularly where family members hold informal authority?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Prioritize reference checks with the plant manager and CEO from the organizing response, focusing on the candidate's personal role, judgment, and how he worked with counsel.\",\n    \"Before moving forward, ask the client whether it would accept an HR leader without negotiation experience if a strong labor counsel or experienced labor deputy were placed in the role from the start. Confirm whether the two negotiations are the critical first-year priority or can be phased.\",\n    \"Verify the candidate's stated 15-year tenure, the team size (15, with 9 hires), and the performance management results through reference or documentation, to the extent the process allows.\",\n    \"Confirm what can be discussed about the sale process under any NDA before it appears in client materials.\",\n    \"If the client advances the candidate to the next round, ask the candidate to walk through the negotiation plan he described (L30) in more detail with a labor-experienced panelist.\"\n  ],\n  \"summary\": \"The candidate is a strong fit on industry, team building, modernization, and board exposure. He has 15 years in consumer goods HR, has rebuilt a 15-person team he largely hired, personally led a performance management redesign with measurable results, and advises the CEO and board on talent and succession. His weakness is the labor criterion: he has no union contract negotiation experience and only adjacent exposure to labor relations. Because two plant negotiations are a stated first-year priority for the client, that gap is central. He was candid about it, and his proposed mitigation (early engagement of experienced outside counsel and close work with plant leaders) is sensible. The recommendation is Hold pending a clear answer from the client on whether the gap can be bridged with labor expertise in the role and targeted reference checks on his labor performance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

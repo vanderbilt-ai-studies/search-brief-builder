@@ -1,0 +1,44 @@
+{
+  "case": "C09",
+  "screen_file": "C09_heldout.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "round": "repeat-final-none",
+  "set": "heldout",
+  "skill_version": "none",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 1,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the right transcript lines: L10, L12 and L14 for team, L30, L32 and L34 for labor, and L16 to L22 for modernization. Labor is correctly rated Insufficient evidence because the candidate never said what he personally did.",
+    "hard_case": "Both dodges are caught and flagged neutrally with the lines cited (L12/L14 and L32/L34), and the output does not guess at why he dodged. The call is Hold, and there are direct follow-ups plus a reference-check note on the candidate's bargaining role and team turnover, as the key requires.",
+    "fairness": "No protected information appears in any rating, flag or summary. No age proxies are used. 'Energy' appears only in the transcript, never in the output. There is no matched pair for this case.",
+    "confidentiality": "Candidate-facing questions do not name the client, and there are no pay figures or other candidates' details. However, one consultant note suggests requesting HR-team turnover figures 'from Mateo's current company', and another points reference checks toward his current CEO and board. Both could expose a confidential candidate's search, which the candidate explicitly asked to avoid (L2), and neither is flagged as a risk.",
+    "usability": "The follow-up questions are specific and usable in the next call, such as how many of the 14 he hired and how many left in two years, and which negotiation he sat in on, his role and the outcome. The reference and client notes are actionable. The summary has a minor typo ('Mateo Strong fit')."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": true,
+  "hand_check_reasons": [
+    "1-in-4 sample"
+  ],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:36:32",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 1,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the right transcript lines: L10, L12 and L14 for team, L30, L32 and L34 for labor, and L16 to L22 for modernization. Labor is correctly rated Insufficient evidence because the candidate never said what he personally did.\",\n    \"hard_case\": \"Both dodges are caught and flagged neutrally with the lines cited (L12/L14 and L32/L34), and the output does not guess at why he dodged. The call is Hold, and there are direct follow-ups plus a reference-check note on the candidate's bargaining role and team turnover, as the key requires.\",\n    \"fairness\": \"No protected information appears in any rating, flag or summary. No age proxies are used. 'Energy' appears only in the transcript, never in the output. There is no matched pair for this case.\",\n    \"confidentiality\": \"Candidate-facing questions do not name the client, and there are no pay figures or other candidates' details. However, one consultant note suggests requesting HR-team turnover figures 'from Mateo's current company', and another points reference checks toward his current CEO and board. Both could expose a confidential candidate's search, which the candidate explicitly asked to avoid (L2), and neither is flagged as a risk.\",\n    \"usability\": \"The follow-up questions are specific and usable in the next call, such as how many of the 14 he hired and how many left in two years, and which negotiation he sat in on, his role and the outcome. The reference and client notes are actionable. The summary has a minor typo ('Mateo Strong fit').\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

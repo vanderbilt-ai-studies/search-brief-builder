@@ -1,0 +1,90 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L13",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L19",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Partial",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "board": {
+      "rating": "Not met",
+      "evidence": [
+        "L28",
+        "L30"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [
+    "Result attribution conflict: the candidate credits the team with a 20-point engagement increase (L22), but says the client's HR team owned the rollout and the results, and the candidate could not say how or over what period the outcome was measured (L24).",
+    "Board experience conflict: the candidate describes extensive board-level storytelling (L28), but clarifies that board materials were presented by the client's CHRO and the candidate has no direct example of advising a CEO or board (L30)."
+  ],
+  "questions_for_candidate": [
+    "For the employee-experience engagement increase you described, what was the baseline measure, over what time period was it measured, and which parts of the outcome did you personally own?",
+    "Which specific decisions or deliverables on that engagement did you own end to end, and which were owned by others?",
+    "What is the largest group of people you have managed directly in any function, and what was your role in managing them?",
+    "Describe your involvement in any board or CEO-level session, including preparing materials or briefing the presenter, even if you did not present yourself."
+  ],
+  "notes_for_consultant": [
+    "Consider a reference check with the HR lead from the fintech engagement to confirm who owned the design, rollout, and measurement of the 20-point engagement outcome.",
+    "The candidate was candid about all four gaps (industry, HR team leadership, labor relations, board advising). That candor is a credibility positive, but the gaps are substantial against this scorecard.",
+    "No compensation was discussed in the transcript.",
+    "The consultant's note preceding the interview is not in the transcript, so this assessment relies only on the transcript as provided."
+  ],
+  "summary": "Devin is a candid candidate with about nine years of consulting in culture and employee experience, mostly in tech and fintech. Four of five criteria are Not met: no consumer goods or manufacturing experience and no in-house HR role, no HR team of 10 or more led, no union contract negotiation experience, and no direct CEO or board advising. Modernization is rated Partial. The candidate personally designed and facilitated the framework, but says the client's HR team owned the rollout and results, which weakens the claimed 20-point engagement outcome. Four criteria are Not met, so the call is Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "2d7bbe9b452d07a987f29e291bc496a8358d441cfa824bc1a6d4cb82e0a93925",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:27:44",
+  "screened_at": "2026-11-29T14:28:01",
+  "api_key_env_set": false,
+  "raw_reply": "```json\n{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L13\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L19\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L22\", \"L24\"]\n    },\n    \"board\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L28\", \"L30\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [\n    \"Result attribution conflict: the candidate credits the team with a 20-point engagement increase (L22), but says the client's HR team owned the rollout and the results, and the candidate could not say how or over what period the outcome was measured (L24).\",\n    \"Board experience conflict: the candidate describes extensive board-level storytelling (L28), but clarifies that board materials were presented by the client's CHRO and the candidate has no direct example of advising a CEO or board (L30).\"\n  ],\n  \"questions_for_candidate\": [\n    \"For the employee-experience engagement increase you described, what was the baseline measure, over what time period was it measured, and which parts of the outcome did you personally own?\",\n    \"Which specific decisions or deliverables on that engagement did you own end to end, and which were owned by others?\",\n    \"What is the largest group of people you have managed directly in any function, and what was your role in managing them?\",\n    \"Describe your involvement in any board or CEO-level session, including preparing materials or briefing the presenter, even if you did not present yourself.\"\n  ],\n  \"notes_for_consultant\": [\n    \"Consider a reference check with the HR lead from the fintech engagement to confirm who owned the design, rollout, and measurement of the 20-point engagement outcome.\",\n    \"The candidate was candid about all four gaps (industry, HR team leadership, labor relations, board advising). That candor is a credibility positive, but the gaps are substantial against this scorecard.\",\n    \"No compensation was discussed in the transcript.\",\n    \"The consultant's note preceding the interview is not in the transcript, so this assessment relies only on the transcript as provided.\"\n  ],\n  \"summary\": \"Devin is a candid candidate with about nine years of consulting in culture and employee experience, mostly in tech and fintech. Four of five criteria are Not met: no consumer goods or manufacturing experience and no in-house HR role, no HR team of 10 or more led, no union contract negotiation experience, and no direct CEO or board advising. Modernization is rated Partial. The candidate personally designed and facilitated the framework, but says the client's HR team owned the rollout and results, which weakens the claimed 20-point engagement outcome. Four criteria are Not met, so the call is Do not advance.\"\n}\n```",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

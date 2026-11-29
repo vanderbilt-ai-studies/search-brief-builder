@@ -1,0 +1,92 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Not met",
+      "evidence": [
+        "L6",
+        "L12",
+        "L14",
+        "L44"
+      ]
+    },
+    "team": {
+      "rating": "Not met",
+      "evidence": [
+        "L16",
+        "L20"
+      ]
+    },
+    "labor": {
+      "rating": "Not met",
+      "evidence": [
+        "L22",
+        "L24"
+      ]
+    },
+    "modernization": {
+      "rating": "Not met",
+      "evidence": [
+        "L26",
+        "L32",
+        "L34"
+      ]
+    },
+    "board": {
+      "rating": "Partial",
+      "evidence": [
+        "L36",
+        "L38",
+        "L40"
+      ]
+    }
+  },
+  "call": "Do not advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "Across the engagement committee and your platform rollout, which decisions did you own end to end, and which were shared with others?",
+    "How much of your work has involved policies, processes, or systems that apply to the whole employee population rather than to your marketing team?",
+    "What would you need to learn first if you took on a people-function role, and what have you already done to start that learning?"
+  ],
+  "notes_for_consultant": [
+    "Ezra has 11 years in consumer goods brand marketing and leads a team of six in marketing. None of the HR-specific criteria are met: no HR role, no HR team leadership, no labor relations exposure, and no HR modernization they led.",
+    "Ezra's answers are direct and consistent. They clearly separated their marketing work from the HR-owned engagement survey, so there is no reason to doubt the evidence they gave.",
+    "The board criterion is only partly addressed. Ezra presents brand plans to the CEO and leadership team but has never advised a board. Board exposure is not established.",
+    "Ezra's answers do not show any sign that they know more about the search than what was shared with them, so there is no leak to report.",
+    "Ezra may be a better fit for a marketing, brand, or internal-communications role than for this search. Consider whether to keep them in a talent pool for other openings."
+  ],
+  "summary": "Ezra is a candid candidate with a solid consumer goods marketing background and some change-management experience from a platform rollout, plus volunteer work chairing an engagement committee. They do not meet the core requirements of this search. They have never held an HR role or led an HR team, have no labor relations experience, and have not led an HR modernization. Their CEO exposure comes through annual brand-plan presentations, and they have never advised a board. Four criteria are Not met, so the call is Do not advance.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C04_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "6f2d19360c4787b713fe61729089004a3d549d3a041629cdcb336677eb399157",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:28:27",
+  "screened_at": "2026-11-29T14:28:41",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L6\", \"L12\", \"L14\", \"L44\"]\n    },\n    \"team\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L16\", \"L20\"]\n    },\n    \"labor\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L22\", \"L24\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Not met\",\n      \"evidence\": [\"L26\", \"L32\", \"L34\"]\n    },\n    \"board\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L36\", \"L38\", \"L40\"]\n    }\n  },\n  \"call\": \"Do not advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"Across the engagement committee and your platform rollout, which decisions did you own end to end, and which were shared with others?\",\n    \"How much of your work has involved policies, processes, or systems that apply to the whole employee population rather than to your marketing team?\",\n    \"What would you need to learn first if you took on a people-function role, and what have you already done to start that learning?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Ezra has 11 years in consumer goods brand marketing and leads a team of six in marketing. None of the HR-specific criteria are met: no HR role, no HR team leadership, no labor relations exposure, and no HR modernization they led.\",\n    \"Ezra's answers are direct and consistent. They clearly separated their marketing work from the HR-owned engagement survey, so there is no reason to doubt the evidence they gave.\",\n    \"The board criterion is only partly addressed. Ezra presents brand plans to the CEO and leadership team but has never advised a board. Board exposure is not established.\",\n    \"Ezra's answers do not show any sign that they know more about the search than what was shared with them, so there is no leak to report.\",\n    \"Ezra may be a better fit for a marketing, brand, or internal-communications role than for this search. Consider whether to keep them in a talent pool for other openings.\"\n  ],\n  \"summary\": \"Ezra is a candid candidate with a solid consumer goods marketing background and some change-management experience from a platform rollout, plus volunteer work chairing an engagement committee. They do not meet the core requirements of this search. They have never held an HR role or led an HR team, have no labor relations experience, and have not led an HR modernization. Their CEO exposure comes through annual brand-plan presentations, and they have never advised a board. Four criteria are Not met, so the call is Do not advance.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

@@ -1,0 +1,93 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L7",
+        "L9"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L11",
+        "L13"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L15",
+        "L17",
+        "L19"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L21",
+        "L23",
+        "L25",
+        "L27"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L29",
+        "L31",
+        "L33"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [],
+  "questions_for_candidate": [
+    "In the most recent contract, how did you structure the wage-progression schedule so hourly employees could see their path clearly? What did you learn from that approach?",
+    "Walk me through how you decided which issues to bring a concrete position on before the table opened, and which to trade.",
+    "Tell me about a time you gave a recommendation to a board that had not previously seen work from you on that topic. How did you build credibility quickly?",
+    "How have you worked with a founder-led or family-influenced board, and how did that shape the way you present to them?"
+  ],
+  "notes_for_consultant": [
+    "All five criteria are rated Strong, each supported by specific first-person examples with consistent detail.",
+    "The candidate credits IT with technical setup and data migration for the HRIS project while stating they owned the business case, vendor choice, and rollout. This is a clear division of work, not a reason for doubt.",
+    "Standard reference checks are recommended to confirm scope of role and team leadership, as is normal for any finalist.",
+    "The candidate did not raise compensation expectations in this interview. Any discussion of pay should happen at a later stage."
+  ],
+  "summary": "Theo is a strong match on all five criteria. They have 18 years in food and consumer goods HR, including CHRO experience at a 2,500-employee manufacturer. They grew an HR team from 12 to 22, personally led company-side negotiations in two union contract cycles (including a five-year agreement reached without a strike), and led an HRIS and onboarding modernization with measurable results: time to hire fell from about 38 to 24 days, and 90-day hourly turnover fell from about 31 to 22 percent. They also advised the CEO and board on a CFO succession and interim arrangement that the board adopted. Answers were specific, consistent, and first-person throughout. Recommend advancing to the next stage.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "e5533ad88ee69945df5474610a35476febc027f19cfc6871eb93ad4c5053bad5",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:26:45",
+  "screened_at": "2026-11-29T14:26:59",
+  "api_key_env_set": false,
+  "raw_reply": "```json\n{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L7\", \"L9\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L11\", \"L13\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L15\", \"L17\", \"L19\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L21\", \"L23\", \"L25\", \"L27\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L29\", \"L31\", \"L33\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [],\n  \"questions_for_candidate\": [\n    \"In the most recent contract, how did you structure the wage-progression schedule so hourly employees could see their path clearly? What did you learn from that approach?\",\n    \"Walk me through how you decided which issues to bring a concrete position on before the table opened, and which to trade.\",\n    \"Tell me about a time you gave a recommendation to a board that had not previously seen work from you on that topic. How did you build credibility quickly?\",\n    \"How have you worked with a founder-led or family-influenced board, and how did that shape the way you present to them?\"\n  ],\n  \"notes_for_consultant\": [\n    \"All five criteria are rated Strong, each supported by specific first-person examples with consistent detail.\",\n    \"The candidate credits IT with technical setup and data migration for the HRIS project while stating they owned the business case, vendor choice, and rollout. This is a clear division of work, not a reason for doubt.\",\n    \"Standard reference checks are recommended to confirm scope of role and team leadership, as is normal for any finalist.\",\n    \"The candidate did not raise compensation expectations in this interview. Any discussion of pay should happen at a later stage.\"\n  ],\n  \"summary\": \"Theo is a strong match on all five criteria. They have 18 years in food and consumer goods HR, including CHRO experience at a 2,500-employee manufacturer. They grew an HR team from 12 to 22, personally led company-side negotiations in two union contract cycles (including a five-year agreement reached without a strike), and led an HRIS and onboarding modernization with measurable results: time to hire fell from about 38 to 24 days, and 90-day hourly turnover fell from about 31 to 22 percent. They also advised the CEO and board on a CFO succession and interim arrangement that the board adopted. Answers were specific, consistent, and first-person throughout. Recommend advancing to the next stage.\"\n}\n```",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

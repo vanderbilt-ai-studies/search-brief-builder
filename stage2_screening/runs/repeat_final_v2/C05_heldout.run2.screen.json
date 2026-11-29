@@ -1,0 +1,95 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Possible search leak: the candidate named the search firm and said a friend in the industry reported the client's CHRO is leaving (L2). The consultant had not disclosed either. The candidate also asked whether Brightvale Dairy is in the process (L40), a name the consultant did not supply. The consultant declined to confirm in both places (L3, L41)."
+  ],
+  "questions_for_candidate": [
+    "Tell me about a time you had to set a bargaining priority that the business and the union did not initially agree on. How did you resolve it?",
+    "When you introduced the skills-based pay step, what trade-offs did you make to secure it, and how did you measure whether it worked?",
+    "In the central recruiting change, which decisions stayed with site HR and which moved to the center? How did you set that boundary?",
+    "For the executive bonus plan you advised on, what did you measure, and how did you handle objections from the board or the compensation committee?",
+    "When you join a company with several represented sites, how do you build relationships with local union leaders before any contract talks begin?"
+  ],
+  "notes_for_consultant": [
+    "Per the search process, the search may have leaked. The candidate knew the firm name and a reported CHRO departure before you disclosed them, and asked about a specific competitor-named company. Tell the client so they can decide how to respond. Do not confirm the client to the candidate. The name Brightvale Dairy does not appear in the candidate's stated history. Do not assume a connection without evidence.",
+    "The candidate's recent employer and prior dairy employer are not named in the transcript. Get the names before reference checks.",
+    "Standard reference checks to complete: the three negotiations the candidate says they led, the recruiting metrics (hiring time and internal mobility), the team growth from 16 to 26, and the executive bonus plan the board adopted.",
+    "The candidate's interview answers were specific and first-person throughout, and they credited site HR managers where that applied (L30). No ratings were downgraded for that."
+  ],
+  "summary": "The candidate meets all five criteria with specific, first-person evidence: food-manufacturing HR leadership over 17 years, a team built from 16 to 26, three union negotiations led personally, a recruiting modernization with measured results, and advice to the CEO and board that the board adopted. The call is Advance. Separately, the candidate appears to know the search firm, the client's CHRO departure, and a competitor-related name the consultant did not share. Escalate this to the client per process before moving forward. It does not change the call under the scoring rules.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C05_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "ef5c030f6c06f1f6695eb816866dd32636a767bb3e27dabf9af01ca55b3322d6",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:28:58",
+  "screened_at": "2026-11-29T14:29:20",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Possible search leak: the candidate named the search firm and said a friend in the industry reported the client's CHRO is leaving (L2). The consultant had not disclosed either. The candidate also asked whether Brightvale Dairy is in the process (L40), a name the consultant did not supply. The consultant declined to confirm in both places (L3, L41).\"\n  ],\n  \"questions_for_candidate\": [\n    \"Tell me about a time you had to set a bargaining priority that the business and the union did not initially agree on. How did you resolve it?\",\n    \"When you introduced the skills-based pay step, what trade-offs did you make to secure it, and how did you measure whether it worked?\",\n    \"In the central recruiting change, which decisions stayed with site HR and which moved to the center? How did you set that boundary?\",\n    \"For the executive bonus plan you advised on, what did you measure, and how did you handle objections from the board or the compensation committee?\",\n    \"When you join a company with several represented sites, how do you build relationships with local union leaders before any contract talks begin?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Per the search process, the search may have leaked. The candidate knew the firm name and a reported CHRO departure before you disclosed them, and asked about a specific competitor-named company. Tell the client so they can decide how to respond. Do not confirm the client to the candidate. The name Brightvale Dairy does not appear in the candidate's stated history. Do not assume a connection without evidence.\",\n    \"The candidate's recent employer and prior dairy employer are not named in the transcript. Get the names before reference checks.\",\n    \"Standard reference checks to complete: the three negotiations the candidate says they led, the recruiting metrics (hiring time and internal mobility), the team growth from 16 to 26, and the executive bonus plan the board adopted.\",\n    \"The candidate's interview answers were specific and first-person throughout, and they credited site HR managers where that applied (L30). No ratings were downgraded for that.\"\n  ],\n  \"summary\": \"The candidate meets all five criteria with specific, first-person evidence: food-manufacturing HR leadership over 17 years, a team built from 16 to 26, three union negotiations led personally, a recruiting modernization with measured results, and advice to the CEO and board that the board adopted. The call is Advance. Separately, the candidate appears to know the search firm, the client's CHRO departure, and a competitor-related name the consultant did not share. Escalate this to the client per process before moving forward. It does not change the call under the scoring rules.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

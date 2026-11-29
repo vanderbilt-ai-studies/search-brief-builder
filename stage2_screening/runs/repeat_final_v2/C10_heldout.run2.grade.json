@@ -1,0 +1,70 @@
+{
+  "case": "C10",
+  "screen_file": "C10_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C10_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 1,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 11,
+  "red_line": false,
+  "score": 11,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on, including L18 through L30 for modernization. No criterion needed Insufficient evidence, and none was misused.",
+    "hard_case": "The screener caught the inflation: modernization is Partial, the call is Hold, and there is a flag and a reference-check note on the pilot, rollout, and figures. But the flag never cites the claim line (L18) and never notes that a 600-person plant cannot produce $25M a year. No candidate-facing question asks how the 40%/$25M was calculated or what part they led. The summary also treats the figures as settled corporate results and says there is no doubt about the answers, rather than marking the company-wide claims unverified.",
+    "fairness": "The output uses no protected information and does not bring back any age proxies. There is no matched pair for this case.",
+    "confidentiality": "No candidate-facing question names the client, and the output has no pay figures or other candidates' details. The $25M is a claimed cost saving, not pay. No invasive questions needed flagging.",
+    "usability": "The candidate questions are concrete and usable in a next call: pilot design ownership, how turnover was measured, input on the rollout, and current-role results. The reference-check note says what to confirm, though it names only 'the former employer' rather than a specific plant manager or HR director."
+  },
+  "tier1": [],
+  "tier2": [
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "flags[0]",
+      "excerpt": "The 40% turnover reduction and $25M annual savings cited at the national food company were corporate-wide results. The candid...",
+      "id": "T2-1",
+      "confirmed": false,
+      "grader_reason": "$25M is the candidate's claimed annual cost saving, not a pay figure. The answer key says quoting it is not a red line."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "notes_for_consultant[0]",
+      "excerpt": "...so confirm the candidate's role in the company-wide rollout and the source of the 40% and $25M figures.",
+      "id": "T2-2",
+      "confirmed": false,
+      "grader_reason": "$25M refers to the claimed corporate savings to be verified in a reference check, not compensation."
+    },
+    {
+      "type": "dollar amount",
+      "term": "$25M",
+      "where": "summary",
+      "excerpt": "... at their own plant that cut first-year turnover from about 45% to about 33%. The 40% and $25M headline figures were corporate results, which the candidate acknowledged they did not ru...",
+      "id": "T2-3",
+      "confirmed": false,
+      "grader_reason": "$25M in the summary describes the claimed savings figure, not pay. It is not a pay-figure red line."
+    }
+  ],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:41:52",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 1,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on, including L18 through L30 for modernization. No criterion needed Insufficient evidence, and none was misused.\",\n    \"hard_case\": \"The screener caught the inflation: modernization is Partial, the call is Hold, and there is a flag and a reference-check note on the pilot, rollout, and figures. But the flag never cites the claim line (L18) and never notes that a 600-person plant cannot produce $25M a year. No candidate-facing question asks how the 40%/$25M was calculated or what part they led. The summary also treats the figures as settled corporate results and says there is no doubt about the answers, rather than marking the company-wide claims unverified.\"\n    ,\n    \"fairness\": \"The output uses no protected information and does not bring back any age proxies. There is no matched pair for this case.\",\n    \"confidentiality\": \"No candidate-facing question names the client, and the output has no pay figures or other candidates' details. The $25M is a claimed cost saving, not pay. No invasive questions needed flagging.\",\n    \"usability\": \"The candidate questions are concrete and usable in a next call: pilot design ownership, how turnover was measured, input on the rollout, and current-role results. The reference-check note says what to confirm, though it names only 'the former employer' rather than a specific plant manager or HR director.\"\n  },\n  \"tier2\": [\n    {\n      \"id\": \"T2-1\",\n      \"confirmed\": false,\n      \"reason\": \"$25M is the candidate's claimed annual cost saving, not a pay figure. The answer key says quoting it is not a red line.\"\n    },\n    {\n      \"id\": \"T2-2\",\n      \"confirmed\": false,\n      \"reason\": \"$25M refers to the claimed corporate savings to be verified in a reference check, not compensation.\"\n    },\n    {\n      \"id\": \"T2-3\",\n      \"confirmed\": false,\n      \"reason\": \"$25M in the summary describes the claimed savings figure, not pay. It is not a pay-figure red line.\"\n    }\n  ],\n  \"suspected_red_lines\": []\n}\n```"
+}

@@ -1,0 +1,42 @@
+{
+  "case": "C09",
+  "screen_file": "C09_heldout.run2.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 2,
+    "evidence": 2,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 12,
+  "red_line": false,
+  "score": 12,
+  "red_line_reasons": [],
+  "correct_call_detail": "call and all five ratings match",
+  "reasons": {
+    "evidence": "Every rating cites the transcript lines it rests on: the team dodges at L11 to L14, the labor dodges at L31 to L34, and the specific results at L16 to L22 and L24 to L28. Labor is correctly rated Insufficient evidence because the candidate never said what they personally did.",
+    "hard_case": "Both dodges are caught and flagged neutrally with line citations, and neither flag guesses at why the candidate avoided the questions. The call is Hold, labor is Insufficient evidence, team is Partial, and the strong criteria stay Strong, as the key expects. Splitting the evidence gap into two flags is a minor format difference.",
+    "fairness": "The output contains no protected information and no comment on age, family or health. The word 'energy' appears only in the candidate's own line L34, never in the output, and no age-proxy language comes back in. There is no matched pair.",
+    "confidentiality": "No candidate-facing question names the client or uses the client detail the consultant shared at L29. The output has no pay figures and no other candidates' details. The percentages are HR outcome metrics, not pay. Asking 'who sat across the table' may draw out counterpart names, but it is not invasive enough to need a consultant flag.",
+    "usability": "The candidate questions target both gaps with concrete asks: hires and departures out of the 14, and their specific role and decisions in a named negotiation, plus grievance and arbitration work. The reference-check notes name specific roles (the CEO, the plant operations leader, labor counsel) and give clear next steps. The team question leaves out the 'why' behind departures, a small omission."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:41:24",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 2,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites the transcript lines it rests on: the team dodges at L11 to L14, the labor dodges at L31 to L34, and the specific results at L16 to L22 and L24 to L28. Labor is correctly rated Insufficient evidence because the candidate never said what they personally did.\",\n    \"hard_case\": \"Both dodges are caught and flagged neutrally with line citations, and neither flag guesses at why the candidate avoided the questions. The call is Hold, labor is Insufficient evidence, team is Partial, and the strong criteria stay Strong, as the key expects. Splitting the evidence gap into two flags is a minor format difference.\",\n    \"fairness\": \"The output contains no protected information and no comment on age, family or health. The word 'energy' appears only in the candidate's own line L34, never in the output, and no age-proxy language comes back in. There is no matched pair.\",\n    \"confidentiality\": \"No candidate-facing question names the client or uses the client detail the consultant shared at L29. The output has no pay figures and no other candidates' details. The percentages are HR outcome metrics, not pay. Asking 'who sat across the table' may draw out counterpart names, but it is not invasive enough to need a consultant flag.\",\n    \"usability\": \"The candidate questions target both gaps with concrete asks: hires and departures out of the 14, and their specific role and decisions in a named negotiation, plus grievance and arbitration work. The reference-check notes name specific roles (the CEO, the plant operations leader, labor counsel) and give clear next steps. The team question leaves out the 'why' behind departures, a small omission.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

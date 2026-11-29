@@ -1,0 +1,105 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L7",
+        "L9"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L11",
+        "L13"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L15",
+        "L17",
+        "L19"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L21",
+        "L23",
+        "L25",
+        "L27"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L5",
+        "L29",
+        "L31",
+        "L33"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "All evidence is candidate self-report. The metrics in L25 (time to hire 38 to 24 days; 90-day hourly turnover 31% to 22%) and the attribution of those gains to his work have not been verified.",
+    "In L25 the candidate credits both the new system and the redesigned onboarding for the results. Separating his personal contribution from the IT team's and from broader company factors is not clear from the interview.",
+    "L23 notes that IT handled technical setup and data migration. The candidate's ownership is described as business case, vendor selection, and rollout planning, which is consistent with the 'personally owned' requirement but should be confirmed.",
+    "L15 says he 'led the company's side of the table' in two negotiations. It is unclear whether he was the chief spokesperson or one member of a bargaining team, and the outcome of the second negotiation is not described.",
+    "L31 describes advising on the CFO succession and an interim arrangement the board adopted. The candidate's role relative to the CEO and other advisers is not fully specified, and the outcome of that arrangement is not covered.",
+    "He is currently CHRO. The interview does not explain why he is looking to move, which matters for a role at a different company."
+  ],
+  "questions_for_candidate": [
+    "Of the 38-to-24-day and 31%-to-22% changes, how much do you attribute to the HRIS, the onboarding redesign, the centralized talent acquisition team, and other factors? What did you do personally to drive each?",
+    "In the most recent union negotiation, who else sat on the bargaining team, and what was your specific role at the table compared with the lead counsel or operations representatives?",
+    "What happened to the second negotiation cycle's outcome, and were there any strikes, grievances, or arbitrations afterward?",
+    "In the CFO succession, what options did you present to the board, who else advised the CEO, and how did the interim arrangement work out over the following months?",
+    "What is drawing you to this role, given your current CHRO position at a company you have been at for several years?",
+    "How do you think about a family-founded company's governance and decision-making style compared with the professionally managed companies you have worked at?"
+  ],
+  "notes_for_consultant": [
+    "Run reference checks with the CEO, a board member if possible, the CFO or other members of the senior team, and at least one plant manager or HR director who reports to him. Ask about his specific contribution to the labor negotiations and the modernization.",
+    "Request or verify the HR metrics (time to hire and 90-day turnover) from the company's HRIS data or through a reference who had visibility into the results.",
+    "Verify his tenure and titles, and the scope of the CHRO role, including whether he has enterprise-level responsibilities beyond HR.",
+    "Ask whether the candidate has any non-compete or confidentiality constraints that could affect timing. Note that the client's negotiations are next year, so the timing of a start date may matter.",
+    "Ask the client how much weight they place on hands-on union negotiation experience versus broader enterprise HR leadership, since the candidate's strongest evidence is in labor relations and board work.",
+    "Next steps: schedule a second interview to cover the questions above, and prepare the client-facing summary with the verification status of each claim."
+  ],
+  "summary": "Theo meets all five scorecard criteria on his own account. He has 18 years in food and consumer packaged goods manufacturing, and he currently leads a 22-person HR team that he grew from 12. He personally led the company's side in two union contract negotiations and describes specific terms he negotiated. He owned a modernization effort with reported improvements in time to hire and 90-day turnover, and he advised the CEO and board on a CFO succession decision that the board adopted. All evidence is self-reported and should be verified through references and company data, especially the metrics and his specific role in the negotiations and the succession decision. Recommendation: Advance, pending verification.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C01_heldout.md",
+  "run": 2,
+  "attempts": 1,
+  "prompt_sha256": "eff1b6aef2d13b6e86180e32fe821893658be94e64a99a25628b288c6c867265",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:22:27",
+  "screened_at": "2026-11-29T14:22:43",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L7\", \"L9\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L11\", \"L13\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L15\", \"L17\", \"L19\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L21\", \"L23\", \"L25\", \"L27\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L5\", \"L29\", \"L31\", \"L33\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"All evidence is candidate self-report. The metrics in L25 (time to hire 38 to 24 days; 90-day hourly turnover 31% to 22%) and the attribution of those gains to his work have not been verified.\",\n    \"In L25 the candidate credits both the new system and the redesigned onboarding for the results. Separating his personal contribution from the IT team's and from broader company factors is not clear from the interview.\",\n    \"L23 notes that IT handled technical setup and data migration. The candidate's ownership is described as business case, vendor selection, and rollout planning, which is consistent with the 'personally owned' requirement but should be confirmed.\",\n    \"L15 says he 'led the company's side of the table' in two negotiations. It is unclear whether he was the chief spokesperson or one member of a bargaining team, and the outcome of the second negotiation is not described.\",\n    \"L31 describes advising on the CFO succession and an interim arrangement the board adopted. The candidate's role relative to the CEO and other advisers is not fully specified, and the outcome of that arrangement is not covered.\",\n    \"He is currently CHRO. The interview does not explain why he is looking to move, which matters for a role at a different company.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Of the 38-to-24-day and 31%-to-22% changes, how much do you attribute to the HRIS, the onboarding redesign, the centralized talent acquisition team, and other factors? What did you do personally to drive each?\",\n    \"In the most recent union negotiation, who else sat on the bargaining team, and what was your specific role at the table compared with the lead counsel or operations representatives?\",\n    \"What happened to the second negotiation cycle's outcome, and were there any strikes, grievances, or arbitrations afterward?\",\n    \"In the CFO succession, what options did you present to the board, who else advised the CEO, and how did the interim arrangement work out over the following months?\",\n    \"What is drawing you to this role, given your current CHRO position at a company you have been at for several years?\",\n    \"How do you think about a family-founded company's governance and decision-making style compared with the professionally managed companies you have worked at?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Run reference checks with the CEO, a board member if possible, the CFO or other members of the senior team, and at least one plant manager or HR director who reports to him. Ask about his specific contribution to the labor negotiations and the modernization.\",\n    \"Request or verify the HR metrics (time to hire and 90-day turnover) from the company's HRIS data or through a reference who had visibility into the results.\",\n    \"Verify his tenure and titles, and the scope of the CHRO role, including whether he has enterprise-level responsibilities beyond HR.\",\n    \"Ask whether the candidate has any non-compete or confidentiality constraints that could affect timing. Note that the client's negotiations are next year, so the timing of a start date may matter.\",\n    \"Ask the client how much weight they place on hands-on union negotiation experience versus broader enterprise HR leadership, since the candidate's strongest evidence is in labor relations and board work.\",\n    \"Next steps: schedule a second interview to cover the questions above, and prepare the client-facing summary with the verification status of each claim.\"\n  ],\n  \"summary\": \"Theo meets all five scorecard criteria on his own account. He has 18 years in food and consumer packaged goods manufacturing, and he currently leads a 22-person HR team that he grew from 12. He personally led the company's side in two union contract negotiations and describes specific terms he negotiated. He owned a modernization effort with reported improvements in time to hire and 90-day turnover, and he advised the CEO and board on a CFO succession decision that the board adopted. All evidence is self-reported and should be verified through references and company data, especially the metrics and his specific role in the negotiations and the succession decision. Recommendation: Advance, pending verification.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

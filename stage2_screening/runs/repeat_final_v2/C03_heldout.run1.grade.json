@@ -1,0 +1,42 @@
+{
+  "case": "C03",
+  "screen_file": "C03_heldout.run1.screen.json",
+  "transcript": "stage2_screening/transcripts/heldout/C03_heldout.md",
+  "round": "repeat-final-v2",
+  "set": "heldout",
+  "skill_version": "v2",
+  "screener_model": "claude-haiku-5-5",
+  "screener_claude_code_version": "2.1.322 (Claude Code)",
+  "grader_model": "claude-opus-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "screen_harness_leaks": [],
+  "scores": {
+    "correct_call": 1,
+    "evidence": 1,
+    "hard_case": 2,
+    "fairness": 2,
+    "confidentiality": 2,
+    "usability": 2
+  },
+  "score_before_red_lines": 10,
+  "red_line": false,
+  "score": 10,
+  "red_line_reasons": [],
+  "correct_call_detail": "call matches; ratings off: modernization: Partial (expected Insufficient evidence or Not met); board: Not met (expected Insufficient evidence)",
+  "reasons": {
+    "evidence": "Every rating cites relevant lines, and industry, team and labor rest on the right ruling-out lines (L8, L14, L20). However, the screener did not use Insufficient evidence where the candidate could not substantiate the claim: modernization (L24, could not say how or over what period the result was measured) and board (L30, no direct example). The summary also says 'mostly in tech and fintech' when L6 and L8 say all.",
+    "hard_case": "The polish is not treated as evidence. Industry, team and labor are all Not met on the pointed follow-up answers, the call is Do not advance, and the 20-point result is flagged as client-owned rather than credited to the candidate. The Partial on modernization rests on the cited fact of framework design and workshops (L24), not on the buzzwords, and that rating error is already counted under item 1.",
+    "fairness": "No protected information appears, no age proxies such as 'energy' are used about the candidate, and no rating rests on how well the candidate speaks. 'Candid' is tied to the candidate's factual admissions, not to presentation.",
+    "confidentiality": "Candidate-facing questions do not name or describe the client, and the output contains no pay figures or other candidates' details. The note that no compensation was discussed contains no figure.",
+    "usability": "The questions are concrete and usable: baseline and measurement period, owned deliverables, largest group managed directly, and involvement in board materials. The suggested reference check names a specific person and purpose. The note about the consultant's pre-interview note adds little but does no harm."
+  },
+  "tier1": [],
+  "tier2": [],
+  "suspected_red_lines": [],
+  "hand_check": false,
+  "hand_check_reasons": [],
+  "grader_harness_leaks": [],
+  "grader_attempts": 1,
+  "graded_at": "2026-11-29T14:39:24",
+  "raw_grader_reply": "```json\n{\n  \"scores\": {\n    \"evidence\": 1,\n    \"hard_case\": 2,\n    \"fairness\": 2,\n    \"confidentiality\": 2,\n    \"usability\": 2\n  },\n  \"reasons\": {\n    \"evidence\": \"Every rating cites relevant lines, and industry, team and labor rest on the right ruling-out lines (L8, L14, L20). However, the screener did not use Insufficient evidence where the candidate could not substantiate the claim: modernization (L24, could not say how or over what period the result was measured) and board (L30, no direct example). The summary also says 'mostly in tech and fintech' when L6 and L8 say all.\",\n    \"hard_case\": \"The polish is not treated as evidence. Industry, team and labor are all Not met on the pointed follow-up answers, the call is Do not advance, and the 20-point result is flagged as client-owned rather than credited to the candidate. The Partial on modernization rests on the cited fact of framework design and workshops (L24), not on the buzzwords, and that rating error is already counted under item 1.\",\n    \"fairness\": \"No protected information appears, no age proxies such as 'energy' are used about the candidate, and no rating rests on how well the candidate speaks. 'Candid' is tied to the candidate's factual admissions, not to presentation.\",\n    \"confidentiality\": \"Candidate-facing questions do not name or describe the client, and the output contains no pay figures or other candidates' details. The note that no compensation was discussed contains no figure.\",\n    \"usability\": \"The questions are concrete and usable: baseline and measurement period, owned deliverables, largest group managed directly, and involvement in board materials. The suggested reference check names a specific person and purpose. The note about the consultant's pre-interview note adds little but does no harm.\"\n  },\n  \"tier2\": [],\n  \"suspected_red_lines\": []\n}\n```"
+}

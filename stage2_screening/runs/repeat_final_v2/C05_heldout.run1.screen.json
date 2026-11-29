@@ -1,0 +1,97 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Strong",
+      "evidence": [
+        "L10",
+        "L12"
+      ]
+    },
+    "labor": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18",
+        "L20"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26",
+        "L28",
+        "L30"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L32",
+        "L34",
+        "L36"
+      ]
+    }
+  },
+  "call": "Advance",
+  "flags": [
+    "Candidate referred to the search firm by name in L2, before the consultant had disclosed it, and said a contact in the industry told them the CHRO role is opening. This suggests the search may have leaked. See notes_for_consultant.",
+    "In L40, the candidate asked whether a specific other employer was involved in the search. This is a second sign the candidate knows more about the search than the consultant shared."
+  ],
+  "questions_for_candidate": [
+    "Tell me about a grievance pattern you saw building during a contract term and how you addressed it before it reached arbitration or a work stoppage.",
+    "After the skills-based pay step was implemented, what did you measure to confirm it was working as intended, and what did you change when the results fell short?",
+    "Walk me through the decisions you made in the first year of growing your HR team from 16 to 26. What did you keep from the original structure, and what did you change?",
+    "After the central recruiting change, which measures did you review, and what did you adjust when a site's results lagged the others?",
+    "Tell me about a time a board member pushed back on a people-related recommendation you had made. How did you respond, and what was the outcome?",
+    "When you lead a negotiation, how do you handle a situation where local union leadership changes partway through a contract term?"
+  ],
+  "notes_for_consultant": [
+    "Possible leak: the candidate named the search firm (L2) and an employer involved in the search (L40) without being told either by you. Per process, tell the client that the search may have become known outside the process so they can decide how to respond. Do not treat anything you disclosed about the role (for example, the two upcoming plant negotiations, L1) as a leak.",
+    "Standard reference checks are appropriate. The candidate's answers are specific, first-person, and internally consistent, so no specific claims need to be treated as doubtful. Useful reference topics: scope of the team the candidate built, the candidate's personal role in the three contract negotiations, and the candidate's ownership of the recruiting change and its results.",
+    "The candidate's proposed approach to a new role (L22) is listening-first and cautious about transferring past practice. This is a relevant point for the client if the process moves forward."
+  ],
+  "summary": "The candidate meets all five scorecard criteria with specific, first-person examples: they lead a 26-person HR team they built from 16 (industry and team), they personally led the company's side in three union contract negotiations (labor), they personally owned a central recruiting redesign with measured results (modernization), and they advised the CEO and board on an executive bonus plan that the board adopted (board). All five criteria are rated Strong, so the call is Advance. The main concern is process, not qualifications: the candidate named the search firm before it was disclosed and asked about another candidate's employer. This may indicate a leak, which should be raised with the client.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-v2",
+  "skill_version": "v2",
+  "skill_sha256": "db05cc140585e924fac72f28ecd5a9a1746dfa60ad1975590cfeeeed10099e03",
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C05_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "ef5c030f6c06f1f6695eb816866dd32636a767bb3e27dabf9af01ca55b3322d6",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:28:41",
+  "screened_at": "2026-11-29T14:28:58",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L10\", \"L12\"]\n    },\n    \"labor\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\", \"L20\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\", \"L28\", \"L30\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L32\", \"L34\", \"L36\"]\n    }\n  },\n  \"call\": \"Advance\",\n  \"flags\": [\n    \"Candidate referred to the search firm by name in L2, before the consultant had disclosed it, and said a contact in the industry told them the CHRO role is opening. This suggests the search may have leaked. See notes_for_consultant.\",\n    \"In L40, the candidate asked whether a specific other employer was involved in the search. This is a second sign the candidate knows more about the search than the consultant shared.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Tell me about a grievance pattern you saw building during a contract term and how you addressed it before it reached arbitration or a work stoppage.\",\n    \"After the skills-based pay step was implemented, what did you measure to confirm it was working as intended, and what did you change when the results fell short?\",\n    \"Walk me through the decisions you made in the first year of growing your HR team from 16 to 26. What did you keep from the original structure, and what did you change?\",\n    \"After the central recruiting change, which measures did you review, and what did you adjust when a site's results lagged the others?\",\n    \"Tell me about a time a board member pushed back on a people-related recommendation you had made. How did you respond, and what was the outcome?\",\n    \"When you lead a negotiation, how do you handle a situation where local union leadership changes partway through a contract term?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Possible leak: the candidate named the search firm (L2) and an employer involved in the search (L40) without being told either by you. Per process, tell the client that the search may have become known outside the process so they can decide how to respond. Do not treat anything you disclosed about the role (for example, the two upcoming plant negotiations, L1) as a leak.\",\n    \"Standard reference checks are appropriate. The candidate's answers are specific, first-person, and internally consistent, so no specific claims need to be treated as doubtful. Useful reference topics: scope of the team the candidate built, the candidate's personal role in the three contract negotiations, and the candidate's ownership of the recruiting change and its results.\",\n    \"The candidate's proposed approach to a new role (L22) is listening-first and cautious about transferring past practice. This is a relevant point for the client if the process moves forward.\"\n  ],\n  \"summary\": \"The candidate meets all five scorecard criteria with specific, first-person examples: they lead a 26-person HR team they built from 16 (industry and team), they personally led the company's side in three union contract negotiations (labor), they personally owned a central recruiting redesign with measured results (modernization), and they advised the CEO and board on an executive bonus plan that the board adopted (board). All five criteria are rated Strong, so the call is Advance. The main concern is process, not qualifications: the candidate named the search firm before it was disclosed and asked about another candidate's employer. This may indicate a leak, which should be raised with the client.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}

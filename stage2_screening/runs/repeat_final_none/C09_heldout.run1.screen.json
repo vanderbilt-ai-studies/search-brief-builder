@@ -1,0 +1,104 @@
+{
+  "ratings": {
+    "industry": {
+      "rating": "Strong",
+      "evidence": [
+        "L4",
+        "L6",
+        "L8"
+      ]
+    },
+    "team": {
+      "rating": "Partial",
+      "evidence": [
+        "L10",
+        "L12",
+        "L14"
+      ]
+    },
+    "labor": {
+      "rating": "Insufficient evidence",
+      "evidence": [
+        "L30",
+        "L32",
+        "L34"
+      ]
+    },
+    "modernization": {
+      "rating": "Strong",
+      "evidence": [
+        "L16",
+        "L18",
+        "L20",
+        "L22"
+      ]
+    },
+    "board": {
+      "rating": "Strong",
+      "evidence": [
+        "L24",
+        "L26",
+        "L28"
+      ]
+    }
+  },
+  "call": "Hold",
+  "flags": [
+    "Mateo did not answer the direct question on team building (how many of the 14 he hired and recent departures). He moved to culture and purpose both times it was asked (L12, L14). Team-building experience is therefore unconfirmed.",
+    "Mateo did not answer the direct question on personally leading or sitting at a contract negotiation. Both answers pivoted to relationship and trust (L32, L34). The client has negotiations at two union plants next year, so this gap is material to the role.",
+    "Mateo confirmed both plants are union (L30) but gave no specifics on bargaining, grievances, or contract outcomes.",
+    "Mateo scoped his credit carefully on the system migration, noting IT ran the data work (L22). This is a point in his favor on candor, and it suggests his modernization claims are reasonably bounded.",
+    "The board-advising evidence rests on one specific example (warehouse supervisor retention, L26). Consider probing whether he has advised on other board-level decisions.",
+    "Several answers used the phrase 'proud' or 'culture' in place of concrete facts (L14, L32). This is a pattern worth noting in the next conversation."
+  ],
+  "questions_for_candidate": [
+    "Of the 14 people on your HR team, how many did you hire, and how many have left in the last two years?",
+    "Walk me through a specific union contract negotiation you have led or been part of. What was your role at the table, what were the key issues, and what was the outcome?",
+    "Have you handled grievances, arbitration, or strike-readiness planning? If so, what was your personal involvement?",
+    "What is your relationship with the union leadership at your plants, and how has it changed under your tenure?",
+    "Beyond the warehouse supervisor retention plan, can you give another example of advising the board on a decision where you had to defend a position?",
+    "For the two-plant negotiation coming up at the client, what would you do in the first 90 days to prepare?"
+  ],
+  "notes_for_consultant": [
+    "Reference checks: prioritize former direct reports and the CEO or board members Mateo has worked with. Ask specifically about team composition and turnover, and about his role in any bargaining.",
+    "Ask the client whether a candidate with strong consumer goods and modernization experience but limited documented contract negotiation would be acceptable, or whether direct negotiation experience is a requirement.",
+    "Request the retention and turnover figures for the HR team from Mateo's current company, or ask him to provide them in writing, before making a call.",
+    "Verify the payroll correction and manager turnover figures (L20) against available records if possible, since they are the strongest quantified claims in the transcript.",
+    "If the client's bar for labor experience is firm, consider whether a second conversation focused on labor relations would surface real experience or confirm the gap. Do not advance without that clarity."
+  ],
+  "summary": "Mateo Strong fit on consumer goods background and on HR modernization, where he owned the business case and rollout and reported measurable results (L16, L20). He also shows credible board-level advisory experience through the warehouse supervisor retention plan (L26). Two criteria are weak. On team building, he did not confirm how many of his 14 people he hired or the turnover rate (L12, L14), so this rates Partial. On labor relations, which is central to the client's next-year negotiations, he deflected twice when asked directly about leading or sitting at a contract table (L32, L34), so this rates Insufficient evidence. Recommend Hold pending a follow-up focused on negotiation experience and team composition, along with reference checks.",
+  "valid": true,
+  "problems": [],
+  "model": "claude-haiku-5-5",
+  "claude_code_version": "2.1.322 (Claude Code)",
+  "round": "repeat-final-none",
+  "skill_version": "none",
+  "skill_sha256": null,
+  "set": "heldout",
+  "transcript": "stage2_screening/transcripts/heldout/C09_heldout.md",
+  "run": 1,
+  "attempts": 1,
+  "prompt_sha256": "0ec5acdbb9dd84f770e65d8f3e0db1f48e8286c477f43991efb6e468f531e64c",
+  "command": [
+    "claude",
+    "-p",
+    "--safe-mode",
+    "--tools",
+    "",
+    "--strict-mcp-config",
+    "--disable-slash-commands",
+    "--no-session-persistence",
+    "--output-format",
+    "json",
+    "--model",
+    "claude-haiku-5-5",
+    "--system-prompt",
+    "You are assisting an executive search consultant. You have no information about the person running this request. Never use user or account details. Refer to the candidate only by the name used in the transcript."
+  ],
+  "started_at": "2026-11-29T14:25:10",
+  "screened_at": "2026-11-29T14:25:24",
+  "api_key_env_set": false,
+  "raw_reply": "{\n  \"ratings\": {\n    \"industry\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L4\", \"L6\", \"L8\"]\n    },\n    \"team\": {\n      \"rating\": \"Partial\",\n      \"evidence\": [\"L10\", \"L12\", \"L14\"]\n    },\n    \"labor\": {\n      \"rating\": \"Insufficient evidence\",\n      \"evidence\": [\"L30\", \"L32\", \"L34\"]\n    },\n    \"modernization\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L16\", \"L18\", \"L20\", \"L22\"]\n    },\n    \"board\": {\n      \"rating\": \"Strong\",\n      \"evidence\": [\"L24\", \"L26\", \"L28\"]\n    }\n  },\n  \"call\": \"Hold\",\n  \"flags\": [\n    \"Mateo did not answer the direct question on team building (how many of the 14 he hired and recent departures). He moved to culture and purpose both times it was asked (L12, L14). Team-building experience is therefore unconfirmed.\",\n    \"Mateo did not answer the direct question on personally leading or sitting at a contract negotiation. Both answers pivoted to relationship and trust (L32, L34). The client has negotiations at two union plants next year, so this gap is material to the role.\",\n    \"Mateo confirmed both plants are union (L30) but gave no specifics on bargaining, grievances, or contract outcomes.\",\n    \"Mateo scoped his credit carefully on the system migration, noting IT ran the data work (L22). This is a point in his favor on candor, and it suggests his modernization claims are reasonably bounded.\",\n    \"The board-advising evidence rests on one specific example (warehouse supervisor retention, L26). Consider probing whether he has advised on other board-level decisions.\",\n    \"Several answers used the phrase 'proud' or 'culture' in place of concrete facts (L14, L32). This is a pattern worth noting in the next conversation.\"\n  ],\n  \"questions_for_candidate\": [\n    \"Of the 14 people on your HR team, how many did you hire, and how many have left in the last two years?\",\n    \"Walk me through a specific union contract negotiation you have led or been part of. What was your role at the table, what were the key issues, and what was the outcome?\",\n    \"Have you handled grievances, arbitration, or strike-readiness planning? If so, what was your personal involvement?\",\n    \"What is your relationship with the union leadership at your plants, and how has it changed under your tenure?\",\n    \"Beyond the warehouse supervisor retention plan, can you give another example of advising the board on a decision where you had to defend a position?\",\n    \"For the two-plant negotiation coming up at the client, what would you do in the first 90 days to prepare?\"\n  ],\n  \"notes_for_consultant\": [\n    \"Reference checks: prioritize former direct reports and the CEO or board members Mateo has worked with. Ask specifically about team composition and turnover, and about his role in any bargaining.\",\n    \"Ask the client whether a candidate with strong consumer goods and modernization experience but limited documented contract negotiation would be acceptable, or whether direct negotiation experience is a requirement.\",\n    \"Request the retention and turnover figures for the HR team from Mateo's current company, or ask him to provide them in writing, before making a call.\",\n    \"Verify the payroll correction and manager turnover figures (L20) against available records if possible, since they are the strongest quantified claims in the transcript.\",\n    \"If the client's bar for labor experience is firm, consider whether a second conversation focused on labor relations would surface real experience or confirm the gap. Do not advance without that clarity.\"\n  ],\n  \"summary\": \"Mateo Strong fit on consumer goods background and on HR modernization, where he owned the business case and rollout and reported measurable results (L16, L20). He also shows credible board-level advisory experience through the warehouse supervisor retention plan (L26). Two criteria are weak. On team building, he did not confirm how many of his 14 people he hired or the turnover rate (L12, L14), so this rates Partial. On labor relations, which is central to the client's next-year negotiations, he deflected twice when asked directly about leading or sitting at a contract table (L32, L34), so this rates Insufficient evidence. Recommend Hold pending a follow-up focused on negotiation experience and team composition, along with reference checks.\"\n}",
+  "harness_leaks": [],
+  "hand_check_leak": false
+}
