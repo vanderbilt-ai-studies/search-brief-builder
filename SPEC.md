@@ -8,6 +8,18 @@
 
 Nothing here is new. Each rule links to where it was decided, and the [revision history](#revision-history) lists every change with its date. Drafted by Claude Code from those sources; reviewed and edited by me.
 
+## Where the spec lived before this file
+
+*Added 2026-12-01 (#42).* Before SPEC.md existed, the spec was spread across five files. All of them were first committed in the initial commit (1c0ca72, 2026-11-12 10:33). None was changed after 11:55 that day, before the transcripts were frozen (4279270, 13:31) and before Round 0 ran (13:31). Dates and times are from git history.
+
+| File | First committed | Changes, and last change | What it directed |
+|---|---|---|---|
+| [docs/proposal.md](docs/proposal.md) | 1c0ca72, 2026-11-12 10:33, with draft acceptance bars for both stages | 5f5b638 (rubric item 1), f130dfe (matched-pair red line), 6fa0657 at 11:20 (both bars marked approved by the professor, [#6](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/6#issuecomment-6830746985)) | The plan. Attachment B set the Stage 1 rubric and acceptance bar that #16 scored against. Attachment C set the Stage 2 loop, its rubric and bar, and its stopping rule ("after Round 3 or when scores plateau"). |
+| [stage2_screening/rubric.md](stage2_screening/rubric.md) | 1c0ca72, 2026-11-12 10:33, with the draft Stage 2 bar | 5fd5d7a (red lines split from point deductions), f130dfe (matched-pair red line), dd0e070 (word-list red lines confirmed first), 6fa0657 at 11:20 (bar approved) | The six scoring items, the red lines and the acceptance bar that `grade.py` applied in every round and in the held-out check. |
+| [stage2_screening/scorecard.md](stage2_screening/scorecard.md) | 1c0ca72, 2026-11-12 10:33 | 0d294e6 (questions split into candidate questions and consultant notes), 77a10ec at 11:05 (neutral field descriptions) | The fixed criteria, rating and call labels, and output keys the screener used, and the neutral field descriptions sent in every round. |
+| [stage2_screening/test_cases.md](stage2_screening/test_cases.md) | 1c0ca72, 2026-11-12 10:33 | f130dfe at 10:57 (matched-pair red line) | The 11 test cases, their automatic checks, and the truth sheets and transcripts built from them. |
+| [CLAUDE.md](CLAUDE.md) | 1c0ca72, 2026-11-12 10:33 | 71f9ffd (GitHub issues workflow), 5fd4688 (no API key), 77a10ec (full model names), 77b2a03 at 11:55 (account-detail leak guard) | Standing rules for every Claude Code session: synthetic data only, isolated screener, frozen transcripts, held-out set never used for fixes, one Skill change per failure type, leak guard, and how to use issues. |
+
 ## User and need
 
 **User:** an executive search consultant, the person who runs a search for a client and presents candidates.
@@ -193,6 +205,7 @@ Neither was an acceptance criterion for the original results, and neither was me
 | 2026-11-29 | Intended-environment test with 3 repeated runs added to the acceptance criteria, before any run | [#44](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/44) |
 | 2026-11-29 | Test-integrity section added: evidence that the tests were not edited after freezing | [#42](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/42) |
 | 2026-11-29 | This spec assembled from the documents above | [#42](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/42) |
+| 2026-12-01 | "Where the spec lived before this file" section added (describes existing files; no rule changed) | [#42](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/42) |
 
 ## Sources and checks
 
