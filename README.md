@@ -42,6 +42,8 @@ My 5 most important decisions were that I refused a paid API, chose v2 over v3, 
   - [#16](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/16) Stage 1 test
   - [#19](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/19) held-out check
   - [#41](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/41) Consumer test
+  - [#44](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/44) installed-Skill test
+  - [#45](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/45) repeat runs
   - [#40](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/40) the open confidentiality fix
 
 ## What I want to make possible, and why it matters
