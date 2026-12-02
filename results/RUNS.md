@@ -40,6 +40,7 @@ Inputs for every row: the fixed scorecard (`stage2_screening/scorecard.md`) and 
 | Raw output | [outputs/blind/](../stage1_brief/outputs/blind/) (`NN_A.md`, `NN_B.md`, `*.grade.json`, `SEALED_mapping.json`, SHA-256 `89074389…`); unblinded copies in [outputs/](../stage1_brief/outputs/) (`NN_baseline.md`, `NN_skill.md`) |
 | Scores | [stage1_blind_review.csv](stage1_blind_review.csv), [stage1_scores.csv](stage1_scores.csv) |
 | Results committed | Briefs and drafts 004196b, results 5d3ce59 |
+| Failed attempt | *Row added 2026-12-02.* Note 07's first attempt failed on a network error (ENOTFOUND) before anything was saved. Its rerun drew a new random A/B assignment ([#16](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/16#issuecomment-6958497745)). |
 
 ## Consumer module demo on note 01 (#39): a demo, not an evaluation
 
@@ -97,3 +98,4 @@ Inputs for every row: the fixed scorecard (`stage2_screening/scorecard.md`) and 
 | Raw output | [repeat_runs/blind/](../stage1_brief/repeat_runs/blind/) (`NN-R_A.md`, grades, `SEALED_mapping.json`, SHA-256 `6bc4070f…`, posted on #45 before review); unblinded copies in [repeat_runs/](../stage1_brief/repeat_runs/) | [runs/repeat_final_none/](../stage2_screening/runs/repeat_final_none/), [runs/repeat_final_v2/](../stage2_screening/runs/repeat_final_v2/) (`.run1` and `.run2` = overall runs 2 and 3) |
 | Scores | [stage1_repeat_blind_review.csv](stage1_repeat_blind_review.csv), [stage1_repeat_summary.csv](stage1_repeat_summary.csv) | [stage2_repeat_rulings.csv](stage2_repeat_rulings.csv), [stage2_repeat_summary.csv](stage2_repeat_summary.csv) |
 | Results committed | cfb54d3 | 6ed1a68 |
+| Blocked attempt | *Row added 2026-12-02.* None: all 28 briefs succeeded on the first attempt (#45). | *Row added 2026-12-02.* The first attempt (2026-11-29, commit cfb54d3) made no model calls and wrote no files. The shell passed the nine transcript names to `screen.py` as one argument, so it stopped with "not found" for both sides. It was rerun right away with the names as separate arguments, and that rerun produced the 36 screenings. |
