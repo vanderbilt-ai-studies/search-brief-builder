@@ -159,6 +159,10 @@ No fabrication fails on note 02, where all 3 Skill runs score 1 because of the d
 
 With 3 runs per case, the Stage 2 result holds and the gap widens: 11.18 vs. 8.08, compared with 11.05 vs. 8.56 on one run. Without the Skill there were 6 red lines across all runs: C06's pay figure in every run, C11's health note in 2 of 3 runs, and C08b. The Skill side had none. Every call matched its original run.
 
+## Regressions
+
+*Added 2026-12-02.* Every Stage 2 round reran all 13 dev interviews (21 screenings, with the matched pairs run 3 times), so a Skill change that broke an earlier case would show up. One did: v3 rated a second-chair negotiator `Strong` on labor relations and called `Advance` in 2 of 6 C07 runs, where all six v2 runs rated it `Partial` (#37). Because that sits on the matched-pair red line, the final Skill kept v2's Stage 2 text (#19). In the Consumer module demo, the one rerun of the "with" side after the ownership fix (`v2-consumer.1`) missed the main contradiction the first run caught, the CEO's "real change agent" vs. the board chair's "someone steady" ([demo README](../demos/consumer_note01/README.md)). With one run per side, that can't be put down to the fix or to chance.
+
 ## Failure analysis
 
 ### Stage 2
