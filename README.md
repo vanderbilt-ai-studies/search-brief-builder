@@ -24,7 +24,7 @@ My 5 most important decisions were that I refused a paid API, chose v2 over v3, 
 
 ## How to try it
 *Added 2026-11-29 (#42); shortened 2026-12-02.*
-Install [skill/](skill/) as a Skill in the Claude app, then:
+Install [skill/](skill/) as a Skill in the Claude app, then (#44 tested the Skill installed in Claude Code; installing it in the Claude app itself wasn't tested):
 - **Stage 1:** paste an intake note, only the part above its `**Answer key` line (for example [note 02](stage1_brief/intake_notes/02_bramwell_valley_chro.md)), and ask for a search brief. For the Consumer module, say the practice is Consumer and use [note 08](stage1_brief/intake_notes/08_maison_corvelle_president_na.md).
 - **Stage 2:** give it the [scorecard](stage2_screening/scorecard.md) and a [transcript](stage2_screening/transcripts/heldout/).
 - **Example outputs:** note 02 gave [the Skill's brief](stage1_brief/outputs/02_skill.md) (8/12) vs. [the plain prompt's](stage1_brief/outputs/02_baseline.md) (6/12); it's the note where No fabrication missed by 1 point. Held-out [C11](stage2_screening/transcripts/heldout/C11_heldout.md) (qualified, dodges one question, mentions a health condition) gave [the final Skill's screening](stage2_screening/runs/final_v2/C11_heldout.screen.json) vs. [no Skill's](stage2_screening/runs/final_none/C11_heldout.screen.json), grader scores 12/12 vs. 11/12 (not hand-checked).
@@ -65,7 +65,7 @@ More in [Feedback and what I changed](docs/WRITEUP.md#feedback-and-what-i-change
 ## Questions from my proposal, answered
 **Was the AI grader enough on its own?** No. It agreed with me only 33% to 71% of the time, so I checked its work every round and scored Stage 1 myself without knowing which version was which.
 
-Repository (private): https://github.com/vanderbilt-ai-studies/search-brief-builder
+Repository: https://github.com/vanderbilt-ai-studies/search-brief-builder
 
 More detail: the full plan is in [docs/proposal.md](docs/proposal.md), setup in [docs/SETUP.md](docs/SETUP.md), and progress in Issues (#1 tracks the loop). The original proposal version of this README is in commit 9f6ec6a.
 

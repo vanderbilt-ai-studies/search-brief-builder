@@ -75,7 +75,7 @@ See [Limitations in results/RESULTS.md](../results/RESULTS.md#limitations). In s
 ## Data and privacy
 *Added to the README 2026-11-29 (#42); moved here 2026-12-02.*
 - **All data is synthetic.** No real candidate, client or person is in the test data.
-- **Where inputs went:** everything sent to a model (intake notes, transcripts, Skill text, grading prompts) went to Anthropic, through the Claude Code CLI or the Claude app, on my own sign-in. GitHub stores this repository (private), including its issues.
+- **Where inputs went:** everything sent to a model (intake notes, transcripts, Skill text, grading prompts) went to Anthropic, through the Claude Code CLI or the Claude app, on my own sign-in. GitHub stores this repository, including its issues; it was private during the project and made public in December 2026.
 - **What I don't know:** how long Anthropic and GitHub keep this data for my account. I didn't check the retention settings. See [Anthropic's privacy policy](https://www.anthropic.com/legal/privacy) and [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 - **The leak guard:** Claude Code attaches my account details to every call, and no setting removes that without an API key. So every model output is scanned for those details before it is saved. If one is found, the call is retried, and the output is redacted if it still appears. By repo rule, not an automatic hook, files are also scanned before they're committed. Harness leaks were 0 in every round ([#11](https://github.com/vanderbilt-ai-studies/search-brief-builder/issues/11#issuecomment-6831587940), [docs/SETUP.md](SETUP.md)).
 
