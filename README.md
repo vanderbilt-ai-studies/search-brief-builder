@@ -2,6 +2,8 @@
 
 An AI assistant for executive search consultants that turns messy client intake notes from calls into a search brief, then screens candidate interviews against a scorecard, without ever making the hiring decision.
 
+Project Lead: Jordyn Cambeiro, jordyn.a.cambeiro@vanderbilt.edu
+
 ## Most important decisions
 *Added 2026-11-29 (#42). Each one links to where it was made at the time.*
 
